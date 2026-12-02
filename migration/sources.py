@@ -219,6 +219,14 @@ CLASS = {"development": "development programme", "standing_function": "standing 
          "mixed": "mixed", "": "not classed"}
 
 
+# Budget data errors found against hand-checked budget grids (2 Dec 2026).
+# Thailand FY2024: the earlier run also took 12 "Central Fund" lines from Table III-19 (expenditures by receiving
+# agency, 614,943.4 m baht), which Table I-4 already holds, so the lines summed to 118% of the total: Table I-4 only.
+TABLE_ONLY = {("thailand", 2024): "Table I-4"}
+# China 2026: the 100 bn yuan fiscal-financial coordination fund is read twice, under two names: the second is dropped.
+DUPLICATE_LINES = {("china", 2026, "coordinated fiscal and financial policies to boost domestic demand")}
+
+
 def budget():
     MAP, INS = load("mapping_budget.csv"), load("instrument_budget.csv")
     rows, plans, ps, seq = [], {}, [], collections.Counter()
@@ -227,6 +235,10 @@ def budget():
         if r["line_type"] != "program" or slug not in REGION or not nm or not r["fiscal_year"]:
             continue
         y = int(r["fiscal_year"])
+        if (slug, y) in TABLE_ONLY and not r["source_location"].startswith(TABLE_ONLY[(slug, y)]):
+            continue
+        if (slug, y, nm.lower()) in DUPLICATE_LINES:
+            continue
         pid = "%s_budget_%d" % (slug, y)
         title = "National budget, fiscal year %d" % y
         pl = plan(plans, pid, slug, "budget", "Budget %d" % y, title, y, y, "fiscal year", "budget of the earlier run")
