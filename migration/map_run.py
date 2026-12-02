@@ -113,7 +113,8 @@ def main():
         elif typ == "unga":
             doc = ("Country: %s. Each line below is a passage of its statement to the UN General Assembly general "
                    "debate in %s, in the speaker's words, with what the passage advances as its objective. Place the "
-                   "policy the passage commits to or calls for." % (c, ", ".join(sorted(years[ss[0]["slug"]]))))
+                   "policy the passage commits to or calls for. A passage about the United Nations or the "
+                   "international system itself, not a policy of the country, goes to a General branch." % (c, ", ".join(sorted(years[ss[0]["slug"]]))))
         elif typ == "budget":
             doc = ("Country: %s. Each line below is a programme of its national budget for fiscal years %s: the programme's name, its "
                    "description where the budget gives one, and the budget heading it sits under. Place the programme "

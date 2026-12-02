@@ -227,8 +227,35 @@ TABLE_ONLY = {("thailand", 2024): "Table I-4"}
 DUPLICATE_LINES = {("china", 2026, "coordinated fiscal and financial policies to boost domestic demand")}
 
 
+def same_programme(MAP):
+    """One placement for a budget programme whose name differs between years only in spelling
+    ("Program" and "programme", punctuation). Where its spellings got a family and levers of that
+    family, the family: the lines agree on the purpose, not on one action. Otherwise the surer
+    placement, then the more specific (lever, family, General branch), then the first by name."""
+    rank, sure = {"L3": 0, "L2": 1, "STD": 2}, {"high": 0, "medium": 1, "low": 2}
+    groups = collections.defaultdict(list)
+    for k in MAP:
+        slug, _, nm = k.split("|", 2)
+        groups[(slug, " ".join(re.sub(r"[\W_]+", " ", nm.replace("programme", "program")).split()))].append(k)
+    out = dict(MAP)
+    for (_, nm), ks in groups.items():
+        if not nm or len({MAP[k]["node_id"] for k in ks}) < 2:
+            continue
+        fams = {MAP[k]["family_id"] for k in ks}
+        at_family = [k for k in ks if MAP[k]["level"] == "L2"]
+        if len(fams) == 1 and "" not in fams and at_family:
+            win = min(at_family)
+        else:
+            win = min(ks, key=lambda k: (sure.get(MAP[k]["confidence"], 3), rank.get(MAP[k]["level"], 3), k))
+        note = "; ".join(x for x in (MAP[win]["map_note"], "placed with the same programme of another year") if x)
+        for k in ks:
+            if MAP[k]["node_id"] != MAP[win]["node_id"]:
+                out[k] = dict(MAP[win], source_strategy_key=k, map_note=note)
+    return out
+
+
 def budget():
-    MAP, INS = load("mapping_budget.csv"), load("instrument_budget.csv")
+    MAP, INS = same_programme(load("mapping_budget.csv")), load("instrument_budget.csv")
     rows, plans, ps, seq = [], {}, [], collections.Counter()
     for r in csv.DictReader(open(os.path.join(SRC, "union", "budget_rows.csv"), encoding="utf-8")):
         slug, nm = r["slug"], " ".join((r["program_name"] or "").split())

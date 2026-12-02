@@ -34,7 +34,11 @@ Task, for each strategy
      platform, data, a fund or coordination serves its sector's purpose; it sits in a
      governance family only when the state's own capacity, process or institutions are the
      purpose. A programme of incentives for a new industry is industrial policy, whatever the
-     incentive is called.
+     incentive is called. A plan, strategy or action plan for one sector (a laboratory strategy,
+     a climate adaptation plan, an emergency preparedness plan) sits with what it plans for: the
+     development-planning levers hold only plans that steer investment across sectors. The
+     coordination lever holds only a body or mechanism set up for agencies to work together,
+     not training, a network with society or one agency's own system.
    - Then the lever (LV-xxx) in that family whose action the strategy is. This is the usual
      answer: every strategy that names an action, programme, investment, rule or service sits
      on a lever. Read the lever's "joins when" test and then its "not when" test, and judge by
@@ -42,13 +46,17 @@ Task, for each strategy
      runs services, whatever words it uses; a "pilot programme" for digital skills is the
      digital-skills lever, not the pilots-and-scaling lever. Where two levers of one family
      both fit, take the one whose test names the strategy's main action most specifically.
-   - Find the main action from the name and the objective: the action or purpose the name leads
-     with. The parts show what that action consists of and settle which lever of the family it
-     is; a lever is not the main node because one part fits it. Where the parts spread over
-     several levers of the family and none leads, take the family. Where the name's purpose has
-     no family in the tree (tourism, defence), the main node is a General branch even if single
-     parts fit a lever. If a planning, coordination, data or monitoring lever would be the main
-     node while the sector purpose would be left for `also`, they are the wrong way round.
+   - Find the main action from the name and the objective: what the name leads with. Place it
+     by the action taken, not by the sector it is taken for: a transport link built for tourism
+     is the transport lever. Where the name states one lever's action, that lever is the main
+     node, even if the parts or a long description list other actions of the family beside it.
+     The parts show what the action consists of and settle between levers the name leaves open;
+     a lever is not the main node only because one part fits it. Take the family where the name
+     itself lists several of its levers' actions and none leads, or names the purpose and no
+     action. A General branch only where the action itself has no family in the tree (defence,
+     diplomacy, promoting tourism as such, a broad philosophy). If a planning, coordination,
+     data or monitoring lever would be the main node while the sector purpose would be left for
+     `also`, they are the wrong way round.
    - The family (F-xx) only when the strategy is a summary line that names a purpose and no
      action ("promote education for all ages"), or an action that none of the family's levers
      describes. Do not force a lever that does not exist: say in `reason` what lever the
@@ -114,9 +122,11 @@ Task, for each strategy
    - a General branch, the main node again, or its own family.
    A budget heading or a ministry's name never makes a further placement. One is the norm where
    there is any; two only where the name or objective plainly lists three different actions.
-   `part` copies, exactly as written, the words of this strategy's name or objective that state
-   the second action; never words from the parts, the quote or another line. `reason` says which
-   test of the lever they meet. Most strategies have none: then "also" is [].
+   `part` copies, exactly as written, the few words of this strategy's name or objective that
+   state the second action and nothing else: never the whole name, never words from the parts,
+   the quote or another line. Where no words of the name or objective state it, there is no
+   further placement. `reason` says which test of the lever those words meet. Most strategies
+   have none: then "also" is [].
 
 8. confidence: high, medium or low.
 

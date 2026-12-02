@@ -494,6 +494,7 @@ def parts_text(titles, name=""):
     out, seen, n = [], {_norm_words(name)}, 0
     for t in titles:
         t = " ".join(str(t or "").split()).replace("|", "/")
+        t = re.sub(r"\s*\(also read at [^)]*\)?\s*$", "", t)   # a page note, not a title
         k = _norm_words(t)
         if not k or k in seen:
             continue
@@ -761,12 +762,14 @@ def _resolve_also(s, a, tree, final, notes):
     """The further placements beside the main node: live levers or families only, never the main
     node, its own family or a General branch; deduped, at most ALSO_MAX. A family named beside
     one of its own levers adds nothing and is dropped. Each must quote, in `part`, at least two
-    words of the strategy's own line; one whose words are not there is dropped."""
+    words of the strategy's name or objective; one whose words are not there, or that quotes the
+    whole name instead of the words of a second action, is dropped."""
     raw = a.get("also") if isinstance(a, dict) else None
     if not final or not isinstance(raw, list):
         return
     main_family = s.get("family_id", "")
     own = " %s " % _norm_words(" ".join([s.get("name", ""), s.get("objective", "")]))
+    name_words = _norm_words(s.get("name", "")).split()
     picked, dropped = [], []
     for x in raw:
         node = _str(x.get("node_id")) if isinstance(x, dict) else _str(x)
@@ -783,6 +786,9 @@ def _resolve_also(s, a, tree, final, notes):
         ok = len(np.split()) >= 2 or (len(np) >= 6 and np not in ALSO_STOP)
         if not ok or " %s " % np not in own:
             notes.append("further placement %s not kept: its words are not in the strategy" % node)
+            continue
+        if len(name_words) >= 4 and len(np.split()) >= 0.8 * len(name_words) and " %s " % np in " %s " % " ".join(name_words):
+            notes.append("further placement %s not kept: its words are the whole name, not a second action" % node)
             continue
         picked.append((node, "%s: %s" % (part, reason) if reason else part))
         if final in tree.mid and tree.describe(node)["family_id"] == final and node != final:
