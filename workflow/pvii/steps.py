@@ -49,7 +49,7 @@ STRATEGY_COLUMNS = ["strategy_id", "plan_id", "country", "slug", "doc_type", "ed
                     "pathway_id", "pathway", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",
                     "instrument_label", "proposal", "confidence", "reason", "map_note",
                     "also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
-ALSO_MAX = 3            # further placements a strategy may hold beside its main node
+ALSO_MAX = 2            # further placements a strategy may hold beside its main node
 PROPOSAL_COLUMNS = ["plan_id", "strategy_id", "name", "objective", "relation", "new_objective",
                     "node_id", "proposal", "quote_en", "quote"]
 

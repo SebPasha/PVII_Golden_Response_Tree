@@ -70,14 +70,19 @@ Task, for each strategy
 6. target_id: the target group from the list that matches the strategy's target group, or ""
    where it names none or none matches. instrument_id: the same, from the instrument list.
 
-7. also: further placements, at most 3, each {"node_id": "LV-xxx or F-xx", "reason": "..."}.
+7. also: further placements, usually none, at most 2, each {"node_id": "LV-xxx or F-xx", "reason": "..."}.
    node_id above is the main placement and stays the one place the strategy chiefly sits. Add a
-   further placement only when the strategy, by its own wording, clearly also does the action of
-   another listed lever, or serves another listed family's purpose, usually in a different family
-   or pillar (a social security programme that is also a human-security measure; an
-   early-warning programme that is also strategic anticipation). Not a near-synonym lever of the
-   same family, never a General branch, never the main node again. The reason names the words
-   that do the second job. Most strategies have none: then "also" is [].
+   further placement only when the strategy, by its own wording, names a second action or purpose
+   as a main part of what it does: it clearly also does the action of another listed lever, or
+   serves another listed family's purpose, usually in a different family or pillar (a social
+   security programme that is also a human-security measure; an early-warning programme that is
+   also strategic anticipation). One further placement is the norm when there is any; a second only
+   when the strategy plainly does both. Never for an incidental mention: coordination,
+   participation, consultation, stakeholders, partnerships, data, digital tools, procurement,
+   monitoring, research or capacity named on the way to the strategy's purpose are not second
+   jobs. Not a near-synonym lever of the same family, never a General branch, never the main node
+   again. The reason quotes the words that do the second job. Most strategies have none: then
+   "also" is [].
 
 8. confidence: high, medium or low.
 
