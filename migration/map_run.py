@@ -4,6 +4,8 @@ gpt-5.4), one call per 25 strategies of one country, in place of the objective-l
     cd migration && python3 map_run.py <out folder of reshape.py> [--dry-run] [--max-cost 30] [--country thailand]
     python3 map_run.py <out>/sector        # likewise the sector plans, UNGA statements or budget lines (sources.py)
     python3 map_run.py <out>/budget --batch 50
+    python3 map_run.py added --added       # the countries run through the workflow (added/<slug>/<plan>/):
+                                           # each plan's strategies.csv is re-placed in place
 
 Each distinct strategy is mapped once (a strategy that runs through several plan editions has the
 same name, objective, target and instrument in each) and the answer applies to all its editions.
@@ -25,7 +27,8 @@ from pvii import config, llm, steps, tree as T  # noqa: E402
 
 COLS = ["source_strategy_key", "country", "slug", "name", "relation", "node_id", "level", "group_id", "family_id",
         "lever_id", "pathway_id", "new_objective", "reason", "proposal", "target_id", "target_label",
-        "instrument_id", "instrument_label", "confidence", "map_note"]
+        "instrument_id", "instrument_label", "confidence", "map_note", "also_node_ids", "also_lever_ids",
+        "also_family_ids", "also_pillars", "also_reasons"]
 
 
 def main():
@@ -36,8 +39,11 @@ def main():
     ap.add_argument("--country", default="", help="one country slug only")
     ap.add_argument("--batch", type=int, default=steps.MAP_BATCH, help="strategies per call")
     ap.add_argument("--concurrency", type=int, default=0, help="calls at once (default: the workflow's)")
+    ap.add_argument("--added", action="store_true", help="<out> is a folder of workflow plan folders (added/)")
     a = ap.parse_args()
     csv.field_size_limit(10 ** 9)
+    if a.added:
+        return added(a)
 
     rows = list(csv.DictReader(open(os.path.join(a.out, "strategies.csv"), encoding="utf-8")))
     plans = collections.defaultdict(dict)
@@ -132,6 +138,89 @@ def main():
            "tree_version": t.version, "prompt_sha": steps.sha(prompt)}
     json.dump(rec, open(os.path.join(a.out, "mapping_run.json"), "w"), indent=1, default=str)
     print("wrote mapping.csv: %d strategies; %s; %s" % (len(out), dict(rec["relation"]), dict(rec["level"])))
+    return 0
+
+
+def added(a):
+    """The added countries: each plan folder's strategies.csv (the workflow's own step M output) is mapped
+    again with the current prompt, one plan per group of calls, and rewritten in place. Writes
+    <out>/mapping_added.csv and mapping_run_added.json beside the plan folders."""
+    folders = sorted(d for d, _, fs in os.walk(a.out) if "strategies.csv" in fs and "strategy_rows.csv" in fs)
+    t = T.load()
+    prompt, menu = config.load_prompt("M"), t.menu()
+    ledger = llm.Ledger(a.max_cost, config.MAX_CALLS, dry_run=a.dry_run)
+    client = llm.LLMClient(ledger, dry_run=a.dry_run)
+    plans, batches = {}, []
+    for d in folders:
+        with open(os.path.join(d, "strategies.csv"), encoding="utf-8") as f:
+            rd = csv.DictReader(f)
+            rows, cols = list(rd), rd.fieldnames
+        if not rows or (a.country and rows[0]["slug"] != a.country):
+            continue
+        plans[d] = (rows, cols)
+        r0 = rows[0]
+        doc = ("Country: %s. The strategies below come from its %s: %s, %s-%s." % (
+            r0["country"], "long-term vision" if r0["doc_type"] == "vision" else
+            "sector plan" if r0["doc_type"] == "sector" else "national development plan",
+            r0["plan_title"], r0["period_start"], r0["period_end"]))
+        batches += [(doc, rows[i:i + a.batch], d) for i in range(0, len(rows), a.batch)]
+    print("%d strategies, %d plans, %d calls, tree %s" % (sum(len(b) for _, b, _ in batches), len(plans),
+                                                           len(batches), t.version), flush=True)
+
+    def build(item):
+        doc, batch, _ = item
+        lines = ["%d | %s | %s | %s | %s | %s" % (
+            i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
+            (s.get("quote_en") or s.get("quote") or "")[:400]) for i, s in enumerate(batch)]
+        return "%s%sTHE TREE\n%s%sTHE DOCUMENT\n%s%sSTRATEGIES\n%s\n" % (
+            prompt, steps.SEP, menu, steps.SEP, doc, steps.SEP, "\n".join(lines))
+
+    stopped = ""
+    try:
+        results, errors = client.map("M", batches, build, label="batch", expect="array",
+                                     concurrency=a.concurrency or None)
+    except (llm.BudgetExceeded, llm.StageAborted) as e:
+        stopped, results, errors = str(e), [None] * len(batches), []
+    print(ledger.report(), flush=True)
+    if a.dry_run or stopped:
+        if stopped:
+            print("STOPPED: %s (answers so far are cached; run again to finish)" % stopped)
+        return 1 if stopped else 0
+    failed = {d for (_, _, d), res in zip(batches, results) if not isinstance(res, list)}
+    out = []
+    for (doc, batch, d), res in zip(batches, results):
+        if d in failed:
+            continue
+        answers = {}
+        for x in res:
+            try:
+                answers[int(x.get("id"))] = x
+            except (AttributeError, TypeError, ValueError):
+                continue
+        for i, s in enumerate(batch):
+            steps.resolve(s, answers.get(i + 1), t)
+            out.append({k: s.get(k, "") for k in COLS if k != "source_strategy_key"} |
+                       {"source_strategy_key": s["strategy_id"]})
+    for d, (rows, cols) in plans.items():
+        if d in failed:
+            print("kept the earlier placements of %s: a call failed" % d)
+            continue
+        cols = cols + [c for c in steps.STRATEGY_COLUMNS if c not in cols]
+        with open(os.path.join(d, "strategies.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, cols, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+    with open(os.path.join(a.out, "mapping_added.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, COLS)
+        w.writeheader()
+        w.writerows(out)
+    rec = {"strategies": len(out), "plans": len(plans) - len(failed), "calls": len(batches),
+           "failed_plans": sorted(failed), "errors": [e[1] for e in errors][:20],
+           "relation": collections.Counter(r["relation"] for r in out),
+           "level": collections.Counter(r["level"] for r in out), "ledger": ledger.as_dict(),
+           "tree_version": t.version, "prompt_sha": steps.sha(prompt)}
+    json.dump(rec, open(os.path.join(a.out, "mapping_run_added.json"), "w"), indent=1, default=str)
+    print("re-placed %d strategies in %d plans; %s" % (len(out), rec["plans"], dict(rec["relation"])))
     return 0
 
 

@@ -185,6 +185,8 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 .bud:focus-visible circle { stroke: var(--gold); stroke-width: 2.5 }
 .bud.on circle { stroke: var(--gold); stroke-width: 2.5 }
 .lv { border-bottom: 1px solid var(--line) }
+.also { font: 500 10.5px var(--body); color: var(--gold); border: 1px solid var(--gold); border-radius: 8px; padding: 0 5px; white-space: nowrap; cursor: help }
+.xp-lab { font-size: 12px; color: var(--muted); white-space: nowrap; display: inline-flex; gap: 4px; align-items: center }
 .lv > summary { cursor: pointer; display: flex; gap: 8px; padding: 6px 0; list-style: none; align-items: baseline }
 .lv > summary::-webkit-details-marker { display: none }
 .lv > summary::before { content: "▸"; color: var(--muted); font-size: 11px; width: 9px; flex: none }
@@ -473,6 +475,7 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 
   <div class="storms" id="storms" aria-label="Risks"><span class="eyebrow">Storms</span></div>
   <div class="tools">
+    <label class="xp-lab" title="A response the mapping also placed on a further lever or family is counted there too"><input type="checkbox" class="xp-tick"> Include extra placements</label>
     <input id="q" type="search" placeholder="Search responses, levers and families in view" aria-label="Search responses, levers and families in view">
     <button class="clear" id="clear" type="button">Clear selection</button>
   </div>
@@ -486,6 +489,7 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
     <h2 id="ct-h"></h2>
     <p id="ct-p"></p>
     <div class="ct-tools"><span class="eyebrow">Open down to</span><button type="button" class="clear" data-lvl="">Pillars</button><button type="button" class="clear" data-lvl="p">Subpillars</button><button type="button" class="clear" data-lvl="s">Framework families</button><button type="button" class="clear" data-lvl="g">Families</button><button type="button" class="clear" data-lvl="f">Levers</button></div>
+    <div class="ct-tools"><label title="A response the mapping also placed on a further lever or family is counted there too; the totals still count each response once"><input type="checkbox" class="xp-tick"> Include extra placements in the counts</label></div>
     <div class="ct-scroll"><table id="ct"></table></div>
   </section>
 
@@ -1016,6 +1020,24 @@ $("#foot").textContent = `Tree v4, built ${D.built}: framework families, familie
 // row: [plan, name, objective, level, family, lever, group, sector, orientation, risks, objective label, target,
 //       instrument, passages, source response, country, first plan if carried over (else -1)]
 const X = D.set, PLN = X.plans, CTY = X.countries, REG = X.regions, ROWS = [];
+// A response may also sit on up to three further levers or families beside its main node (the mapping's "also").
+// Each further placement is a copy of the row (XROWS) with r.main set to the response and r.why to the reason. Counts
+// on the tree and in the table use the main placement only, unless "Include extra placements" is ticked (XP); lists
+// under a lever or family always show them, marked; budget amounts count on the main lever only.
+const XROWS = [];
+let XP = false;
+const nodeRow = id => V[id] ? ["LV", V[id].family_id, id, F[V[id].family_id].group_id] : F[id] ? ["L2", id, "", F[id].group_id] : null;
+function addAlso(r) {
+  r.also = [];
+  (r[17][13] || []).forEach(([id, why]) => {
+    const n = nodeRow(id); if (!n) return;
+    const g = r.slice(); g[3] = n[0]; g[4] = n[1]; g[5] = n[2]; g[6] = n[3]; g.main = r; g.why = why;
+    r.also.push(g); XROWS.push(g);
+  });
+}
+const alsoOf = (rows, test) => { const m = new Set(rows); return XROWS.filter(g => m.has(g.main) && (!test || test(g))); };
+const withX = (rows, xs) => XP ? rows.concat(xs) : rows;
+const alsoTxt = r => (r.main || r).also.map(g => g[5] ? V[g[5]].lever : F[g[4]].family).join("; ");
 // Each source comes with its own string lists; a source read later has its lists joined onto the page's.
 const DICTS = ["sectors", "objs", "targets", "instruments", "sids", "chapters", "agencies", "leads", "sdgs", "urg", "status", "legal", "notes"];
 const firstOf = {};
@@ -1032,7 +1054,7 @@ function addRows(Y, own) {
     }
     r[7] = X.sectors[r[7]]; r[9] = r[9].map(i => D.risks[i]); r[10] = X.objs[r[10]];
     r[11] = X.targets[r[11]]; r[12] = X.instruments[r[12]]; r[17] = x; r[15] = PLN[r[0]].c;
-    r[18] = ROWS.length; ROWS.push(r);
+    r[18] = ROWS.length; ROWS.push(r); addAlso(r);
   });
   for (let i = start; i < ROWS.length; i++) { const r = ROWS[i], f = firstOf[r[14]]; if (f === undefined || PLN[r[0]].start < PLN[f].start) firstOf[r[14]] = r[0]; }
   for (let i = start; i < ROWS.length; i++) { const r = ROWS[i]; r[16] = PLN[firstOf[r[14]]].start < PLN[r[0]].start ? firstOf[r[14]] : -1; }
@@ -1114,7 +1136,7 @@ function scope() {
       cols: CTY.map((c, i) => ({ key: i, label: c.name, sub: plansOf(i).length + " plans", title: `${c.name}: ${grpTag(i)}` })).filter(c => CTY[c.key].region === region && inGroup(c.key)) };
   }
 }
-function rowsOn() { return C.rows; }
+function rowsOn() { return withX(C.rows, C.xrows); }
 function cCount(rows) {
   const fam = {}, lev = {}, gen = {};
   rows.forEach(r => {
@@ -1126,7 +1148,7 @@ function cCount(rows) {
 }
 const cntLabel = x => x && x.n ? `${x.n}` : "";
 function paintCountry() {
-  const { fam, lev, gen } = cCount(C.rows);
+  const { fam, lev, gen } = cCount(rowsOn());
   const max = Math.max(1, ...Object.values(fam).map(x => x.n), ...Object.values(gen));
   const vmax = Math.max(1, ...Object.values(lev).map(x => x.n));
   D.families.forEach(f => {
@@ -1353,14 +1375,16 @@ function stratSearchList(rows) {
     return `<div class="strat"${o ? ` ${O(o)} style="cursor:pointer"` : ""}><span>${esc(r[1])}</span><span class="meta">${stratMeta(r, true)}</span><span class="oti">${oti(r)}</span></div>`;
   }).join("");
 }
+const alsoMark = r => r.main ? `<span class="also" title="${esc(r.why || "")}">also placed here</span>` : "";
+const alsoWhy = r => r.main ? `<span class="meta">Main placement: ${esc(r.main[5] ? V[r.main[5]].lever : r.main[4] && F[r.main[4]] ? F[r.main[4]].family : HNAME[r.main[6]] || "")}${r.why ? ` · also here because: ${esc(r.why)}` : ""}</span>` : "";
 function stratList(rows, showLever) {
-  return rows.slice().sort(order).slice(0, 150).map(r => `<div class="strat"><span>${esc(r[1])}</span><span class="meta">${stratMeta(r, showLever)}</span><span class="oti">${oti(r)}</span></div>`).join("") +
+  return rows.slice().sort((a, b) => (a.main ? 1 : 0) - (b.main ? 1 : 0) || order(a, b)).slice(0, 150).map(r => `<div class="strat"><span>${esc(r[1])} ${alsoMark(r)}</span><span class="meta">${stratMeta(r, showLever)}</span>${alsoWhy(r)}<span class="oti">${oti(r)}</span></div>`).join("") +
     (rows.length > 150 ? `<p class="muted">and ${(rows.length - 150).toLocaleString()} more</p>` : "");
 }
 function nodeBlock(test, col, what) {
-  const rows = C.rows.filter(test);
+  const main = C.rows.filter(test), xs = C.xrows.filter(test), rows = main.concat(xs);
   const by = mode === "country" ? "plan by plan" : region === null ? "region by region" : "country by country";
-  return `<div class="sect"><div class="eyebrow">${esc(selLabel())}: ${rows.length.toLocaleString()} responses on this ${what}</div></div>
+  return `<div class="sect"><div class="eyebrow">${esc(selLabel())}: ${main.length.toLocaleString()} responses on this ${what}${xs.length ? ` · ${xs.length.toLocaleString()} more also placed here` : ""}</div></div>
     <div class="sect"><div class="eyebrow">${by} · count and share of each ${C.unit}'s responses</div>${colBars(test, col)}</div>
     ${mode === "country" ? "" : `<div class="sect"><div class="eyebrow">Over time · plans by the year they start${region ? ", " + esc(region) : ""}</div>${binBars(test, col)}</div>`}
     ${rows.length ? `<a class="todt" data-dt>See ${rows.length === 1 ? "this response" : "these " + rows.length.toLocaleString() + " responses"} in the details table ↓</a>
@@ -1401,7 +1425,7 @@ function crossBlock(lid) {
   rows.forEach(r => { const c = r[15], s = srcOf(PLN[r[0]]); by[c] = by[c] || {}; by[c][s] = (by[c][s] || 0) + 1; });
   const showB = active.has("budget") && (active.has("plans") || active.has("sector"));
   const seen = new Set(), linked = [];
-  if (showB) rows.forEach(r => { const ls = BLK[r[0] + "#" + r[17][0]]; if (!ls) return; const k = r[14] + "|" + ls.map(l => l[2] + "#" + l[3]).join(); if (seen.has(k)) return; seen.add(k); linked.push([r, ls]); });
+  if (showB) rows.concat(C.xrows.filter(r => r[5] === lid)).forEach(r => { const ls = (BLK[r[0] + "#" + r[17][0]] || []).filter(l => !l[8] || l[8] === lid); if (!ls.length) return; const k = r[14] + "|" + ls.map(l => l[2] + "#" + l[3]).join(); if (seen.has(k)) return; seen.add(k); linked.push([r, ls]); });
   const nb = {}; linked.forEach(([r]) => nb[r[15]] = (nb[r[15]] || 0) + 1);
   const nS = c => srcs.filter(s => by[c][s]).length;
   const cs = Object.keys(by).map(Number).sort((a, b) => nS(b) - nS(a) || (nb[b] || 0) - (nb[a] || 0) || a - b);
@@ -1412,9 +1436,9 @@ function crossBlock(lid) {
     ${cs.slice(0, 40).map(c => `<tr><td>${esc(CTY[c].name)}</td>${srcs.map(s => by[c][s] ? `<td>${by[c][s]}</td>` : `<td class="none">–</td>`).join("")}${showB ? (nb[c] ? `<td>${nb[c]}</td>` : `<td class="none">–</td>`) : ""}</tr>`).join("")}
     </tbody></table>${cs.length > 40 ? `<p class="muted">and ${cs.length - 40} more countries</p>` : ""}${cs.length ? "" : `<p class="muted">No response in view is on this lever.</p>`}</div>`;
   if (showB) h += `<div class="sect"><div class="eyebrow">Responses with a budget line · ${linked.length}</div>
-    <p class="muted">A budget line is tied to a response only when the match is clear: same country, same lever, a fiscal year inside the plan's period, and a shared phrase such as “green building” or “water supply”. Other budget lines on this lever stay in the budget counts above without a tie. Amounts are as the budget states them, in its own currency and units.</p>
+    <p class="muted">A budget line is tied to a response only when the match is clear: same country, a lever in common (the main lever of either, or one of its extra placements), a fiscal year inside the plan's period, and a shared phrase such as “green building” or “water supply”. Other budget lines on this lever stay in the budget counts above without a tie. Amounts are as the budget states them, in its own currency and units.</p>
     ${linked.length ? `<details class="lv"${linked.length <= 12 ? " open" : ""}><summary><span>The responses and their budget lines${linked.length > 80 ? ", first 80" : ""}</span></summary><div>${linked.slice().sort((a, b) => a[0][15] - b[0][15] || a[0][0] - b[0][0]).slice(0, 80).map(([r, ls]) => `<div class="blk"><span>${esc(r[1])}</span><br><span class="meta">${stratMeta(r, false)}</span>
-      ${ls.map(l => `<div class="bl"><i>budget</i><span>${esc(l[4])} <span class="amt">FY ${l[5]}${l[6] ? " · " + esc(l[6]) : ""}</span><br><span class="why">shared: ${esc(l[7])}</span></span></div>`).join("")}</div>`).join("")}</div></details>` : `<p class="muted">No response in view on this lever has a budget line clearly tied to it.</p>`}</div>`;
+      ${r.main ? `<span class="also" title="${esc(r.why || "")}">also placed here</span>` : ""}${ls.map(l => `<div class="bl"><i>budget</i><span>${esc(l[4])} <span class="amt">FY ${l[5]}${l[6] ? " · " + esc(l[6]) : ""}</span><br><span class="why">shared: ${esc(l[7])}</span></span></div>`).join("")}</div>`).join("")}</div></details>` : `<p class="muted">No response in view on this lever has a budget line clearly tied to it.</p>`}</div>`;
   return h;
 }
 
@@ -1427,8 +1451,13 @@ function drawTable() {
   const z = () => cols.map(() => 0), tot = z(), totF = z(), totL = z();
   const fam = cols.map(() => ({})), lev = cols.map(() => ({})), gen = cols.map(() => ({})), af = {}, al = {}, ag = {}, totG = z();
   let n0 = 0, nF = 0, nL = 0, nG = 0;
-  C.base.forEach(r => {
+  withX(C.base, C.xbase).forEach(r => {
     const i = idx[String(C.colOf(r))]; if (i === undefined) return;
+    if (r.main) {   // a further placement: counted on its family and lever, not again in the totals
+      if (r[4] && F[r[4]]) { const x = fam[i][r[4]] || (fam[i][r[4]] = { n: 0, lv: 0 }), a = af[r[4]] || (af[r[4]] = { n: 0, lv: 0 }); x.n++; a.n++; if (r[5]) { x.lv++; a.lv++; } }
+      if (r[5]) { lev[i][r[5]] = (lev[i][r[5]] || 0) + 1; al[r[5]] = (al[r[5]] || 0) + 1; }
+      return;
+    }
     n0++; tot[i]++;
     if (r[3] === "STD") { nG++; totG[i]++; gen[i][r[6]] = (gen[i][r[6]] || 0) + 1; ag[r[6]] = (ag[r[6]] || 0) + 1; }
     if (r[4] && F[r[4]]) { nF++; totF[i]++; const x = fam[i][r[4]] || (fam[i][r[4]] = { n: 0, lv: 0 }), a = af[r[4]] || (af[r[4]] = { n: 0, lv: 0 }); x.n++; a.n++; if (r[5]) { x.lv++; a.lv++; } }
@@ -1505,7 +1534,7 @@ const DCOLS = [
   { k: "country", h: "Country", v: r => CTY[r[15]].name, hide: () => mode === "country" },
   { k: "plan", h: "Plan", v: r => planLabel(PLN[r[0]]), cls: "w0" },
   { k: "years", h: "Years", v: r => PLN[r[0]].start * 10000 + PLN[r[0]].end, t: r => `${PLN[r[0]].start}–${PLN[r[0]].end}`, cls: "nw" },
-  { k: "name", h: "Response", v: r => r[1], cls: "nm" },
+  { k: "name", h: "Response", v: r => r[1], cls: "nm", t: r => esc(r[1]) + (r.main ? " " + alsoMark(r) : "") },
   { k: "obj", h: "Objective", v: r => r[2], cls: "w" },
   { k: "tgt", h: "Target", v: r => r[11], cls: "w" },
   { k: "ins", h: "Instrument", v: r => r[12], cls: "w" },
@@ -1513,6 +1542,7 @@ const DCOLS = [
   { k: "gfam", h: "Framework family", v: r => r[4] ? G[F[r[4]].group_id].group : "", cls: "w0" },
   { k: "fam", h: "Family or branch", v: famOf, cls: "w", t: r => `<span class="sw" style="background:${PCOL[pillarOf(r)] || "var(--line)"}"></span>${esc(famOf(r))}` },
   { k: "lev", h: "Lever", v: r => r[5] ? V[r[5]].lever : "", cls: "w" },
+  { k: "also", h: "Also placed on", v: r => r.main ? "main: " + (r.main[5] ? V[r.main[5]].lever : famOf(r.main)) : alsoTxt(r), cls: "w", title: "Further levers or families the mapping also placed the response on; for a row marked “also placed here”, its main placement" },
   { k: "ori", h: "Orientation", v: r => r[8] },
   { k: "urg", h: "Urgency", v: r => RANK[rUrg(r)], t: r => esc(rUrg(r)) },
   { k: "st", h: "Status", v: r => RANK[rSt(r)], t: r => esc(rSt(r)) },
@@ -1535,7 +1565,7 @@ function dtBase() {
   let rows = o.q ? stratHits(o.q) : C.rows, chips = [[selLabel() === "all plans" ? C.name + ", all plans" : (mode === "country" ? C.name + ", " : "") + selLabel(), null]];
   if (o.q) chips.push([`Search: “${o.q}”`, "q"]);
   const nt = nodeTest(o);
-  if (nt) { rows = rows.filter(nt[0]); chips.push([nt[1], "o"]); }
+  if (nt) { rows = rows.filter(nt[0]); if (!o.q && (o.v || o.f || o.g || o.s || o.p)) rows = rows.concat(C.xrows.filter(nt[0])); chips.push([nt[1], "o"]); }
   if (DT.col !== null) {
     const c = C.cols.find(c => String(c.key) === String(DT.col));
     if (c) { rows = rows.filter(r => String(C.colOf(r)) === String(DT.col)); chips.push([c.title || c.label, "col"]); } else DT.col = null;
@@ -1594,8 +1624,10 @@ function dtDetail(r) {
     ${row("Objective", esc(r[2]))}
     ${row("Target", esc(r[11]))}
     ${row("Instrument", r[12] ? esc(r[12]) : `<span class="muted">not named in the plan text or by the mapping</span>`)}
-    ${row("Budget", esc(x[12] || ""))}
+    ${row("Budget", x[12] ? esc(x[12]) + (r.main ? ` <span class="muted">· counted on its main lever only</span>` : "") : "")}
     ${r[3] === "NEW" ? row("On the tree", "Not placed: nothing in the tree fits") : row("On the tree", path.map(([l, o]) => `<a class="jl" ${O(o)}>${esc(l)}</a>`).join(" › ") + ` <span class="muted">· ${esc(OVL[r[3]])}, ${/rule/.test(X.notes[x[11]] || "") || r[17][4] && X.status[r[17][4]] === "overhead" ? "by rule: an overhead line" : "placed by its objective, target and instrument"}</span>`)}
+    ${row("Also placed on", (r.main || r).also.length ? (r.main || r).also.map(g => `<a class="jl" ${O(g[5] ? { v: g[5] } : { f: g[4] })}>${esc(g[5] ? V[g[5]].lever : F[g[4]].family)}</a>${g.why ? ` <span class="muted">· ${esc(g.why)}</span>` : ""}`).join("<br>") : "")}
+    ${r.main ? row("Shown here as", `a further placement; its main placement is ${esc(r.main[5] ? V[r.main[5]].lever : famOf(r.main))}`) : ""}
     ${row("Storms", r[9].length ? `<span class="chips">${riskChips(r[9])}</span>` : "")}
     ${row("Sector", esc(r[7]))}
     ${row("Orientation", esc(r[8]))}
@@ -1987,6 +2019,7 @@ function refresh() {
     return;
   }
   scope();
+  C.xbase = alsoOf(C.base); { const m = new Set(C.rows); C.xrows = C.xbase.filter(g => m.has(g.main)); }
   if (DT.col !== null && !C.cols.some(c => String(c.key) === String(DT.col))) DT.col = null;
   const w = mode !== "country", un = mode === "unmapped";
   $("#m-world").setAttribute("aria-selected", mode === "world"); $("#m-ctry").setAttribute("aria-selected", !w); $("#m-un").setAttribute("aria-selected", un);
@@ -1998,7 +2031,7 @@ function refresh() {
   drawTable(); paintCountry();
   $("#forestbox").hidden = mode !== "country";
   if (mode === "country") {
-    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, C.rows, D, o => { show(o); $(".main").scrollIntoView({ block: "start" }); });
+    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, rowsOn(), D, o => { show(o); $(".main").scrollIntoView({ block: "start" }); });
     $("#fline").innerHTML = `${esc(k.line)}<small>${esc(CTY[ci].name)}, ${esc(selLabel())}${k.added ? " · plant and scene new for this country, to review" : ""}</small>`;
     $("#fkey").innerHTML = k.key.map(([a, b]) => `<div><b>${a}</b>${esc(b)}</div>`).join("");
   }
@@ -2027,6 +2060,7 @@ $("#countries").addEventListener("click", e => { const b = e.target.closest("[da
 $("#yr-all").addEventListener("click", () => { year = null; refresh(); });
 $("#tl-all").addEventListener("click", allPlans);
 $("#tl-nat").addEventListener("click", () => { const m = C.plans.filter(i => PLN[i].doc_type === "ndp"); if (m.length) { sel.clear(); m.forEach(i => sel.add(i)); refresh(); } });
+document.querySelectorAll(".xp-tick").forEach(b => b.addEventListener("change", () => { XP = b.checked; document.querySelectorAll(".xp-tick").forEach(x => x.checked = XP); refresh(); }));
 document.querySelectorAll("#ctable [data-lvl]").forEach(b => b.addEventListener("click", () => openLevel(b.dataset.lvl)));
 panel.addEventListener("click", e => { const a = e.target.closest("[data-col]"); if (a) { e.preventDefault(); colClick(a.dataset.col); } });
 $("#ct").addEventListener("click", e => {

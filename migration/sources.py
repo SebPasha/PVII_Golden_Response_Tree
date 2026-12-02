@@ -30,7 +30,7 @@ RUN = next((x.split("=", 1)[1] for x in sys.argv[1:] if x.startswith("--mapping=
 SRC, OUT = ARGS[0], ARGS[1]
 csv.field_size_limit(10 ** 9)
 sys.argv = [sys.argv[0]]
-from reshape_common import REGION, NAMES, COLS, place, norm, jl, sheet_rows  # noqa: E402
+from reshape_common import REGION, NAMES, COLS, place, norm, jl, sheet_rows, also  # noqa: E402
 
 COLS = COLS + ["amount", "currency"]
 docs = collections.defaultdict(dict)
@@ -94,7 +94,7 @@ def apply(r, mp, ins):
     if mp:
         r.update(relation=mp["relation"], depth_basis="mapping prompt M_map_v4", confidence=mp["confidence"],
                  reason="; ".join(x for x in (mp["reason"], mp["map_note"], mp["proposal"]) if x),
-                 tree_objective=mp.get("new_objective", ""))
+                 tree_objective=mp.get("new_objective", ""), **(also(mp) if node else {}))
         for k in ("target", "instrument"):
             if mp[k + "_id"]:
                 r.update({k + "_id": mp[k + "_id"], k + "_label": mp[k + "_label"]})

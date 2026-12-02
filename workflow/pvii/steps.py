@@ -47,7 +47,9 @@ STRATEGY_COLUMNS = ["strategy_id", "plan_id", "country", "slug", "doc_type", "ed
                     "new_objective", "node_id", "level", "depth_basis", "depth_words",
                     "group_id", "group", "family_id", "family", "lever_id", "lever", "mechanism_id", "mechanism",
                     "pathway_id", "pathway", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",
-                    "instrument_label", "proposal", "confidence", "reason", "map_note"]
+                    "instrument_label", "proposal", "confidence", "reason", "map_note",
+                    "also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
+ALSO_MAX = 3            # further placements a strategy may hold beside its main node
 PROPOSAL_COLUMNS = ["plan_id", "strategy_id", "name", "objective", "relation", "new_objective",
                     "node_id", "proposal", "quote_en", "quote"]
 
@@ -638,7 +640,8 @@ def resolve(s, a, tree):
              new_objective="", node_id="", level="", depth_basis="", depth_words="",
              group_id="", group="", family_id="", family="", lever_id="", lever="", mechanism_id="", mechanism="",
              pathway_id="", pathway="", subpillar="", pillar_rhdr="", target_id="", target_label="", instrument_id="",
-             instrument_label="", proposal="", confidence="", reason="", map_note="")
+             instrument_label="", proposal="", confidence="", reason="", map_note="",
+             also_node_ids="", also_lever_ids="", also_family_ids="", also_pillars="", also_reasons="")
     if not a:
         s["map_note"] = "no answer for this strategy"
         return s
@@ -702,5 +705,54 @@ def resolve(s, a, tree):
         s["instrument_id"], s["instrument_label"] = iid, tree.instruments[iid]["label"]
     conf = _str(a.get("confidence")).lower()
     s["confidence"] = conf if conf in ("high", "medium", "low") else ""
+    _resolve_also(s, a, tree, final, notes)
     s["map_note"] = "; ".join(notes)
     return s
+
+
+def live_placement(tree, node):
+    """A lever or family that takes strategies on this tree: listed, not dropped, not closed."""
+    if tree.level_names[2] == "lever" and node in tree.pathways:
+        lever = tree.pathways[node]
+        return (not lever.get("merged_into") and node not in tree.dropped
+                and tree._mid_of(lever) not in tree.closed)
+    return tree.level_names[1] == "family" and node in tree.mid and node not in tree.closed
+
+
+def _resolve_also(s, a, tree, final, notes):
+    """The further placements beside the main node: live levers or families only, never the main
+    node, its own family or a General branch; deduped, at most ALSO_MAX. A family named beside
+    one of its own levers adds nothing and is dropped."""
+    raw = a.get("also") if isinstance(a, dict) else None
+    if not final or not isinstance(raw, list):
+        return
+    main_family = s.get("family_id", "")
+    picked, dropped = [], []
+    for x in raw:
+        node = _str(x.get("node_id")) if isinstance(x, dict) else _str(x)
+        reason = _str(x.get("reason")) if isinstance(x, dict) else ""
+        node = tree.canonical(node) if node else ""
+        if not node:
+            continue
+        if (node == final or node == main_family or not live_placement(tree, node)
+                or any(n == node for n, _ in picked)):
+            dropped.append(node)
+            continue
+        picked.append((node, reason))
+    fam = {n: tree.describe(n) for n, _ in picked}
+    levers_fams = {fam[n]["family_id"] for n, _ in picked if fam[n]["lever_id"]}
+    kept = [(n, r) for n, r in picked if fam[n]["lever_id"] or n not in levers_fams][:ALSO_MAX]
+    if len(kept) < len(picked):
+        dropped += [n for n, _ in picked if (n, _) not in kept]
+    if dropped:
+        notes.append("further placement(s) not kept: %s" % ", ".join(dropped))
+    if not kept:
+        return
+
+    def uniq(xs):
+        return ";".join(dict.fromkeys(x for x in xs if x))
+    s.update(also_node_ids=";".join(n for n, _ in kept),
+             also_lever_ids=uniq(fam[n]["lever_id"] for n, _ in kept),
+             also_family_ids=uniq(fam[n]["family_id"] for n, _ in kept),
+             also_pillars=uniq(fam[n]["pillar"] for n, _ in kept),
+             also_reasons=" | ".join(r.replace("|", "/") for _, r in kept))

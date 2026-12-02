@@ -131,6 +131,16 @@ def money(r):
         return r.get("amount") or ""
 
 
+LIVE_NODES = {x["lever_id"] for x in data["levers"]} | {f["family_id"] for f in data["families"] if f["lever_ids"]}
+
+
+def also_list(r):
+    ids = [x for x in (r.get("also_node_ids") or "").split(";") if x]
+    why = (r.get("also_reasons") or "").split(" | ")
+    why += [""] * (len(ids) - len(why))
+    return [[n, w] for n, w in zip(ids, why) if n in LIVE_NODES and n != r["node_id"]]
+
+
 def encode(rows):
     """The rows of one source, with their strings stored once (each source has its own lists; the page
     joins them as it reads a source)."""
@@ -150,7 +160,7 @@ def encode(rows):
                     # the rest of the row, shown when a strategy is opened in the details table:
                     # [number in its plan, quote, plan chapter, urgency, status, legal basis,
                     #  timeline + 2 * quantified target + 4 * monitoring, SDG targets, agencies, lead, plan editions it is in,
-                    #  the mapping's reason and note, budget amount]
+                    #  the mapping's reason and note, budget amount, further placements]
                     [int(r["strategy_id"].split("#s")[1]), r["quote"], D["chapters"](r["pillar"]), D["urg"](r["stated_urgency"]),
                      D["status"](r["implementation_status"] or (r["statement_type"] if r.get("doc_type") == "budget" else "")),
                      D["legal"](r["legal_or_plan_basis"]),
@@ -158,7 +168,9 @@ def encode(rows):
                      [D["sdgs"](x) for x in json.loads(r["sdg_targets"] or "[]")],
                      [D["agencies"](x) for x in json.loads(r["named_agencies"] or "[]")], D["leads"](r["institutional_lead"]),
                      int(r["n_editions"] or 1), D["notes"](r["reason"] if "mapping" in r["depth_basis"] or "rule" in r["depth_basis"] else ""),
-                     money(r) if r.get("amount") else ""]])
+                     money(r) if r.get("amount") else "",
+                     # the further placements beside the main node (map_run.py "also"): [[node, reason], ...]
+                     also_list(r)]])
     return {"rows": out, **{k: D[k].items for k in DICTS}}
 
 
@@ -168,7 +180,8 @@ for k, d, lab in SOURCES:
     blobs[k] = encode(rs)
     src_meta.append({"k": k, "label": lab, "n": len(rs), "lv": sum(1 for r in rs if r["lever_id"]),
                      "un": sum(1 for r in rs if not r["node_id"]), "distinct": len(blobs[k]["sids"]) - 1,
-                     "mapped": any("mapping" in r["depth_basis"] for r in rs)})
+                     "mapped": any("mapping" in r["depth_basis"] for r in rs),
+                     "also": sum(1 for r in rs if also_list(r))})
 out = blobs["plans"]["rows"]
 data["set"] = {
     "regions": [x for x in REG_ORDER if any(c["region"] == x for c in countries)],
@@ -185,11 +198,12 @@ data["set"] = {
 }
 
 # responses linked to the budget lines that fund them (budget_links.py; only clear matches):
-# [response plan, number in its plan, budget plan, budget number, budget line, fiscal year, amount, shared phrases]
+# [response plan, number in its plan, budget plan, budget number, budget line, fiscal year, amount, shared phrases,
+#  the lever they share]
 _bl = os.path.join(SRC, "budget_links.csv")
 data["set"]["blinks"] = [[pidx[x["plan_id"]], int(x["response_id"].split("#s")[1]), pidx[x["budget_plan_id"]],
                           int(x["budget_id"].split("#s")[1]), x["budget_line"], int(x["fiscal_year"]),
-                          money(x) if x["amount"] else "", x["shared"]]
+                          money(x) if x["amount"] else "", x["shared"], x["lever_id"]]
                          for x in (csv.DictReader(open(_bl, encoding="utf-8")) if os.path.exists(_bl) else [])
                          if x["plan_id"] in pidx and x["budget_plan_id"] in pidx]
 

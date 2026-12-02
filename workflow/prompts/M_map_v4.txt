@@ -70,7 +70,16 @@ Task, for each strategy
 6. target_id: the target group from the list that matches the strategy's target group, or ""
    where it names none or none matches. instrument_id: the same, from the instrument list.
 
-7. confidence: high, medium or low.
+7. also: further placements, at most 3, each {"node_id": "LV-xxx or F-xx", "reason": "..."}.
+   node_id above is the main placement and stays the one place the strategy chiefly sits. Add a
+   further placement only when the strategy, by its own wording, clearly also does the action of
+   another listed lever, or serves another listed family's purpose, usually in a different family
+   or pillar (a social security programme that is also a human-security measure; an
+   early-warning programme that is also strategic anticipation). Not a near-synonym lever of the
+   same family, never a General branch, never the main node again. The reason names the words
+   that do the second job. Most strategies have none: then "also" is [].
+
+8. confidence: high, medium or low.
 
 Output
 
@@ -78,4 +87,4 @@ A valid JSON array only, one object per strategy in the order given, no markdown
 commentary:
 
 [{"id": 1, "node_id": "", "pathway_id": "", "reason": "", "new_objective": "", "relation": "",
-  "target_id": "", "instrument_id": "", "proposal": "", "confidence": ""}]
+  "target_id": "", "instrument_id": "", "proposal": "", "also": [], "confidence": ""}]
