@@ -68,8 +68,10 @@ Task, for each strategy
      serves the strategy's purpose: a standing function of the state (defence, diplomacy,
      heritage, routine administration), a broad goal with a policy area but no family, or a
      theme whose family the tree no longer holds. Take the branch of the pillar it belongs to.
-   - Where the strategy is not a policy at all, or nothing in the tree fits, node_id is "" and
-     the strategy is a proposal for the tree.
+   - Where the strategy is not a policy at all, or no family and no General branch could hold
+     it, node_id is "" and the strategy is a proposal for the tree. This is rare: an action whose
+     family is listed but whose lever is not (a platform that links data across agencies) sits
+     on that family, with the missing lever named in `reason`.
 
 2. pathway_id: the causal pathway (L3-xxx) under the chosen lever, ONLY when the strategy's own
    wording names that channel and the lever lists more than one pathway. Otherwise "". A lever
