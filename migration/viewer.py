@@ -140,7 +140,7 @@ def budget_text(r):
     k = r.get("budget_kind") or ""
     return " · ".join(x for x in (money(r), r.get("share") or "",
                                   k if k == "transfer to local governments" else
-                                  "%s: not added to programme totals or coverage" % k if k not in COUNTED_KINDS else "")
+                                  "%s (not added to programme totals or coverage)" % k if k not in COUNTED_KINDS else "")
                       if x)
 
 

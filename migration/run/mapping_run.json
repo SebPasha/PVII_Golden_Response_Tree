@@ -1,38 +1,38 @@
 {
- "strategies": 9908,
- "calls": 417,
+ "strategies": 9825,
+ "calls": 414,
  "errors": [],
  "relation": {
-  "placed": 9835,
-  "new": 73
+  "placed": 9801,
+  "new": 24
  },
  "level": {
-  "L3": 6362,
-  "L2": 1369,
-  "STD": 2104,
-  "": 73
+  "L3": 6512,
+  "L2": 1725,
+  "STD": 1564,
+  "": 24
  },
  "ledger": {
   "stages": {
    "M": {
-    "calls": 276,
-    "cache_hits": 141,
-    "in": 5540641,
-    "out": 433104,
-    "cost": 11.256841249999992,
+    "calls": 0,
+    "cache_hits": 414,
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
     "errors": 0,
     "est_in": 0,
     "est_out": 0,
     "est_cost": 0.0,
-    "seconds": 906.7,
-    "p95_seconds": 16.9
+    "seconds": 0.1,
+    "p95_seconds": 0.0
    }
   },
-  "calls": 276,
-  "cost": 11.256841,
-  "cache_hits": 141,
+  "calls": 0,
+  "cost": 0.0,
+  "cache_hits": 414,
   "dry_run": false
  },
  "tree_version": "v4",
- "prompt_sha": "967de102272b96d1"
+ "prompt_sha": "08b92ef1bcde9fd4"
 }
