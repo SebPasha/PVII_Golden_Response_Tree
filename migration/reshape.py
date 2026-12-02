@@ -33,7 +33,7 @@ import sys
 
 import openpyxl  # noqa: F401
 
-from reshape_common import REGION, NAMES, COLS, LV, FAM, GRP, SUB, PIL, HOLD, tree, place, norm, jl, sheet_rows  # noqa: E402,F401
+from reshape_common import REGION, NAMES, COLS, LV, FAM, GRP, SUB, PIL, HOLD, tree, place, norm, jl, sheet_rows, also  # noqa: E402,F401
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARGS = [x for x in sys.argv[1:] if not x.startswith("--")]
@@ -308,7 +308,8 @@ for slug in sorted(by_slug):
             row.update(tr)
             if mp:
                 row.update(relation=mp["relation"], depth_basis="mapping prompt M_map_v4", confidence=mp["confidence"],
-                           reason="; ".join(x for x in (mp["reason"], mp["map_note"], mp["proposal"]) if x))
+                           reason="; ".join(x for x in (mp["reason"], mp["map_note"], mp["proposal"]) if x),
+                           **also(mp))
                 for k in ("target", "instrument"):
                     if mp[k + "_id"]:
                         row.update({k + "_id": mp[k + "_id"], k + "_label": mp[k + "_label"]})

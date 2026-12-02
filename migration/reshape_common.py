@@ -84,4 +84,26 @@ COLS = ["strategy_id", "plan_id", "country", "slug", "region", "doc_type", "edit
         "has_timeline", "has_quantified_target", "has_monitoring", "legal_or_plan_basis", "tree_version", "relation",
         "objective_id", "tree_objective", "node_id", "level", "depth_basis", "group_id", "group", "family_id", "family",
         "lever_id", "lever", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",
-        "instrument_label", "confidence", "reason", "source_strategy_key", "n_editions", "first_edition"]
+        "instrument_label", "confidence", "reason", "source_strategy_key", "n_editions", "first_edition",
+        "also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
+ALSO = ["also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
+
+
+def also(mp):
+    """The further placements a mapping row holds beside its main node (map_run.py), as columns."""
+    return {k: (mp or {}).get(k, "") or "" for k in ALSO}
+
+
+def also_drop(r, node):
+    """Take one node out of a row's further placements (it became the main node), in place."""
+    ids = [x for x in (r.get("also_node_ids") or "").split(";") if x]
+    if node not in ids:
+        return
+    why = (r.get("also_reasons") or "").split(" | ")
+    why += [""] * (len(ids) - len(why))
+    kept = [(n, w) for n, w in zip(ids, why) if n != node]
+    cols = [place(n) for n, _ in kept]
+    uniq = lambda xs: ";".join(dict.fromkeys(x for x in xs if x))
+    r.update(also_node_ids=";".join(n for n, _ in kept), also_lever_ids=uniq(c["lever_id"] for c in cols),
+             also_family_ids=uniq(c["family_id"] for c in cols), also_pillars=uniq(c["pillar_rhdr"] for c in cols),
+             also_reasons=" | ".join(w for _, w in kept) if kept else "")

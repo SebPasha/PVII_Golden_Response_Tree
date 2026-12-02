@@ -1,0 +1,105 @@
+country,slug,fiscal_year,currency,stated_total,lines_kept,lines_counted,coverage_before_pct,coverage_after_pct,comparable,gap_cause,removed,not_counted,units
+afghanistan,afghanistan,2022,,473041717901000000,50,50,100.0,100.0,Y,,,,scale word: 50
+bangladesh,bangladesh,2022,,6036810000000,16,16,72.7,72.7,,lines cover part of the stated total (the source names only some programmes),,,scale word: 16
+bhutan,bhutan,2025,Nu. million,97654829000,52,52,100.0,100.0,Y,,,,scale word: 13; unit chosen to reconcile the year (x1): 39
+bhutan,bhutan,2026,Nu. million,138500663000,44,13,112.1,100.0,Y,counted table: Table 5.3 Summary of Sector Allocation for FY 2025-26 (100.0% of the total alone),,another cut of the same budget: other table: 31,scale word: 44
+brazil,brazil,2017,BRL million,,187,187,,,,no stated total for the year,,,scale word: 187
+brazil,brazil,2021,BRL million,,165,165,,,,no stated total for the year,,,scale word: 165
+brazil,brazil,2024,BRL million,,182,182,,,,no stated total for the year,,,scale word: 182
+Brunei Darussalam,brunei,2021,BND million,5860000000,53,53,44.2,44.2,,lines cover part of the stated total (the source names only some programmes),,,scale word: 53
+Brunei Darussalam,brunei,2022,BND million,5860000000,56,56,24.8,24.8,,lines cover part of the stated total (the source names only some programmes),,,scale word: 52; unit chosen to reconcile the year (x1e+06): 4
+Brunei Darussalam,brunei,2025,BND million,6250000000,41,41,48.5,48.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 41
+Brunei Darussalam,brunei,2026,BND million,6350000000,19,19,55.8,55.8,,lines cover part of the stated total (the source names only some programmes),,,scale word: 19
+cambodia,cambodia,2022,,74578000000000,0,0,100.0,0.0,,every line with an amount has an unreadable name,name unreadable (Khmer read as Thai script): 22,,
+cambodia,cambodia,2023,,61786000000,0,0,100.0,0.0,,every line with an amount has an unreadable name,name unreadable (Khmer read as Thai script): 14,,
+cambodia,cambodia,2026,,,347,347,,,,no stated total for the year,,,no amount: 2; scale word: 345
+china,china,2022,CNY billion,26712500000000,24,24,53.5,53.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 22; unit chosen to reconcile the year (x1e+09): 2
+china,china,2023,CNY billion,27513000000000,26,26,55.1,55.1,,lines cover part of the stated total (the source names only some programmes),,,scale word: 24; unit chosen to reconcile the year (x1e+09): 2
+china,china,2024,CNY billion,28549000000000,25,24,26.8,25.0,,lines cover part of the stated total (the source names only some programmes),repeats another line under another name (hand list): 2,part of another line: 1,scale word: 23; unit chosen to reconcile the year (x1e+09): 2
+china,china,2025,CNY billion,29700500000000,24,19,25.1,25.1,,lines cover part of the stated total (the source names only some programmes),,outside the general public budget: 5,scale word: 20; unit chosen to reconcile the year (x1e+09): 4
+china,china,2026,CNY billion,30010000000000,24,21,33.6,33.3,,"lines cover part of the stated total (the source names only some programmes); Central Budget Stabilization Fund (100.3 bn yuan) left out: the speech gives it as the 2025 outturn drawn into the 2026 budget, a financing item, not an expenditure line",repeats another line under another name (hand list): 1,outside the general public budget: 3,scale word: 21; unit chosen to reconcile the year (x1e+09): 3
+fiji,fiji,2012,FJD thousand,2100000000,54,54,32.2,32.2,,lines cover part of the stated total (the source names only some programmes),,,unit chosen to reconcile the year (x1000): 54
+fiji,fiji,2013,FJD thousand,2300000000,97,97,67.2,67.2,,lines cover part of the stated total (the source names only some programmes),,,unit chosen to reconcile the year (x1000): 97
+fiji,fiji,2014,FJD thousand,2800000000,226,226,97.4,97.4,Y,,,,unit chosen to reconcile the year (x1000): 226
+fiji,fiji,2015,FJD thousand,3300000000,102,102,23.0,23.0,,lines cover part of the stated total (the source names only some programmes),,,scale word: 39; unit chosen to reconcile the year (x1000): 63
+fiji,fiji,2016,FJD thousand,3410000000,257,257,125.3,125.3,,"lines from 253 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 65; unit chosen to reconcile the year (x1000): 192
+fiji,fiji,2017,FJD thousand,4356830800,25,25,20.5,20.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 17; unit chosen to reconcile the year (x1000): 8
+fiji,fiji,2018,FJD thousand,4650000000,0,0,0.0,0.0,,no programme lines for the year,,,
+fiji,fiji,2019,FJD thousand,3840000000,41,41,43.5,43.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 17; unit chosen to reconcile the year (x1000): 24
+ghana,ghana,2015,GHS,44001266921,43,43,47.9,47.9,,lines cover part of the stated total (the source names only some programmes),,,scale word: 43
+ghana,ghana,2019,GHS,22837993208,103,103,125.0,125.0,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 103
+ghana,ghana,2024,GHS,259052474750,124,124,51.3,51.3,,lines cover part of the stated total (the source names only some programmes),,,no amount: 8; scale word: 116
+india,india,2021,INR crore,2238460000000,8,8,100.0,100.0,Y,,,,scale word: 8
+india,india,2022,INR crore,394500000000,8,8,348.9,348.9,,lines sum to more than the stated total (overlapping lines or a wrong total); the stated total was read as 0.3945 lakh crore; the Union budget is about 39.45 lakh crore,,,scale word: 7; unit chosen to reconcile the year (x1e+12): 1
+india,india,2023,INR crore,450000000000,18,18,684.0,684.0,,lines sum to more than the stated total (overlapping lines or a wrong total); the stated total was read as 0.45 lakh crore; the Union budget is about 45 lakh crore,,,scale word: 14; unit chosen to reconcile the year (x1e+12): 4
+india,india,2024,INR crore,48205120800000,1273,268,125.5,100.0,Y,counted table: EXPENDITURE OF MINISTRIES AND DEPARTMENTS (100.0% of the total alone),,another cut of the same budget: other table: 1005,no amount: 1; scale word: 1272
+iran,iran,2018,,,2270,2270,,,,no stated total for the year,,,no amount: 395; scale word: 1875
+iran,iran,2020,,717859252000000,2465,2465,560.3,560.3,,"lines from 17 tables; none alone gives 90-102% of the total, so nothing dropped",,,no amount: 306; scale word: 2159
+jamaica,jamaica,2022,JMD thousand,912003440000,54,54,19.7,19.7,,lines cover part of the stated total (the source names only some programmes),,,no amount: 3; scale word: 51
+jamaica,jamaica,2024,JMD thousand,1341064824000,59,59,11.2,11.2,,lines cover part of the stated total (the source names only some programmes),,,no amount: 2; scale word: 57
+kiribati,kiribati,2020,AUD,260114038,146,146,100.5,100.5,Y,,,,scale word: 146
+kiribati,kiribati,2021,AUD,279425988,145,145,100.0,100.0,Y,,,,scale word: 145
+kiribati,kiribati,2024,AUD,315138076,216,216,195.6,195.6,,"lines from 3 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 216
+kiribati,kiribati,2025,AUD,195297319,107,67,139.4,96.2,Y,counted table: TABLE 7B: Development Budget By Ministry 2023-2028 Donor Sys (96.2% of the total alone),,another cut of the same budget: other table: 40,scale word: 107
+malaysia,malaysia,2022,MYR,309100000000,715,715,112.1,112.1,,"lines from 43 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 715
+malaysia,malaysia,2023,MYR,388140000000,565,565,129.8,129.8,,"lines from 41 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 565
+malaysia,malaysia,2024,MYR,395800000000,706,706,139.1,139.1,,"lines from 39 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 706
+malaysia,malaysia,2025,MYR,423000000000,820,820,114.9,114.9,,"lines from 42 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 820
+malaysia,malaysia,2026,MYR,421202000000,801,801,107.8,107.8,,"lines from 35 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 801
+maldives,maldives,2007,MVR,1205740,203,5,509096.1,100.0,Y,counted table: 23.03 - Functional Classification of Government Expenditures (100.0% of the total alone),,another cut of the same budget: other table: 198,no amount: 1; scale word: 202
+maldives,maldives,2008,MVR,11900309383,315,315,98.7,98.7,Y,,,,scale word: 315
+maldives,maldives,2011,MVR,13689801939,105,105,140.9,140.9,,"lines from 6 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 105
+maldives,maldives,2012,MVR,17067700000,71,16,110.3,100.0,Y,counted table: Budget Information (7) (100.0% of the total alone),,another cut of the same budget: other table: 55,scale word: 71
+maldives,maldives,2013,MVR,16972718211,331,331,246.2,246.2,,"lines from 6 tables; none alone gives 90-102% of the total, so nothing dropped",,,no amount: 1; scale word: 330
+maldives,maldives,2014,MVR,14776683091,81,81,172.3,166.4,,"lines from 2 tables; none alone gives 90-102% of the total, so nothing dropped",heading total (child codes sum to it within 2%): 1,,scale word: 81
+maldives,maldives,2015,MVR,25000000,421,421,81723.1,81723.1,,"lines sum to more than the stated total (overlapping lines or a wrong total); the stated total (25 million) comes from another table, not the budget's total",,,scale word: 421
+maldives,maldives,2016,MVR,23365209576,730,352,188.3,95.3,Y,counted table: 2014 - 2018 Budget Expenditure of Offices under Responsibili (95.3% of the total alone),heading total (child codes sum to it within 2%): 1,another cut of the same budget: other table: 378,scale word: 713; unit chosen to reconcile the year (x1): 17
+maldives,maldives,2017,MVR,24861547089,472,472,182.8,182.8,,"lines from 5 tables; none alone gives 90-102% of the total, so nothing dropped",,,no amount: 5; scale word: 467
+maldives,maldives,2018,MVR,24272919611,288,288,65.7,65.7,,lines cover part of the stated total (the source names only some programmes),,,scale word: 288
+maldives,maldives,2019,MVR,29647400000,250,250,116.4,116.4,,"lines from 3 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 250
+Marshall Islands,marshall_islands,2021,,16362480,35,35,107.1,107.1,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 35
+Marshall Islands,marshall_islands,2022,,242974025,50,50,100.0,100.0,Y,,,,scale word: 50
+Marshall Islands,marshall_islands,2023,,297544194,194,194,27.9,27.9,,lines cover part of the stated total (the source names only some programmes),,,no amount: 20; scale word: 174
+Marshall Islands,marshall_islands,2024,,414389635,175,175,20.7,20.7,,lines cover part of the stated total (the source names only some programmes),,,no amount: 1; scale word: 174
+Marshall Islands,marshall_islands,2025,,675737528,75,75,100.0,100.0,Y,,,,no amount: 1; scale word: 74
+nepal,nepal,2022,,17938373,50,50,100.0,100.0,Y,,,,scale word: 50
+nepal,nepal,2023,,1751310000000,107,107,99.5,99.5,Y,,,,scale word: 107
+nepal,nepal,2024,,,115,115,,,,no stated total for the year,,,no amount: 79; scale word: 36
+nepal,nepal,2025,,1964110000000,94,94,114.3,114.3,,"lines from 94 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 94
+nepal,nepal,2026,,2124340000000,59,59,38.3,38.3,,lines cover part of the stated total (the source names only some programmes),,,scale word: 59
+nigeria,nigeria,2020,million naira,9449113,3196,3196,120.8,120.7,,"lines from 249 tables; none alone gives 90-102% of the total, so nothing dropped",heading total (child codes sum to it within 2%): 34,,scale word: 3196
+nigeria,nigeria,2025,million naira,3095984778451,3514,3514,272.3,272.3,,"lines sum to more than the stated total (overlapping lines or a wrong total); the stated total is the Ministry of Defence's (3.1 trillion naira), not the national budget's",heading total (child codes sum to it within 2%): 126,,scale word: 3364; unit chosen to reconcile the year (x1e+06): 150
+pakistan,pakistan,2026,,37855301000000,136,136,26.2,26.2,,lines cover part of the stated total (the source names only some programmes),,,scale word: 136
+Papua New Guinea,papua_new_guinea,2019,PGK million,5497100000,9,9,100.0,100.0,Y,,,,scale word: 9
+Papua New Guinea,papua_new_guinea,2022,PGK million,22174800000,41,41,82.0,82.0,,lines cover part of the stated total (the source names only some programmes),,,scale word: 41
+Papua New Guinea,papua_new_guinea,2023,PGK million,24566900000,21,21,125.5,125.5,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 21
+Papua New Guinea,papua_new_guinea,2024,PGK million,27377500000,76,76,123.9,123.9,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 76
+Papua New Guinea,papua_new_guinea,2026,PGK million,30265200000,22,22,100.0,100.0,Y,,,,scale word: 22
+peru,peru,2025,million soles,5388,531,531,300.2,300.2,,"lines from 3 tables; none alone gives 90-102% of the total, so nothing dropped",,,no amount: 272; scale word: 259
+peru,peru,2026,million soles,,512,512,,,,no stated total for the year,,,no amount: 407; scale word: 105
+philippines,philippines,2022,,5024000000000,34,34,110.0,110.0,,"lines from 18 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 34
+philippines,philippines,2023,,5268000000000,23,23,121.1,121.1,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 23
+philippines,philippines,2024,,5768000000000,134,134,106.3,106.3,,lines sum to more than the stated total (overlapping lines or a wrong total),,,scale word: 134
+rwanda,rwanda,2017,RWF million,1949381651742999869128704,31,31,100.0,100.0,Y,,,,scale word: 31
+rwanda,rwanda,2020,RWF million,2876916,20,20,100.0,100.0,Y,,,,scale word: 20
+rwanda,rwanda,2025,RWF million,5690144,23,23,100.0,100.0,Y,,,,scale word: 23
+samoa,samoa,2022,WST million,983,66,66,68.0,68.0,,lines cover part of the stated total (the source names only some programmes),,,scale word: 66
+samoa,samoa,2023,WST million,1081210959,80,80,125.6,125.6,,"lines from 80 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 23; unit chosen to reconcile the year (x1e+06): 57
+samoa,samoa,2025,WST million,1241535754,46,46,94.4,94.4,Y,,,,scale word: 16; unit chosen to reconcile the year (x1e+06): 30
+serbia,serbia,2023,million dinars,,358,358,,,,no stated total for the year,,,no amount: 351; scale word: 7
+Solomon Islands,solomon_islands,2022,,4531200000,7,7,93.3,93.3,Y,,,,scale word: 7
+Solomon Islands,solomon_islands,2023,,4040000000,7,7,77.5,77.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 7
+Solomon Islands,solomon_islands,2026,,6021200000,66,66,99.1,99.1,Y,,,,scale word: 66
+Sri Lanka,sri_lanka,2023,LKR billion,5819000000000,29,29,0.9,0.9,,lines cover almost none of the stated total (the total or the units are likely wrong),,,scale word: 1; unit chosen to reconcile the year (x1e+09): 28
+Sri Lanka,sri_lanka,2024,LKR billion,6978000000000,62,62,84.2,84.2,,lines cover part of the stated total (the source names only some programmes),,,scale word: 23; unit chosen to reconcile the year (x1e+09): 39
+thailand,thailand,2022,million baht,3100000000000,68,68,100.0,100.0,Y,,,,scale word: 68
+thailand,thailand,2023,million baht,3185000000000,66,66,100.0,100.0,Y,,,,scale word: 66
+thailand,thailand,2024,million baht,3480000000000,68,68,117.7,100.0,Y,,outside Table I-4 (hand rule): 12,,scale word: 68
+thailand,thailand,2025,million baht,3752700000000,69,69,100.0,100.0,Y,,,Central Fund: 1 (hand file); another cut of the same budget: by agency: 4 (hand file); another cut of the same budget: by function: 2 (hand file),scale word: 69
+thailand,thailand,2026,million baht,3780600000000,70,70,100.0,100.0,Y,,,Central Fund: 1 (hand file); another cut of the same budget: by agency: 4 (hand file); another cut of the same budget: by function: 2 (hand file),scale word: 70
+tonga,tonga,2022,,625110000,105,105,149.4,149.4,,"lines from 12 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 105
+tonga,tonga,2023,,764700000,9,9,100.0,100.0,Y,,,,scale word: 9
+tonga,tonga,2024,,784200000,18,18,13.5,13.5,,lines cover part of the stated total (the source names only some programmes),,,scale word: 18
+tonga,tonga,2025,,899200000,151,151,128.4,128.4,,"lines from 10 tables; none alone gives 90-102% of the total, so nothing dropped",,,scale word: 151
+tonga,tonga,2026,,992800000,58,58,100.0,100.0,Y,,,,scale word: 58
+vanuatu,vanuatu,2021,,38148000000,131,91,106.9,100.0,Y,counted table: Table 6 - Medium Term Budget and Estimates by Program and Mi (100.0% of the total alone),,another cut of the same budget: other table: 40,scale word: 131

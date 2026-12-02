@@ -47,7 +47,14 @@ STRATEGY_COLUMNS = ["strategy_id", "plan_id", "country", "slug", "doc_type", "ed
                     "new_objective", "node_id", "level", "depth_basis", "depth_words",
                     "group_id", "group", "family_id", "family", "lever_id", "lever", "mechanism_id", "mechanism",
                     "pathway_id", "pathway", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",
-                    "instrument_label", "proposal", "confidence", "reason", "map_note"]
+                    "instrument_label", "proposal", "confidence", "reason", "map_note",
+                    "also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
+# the aims and means rule 7 of the prompt names: one such word alone is no evidence of a second job
+ALSO_STOP = set("""safety efficiency equity fairness resilience resilient sustainability sustainable
+competitiveness competitive quality inclusion inclusive coordination cooperation participation
+consultation stakeholders partnerships partnership digital procurement monitoring research
+training awareness capacity planning""".split())
+ALSO_MAX = 2            # further placements a strategy may hold beside its main node
 PROPOSAL_COLUMNS = ["plan_id", "strategy_id", "name", "objective", "relation", "new_objective",
                     "node_id", "proposal", "quote_en", "quote"]
 
@@ -470,11 +477,35 @@ def _merge(plan, members, grp, n):
              place="; ".join(sorted({m["place"] for m in members if m.get("place")})),
              n_mentions=len(members), members=[m["row_id"] for m in members],
              refs=[m["ref"] for m in members], quote=best["quote"], quote_en=best["quote_en"],
+             parts=parts_text([m["name"] for m in members], (grp or {}).get("name") or first["name"]),
              quote_check=best["quote_check"],
              quantified_targets=_union(m.get("quantified_targets") for m in members),
              named_agencies=_union(m.get("named_agencies") for m in members))
     s.update(_merge_class(members, s["related_risks"]))
     return s
+
+
+PARTS_MAX, PARTS_CHARS = 12, 700
+
+
+def parts_text(titles, name=""):
+    """The actions a strategy pools, for the mapping line: distinct titles in the order given, not
+    the strategy's own name, at most PARTS_MAX and about PARTS_CHARS characters, "; "-joined."""
+    out, seen, n = [], {_norm_words(name)}, 0
+    for t in titles:
+        t = " ".join(str(t or "").split()).replace("|", "/")
+        t = re.sub(r"\s*\(also read at [^)]*\)?\s*$", "", t)   # a page note, not a title
+        k = _norm_words(t)
+        if not k or k in seen:
+            continue
+        if out and n + len(t) + 2 > PARTS_CHARS:
+            break
+        seen.add(k)
+        out.append(t)
+        n += len(t) + 2
+        if len(out) >= PARTS_MAX:
+            break
+    return "; ".join(out)
 
 
 def _union(lists):
@@ -540,9 +571,9 @@ def map_to_tree(client, plan, strategies, ctx, tree, out_dir):
     _log("M: %d strategies in %d batch(es), tree %s" % (len(strategies), len(batches), tree.version))
 
     def build(batch):
-        lines = ["%d | %s | %s | %s | %s | %s" % (
+        lines = ["%d | %s | %s | %s | %s | %s | %s" % (
             i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
-            s["quote_en"] or s["quote"]) for i, s in enumerate(batch)]
+            s.get("parts") or "-", s["quote_en"] or s["quote"]) for i, s in enumerate(batch)]
         # The tree comes first and is identical in every call, so the endpoint's prompt cache
         # serves it after the first batch.
         return "%s%sTHE TREE\n%s%sTHE DOCUMENT\n%s%sSTRATEGIES\n%s\n" % (
@@ -638,7 +669,8 @@ def resolve(s, a, tree):
              new_objective="", node_id="", level="", depth_basis="", depth_words="",
              group_id="", group="", family_id="", family="", lever_id="", lever="", mechanism_id="", mechanism="",
              pathway_id="", pathway="", subpillar="", pillar_rhdr="", target_id="", target_label="", instrument_id="",
-             instrument_label="", proposal="", confidence="", reason="", map_note="")
+             instrument_label="", proposal="", confidence="", reason="", map_note="",
+             also_node_ids="", also_lever_ids="", also_family_ids="", also_pillars="", also_reasons="")
     if not a:
         s["map_note"] = "no answer for this strategy"
         return s
@@ -702,5 +734,82 @@ def resolve(s, a, tree):
         s["instrument_id"], s["instrument_label"] = iid, tree.instruments[iid]["label"]
     conf = _str(a.get("confidence")).lower()
     s["confidence"] = conf if conf in ("high", "medium", "low") else ""
+    _resolve_also(s, a, tree, final, notes)
     s["map_note"] = "; ".join(notes)
     return s
+
+
+def live_placement(tree, node):
+    """A lever or family that takes strategies on this tree: listed, not dropped, not closed."""
+    if tree.level_names[2] == "lever" and node in tree.pathways:
+        lever = tree.pathways[node]
+        return (not lever.get("merged_into") and node not in tree.dropped
+                and tree._mid_of(lever) not in tree.closed)
+    return tree.level_names[1] == "family" and node in tree.mid and node not in tree.closed
+
+
+def _norm_words(t):
+    return " ".join(re.findall(r"[a-z0-9]+", (t or "").lower()))
+
+
+def sent_text(s):
+    """The strategy's own line as the model read it: name, objective, parts and quote."""
+    quote = s["sent_quote"] if "sent_quote" in s else " ".join([s.get("quote_en") or "", s.get("quote") or ""])
+    return " ".join([s.get("name", ""), s.get("objective", ""), s.get("parts", ""), quote])
+
+
+def _resolve_also(s, a, tree, final, notes):
+    """The further placements beside the main node: live levers or families only, never the main
+    node, its own family or a General branch; deduped, at most ALSO_MAX. A family named beside
+    one of its own levers adds nothing and is dropped. Each must quote, in `part`, at least two
+    words of the strategy's name or objective; one whose words are not there, or that quotes the
+    whole name instead of the words of a second action, is dropped."""
+    raw = a.get("also") if isinstance(a, dict) else None
+    if not final or not isinstance(raw, list):
+        return
+    main_family = s.get("family_id", "")
+    own = " %s " % _norm_words(" ".join([s.get("name", ""), s.get("objective", "")]))
+    name_words = _norm_words(s.get("name", "")).split()
+    picked, dropped = [], []
+    for x in raw:
+        node = _str(x.get("node_id")) if isinstance(x, dict) else _str(x)
+        reason = _str(x.get("reason")) if isinstance(x, dict) else ""
+        part = _str(x.get("part")) if isinstance(x, dict) else ""
+        node = tree.canonical(node) if node else ""
+        if not node:
+            continue
+        if (node == final or node == main_family or not live_placement(tree, node)
+                or any(n == node for n, _ in picked)):
+            dropped.append(node)
+            continue
+        np = _norm_words(part)
+        ok = len(np.split()) >= 2 or (len(np) >= 6 and np not in ALSO_STOP)
+        if not ok or " %s " % np not in own:
+            notes.append("further placement %s not kept: its words are not in the strategy" % node)
+            continue
+        if re.match(r"\s*(the\s+)?(parts?|quote)\s+(also\s+)?(include|includes|show|shows|list|lists|name|names)\b", reason, re.I):
+            notes.append("further placement %s not kept: it rests on the parts, not on the name or objective" % node)
+            continue
+        if len(name_words) >= 4 and len(np.split()) >= 0.8 * len(name_words) and " %s " % np in " %s " % " ".join(name_words):
+            notes.append("further placement %s not kept: its words are the whole name, not a second action" % node)
+            continue
+        picked.append((node, "%s: %s" % (part, reason) if reason else part))
+        if final in tree.mid and tree.describe(node)["family_id"] == final and node != final:
+            notes.append("review: main is the family, extra names its lever %s" % node)
+    fam = {n: tree.describe(n) for n, _ in picked}
+    levers_fams = {fam[n]["family_id"] for n, _ in picked if fam[n]["lever_id"]}
+    kept = [(n, r) for n, r in picked if fam[n]["lever_id"] or n not in levers_fams][:ALSO_MAX]
+    if len(kept) < len(picked):
+        dropped += [n for n, _ in picked if (n, _) not in kept]
+    if dropped:
+        notes.append("further placement(s) not kept: %s" % ", ".join(dropped))
+    if not kept:
+        return
+
+    def uniq(xs):
+        return ";".join(dict.fromkeys(x for x in xs if x))
+    s.update(also_node_ids=";".join(n for n, _ in kept),
+             also_lever_ids=uniq(fam[n]["lever_id"] for n, _ in kept),
+             also_family_ids=uniq(fam[n]["family_id"] for n, _ in kept),
+             also_pillars=uniq(fam[n]["pillar"] for n, _ in kept),
+             also_reasons=" | ".join(r.replace("|", "/") for _, r in kept))

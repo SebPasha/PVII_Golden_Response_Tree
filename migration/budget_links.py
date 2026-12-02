@@ -3,7 +3,9 @@
     cd migration && python3 budget_links.py <out folder>
 
 A budget line is linked to a response only when all of these hold:
-  - same country, and both are placed on the same lever;
+  - same country, and the budget line's main lever is the response's main lever or one of its further
+    placements (also_lever_ids); a budget line's own further placements never tie it, as its amount stays on
+    its main lever;
   - the budget's fiscal year falls inside the plan's period;
   - the two share a two-word phrase of content words, such as "green building", "water supply" or
     "renewable energy" (stop words and generic budget words such as programme, development, ministry are left out
@@ -58,7 +60,7 @@ def phrases(text):
 
 def amount(r):
     try:
-        return float(str(r.get("amount") or "").replace(",", ""))
+        return float(str(r.get("amount_base") or r.get("amount") or "").replace(",", ""))   # one unit (sources.py)
     except ValueError:
         return 0.0
 
@@ -67,20 +69,28 @@ def read(p):
     return list(csv.DictReader(open(p, encoding="utf-8"))) if os.path.exists(p) else []
 
 
+def levers(r):
+    """The main lever first, then the further placements."""
+    return list(dict.fromkeys(x for x in [r.get("lever_id", "")] + (r.get("also_lever_ids") or "").split(";") if x))
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     out = sys.argv[1]
     budget = [r for r in read(os.path.join(out, "budget", "strategies.csv")) if r["lever_id"]]
-    resp = [dict(r, source="national") for r in read(os.path.join(out, "strategies.csv")) if r["lever_id"]] + \
-           [dict(r, source="sector") for r in read(os.path.join(out, "sector", "strategies.csv")) if r["lever_id"]]
+    resp = [dict(r, source="national") for r in read(os.path.join(out, "strategies.csv")) if levers(r)] + \
+           [dict(r, source="sector") for r in read(os.path.join(out, "sector", "strategies.csv")) if levers(r)]
     by = collections.defaultdict(list)
     for b in budget:
         b["_p"] = phrases(b["name"])
-        by[(b["slug"], b["lever_id"])].append(b)
+        b["_l"] = [b["lever_id"]]
+        for lv in b["_l"]:
+            by[(b["slug"], lv)].append(b)
     links = []
     for r in resp:
-        cand = by.get((r["slug"], r["lever_id"]))
+        rl = levers(r)
+        cand = list({b["strategy_id"]: b for lv in rl for b in by.get((r["slug"], lv), [])}.values())
         if not cand:
             continue
         rp = phrases(r["name"] + " . " + r["objective"])
@@ -94,13 +104,16 @@ def main():
                 hits.append((len(sh), amount(b), b, sh))
         hits.sort(key=lambda x: (-x[0], -x[1]))
         for _, _, b, sh in hits[:3]:
+            shared = [lv for lv in rl if lv in b["_l"]]
+            main = r["lever_id"] == b["lever_id"] and r["lever_id"] in shared
             links.append({"response_id": r["strategy_id"], "source": r["source"], "country": r["country"], "slug": r["slug"],
-                          "lever_id": r["lever_id"], "plan_id": r["plan_id"], "response": r["name"],
+                          "lever_id": r["lever_id"] if main else shared[0], "plan_id": r["plan_id"], "response": r["name"],
                           "budget_id": b["strategy_id"], "budget_plan_id": b["plan_id"], "fiscal_year": b["period_start"],
                           "budget_line": b["name"], "amount": b.get("amount", ""), "currency": b.get("currency", ""),
-                          "shared": "; ".join(sorted(" ".join(p) for p in sh))})
+                          "shared": "; ".join(sorted(" ".join(p) for p in sh)),
+                          "tie": "main lever" if main else "further placement"})
     cols = ["response_id", "source", "country", "slug", "lever_id", "plan_id", "response", "budget_id", "budget_plan_id",
-            "fiscal_year", "budget_line", "amount", "currency", "shared"]
+            "fiscal_year", "budget_line", "amount", "currency", "shared", "tie"]
     with open(os.path.join(out, "budget_links.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()

@@ -14,6 +14,8 @@ import csv, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1]
+sys.path.insert(0, HERE)
+from reshape_common import also_drop  # noqa: E402
 TREE = json.load(open(os.path.join(HERE, "..", "tree", "v4", "tree_v4.json"), encoding="utf-8"))
 LV = {lv["lever_id"]: lv for lv in TREE["levers"]}
 SUB = {s["code"]: s for s in TREE["subpillars"]}
@@ -66,6 +68,7 @@ for sub in ["", "sector", "unga", "budget"]:
                   "family_id": lv["family_id"], "family": lv["family"], "lever_id": lid, "lever": lv["lever"],
                   "subpillar": s["name"], "pillar_rhdr": PIL[s["pillar"]],
                   "reason": "moved from General governance to a restored lever by wording; mapping said: " + (r.get("reason") or "")})
+        also_drop(r, lid)
         n[lid] = n.get(lid, 0) + 1
     with open(sp, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=cols)

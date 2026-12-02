@@ -120,8 +120,9 @@ MAX_RETRIES = 4
 # PVII_OFFLINE=1: every call must come from the cache; a miss raises instead of spending.
 OFFLINE = str(_env("PVII_OFFLINE", "")).strip().lower() in ("1", "true", "yes")
 
-# Extraction runs at 0, judgement at 0.2. Temperature is part of the cache key.
-STAGE_TEMPERATURES = {"C": 0.0, "C_reduce": 0.0, "E": 0.0, "F": 0.2, "M": 0.2}
+# Extraction and mapping run at 0 (mapping at 0.2 moved main placements between runs), folding at 0.2.
+# Temperature is part of the cache key.
+STAGE_TEMPERATURES = {"C": 0.0, "C_reduce": 0.0, "E": 0.0, "F": 0.2, "M": 0.0}
 TEMPERATURE = 0.0
 
 
