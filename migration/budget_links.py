@@ -60,7 +60,7 @@ def phrases(text):
 
 def amount(r):
     try:
-        return float(str(r.get("amount") or "").replace(",", ""))
+        return float(str(r.get("amount_base") or r.get("amount") or "").replace(",", ""))   # one unit (sources.py)
     except ValueError:
         return 0.0
 
