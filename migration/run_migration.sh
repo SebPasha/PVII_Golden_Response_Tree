@@ -41,8 +41,8 @@ if compgen -G "added/*/" > /dev/null; then
   echo "== 6b. countries run through the current workflow (added/)"
   python3 add_country.py "$OUT" added/*/
 fi
-echo "== 6c. the three governance levers restored on 25 Nov 2026 (foresight, development planning, coordination)"
-python3 restore_levers.py "$OUT"
+# 6c (restore_levers.py) is left out: the December remap had LV-177, LV-178 and LV-190 in the tree, so its
+# wording rules would overrule the model's own placement; the script stays for the November answers in run/2026-11/.
 echo "== 6d. plan and sector responses tied to the budget lines that fund them (clear matches only)"
 python3 budget_links.py "$OUT"
 echo "== 6e. regional messages and comparability checks"

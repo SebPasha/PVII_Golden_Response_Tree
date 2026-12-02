@@ -19,7 +19,12 @@ Input
 2. THE DOCUMENT: its country, title and period, and a short summary of its structure.
 3. STRATEGIES: one per line:
 
-   id | name | objective | target group | instrument | quote (in English)
+   id | name | objective | target group | instrument | parts | quote (in English)
+
+   parts are the titles of the actions the document lists under this strategy (up to 12, "-"
+   where it has none). A strategy is often a bundle of several actions; read the name, the
+   objective and the parts together. The quote is one passage among them, for wording only: it
+   does not decide the node on its own.
 
 Task, for each strategy
 
@@ -37,6 +42,10 @@ Task, for each strategy
      runs services, whatever words it uses; a "pilot programme" for digital skills is the
      digital-skills lever, not the pilots-and-scaling lever. Where two levers of one family
      both fit, take the one whose test names the strategy's main action most specifically.
+   - Find the main action from the name, the objective and the parts together: the action the
+     name leads with and most parts do. If a planning, coordination, data or monitoring lever
+     would be the main node while the sector purpose would be left for `also`, they are the wrong
+     way round.
    - The family (F-xx) only when the strategy is a summary line that names a purpose and no
      action ("promote education for all ages"), or an action that none of the family's levers
      describes. Do not force a lever that does not exist: say in `reason` what lever the
@@ -70,18 +79,34 @@ Task, for each strategy
 6. target_id: the target group from the list that matches the strategy's target group, or ""
    where it names none or none matches. instrument_id: the same, from the instrument list.
 
-7. also: further placements, usually none, at most 2, each {"node_id": "LV-xxx or F-xx", "reason": "..."}.
-   node_id above is the main placement and stays the one place the strategy chiefly sits. Add a
-   further placement only when the strategy, by its own wording, names a second action or purpose
-   as a main part of what it does: it clearly also does the action of another listed lever, or
-   serves another listed family's purpose, usually in a different family or pillar (a social
-   security programme that is also a human-security measure; an early-warning programme that is
-   also strategic anticipation). One further placement is the norm when there is any; a second only
-   when the strategy plainly does both. Never for an incidental mention: coordination,
-   participation, consultation, stakeholders, partnerships, data, digital tools, procurement,
-   monitoring, research or capacity named on the way to the strategy's purpose are not second
-   jobs. Not a near-synonym lever of the same family, never a General branch, never the main node
-   again. The reason quotes the words that do the second job. Most strategies have none: then
+7. also: further placements beside the main one: usually none, at most 2, each
+   {"node_id": "LV-xxx or F-xx", "part": "...", "reason": "..."}.
+   Decide node_id first, exactly as above, as if this field did not exist: `also` never changes
+   the main node and never holds what should have been it. Add a further placement only for an
+   action that
+   (a) is named as its own item in the name, the objective or at least one part: an action with
+       its own object, not a word inside the description of another action;
+   (b) passes that lever's "joins when" test and not its "not when" test, read as strictly as for
+       the main node; and
+   (c) would still be there if the main action were taken away.
+   A family (F-xx) only when the name or objective states a second purpose and none of that
+   family's levers is the action.
+   These are not further placements:
+   - an aim or quality: safety, efficiency, equity, fairness, resilience, sustainability,
+     competitiveness, quality and inclusion say what an action is for ("to increase safety" on a
+     rail upgrade is not road-safety policy; "enhance competitiveness" is not competition law);
+   - a means named on the way: coordination, cooperation, participation, consultation,
+     stakeholders, partnerships, data, digital tools, procurement, monitoring, research, plans and
+     capacity, unless one part exists whose whole action it is;
+   - a shared word: product "standards" are not skills certification; judge by the test, not the
+     word;
+   - another lever of the main node's own family, unless the name or the parts list both actions
+     separately (training health workers, and building clinics);
+   - a General branch, or the main node again.
+   One is the norm where there is any; two only where the name or parts plainly list three
+   different actions. `part` copies, exactly as written, the words of this strategy's own line
+   (its name, objective or one part) that do the second job; never words from another line.
+   `reason` says which test of the lever they meet. Most single-action strategies have none: then
    "also" is [].
 
 8. confidence: high, medium or low.

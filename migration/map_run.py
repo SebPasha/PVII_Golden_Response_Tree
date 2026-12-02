@@ -28,7 +28,24 @@ from pvii import config, llm, steps, tree as T  # noqa: E402
 COLS = ["source_strategy_key", "country", "slug", "name", "relation", "node_id", "level", "group_id", "family_id",
         "lever_id", "pathway_id", "new_objective", "reason", "proposal", "target_id", "target_label",
         "instrument_id", "instrument_label", "confidence", "map_note", "also_node_ids", "also_lever_ids",
-        "also_family_ids", "also_pillars", "also_reasons"]
+        "also_family_ids", "also_pillars", "also_reasons", "parts"]
+
+
+def round_robin(lists):
+    """One item from each list in turn: every plan edition is represented."""
+    out = []
+    for i in range(max((len(x) for x in lists), default=0)):
+        out += [x[i] for x in lists if i < len(x)]
+    return out
+
+
+def line(i, s):
+    """One strategy as the model reads it; the quote is cut to 400 characters, and the words check in
+    steps.resolve() reads the same text."""
+    s["sent_quote"] = (s.get("quote_en") or s.get("quote") or "")[:400]
+    return "%d | %s | %s | %s | %s | %s | %s" % (
+        i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
+        s.get("parts") or "-", s["sent_quote"])
 
 
 def main():
@@ -65,6 +82,18 @@ def main():
             plan="%s, %s-%s" % (r["plan_title"], r["period_start"], r["period_end"])))
         if not u["quote"] and q:
             u["quote"] = q
+    # the parts: the titles of the actions each strategy pools, from its passages, taken in turn from each
+    # plan edition it runs through (budget lines and UNGA passages have none)
+    titles = collections.defaultdict(list)
+    pp = os.path.join(a.out, "passages.csv")
+    for x in csv.DictReader(open(pp, encoding="utf-8")) if os.path.exists(pp) else []:
+        titles[x["strategy_id"]].append(x["intervention"])
+    eds = collections.defaultdict(list)
+    for r in sorted(rows, key=lambda r: (int(r["period_start"]), r["plan_id"])):
+        eds[r["source_strategy_key"]].append(titles.get(r["strategy_id"], []))
+    for k, u in uniq.items():
+        u["parts"] = "" if u["typ"] in ("budget", "unga") else steps.parts_text(
+            round_robin(eds.get(k, [])), u["name"])
     by = collections.defaultdict(list)
     for u in uniq.values():
         if not a.country or u["slug"] == a.country:
@@ -99,9 +128,7 @@ def main():
 
     def build(item):
         doc, batch = item
-        lines = ["%d | %s | %s | %s | %s | %s" % (
-            i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
-            (s["quote_en"] or s["quote"])[:400]) for i, s in enumerate(batch)]
+        lines = [line(i, s) for i, s in enumerate(batch)]
         return "%s%sTHE TREE\n%s%sTHE DOCUMENT\n%s%sSTRATEGIES\n%s\n" % (
             prompt, steps.SEP, menu, steps.SEP, doc, steps.SEP, "\n".join(lines))
 
@@ -157,6 +184,14 @@ def added(a):
             rows, cols = list(rd), rd.fieldnames
         if not rows or (a.country and rows[0]["slug"] != a.country):
             continue
+        with open(os.path.join(d, "strategy_rows.csv"), encoding="utf-8") as f:
+            names = {x["row_id"]: x["name"] for x in csv.DictReader(f)}
+        for r in rows:
+            try:
+                mem = json.loads(r.get("members") or "[]")
+            except ValueError:
+                mem = []
+            r["parts"] = steps.parts_text([names.get(m, "") for m in mem if isinstance(m, str)], r["name"])
         plans[d] = (rows, cols)
         r0 = rows[0]
         doc = ("Country: %s. The strategies below come from its %s: %s, %s-%s." % (
@@ -169,9 +204,7 @@ def added(a):
 
     def build(item):
         doc, batch, _ = item
-        lines = ["%d | %s | %s | %s | %s | %s" % (
-            i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
-            (s.get("quote_en") or s.get("quote") or "")[:400]) for i, s in enumerate(batch)]
+        lines = [line(i, s) for i, s in enumerate(batch)]
         return "%s%sTHE TREE\n%s%sTHE DOCUMENT\n%s%sSTRATEGIES\n%s\n" % (
             prompt, steps.SEP, menu, steps.SEP, doc, steps.SEP, "\n".join(lines))
 

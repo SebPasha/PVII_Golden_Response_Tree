@@ -472,11 +472,34 @@ def _merge(plan, members, grp, n):
              place="; ".join(sorted({m["place"] for m in members if m.get("place")})),
              n_mentions=len(members), members=[m["row_id"] for m in members],
              refs=[m["ref"] for m in members], quote=best["quote"], quote_en=best["quote_en"],
+             parts=parts_text([m["name"] for m in members], (grp or {}).get("name") or first["name"]),
              quote_check=best["quote_check"],
              quantified_targets=_union(m.get("quantified_targets") for m in members),
              named_agencies=_union(m.get("named_agencies") for m in members))
     s.update(_merge_class(members, s["related_risks"]))
     return s
+
+
+PARTS_MAX, PARTS_CHARS = 12, 700
+
+
+def parts_text(titles, name=""):
+    """The actions a strategy pools, for the mapping line: distinct titles in the order given, not
+    the strategy's own name, at most PARTS_MAX and about PARTS_CHARS characters, "; "-joined."""
+    out, seen, n = [], {_norm_words(name)}, 0
+    for t in titles:
+        t = " ".join(str(t or "").split()).replace("|", "/")
+        k = _norm_words(t)
+        if not k or k in seen:
+            continue
+        if out and n + len(t) + 2 > PARTS_CHARS:
+            break
+        seen.add(k)
+        out.append(t)
+        n += len(t) + 2
+        if len(out) >= PARTS_MAX:
+            break
+    return "; ".join(out)
 
 
 def _union(lists):
@@ -542,9 +565,9 @@ def map_to_tree(client, plan, strategies, ctx, tree, out_dir):
     _log("M: %d strategies in %d batch(es), tree %s" % (len(strategies), len(batches), tree.version))
 
     def build(batch):
-        lines = ["%d | %s | %s | %s | %s | %s" % (
+        lines = ["%d | %s | %s | %s | %s | %s | %s" % (
             i + 1, s["name"], s["objective"], s["target_group"] or "-", s["instrument"] or "-",
-            s["quote_en"] or s["quote"]) for i, s in enumerate(batch)]
+            s.get("parts") or "-", s["quote_en"] or s["quote"]) for i, s in enumerate(batch)]
         # The tree comes first and is identical in every call, so the endpoint's prompt cache
         # serves it after the first batch.
         return "%s%sTHE TREE\n%s%sTHE DOCUMENT\n%s%sSTRATEGIES\n%s\n" % (
@@ -719,18 +742,31 @@ def live_placement(tree, node):
     return tree.level_names[1] == "family" and node in tree.mid and node not in tree.closed
 
 
+def _norm_words(t):
+    return " ".join(re.findall(r"[a-z0-9]+", (t or "").lower()))
+
+
+def sent_text(s):
+    """The strategy's own line as the model read it: name, objective, parts and quote."""
+    quote = s["sent_quote"] if "sent_quote" in s else " ".join([s.get("quote_en") or "", s.get("quote") or ""])
+    return " ".join([s.get("name", ""), s.get("objective", ""), s.get("parts", ""), quote])
+
+
 def _resolve_also(s, a, tree, final, notes):
     """The further placements beside the main node: live levers or families only, never the main
     node, its own family or a General branch; deduped, at most ALSO_MAX. A family named beside
-    one of its own levers adds nothing and is dropped."""
+    one of its own levers adds nothing and is dropped. Each must quote, in `part`, at least two
+    words of the strategy's own line; one whose words are not there is dropped."""
     raw = a.get("also") if isinstance(a, dict) else None
     if not final or not isinstance(raw, list):
         return
     main_family = s.get("family_id", "")
+    own = " %s " % _norm_words(sent_text(s))
     picked, dropped = [], []
     for x in raw:
         node = _str(x.get("node_id")) if isinstance(x, dict) else _str(x)
         reason = _str(x.get("reason")) if isinstance(x, dict) else ""
+        part = _str(x.get("part")) if isinstance(x, dict) else ""
         node = tree.canonical(node) if node else ""
         if not node:
             continue
@@ -738,7 +774,11 @@ def _resolve_also(s, a, tree, final, notes):
                 or any(n == node for n, _ in picked)):
             dropped.append(node)
             continue
-        picked.append((node, reason))
+        np = _norm_words(part)
+        if len(np.split()) < 2 or " %s " % np not in own:
+            notes.append("further placement %s not kept: its words are not in the strategy" % node)
+            continue
+        picked.append((node, "%s: %s" % (part, reason) if reason else part))
     fam = {n: tree.describe(n) for n, _ in picked}
     levers_fams = {fam[n]["family_id"] for n, _ in picked if fam[n]["lever_id"]}
     kept = [(n, r) for n, r in picked if fam[n]["lever_id"] or n not in levers_fams][:ALSO_MAX]
