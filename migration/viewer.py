@@ -131,6 +131,19 @@ def money(r):
         return r.get("amount") or ""
 
 
+COUNTED_KINDS = {"", "programme", "transfer to local governments"}
+
+
+def budget_text(r):
+    """A budget line's amount as stated, its share in comparable years (sources.py) and, for a line of another
+    kind, what it is: a transfer, a line outside the general public budget, another cut of the same budget."""
+    k = r.get("budget_kind") or ""
+    return " · ".join(x for x in (money(r), r.get("share") or "",
+                                  k if k == "transfer to local governments" else
+                                  "%s: not added to programme totals or coverage" % k if k not in COUNTED_KINDS else "")
+                      if x)
+
+
 LIVE_NODES = {x["lever_id"] for x in data["levers"]} | {f["family_id"] for f in data["families"] if f["lever_ids"]}
 
 
@@ -168,7 +181,7 @@ def encode(rows):
                      [D["sdgs"](x) for x in json.loads(r["sdg_targets"] or "[]")],
                      [D["agencies"](x) for x in json.loads(r["named_agencies"] or "[]")], D["leads"](r["institutional_lead"]),
                      int(r["n_editions"] or 1), D["notes"](r["reason"] if "mapping" in r["depth_basis"] or "rule" in r["depth_basis"] else ""),
-                     money(r) if r.get("amount") else "",
+                     budget_text(r) if r.get("amount") else "",
                      # the further placements beside the main node (map_run.py "also"): [[node, reason], ...]
                      also_list(r)]])
     return {"rows": out, **{k: D[k].items for k in DICTS}}
