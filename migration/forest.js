@@ -7,8 +7,8 @@
 const Forest = (() => {
 const NS = "http://www.w3.org/2000/svg";
 const ORDER = ["SMG", "PFA", "MCH"], STAND = { SMG: "ECONOMY", PFA: "PEOPLE", MCH: "GOVERNANCE" };
-// one plant and one landscape per country. The Asia-Pacific entries are the mirror-forests page's; the fourteen
-// outside Asia-Pacific (marked *) were added on 18 November 2026 from the same plants and scenes, for review.
+// one plant and one landscape per country. The Asia-Pacific entries are the mirror-forests page's; the others use the
+// same plants and scenes (outside Asia-Pacific from 18 November 2026; Japan, Korea, Taiwan and the rest from 2 December).
 const C = {
   china: { plant: "bamboo", scene: "bamboo", line: "Bamboo: separate culms, one rhizome beneath them." },
   mongolia: { plant: "grass", scene: "steppe", line: "Feather grass on the open steppe." },
@@ -41,21 +41,29 @@ const C = {
   tonga: { plant: "palm", scene: "atoll", line: "Coconut palms on a coral island." },
   tuvalu: { plant: "palm", scene: "atoll", line: "Coconut palms a metre above the sea." },
   vanuatu: { plant: "banyan", scene: "banyan", line: "A banyan grove, many roots under one canopy." },
-  brazil: { plant: "emergent", scene: "rainforest", line: "Emergents above the Amazon canopy.", added: 1 },
-  colombia: { plant: "palm", scene: "himalaya", line: "Wax palms below the Andean peaks.", added: 1 },
-  peru: { plant: "grass", scene: "steppe", line: "Ichu grass on the high Andean puna.", added: 1 },
-  jamaica: { plant: "palm", scene: "island", line: "Coconut palms on a Caribbean island.", added: 1 },
-  egypt: { plant: "palm", var: "date", scene: "desert", line: "Date palms along the Nile.", added: 1 },
-  morocco: { plant: "conifer", scene: "himalaya", line: "Cedars below the Atlas snowline.", added: 1 },
-  ethiopia: { plant: "emergent", var: "shade", scene: "terraces", line: "Shade trees over the highland coffee.", added: 1 },
-  ghana: { plant: "emergent", scene: "rainforest", line: "Emergents above the West African forest.", added: 1 },
-  kenya: { plant: "emergent", scene: "savanna", line: "Acacias on the savanna.", added: 1 },
-  nigeria: { plant: "palm", scene: "rainforest", line: "Oil palms in the forest belt.", added: 1 },
-  rwanda: { plant: "emergent", var: "shade", scene: "terraces", line: "Trees on the terraced hills.", added: 1 },
-  serbia: { plant: "conifer", scene: "teak", line: "Spruce on the misted hills.", added: 1 },
-  kazakhstan: { plant: "grass", scene: "steppe", line: "Feather grass on the Kazakh steppe.", added: 1 },
-  uzbekistan: { plant: "conifer", var: "poplar", scene: "desert", line: "Poplars along an oasis canal.", added: 1 },
-  laos: { plant: "rice", scene: "karst", line: "Sticky rice in the paddies below the limestone hills.", added: 1 },
+  brazil: { plant: "emergent", scene: "rainforest", line: "Emergents above the Amazon canopy." },
+  colombia: { plant: "palm", scene: "himalaya", line: "Wax palms below the Andean peaks." },
+  peru: { plant: "grass", scene: "steppe", line: "Ichu grass on the high Andean puna." },
+  jamaica: { plant: "palm", scene: "island", line: "Coconut palms on a Caribbean island." },
+  egypt: { plant: "palm", var: "date", scene: "desert", line: "Date palms along the Nile." },
+  morocco: { plant: "conifer", scene: "himalaya", line: "Cedars below the Atlas snowline." },
+  ethiopia: { plant: "emergent", var: "shade", scene: "terraces", line: "Shade trees over the highland coffee." },
+  ghana: { plant: "emergent", scene: "rainforest", line: "Emergents above the West African forest." },
+  kenya: { plant: "emergent", scene: "savanna", line: "Acacias on the savanna." },
+  nigeria: { plant: "palm", scene: "rainforest", line: "Oil palms in the forest belt." },
+  rwanda: { plant: "emergent", var: "shade", scene: "terraces", line: "Trees on the terraced hills." },
+  serbia: { plant: "conifer", scene: "teak", line: "Spruce on the misted hills." },
+  kazakhstan: { plant: "grass", scene: "steppe", line: "Feather grass on the Kazakh steppe." },
+  uzbekistan: { plant: "conifer", var: "poplar", scene: "desert", line: "Poplars along an oasis canal." },
+  laos: { plant: "rice", scene: "karst", line: "Sticky rice in the paddies below the limestone hills." },
+  japan: { plant: "conifer", var: "cypress", scene: "himalaya", line: "Hinoki cypress on the slopes below the snow peaks." },
+  south_korea: { plant: "conifer", scene: "teak", line: "Red pines on the misted hills." },
+  taiwan: { plant: "bamboo", scene: "bamboo", line: "Bamboo on the mountain slopes." },
+  saudi_arabia: { plant: "palm", var: "date", scene: "desert", line: "Date palms in a desert oasis." },
+  uae: { plant: "palm", var: "date", scene: "desert", line: "Date palms between the dunes." },
+  estonia: { plant: "conifer", scene: "teak", line: "Pine and spruce in the misted northern forest." },
+  poland: { plant: "conifer", scene: "steppe", line: "Pines on the open plain." },
+  uruguay: { plant: "grass", scene: "steppe", line: "Pampas grass on the open grassland." },
 };
 const FALLBACK = { plant: "emergent", scene: "rainforest", line: "" };
 const WORDS = {
@@ -158,8 +166,8 @@ const SCENE = {
   atoll(bg) { sea(bg, GROUND - 160); el("rect", { x: 0, y: GROUND - 40, width: W, height: 40, fill: "#1a2a22" }, bg); for (let x = 20; x < W; x += 70 + rnd() * 120) distantPalm(bg, x, GROUND - 40, 70 + rnd() * 50, .35); },
   island(bg) { sea(bg, GROUND - 160); el("path", { d: `M250,${GROUND - 160} C500,${GROUND - 460} 900,${GROUND - 520} 1150,${GROUND - 330} S1500,${GROUND - 200} 1650,${GROUND - 160}Z`, fill: "#0c1f18" }, bg); forestBand(bg, GROUND - 200, 12, 9, "#3e7a62", .08); el("rect", { x: 0, y: GROUND - 60, width: W, height: 60, fill: "#1a2a22" }, bg); },
   banyan(bg) {
-    for (let i = 0; i < 2600; i++) { const x = rnd() * W, y = 110 + Math.abs((rnd() + rnd() + rnd()) / 3 - .5) * 400 + Math.sin(x / 140) * 18; el("ellipse", { cx: x, cy: y, rx: 6 + rnd() * 8, ry: 3 + rnd() * 4, fill: "#3e7a62", opacity: .12 + rnd() * .16, transform: `rotate(${rnd() * 180} ${x} ${y})` }, bg); }
-    el("path", { d: `M-20,236 C400,200 900,262 1300,222 S1700,214 1790,236`, stroke: "#3e7a62", "stroke-width": 22, fill: "none", opacity: .9 }, bg);
+    // the canopy is not painted here: each leaf in it is a response (PLANT.banyan); the scene keeps a faint far grove
+    for (let x = -20; x < W + 20; x += 40 + rnd() * 40) el("line", { x1: x, y1: GROUND, x2: x + (rnd() - .5) * 8, y2: GROUND - 260 - rnd() * 140, stroke: "#3e7a62", "stroke-width": 2, opacity: .12 }, bg);
   },
 };
 const WATER = { paddy: 1, karst: 1, karstwater: 1, delta: 1 };
@@ -220,8 +228,10 @@ const PLANT = {
   },
   banyan(g, o, f, n, hgt, w, pt) {
     stemShape(g, pt, w, -.1, bark(f, [70, 110, 90])); nodes(g, f, pt, w, -.1);
-    const [tx, ty] = pt(1);
-    f.strats.forEach(s => { const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * (14 + Math.sqrt(n) * 5); el("path", { d: leafPath(tx + Math.cos(a) * r, ty - 18 + Math.sin(a) * r * .6, rnd() * Math.PI * 2, 16 + rnd() * 6, .32), fill: lc(s), opacity: la(s) }, g); });
+    const [tx, ty] = pt(1), R = 18 + Math.sqrt(n) * 6;
+    // aerial roots hanging from the crown, one per lever reached
+    f.mechs.filter(m => m.n).forEach((m, k) => { const x = tx + (k % 2 ? 1 : -1) * (6 + k * 4); el("path", { d: `M${x},${ty - 6} q${(rnd() - .5) * 8},${60 + rnd() * 50} 0,${90 + rnd() * 90}`, stroke: "#8db8a0", "stroke-opacity": .45, fill: "none" }, g); });
+    f.strats.forEach(s => { const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * R; el("path", { d: leafPath(tx + Math.cos(a) * r * 2.1, ty - 34 + Math.sin(a) * r * .8, rnd() * Math.PI * 2, 15 + rnd() * 6, .34), fill: lc(s), opacity: la(s) }, g); });
   },
   mangrove(g, o, f, n, hgt, w, pt) {
     const col = bark(f, [70, 110, 90]);
@@ -282,10 +292,13 @@ function draw(svg, slug, name, rows, D, pick) {
     return { id: f.family_id, name: f.family, sub: f.subpillar_code, n: rs.length, nl: rs.filter(r => r[5]).length, strats,
              mechs: f.lever_ids.map(id => ({ id, n: used[id] || 0 })) };
   });
+  // responses that fit no family sit on the pillar's standard branch: drawn as undergrowth at the end of its stand
+  const HP = { "H-SEC": "SMG", "H-SPE": "PFA", "H-SGO": "MCH" }, std = {};
+  rows.forEach(r => { if (r[3] === "STD" && HP[r[6]]) (std[HP[r[6]]] ||= []).push(r); });
   const famBySub = {};
   fams.forEach(f => (famBySub[f.sub] ||= []).push(f));
   const scale = Math.max(1, ...fams.map(f => f.strats.length));
-  svg.setAttribute("aria-label", `${name}: ${cfg.line} One stem per family, ${tot.toLocaleString("en-GB")} responses in view.`);
+  svg.setAttribute("aria-label", `${name}: ${cfg.line} One stem per family and undergrowth for the standard branches, ${(tot + Object.values(std).reduce((a, x) => a + x.length, 0)).toLocaleString("en-GB")} responses in view.`);
 
   const defs = el("defs", {}, svg);
   grad(defs, "f-sky", [[0, "#06110d"], [1, "#0c2219"]]);
@@ -312,6 +325,7 @@ function draw(svg, slug, name, rows, D, pick) {
       });
       clumpX[s.code] = [cx0, x];
     });
+    x += 30; slots.push({ std: p, x: x + 20 }); x += 40;
     standX[p] = [sx0, x];
   });
   const sc = (W - 70) / x;
@@ -327,7 +341,7 @@ function draw(svg, slug, name, rows, D, pick) {
   el("path", { d: `M${standX.SMG[0] - 20},${RZ} L${standX.MCH[1] + 20},${RZ}`, stroke: "#3e7a62", "stroke-width": 5, fill: "none", "stroke-linecap": "round" }, ground);
   D.subpillars.filter(s => clumpX[s.code]).forEach(s => {
     const [a, b] = clumpX[s.code], mid = (a + b) / 2;
-    slots.filter(o => o.s.code === s.code).forEach(o => el("path", { d: `M${o.x},${GROUND} L${o.x},${RZ - 16} Q${o.x},${RZ - 4} ${mid},${RZ}`, stroke: "#8db8a0", "stroke-opacity": .5, "stroke-width": 1.2, fill: "none" }, ground));
+    slots.filter(o => o.s && o.s.code === s.code).forEach(o => el("path", { d: `M${o.x},${GROUND} L${o.x},${RZ - 16} Q${o.x},${RZ - 4} ${mid},${RZ}`, stroke: "#8db8a0", "stroke-opacity": .5, "stroke-width": 1.2, fill: "none" }, ground));
     el("circle", { cx: mid, cy: RZ, r: 6, fill: "#06110d", stroke: "#cfe3d6", "stroke-width": 1.4 }, ground);
     const t = el("text", { x: mid, y: RZ + 34, "text-anchor": "middle", fill: "#cfe3d6", "font-family": "Jura, sans-serif", "font-size": 12.5 }, ground);
     let line = "", out = [];
@@ -343,7 +357,29 @@ function draw(svg, slug, name, rows, D, pick) {
   });
 
   const forest = el("g", {}, svg);
-  slots.forEach(o => {
+  const HID = { SMG: "H-SEC", PFA: "H-SPE", MCH: "H-SGO" }, HN = Object.fromEntries((D.holding || []).map(h => [h.id, h.name]));
+  slots.filter(o => o.std).forEach(o => {
+    const rs = std[o.std] || [], n = Math.ceil(rs.length / per), nm = HN[HID[o.std]] || "Standard branch";
+    const g = el("g", { class: "culm", tabindex: 0, role: "button", "aria-label": `${nm}: ${rs.length} responses that fit no family` }, forest);
+    el("title", {}, g).textContent = `${nm}\n${rs.length.toLocaleString("en-GB")} responses that fit no family of the tree`;
+    g.addEventListener("click", () => pick({ h: HID[o.std] }));
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick({ h: HID[o.std] }); } });
+    const R = 14 + Math.sqrt(n) * 5.5;
+    el("path", { d: `M${o.x - R * 1.3},${GROUND} Q${o.x},${GROUND - R * 1.6} ${o.x + R * 1.3},${GROUND}`, fill: "#8db8a0", "fill-opacity": .07, stroke: "#8db8a0", "stroke-opacity": .5, "stroke-dasharray": "3 4" }, g);
+    for (let i = 0; i < n; i++) { const a = Math.PI + rnd() * Math.PI, r = Math.sqrt(rnd()) * R; el("path", { d: leafPath(o.x + Math.cos(a) * r * 1.2, GROUND - 4 + Math.sin(a) * r * .9, rnd() * 6.3, 10 + rnd() * 5, .34), fill: "#b8c9bd", opacity: .55 }, g); }
+    const t = el("text", { x: o.x, y: GROUND - R * 1.25 - 8, "text-anchor": "middle", fill: "#b8c9bd", "font-family": "Jura, sans-serif", "font-size": 11 }, g);
+    t.textContent = rs.length.toLocaleString("en-GB");
+    el("rect", { x: o.x - R * 1.3, y: GROUND - R * 1.6 - 20, width: R * 2.6, height: R * 1.6 + 20, fill: "transparent" }, g);
+  });
+  if (isB) {  // one limb carries the whole canopy; it thickens over the stands that hold more responses
+    const top = 236, fx = slots.filter(o => o.f);
+    ORDER.forEach(p => {
+      const ss = fx.filter(o => o.p === p); if (!ss.length) return;
+      const n = ss.reduce((a, o) => a + o.f.n, 0), wd = 5 + Math.sqrt(n) * .55;
+      el("path", { d: `M${ss[0].x - 30},${top + 6} C${ss[0].x + 40},${top - 18} ${ss[ss.length - 1].x - 40},${top - 18} ${ss[ss.length - 1].x + 30},${top + 6}`, stroke: "#4f7d66", "stroke-width": wd, fill: "none", "stroke-linecap": "round" }, forest);
+    });
+  }
+  slots.filter(o => o.f).forEach(o => {
     const f = o.f, n = f.strats.length;
     const g = el("g", { class: "culm", tabindex: 0, role: "button", "aria-label": `${f.name}: ${f.n} responses, ${f.nl} on a lever` }, forest);
     el("title", {}, g).textContent = `${f.name} (${o.g.group})\n${f.n.toLocaleString("en-GB")} responses · ${f.nl.toLocaleString("en-GB")} on a lever · ${f.mechs.filter(m => m.n).length} of ${f.mechs.length} levers reached`;
@@ -375,6 +411,7 @@ function draw(svg, slug, name, rows, D, pick) {
       ["NODES", "one per lever of the family; gold where a response in view sits on it"],
       [leafW, per > 1 ? `one per ${per} responses; gold where most of them are on a lever` : "one per response; gold on a lever, green on the family only"],
       ["EMPTY", `${emptyW}: a family no response in view reaches`],
+      ["UNDERGROWTH", "at the end of each stand: its standard branch, the responses that fit no family; select it to see them"],
     ],
   };
 }
