@@ -787,6 +787,9 @@ def _resolve_also(s, a, tree, final, notes):
         if not ok or " %s " % np not in own:
             notes.append("further placement %s not kept: its words are not in the strategy" % node)
             continue
+        if re.match(r"\s*(the\s+)?(parts?|quote)\s+(also\s+)?(include|includes|show|shows|list|lists|name|names)\b", reason, re.I):
+            notes.append("further placement %s not kept: it rests on the parts, not on the name or objective" % node)
+            continue
         if len(name_words) >= 4 and len(np.split()) >= 0.8 * len(name_words) and " %s " % np in " %s " % " ".join(name_words):
             notes.append("further placement %s not kept: its words are the whole name, not a second action" % node)
             continue
