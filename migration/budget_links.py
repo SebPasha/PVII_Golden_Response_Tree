@@ -3,8 +3,9 @@
     cd migration && python3 budget_links.py <out folder>
 
 A budget line is linked to a response only when all of these hold:
-  - same country, and the two share a lever: the main lever or a further placement (also_lever_ids) of
-    one is the main lever or a further placement of the other;
+  - same country, and the budget line's main lever is the response's main lever or one of its further
+    placements (also_lever_ids); a budget line's own further placements never tie it, as its amount stays on
+    its main lever;
   - the budget's fiscal year falls inside the plan's period;
   - the two share a two-word phrase of content words, such as "green building", "water supply" or
     "renewable energy" (stop words and generic budget words such as programme, development, ministry are left out
@@ -77,13 +78,13 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     out = sys.argv[1]
-    budget = [r for r in read(os.path.join(out, "budget", "strategies.csv")) if levers(r)]
+    budget = [r for r in read(os.path.join(out, "budget", "strategies.csv")) if r["lever_id"]]
     resp = [dict(r, source="national") for r in read(os.path.join(out, "strategies.csv")) if levers(r)] + \
            [dict(r, source="sector") for r in read(os.path.join(out, "sector", "strategies.csv")) if levers(r)]
     by = collections.defaultdict(list)
     for b in budget:
         b["_p"] = phrases(b["name"])
-        b["_l"] = levers(b)
+        b["_l"] = [b["lever_id"]]
         for lv in b["_l"]:
             by[(b["slug"], lv)].append(b)
     links = []

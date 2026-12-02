@@ -42,10 +42,13 @@ Task, for each strategy
      runs services, whatever words it uses; a "pilot programme" for digital skills is the
      digital-skills lever, not the pilots-and-scaling lever. Where two levers of one family
      both fit, take the one whose test names the strategy's main action most specifically.
-   - Find the main action from the name, the objective and the parts together: the action the
-     name leads with and most parts do. If a planning, coordination, data or monitoring lever
-     would be the main node while the sector purpose would be left for `also`, they are the wrong
-     way round.
+   - Find the main action from the name and the objective: the action or purpose the name leads
+     with. The parts show what that action consists of and settle which lever of the family it
+     is; a lever is not the main node because one part fits it. Where the parts spread over
+     several levers of the family and none leads, take the family. Where the name's purpose has
+     no family in the tree (tourism, defence), the main node is a General branch even if single
+     parts fit a lever. If a planning, coordination, data or monitoring lever would be the main
+     node while the sector purpose would be left for `also`, they are the wrong way round.
    - The family (F-xx) only when the strategy is a summary line that names a purpose and no
      action ("promote education for all ages"), or an action that none of the family's levers
      describes. Do not force a lever that does not exist: say in `reason` what lever the
@@ -83,31 +86,37 @@ Task, for each strategy
    {"node_id": "LV-xxx or F-xx", "part": "...", "reason": "..."}.
    Decide node_id first, exactly as above, as if this field did not exist: `also` never changes
    the main node and never holds what should have been it. Add a further placement only for an
-   action that
-   (a) is named as its own item in the name, the objective or at least one part: an action with
-       its own object, not a word inside the description of another action;
+   action or purpose that
+   (a) is stated in the strategy's name or objective as an action or purpose of its own (names
+       often list two or three: "Worker protection, skills upgrading and entrepreneurship
+       support"). An action that appears only in the parts or the quote is not enough: the parts
+       may confirm a further placement, never start one;
    (b) passes that lever's "joins when" test and not its "not when" test, read as strictly as for
-       the main node; and
-   (c) would still be there if the main action were taken away.
+       the main node: where two levers describe the same action, their "not when" tests say which
+       one holds it, and that one action is placed once; and
+   (c) would still stand as a programme of its own if the main action were struck out.
    A family (F-xx) only when the name or objective states a second purpose and none of that
-   family's levers is the action.
+   family's levers is the action (public transport "to cut emissions": the transport lever, and
+   also the climate family).
    These are not further placements:
-   - an aim or quality: safety, efficiency, equity, fairness, resilience, sustainability,
+   - an aim or a result: safety, efficiency, equity, fairness, resilience, sustainability,
      competitiveness, quality and inclusion say what an action is for ("to increase safety" on a
      rail upgrade is not road-safety policy; "enhance competitiveness" is not competition law);
    - a means named on the way: coordination, cooperation, participation, consultation,
-     stakeholders, partnerships, data, digital tools, procurement, monitoring, research, plans and
-     capacity, unless one part exists whose whole action it is;
-   - a shared word: product "standards" are not skills certification; judge by the test, not the
-     word;
-   - another lever of the main node's own family, unless the name or the parts list both actions
-     separately (training health workers, and building clinics);
-   - a General branch, or the main node again.
-   One is the norm where there is any; two only where the name or parts plainly list three
-   different actions. `part` copies, exactly as written, the words of this strategy's own line
-   (its name, objective or one part) that do the second job; never words from another line.
-   `reason` says which test of the lever they meet. Most single-action strategies have none: then
-   "also" is [].
+     stakeholders, partnerships, data, digital tools, procurement, monitoring, research,
+     training, awareness, plans and capacity count only where the name or objective makes them
+     an action of their own;
+   - a lever that shares a word but not the meaning: product "standards" are not skills
+     certification, investing abroad is not attracting foreign investment, a hub is not a zone;
+   - a purpose you infer and the strategy does not state;
+   - another lever of the main node's own family, unless the name or objective names both
+     actions separately (land titling, and land redistribution);
+   - a General branch, the main node again, or its own family.
+   A budget heading or a ministry's name never makes a further placement. One is the norm where
+   there is any; two only where the name or objective plainly lists three different actions.
+   `part` copies, exactly as written, the words of this strategy's name or objective that state
+   the second action; never words from the parts, the quote or another line. `reason` says which
+   test of the lever they meet. Most strategies have none: then "also" is [].
 
 8. confidence: high, medium or low.
 

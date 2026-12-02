@@ -49,6 +49,11 @@ STRATEGY_COLUMNS = ["strategy_id", "plan_id", "country", "slug", "doc_type", "ed
                     "pathway_id", "pathway", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",
                     "instrument_label", "proposal", "confidence", "reason", "map_note",
                     "also_node_ids", "also_lever_ids", "also_family_ids", "also_pillars", "also_reasons"]
+# the aims and means rule 7 of the prompt names: one such word alone is no evidence of a second job
+ALSO_STOP = set("""safety efficiency equity fairness resilience resilient sustainability sustainable
+competitiveness competitive quality inclusion inclusive coordination cooperation participation
+consultation stakeholders partnerships partnership digital procurement monitoring research
+training awareness capacity planning""".split())
 ALSO_MAX = 2            # further placements a strategy may hold beside its main node
 PROPOSAL_COLUMNS = ["plan_id", "strategy_id", "name", "objective", "relation", "new_objective",
                     "node_id", "proposal", "quote_en", "quote"]
@@ -761,7 +766,7 @@ def _resolve_also(s, a, tree, final, notes):
     if not final or not isinstance(raw, list):
         return
     main_family = s.get("family_id", "")
-    own = " %s " % _norm_words(sent_text(s))
+    own = " %s " % _norm_words(" ".join([s.get("name", ""), s.get("objective", "")]))
     picked, dropped = [], []
     for x in raw:
         node = _str(x.get("node_id")) if isinstance(x, dict) else _str(x)
@@ -775,10 +780,13 @@ def _resolve_also(s, a, tree, final, notes):
             dropped.append(node)
             continue
         np = _norm_words(part)
-        if len(np.split()) < 2 or " %s " % np not in own:
+        ok = len(np.split()) >= 2 or (len(np) >= 6 and np not in ALSO_STOP)
+        if not ok or " %s " % np not in own:
             notes.append("further placement %s not kept: its words are not in the strategy" % node)
             continue
         picked.append((node, "%s: %s" % (part, reason) if reason else part))
+        if final in tree.mid and tree.describe(node)["family_id"] == final and node != final:
+            notes.append("review: main is the family, extra names its lever %s" % node)
     fam = {n: tree.describe(n) for n, _ in picked}
     levers_fams = {fam[n]["family_id"] for n, _ in picked if fam[n]["lever_id"]}
     kept = [(n, r) for n, r in picked if fam[n]["lever_id"] or n not in levers_fams][:ALSO_MAX]
