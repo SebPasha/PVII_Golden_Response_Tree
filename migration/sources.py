@@ -12,8 +12,9 @@ reshape.py writes, so map_run.py and viewer.py take them as they take the nation
   budget   one row per programme line (union/budget_rows.csv, line_type = program); a plan edition per
            fiscal year. Overhead lines (administration, personnel) go to General Governance without a call.
            Each amount is also read in plain currency units (amount_base, budget_units.py); per country-year the
-           rules in prep_budget() drop unreadable names, repeated lines, heading totals and, where one table alone
-           gives 90-102% of the stated total, the other tables; each line gets its kind (budget_kind), heading
+           rules in prep_budget() drop unreadable names, repeated lines and heading totals; where one table alone
+           gives 90-102% of the stated total, it is the counted table and the other tables' lines stay as
+           "another cut of the same budget: other table", not counted; each line gets its kind (budget_kind), heading
            total, national total and, in comparable years (90-102%), its share. Thailand's function, agency and
            Central Fund items read by hand (thai_budget_extra_items.csv) are added as lines of their own kind,
            never counted. <out>/budget_coverage.csv gives each country-year's coverage before and after.
@@ -242,6 +243,7 @@ DUPLICATE_LINES = {
 PROGRAMME, TRANSFER = "programme", "transfer to local governments"
 OUTSIDE = "outside the general public budget"
 PART = "part of another line"
+OTHER_TABLE = "another cut of the same budget: other table"
 COUNTED = {PROGRAMME, TRANSFER}
 NOT_ADDED = "another cut of the same budget, not added to programme totals or coverage"
 # China (budget speeches 2022-2026, read by hand 2 Dec 2026). The speech lists the central government's own main
@@ -400,8 +402,10 @@ def prep_budget():
             fit = sorted((abs(1 - v / grand), t) for t, v in tables.items() if 0.90 <= v / grand <= 1.02)
             if fit:
                 t = fit[0][1]
-                drop([r for r in lines if r["source_location"] != t], "other tables of the year (one table alone, %s, "
-                     "gives %s%% of the total)" % (t[:60], pct(tables[t] / grand)))
+                for r in lines:   # kept and shown, not counted in coverage or shares
+                    if r["source_location"] != t and r["_kind"] in COUNTED:
+                        r["_kind"] = OTHER_TABLE
+                flag = "counted table: %s (%s%% of the total alone)" % (t[:60], pct(tables[t] / grand))
             else:
                 flag = "lines from %d tables; none alone gives 90-102%% of the total, so nothing dropped" % len(tables)
         after = cnt() / grand if grand else None
@@ -412,7 +416,7 @@ def prep_budget():
         elif not lines:
             cause = "no programme lines for the year"
         elif comparable:
-            cause = ""
+            cause = flag if flag.startswith("counted table") else ""
         elif after > 1.02:
             cause = flag or "lines sum to more than the stated total (overlapping lines or a wrong total)"
         else:
