@@ -38,7 +38,8 @@ budgets $17.06, instrument pass $9.51.
 | 4 | `inst_run.py` | gpt-5.4 | Names the policy instrument (plain words, class Money/Authority/Information/Organisation, list entry where one fits) for strategies the mapping left without one. Writes `instrument.csv`. |
 | 5 | `reshape.py --mapping= --instrument=`, `sources.py --mapping=run` | none | Steps 1 and 2 again, placed by the mapping instead of the crosswalk. |
 | 5b | `budget_links.py` | none | Ties a national or sector plan response to a budget line only on a clear match: same country, the budget line's main lever is the response's main lever or one of its further placements, fiscal year inside the plan period, and a shared two-word phrase ("green building", "water supply"). Writes `budget_links.csv`; the lever panel shows the ties when budgets and plans are switched on. |
-| 6 | `viewer.py` | none | The page: `viewer_template.html` and `forest.js` (country plants) with the data. |
+| 5c | `regional.py` | none | The Regional messages tab: each country's latest national plan as shares, averaged by region and by group (Asia-Pacific, comparators), the four graded scales (urgency, orientation, status, basis), and the key-message chains (risks, levers, objective, instrument, target) per region and per country. The headline texts are written by hand in `regional_messages.json`; re-read them after the data changes. |
+| 6 | `viewer.py` | none | The page: `viewer_template.html` and `forest.js` (country plants) with the data, and `world_map.json` (the tab's map, drawn once by `map/make_map.js`). |
 
 `reshape_common.py` holds what steps 1 and 2 share (regions, country names, the tree, the columns). `country_groups.json` holds each country's World Bank income group (FY27) and UNDP human development value (2025 report) for the page's filters; add a line there for a new country.
 

@@ -223,6 +223,9 @@ data["set"]["blinks"] = [[pidx[x["plan_id"]], int(x["response_id"].split("#s")[1
 # the Regional messages tab (regional.py writes it; the tab says so when it is missing)
 _rg = os.path.join(SRC, "regional.json")
 data["regional"] = json.load(open(_rg, encoding="utf-8")) if os.path.exists(_rg) else None
+# the map at the top of that tab (map/make_map.js draws it once; the file is committed)
+_wm = os.path.join(HERE, "world_map.json")
+data["wmap"] = json.load(open(_wm, encoding="utf-8")) if os.path.exists(_wm) else None
 
 # the Comparator tab: the whole-database comparison (compare.py), the hand-written case studies and, once step S has
 # run (s_run.py), each country's strengths and weaknesses; the tab works without the last two
