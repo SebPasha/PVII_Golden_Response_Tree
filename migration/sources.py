@@ -17,7 +17,9 @@ reshape.py writes, so map_run.py and viewer.py take them as they take the nation
            "another cut of the same budget: other table", not counted; each line gets its kind (budget_kind), heading
            total, national total and, in comparable years (90-102%), its share. Thailand's function, agency and
            Central Fund items read by hand (thai_budget_extra_items.csv) are added as lines of their own kind,
-           never counted. <out>/budget_coverage.csv gives each country-year's coverage before and after.
+           never counted. A year with a complete table read by hand from its budget book (budget_tables/) counts
+           that table, against the book's printed total, and keeps the earlier lines as another cut.
+           <out>/budget_coverage.csv gives each country-year's coverage before and after.
 With --mapping=<run folder>, each source is placed by <run folder>/mapping_<source>.csv (map_run.py), and
 the instrument by <run folder>/instrument_<source>.csv (inst_run.py) where the mapping names none.
 """
@@ -280,6 +282,43 @@ WRONG_TOTAL = {
 }
 UNREADABLE = re.compile(r"[\u0E00-\u0E7F]")   # Thai script: Khmer text the earlier run read in the wrong script
 EXTRA = os.path.join(HERE, "thai_budget_extra_items.csv")
+# One complete table per country-year, read by hand from an official budget book (Dec 2026), with the printed total it
+# adds to: budget_tables/<slug>_<year>.csv (name, amount, unit, scale, table, page, book, url, level, note) and
+# budget_tables/totals.csv (slug, fiscal_year, total, unit, scale, book, page, basis, lines_sum, note). Where a year has
+# a table, its lines are the counted lines and the earlier run's lines stay as another cut of the same budget.
+TABLES_DIR = os.path.join(HERE, "budget_tables")
+
+
+def num0(x):
+    try:
+        return float(str(x).replace(",", "").strip())
+    except ValueError:
+        return None
+
+
+def book_tables():
+    tables, totals = {}, {}
+    p = os.path.join(TABLES_DIR, "totals.csv")
+    for r in csv.DictReader(open(p, encoding="utf-8")) if os.path.exists(p) else []:
+        t, sc = num0(r["total"]), num0(r["scale"] or "1")
+        totals[(r["slug"], int(r["fiscal_year"]))] = dict(r, _total=t * sc if t is not None and sc else None)
+    for f in sorted(glob.glob(os.path.join(TABLES_DIR, "*_[12][0-9][0-9][0-9].csv"))):
+        slug, y = os.path.basename(f)[:-4].rsplit("_", 1)
+        rs = []
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            a, sc = num0(r["amount"]), num0(r.get("scale") or "1")
+            if not " ".join((r["name"] or "").split()) or a is None or sc is None:
+                continue
+            rs.append(dict(slug=slug, fiscal_year=y, program_name=" ".join(r["name"].split()), program_code="",
+                           program_description=" ".join((r.get("note") or "").split()),
+                           strategy_name=r.get("table", ""), strategy_code="", line_type="program",
+                           amount=r["amount"], currency_unit=r.get("unit", ""), programme_class="",
+                           scale_word="", source_location="%s, %s, p%s" % (r.get("book", ""), r.get("table", ""),
+                                                                           r.get("page", "")),
+                           _base=a * sc, _unit_rule="budget book table (scale %g)" % sc, _kind=PROGRAMME,
+                           _url=r.get("url", ""), _level=r.get("level", "")))
+        tables[(slug, int(y))] = rs
+    return tables, totals
 
 
 def same_programme(MAP):
@@ -357,9 +396,18 @@ def prep_budget():
         if r["slug"] in REGION and r["fiscal_year"]:
             years[(r["slug"], int(r["fiscal_year"]))].append(r)
     keep, cov = [], []
+    TABLES, TOTALS = book_tables()
+    for k in list(TABLES) + list(TOTALS):
+        years.setdefault(k, [])
     for (slug, y), rows in sorted(years.items()):
         resolve(rows)
         grand = next((r["_base"] for r in rows if r["line_type"] == "grand_total" and r["_base"]), None)
+        tot = TOTALS.get((slug, y))
+        book_total = ""
+        if tot and tot["_total"]:
+            if grand and abs(grand - tot["_total"]) > 0.005 * tot["_total"]:
+                book_total = "stated total corrected from %.0f to %.0f (%s, p%s)" % (grand, tot["_total"], tot["book"], tot["page"])
+            grand = tot["_total"]
         heads = {}
         for r in rows:
             if r["line_type"] == "strategy_total" and r["_base"]:
@@ -394,11 +442,24 @@ def prep_budget():
         drop(dup, "exact duplicate (same name, code and amount)")
         drop(heading_totals(slug, lines), "heading total (child codes sum to it within 2%)")
         flag = ""
+        book = TABLES.get((slug, y))
+        if book:
+            for r in lines:   # kept and shown, not counted: the book's table is the counted cut
+                if r["_kind"] in COUNTED:
+                    r["_kind"] = OTHER_TABLE
+            same = {(r["program_name"].lower(), round(r["_base"], -3)) for r in book}
+            drop([r for r in lines if r["_base"] and (" ".join(r["program_name"].split()).lower(), round(r["_base"], -3)) in same],
+                 "same line as in the budget book table")
+            lines += [dict(r) for r in book]
+            b = book[0]
+            flag = "counted table: %s (%s, %d lines by %s)" % (b["strategy_name"][:60], b["source_location"].split(",")[0],
+                                                              len(book), b["_level"] or "line")
         tables = collections.defaultdict(float)
         for r in lines:
             if r["_kind"] in COUNTED:
                 tables[r["source_location"]] += r["_base"] or 0
-        if grand and cnt() > 1.02 * grand and len(tables) > 1 and (slug, y) not in WRONG_TOTAL:
+        wrong = (slug, y) in WRONG_TOTAL and not (tot and tot["_total"])
+        if not book and grand and cnt() > 1.02 * grand and len(tables) > 1 and not wrong:
             fit = sorted((abs(1 - v / grand), t) for t, v in tables.items() if 0.90 <= v / grand <= 1.02)
             if fit:
                 t = fit[0][1]
@@ -409,7 +470,7 @@ def prep_budget():
             else:
                 flag = "lines from %d tables; none alone gives 90-102%% of the total, so nothing dropped" % len(tables)
         after = cnt() / grand if grand else None
-        comparable = after is not None and 0.90 <= after <= 1.02 and (slug, y) not in WRONG_TOTAL
+        comparable = after is not None and 0.90 <= after <= 1.02 and not wrong
         units = collections.Counter(r.get("_unit_rule", "") for r in lines)
         if not grand:
             cause = "no stated total for the year"
@@ -424,8 +485,14 @@ def prep_budget():
                 "lines cover almost none of the stated total (the total or the units are likely wrong)"
         if removed["name unreadable (Khmer read as Thai script)"] and not cnt():
             cause = "every line with an amount has an unreadable name"
-        if WRONG_TOTAL.get((slug, y)):
+        if wrong:
             cause = "; ".join(x for x in (cause, WRONG_TOTAL[(slug, y)]) if x)
+        if book and not comparable:
+            cause = "; ".join(x for x in (cause, flag) if x)
+        if tot and not book:
+            cause = "; ".join(x for x in (cause, tot["note"]) if x)
+        if book_total:
+            cause = "; ".join(x for x in (cause, book_total) if x)
         if LEFT_OUT.get((slug, y)):
             cause = "; ".join(x for x in (cause, LEFT_OUT[(slug, y)]) if x)
         for r in lines:
@@ -474,6 +541,31 @@ def share_text(x):
     return "%s%% of the national budget" % pct(x["_base"] / x["_national"])
 
 
+def one_placement(rows):
+    """One placement for a programme across years. same_programme() aligns the model's answers; this also covers a
+    programme that the earlier run classed as overhead in one year (General Governance by rule) and mapped in
+    another, or that the model left unmapped in one year: the model's placement on the tree wins, the surer first;
+    where the model placed none, the overhead rule's."""
+    from reshape_common import ALSO
+    sure = {"high": 0, "medium": 1, "low": 2}
+    groups = collections.defaultdict(list)
+    for x in rows:
+        groups[(x["slug"], " ".join(re.sub(r"[\W_]+", " ", x["name"].lower().replace("programme", "program")).split()))].append(x)
+    n = 0
+    for xs in groups.values():
+        if len({x["node_id"] for x in xs}) < 2:
+            continue
+        mapped = [x for x in xs if x["node_id"] and x["confidence"] != "rule"] or [x for x in xs if x["node_id"]]
+        win = min(mapped, key=lambda x: (sure.get(x["confidence"], 3), str(x["period_start"])))
+        for x in xs:
+            if x["node_id"] != win["node_id"]:
+                x.update(place(win["node_id"]))
+                x.update({k: win[k] for k in ["relation", "depth_basis", "confidence", "tree_objective"] + list(ALSO)})
+                x["reason"] = "; ".join(y for y in (win["reason"], "placed with the same programme of another year") if y)
+                n += 1
+    print("budget: %d lines given the placement of the same programme in another year" % n)
+
+
 def budget():
     MAP, INS = same_programme(load("mapping_budget.csv")), load("instrument_budget.csv")
     rows, plans, ps, seq = [], {}, [], collections.Counter()
@@ -508,10 +600,12 @@ def budget():
         else:
             apply(x, MAP.get(key), INS.get(key))
         rows.append(x)
-        ps.append(dict(strategy_id=x["strategy_id"], country=x["country"], plan_id=pid, document=r["source_location"],
+        ps.append(dict(strategy_id=x["strategy_id"], country=x["country"], plan_id=pid,
+                       document=r["source_location"] + (" (%s)" % r["_url"] if r.get("_url") else ""),
                        page="", paragraph=r["program_code"],
                        intervention=nm, evidence="%s %s %s" % (r["amount"], r["currency_unit"], "· " + r["program_description"] if r["program_description"] else ""),
                        agencies="", primary_risk=""))
+    one_placement(rows)
     write("budget", rows, plans, ps)
     ok = sum(1 for c in cov if c["comparable"])
     print("budget coverage: %d of %d country-years comparable (90-102%%); budget_coverage.csv written" % (ok, len(cov)))
