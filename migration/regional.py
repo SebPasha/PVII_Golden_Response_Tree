@@ -81,7 +81,16 @@ key_sub = lambda r: pillar(r)[1]
 key_pil = lambda r: pillar(r)[0]
 key_grp = lambda r: r["group"] if r["group"] else (pillar(r)[1] if r["node_id"] in GEN else None)
 key_fam = lambda r: r["family"] or None
-inst = lambda r: (r["instrument_label"].rsplit("(", 1)[-1].rstrip(")") if r["instrument_label"].endswith(")") else None)
+# instrument class (Money, Authority, Information, Organisation): the label carries it in brackets, except for the
+# countries run through the current workflow, whose labels come bare; those take the class the same label has elsewhere
+LABEL_CLASS = {}
+for r in nat:
+    l = r["instrument_label"]
+    if l.endswith(")") and "(" in l:
+        LABEL_CLASS[l.rsplit(" (", 1)[0].strip()] = l.rsplit("(", 1)[-1].rstrip(")")
+inst = lambda r: (r["instrument_label"].rsplit("(", 1)[-1].rstrip(")") if r["instrument_label"].endswith(")")
+                  else LABEL_CLASS.get(r["instrument_label"].strip()))
+inst_name = lambda r: r["instrument_label"].rsplit(" (", 1)[0].strip() if r["instrument_label"] else ""
 
 prof = {}
 for c, p in latest.items():
@@ -91,6 +100,8 @@ for c, p in latest.items():
     prof[c] = {
         "sub": shares(rs, key_sub), "pil": shares(rs, key_pil), "grp": shares(rs, key_grp), "fam": shares(rs, key_fam),
         "ori": shares(rs, lambda r: r["response_orientation"] or None), "ins": shares(rs, inst),
+        "urg": shares(rs, lambda r: r["stated_urgency"] or None), "st": shares(rs, lambda r: r["implementation_status"] or None),
+        "basis": shares(rs, lambda r: r["legal_or_plan_basis"] or None),
         "risk": {k: v / len(rs) for k, v in risks.items()}, "risk_any": nrisk / len(rs),
         "qt": sum(r["has_quantified_target"] == "Y" for r in rs) / len(rs),
         "mon": sum(r["has_monitoring"] == "Y" for r in rs) / len(rs),
@@ -106,6 +117,12 @@ regions = [r for r in REG if any(v["region"] == r for v in cty.values())]
 thin = sorted(c for c in cty if prof[c]["n"] < MIN_N)   # left out of the averages, listed on the page
 members = {r: sorted(c for c, v in cty.items() if v["region"] == r and c not in thin) for r in regions}
 allc = sorted(c for c in cty if c not in thin)
+BASE = regions
+AP_R = [r for r in BASE if r in AP]
+CMP_R = [r for r in BASE if r not in AP]
+members["Asia-Pacific"] = sorted(c for r in AP_R for c in members[r])
+members["Comparators"] = sorted(c for r in CMP_R for c in members[r])
+regions = ["Asia-Pacific"] + AP_R + ["Comparators"] + CMP_R   # what the page's dropdown offers, groups first
 
 
 def agg(field, keys):
@@ -121,8 +138,9 @@ def keys(field):
 
 
 out = {"basis": "Each country's latest national plan edition; shares of its responses; countries weighted equally in a region.",
-       "regions": regions, "pillars": PILLARS}
-for field in ("sub", "pil", "grp", "ori", "ins", "risk"):
+       "regions": regions, "base_regions": BASE, "subs": {"Asia-Pacific": AP_R, "Comparators": CMP_R}, "pillars": PILLARS,
+       "members": {r: members[r] for r in regions}}
+for field in ("sub", "pil", "grp", "ori", "ins", "risk", "urg", "st", "basis"):
     w, rg = agg(field, keys(field))
     out[field] = {"keys": sorted(w, key=lambda k: -w[k]), "world": w, "reg": rg}
     # how many member countries sit above the all-country average, to show whether a regional lean is shared
@@ -133,8 +151,7 @@ for f in ("risk_any", "qt", "mon", "high", "lever", "general"):
 
 # Asia-Pacific (the four Asia-Pacific regions) against the comparator regions, countries weighted equally
 APAC = ["South-East Asia", "South Asia", "East Asia", "Pacific"]
-blocs = {"Asia-Pacific": [c for r in regions if r in APAC for c in members[r]],
-         "Comparators": [c for r in regions if r not in APAC for c in members[r]]}
+blocs = {"Asia-Pacific": members["Asia-Pacific"], "Comparators": members["Comparators"]}
 out["blocs"] = {"apac_regions": APAC, "n": {b: len(cs) for b, cs in blocs.items()}}
 for field in ("sub", "pil", "grp", "ori", "ins", "risk"):
     ks = out[field]["keys"]
@@ -203,6 +220,156 @@ for r in nat:
     if sp: out["sub_pillar"][sp] = p
     g = key_grp(r)
     if g and sp: out["grp_sub"].setdefault(g, sp)
+# ---- the four graded scales of the extraction, in order from strongest to weakest
+out["scales"] = {"urg": {"name": "Urgency", "keys": ["high", "medium", "low"]},
+                 "ori": {"name": "Orientation", "keys": ["transformative", "proactive", "BAU"]},
+                 "st": {"name": "Implementation status", "keys": ["operational", "planned", "aspiration"]},
+                 "basis": {"name": "Legal or plan basis", "keys": ["law", "plan", "strategy", "none"]}}
+
+# ---- per country, for the map and the country key messages
+OBJ = {"Smarter Growth": "Growth", "People-first Approach": "Wellbeing", "Making Change Happen": "Governance"}
+MEGA = ["Climate Change", "Pandemics", "Biodiversity Loss", "Environmental Degradation and Pollution",
+        "Resource and Energy Pressures", "Shifts in Globalisation", "Technological Change", "Demographic Shifts",
+        "Democratic Backsliding", "Growing Populism", "Increased Polarisation"]
+budget_rows = defaultdict(list)
+for b in srcs["budget"][0]:
+    budget_rows[b["slug"]].append(b)
+grp_avg = out["grp"]["world"]
+
+
+def lc(x):
+    return x[:1].lower() + x[1:] if x[:2] != x[:2].upper() else x
+
+
+def andjoin(xs):
+    xs = [x for x in xs if x]
+    return " and ".join(xs) if len(xs) < 3 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
+
+CLASS_WORD = {"Organisation": "organisations (programmes, agencies, facilities)", "Information": "information (plans, platforms, campaigns)",
+              "Authority": "authority (laws, standards, enforcement)", "Money": "money (grants, subsidies, loans, tax measures)"}
+
+
+def chain(fid, rs, who, extra=None):
+    """One key message: risks -> mechanism (levers) -> objective -> instrument -> target, for the responses rs on family fid."""
+    n = len(rs)
+    r0 = rs[0]
+    risks = Counter(x for r in rs for x in json.loads(r["related_risks"] or "[]"))
+    levers = Counter(r["lever"] for r in rs if r["lever_id"])
+    cls = Counter(inst(r) for r in rs if inst(r))
+    labels = Counter(inst_name(r) for r in rs if inst_name(r))
+    tg = Counter(r["target_label"] for r in rs if r["target_label"])
+    ncls = sum(cls.values()) or 1
+    obj = OBJ.get(r0["pillar_rhdr"], "")
+    top_r = [k for k, _ in risks.most_common(2)]
+    top_l = [k for k, _ in levers.most_common(2)]
+    c1 = cls.most_common(1)[0][0] if cls else ""
+    l1 = next((k for k, _ in labels.most_common() if LABEL_CLASS.get(k) == c1), "")
+    t1 = [k for k, _ in tg.most_common(2)]
+    sent = (f"Facing {andjoin([x.lower() for x in top_r])}, " if top_r else "With no megatrend named, ") + \
+        f"{who} works through {andjoin([lc(x) for x in top_l]) if top_l else lc(r0['group'])}" + \
+        (f" toward {obj.lower()} ({r0['subpillar'].lower()})" if obj else "") + \
+        (f", mostly through {CLASS_WORD.get(c1, c1.lower())}" + (f" such as {lc(l1)}" if l1 else "") if c1 else "") + \
+        (f", for {andjoin([lc(x) for x in t1])}" if t1 else "") + "."
+    gaps = []
+    if not risks:
+        gaps.append("None of these responses names a megatrend risk.")
+    nins = sum(cls.values())
+    if n >= 4 and nins < n / 2:
+        gaps.append(f"No instrument is recorded for {n - nins} of the {n} responses.")
+    elif n >= 5 and not cls.get("Money"):
+        gaps.append("No response here uses money as its instrument.")
+    nt = sum(1 for r in rs if not r["target_label"])
+    if n >= 4 and nt / n > 0.5:
+        gaps.append(f"No group of people is named for {nt} of the {n} responses.")
+    qt = sum(r["has_quantified_target"] == "Y" for r in rs) / n
+    if n >= 5 and qt < 0.15:
+        gaps.append("None carries a quantified target." if not qt else f"Only {round(qt * 100)}% carry a quantified target.")
+    fams = Counter(r["family"] for r in rs if r["family"])
+    out_c = {"fid": fid, "fam": r0["group"], "fams": [[k, v] for k, v in fams.most_common(3)], "pil": r0["pillar_rhdr"], "sub": r0["subpillar"], "obj": obj,
+             "n": n, "risks": [[k, v] for k, v in risks.most_common(3)], "levers": [[k, v] for k, v in levers.most_common(3)],
+             "famonly": sum(1 for r in rs if not r["lever_id"]),
+             "cls": [[k, round(v / ncls, 3)] for k, v in cls.most_common()], "labels": [[k, v] for k, v in labels.most_common(3)],
+             "targets": [[k, v] for k, v in tg.most_common(3)], "qt": round(qt, 3),
+             "tr": round(sum(r["response_orientation"] == "transformative" for r in rs) / n, 3),
+             "hi": round(sum(r["stated_urgency"] == "high" for r in rs) / n, 3), "text": sent, "gaps": gaps}
+    if extra:
+        out_c.update(extra)
+    return out_c
+
+
+def budget_on(slug, grp):
+    bs = [b for b in budget_rows.get(slug, []) if b["amount"]]
+    if not bs or not any(b["group"] for b in bs):   # no budget, or none of its lines placed on a framework family
+        return None
+    cur = Counter(b["currency"] for b in bs).most_common(1)[0][0]
+    years = sorted({b["period_start"] for b in bs})
+    by = defaultdict(float)
+    for b in bs:
+        if b["group"] == grp and b["currency"] == cur:
+            try:
+                by[b["period_start"]] += float(b["amount"])
+            except ValueError:
+                pass
+    return {"cur": cur, "years": years, "on": {y: round(v, 1) for y, v in sorted(by.items())}}
+
+
+countries = {}
+for c, p in latest.items():
+    rs = by_plan[p["plan_id"]]
+    fam = defaultdict(list)   # themes are framework families (the 33 groups), which several tree families can share
+    for r in rs:
+        if r["group"]:
+            fam[r["group"]].append(r)
+    ranked = sorted(fam.items(), key=lambda kv: -len(kv[1]))
+    pick, cum = [], 0
+    for fid, frs in ranked:   # the families that together hold about half the plan: four to seven of them
+        if len(pick) >= 7 or (len(pick) >= 4 and cum >= len(rs) * 0.5) or len(frs) < 2:
+            break
+        pick.append((fid, frs)); cum += len(frs)
+    chains = []
+    for g, frs in pick:
+        b = budget_on(p["slug"], g)
+        ch = chain(g, frs, c, {"share": round(len(frs) / len(rs), 3), "avg": round(grp_avg.get(g, 0), 3), "budget": b})
+        if b and b["years"] and not b["on"]:
+            ch["gaps"].insert(0, f"No budget line is placed on this family in the {len(b['years'])} budget year{'s' if len(b['years']) > 1 else ''} we have.")
+        chains.append(ch)
+    risks = Counter(x for r in rs for x in json.loads(r["related_risks"] or "[]"))
+    pr = prof[c]
+    countries[c] = {"slug": p["slug"], "region": cty[c]["region"], "plan": p["plan_title"], "plan_id": p["plan_id"],
+                    "start": int(p["period_start"]), "end": int(p["period_end"]), "doc_type": p["doc_type"], "n": len(rs),
+                    "thin": c in thin, "cum": round(cum / len(rs), 3), "chains": chains,
+                    "budget": {"lines": len(budget_rows.get(p["slug"], [])), "years": len({b["period_start"] for b in budget_rows.get(p["slug"], [])}),
+                               "placed": sum(1 for b in budget_rows.get(p["slug"], []) if b["group"])},
+                    "mega": [[m, risks.get(m, 0)] for m in MEGA],
+                    "m": {"tr": pr["ori"].get("transformative", 0), "hi": pr["high"], "qt": pr["qt"], "mon": pr["mon"],
+                          "money": pr["ins"].get("Money", 0), "risk": pr["risk_any"], "lever": pr["lever"],
+                          "mch": pr["pil"].get("Making Change Happen", 0), "growth": pr["pil"].get("Smarter Growth", 0),
+                          "people": pr["pil"].get("People-first Approach", 0)},
+                    "sc": {k: pr[k] for k in ("urg", "ori", "st", "basis", "ins")}}
+out["countries"] = countries
+
+# ---- per region (or group), the families its plans give most to, as chains over the member countries' latest plans
+rchains = {}
+for rg in regions:
+    ms = members[rg]
+    if not ms:
+        continue
+    g_share = out["grp"]["reg"][rg]
+    top = [k for k in sorted(g_share, key=lambda k: -g_share[k]) if k and not k.startswith("Standard")][:5]
+    lst = []
+    for gname in top:
+        rs = [r for c in ms for r in by_plan[latest[c]["plan_id"]] if r["group"] == gname]
+        if not rs:
+            continue
+        lst.append(chain(gname, rs, "the region" if len(ms) > 1 else ms[0],
+                         {"share": round(g_share[gname], 3), "avg": round(grp_avg.get(gname, 0), 3),
+                          "above": out["grp"]["above"][rg].get(gname, 0), "of": len(ms),
+                          "ctry": len({r["country"] for r in rs})}))
+        if lst[-1]["above"] / len(ms) < 0.4 and len(ms) >= 4:
+            lst[-1]["gaps"].insert(0, f"Above the average in only {lst[-1]['above']} of {len(ms)} countries: a few plans carry this.")
+    rchains[rg] = lst
+out["rchains"] = rchains
 out["messages"] = json.load(open(os.path.join(HERE, "regional_messages.json"), encoding="utf-8")) \
     if os.path.exists(os.path.join(HERE, "regional_messages.json")) else {}
 os.makedirs(os.path.dirname(os.path.abspath(DEST)), exist_ok=True)
