@@ -47,6 +47,8 @@ echo "== 6d. plan and sector responses tied to the budget lines that fund them (
 python3 budget_links.py "$OUT"
 echo "== 6e. regional messages and comparability checks"
 python3 regional.py "$OUT"
+echo "== 6f. country comparison over the whole database (case studies, strengths, peers; no model calls)"
+python3 compare.py "$OUT"
 echo "== 7. the page"
 python3 viewer.py "$OUT" "$OUT/page/index.html"
 echo "done: open $OUT/page/index.html (keep rows_*.js and detail/ beside it when you publish it)"

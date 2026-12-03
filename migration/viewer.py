@@ -227,6 +227,20 @@ data["regional"] = json.load(open(_rg, encoding="utf-8")) if os.path.exists(_rg)
 _wm = os.path.join(HERE, "world_map.json")
 data["wmap"] = json.load(open(_wm, encoding="utf-8")) if os.path.exists(_wm) else None
 
+# the Comparator tab: the whole-database comparison (compare.py), the hand-written case studies and, once step S has
+# run (s_run.py), each country's strengths and weaknesses; the tab works without the last two
+_cp = os.path.join(SRC, "compare.json")
+if os.path.exists(_cp):
+    _c = json.load(open(_cp, encoding="utf-8"))
+    data["compare"] = {k: _c[k] for k in ("themes", "countries", "score", "score_sector", "raw", "teachers", "cases", "members",
+                                          "context_source")}
+    _cs = os.path.join(HERE, "case_studies.json")
+    data["compare"]["texts"] = json.load(open(_cs, encoding="utf-8"))["cases"] if os.path.exists(_cs) else {}
+    _st = [p for p in (os.path.join(SRC, "strengths.json"), os.path.join(HERE, "run", "strengths.json")) if os.path.exists(p)]
+    data["compare"]["strengths"] = json.load(open(_st[0], encoding="utf-8")) if _st else None
+else:
+    data["compare"] = None
+
 template = open(os.path.join(HERE, "viewer_template.html"), encoding="utf-8").read()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 html = template.replace("/*TREE_DATA*/null", blob)
