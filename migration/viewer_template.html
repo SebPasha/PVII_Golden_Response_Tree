@@ -418,6 +418,23 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 .cp-item h4 { margin: 0 0 2px; font-size: 14px }
 .cp-item .meta { font: 11px var(--mono); color: var(--muted) }
 .cp-item ul { margin: 4px 0 0 18px; padding: 0; font-size: 13px }
+.cp-case { background: var(--bg); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 8px; padding: 12px 16px; margin: 8px 0 14px; font-size: 13.5px }
+.cp-case h3 { margin: 0 0 6px; font-size: 18px }
+.cp-case .lead { font-size: 14.5px; margin: 0 0 8px }
+.cp-case h4 { margin: 10px 0 2px; font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted) }
+.cp-case ul { margin: 2px 0 0 18px; padding: 0 }
+.cp-case li { margin: 2px 0 }
+.cp-ctx { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; margin: 6px 0 0; font-size: 12px }
+.cp-ctx dd { margin: 0; text-align: right; font: 12px var(--mono) }
+#cp-str tr.sel td { background: var(--gold-soft) }
+#cp-str td.bar { min-width: 90px }
+#cp-str td.bar i { display: inline-block; height: 8px; background: var(--gold); border-radius: 2px; vertical-align: middle }
+.cp-tl { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 6px 0 12px }
+.cp-tl .row { display: grid; grid-template-columns: 7.5em 1fr 2.5em; gap: 6px; align-items: center; font: 11.5px var(--mono); margin: 2px 0 }
+.cp-tl .row i { display: block; height: 10px; background: var(--people); border-radius: 2px; min-width: 1px }
+.cp-tl .row.v i { background: var(--gov) }
+.cp-sw { border-top: 1px solid var(--line); padding: 8px 0; font-size: 13px }
+.cp-sw h4 { margin: 0 0 4px; font-size: 15px }
 .cp-item li { margin: 2px 0 }
 .cp-item li small { font: 11px var(--mono); color: var(--muted) }
 .cp-item details { font-size: 12.5px; color: var(--muted) }
@@ -521,6 +538,8 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 
   <section class="outline" id="compare" hidden>
     <h2>Comparator: country case studies</h2>
+    <div class="aud-bar" id="cp-cases"></div>
+    <div id="cp-case"></div>
     <p id="cp-p"></p>
     <div class="aud-bar" id="cp-pick"></div>
     <details class="cp-more"><summary>Choose countries (up to four)</summary><div id="cp-ctry"></div></details>
@@ -528,6 +547,14 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
     <div class="aud-bar" id="cp-time"></div>
     <details class="cp-more" id="cp-docbox" open><summary id="cp-docsum">Documents in view</summary><div class="cp-docs" id="cp-docs"></div></details>
     <div class="cp-cards" id="cp-cards"></div>
+    <h3>Who is strong on this theme</h3>
+    <p class="muted rg-note" id="cp-sp"></p>
+    <div class="ct-scroll"><table class="xdoc" id="cp-str"></table></div>
+    <div class="aud-bar" id="cp-teach"></div>
+    <h3>Plan by plan</h3>
+    <p class="muted rg-note">Share of each national plan's and vision's responses on the theme, oldest first. A bar's number is the count of responses.</p>
+    <div class="cp-tl" id="cp-tl"></div>
+    <div id="cp-sw"></div>
     <h3>Where the plans put their weight</h3>
     <p class="muted rg-note">Share of each country's responses on the theme that sit in each framework family. Open a framework family for its levers. Bold marks the country that leans most toward that framework family.</p>
     <div class="ct-scroll"><table class="xdoc" id="cp-fam"></table></div>
@@ -1893,7 +1920,17 @@ function drawRegional() {
 $("#regional").addEventListener("click", e => { const b = e.target.closest("[data-rg]"); if (b) { RGS.r = b.dataset.rg; drawRegional(); } });
 
 // ---------- comparator: a few countries side by side on one theme, and what one could learn from another ----------
-const CMP = { c: [], th: "risk:Demographic Shifts", from: null, to: null, open: new Set(), y0: NOW - 5, y1: NOW, latest: true, off: new Set() };
+const CMP = { c: [], th: "t:ageing", from: null, to: null, open: new Set(), y0: NOW - 5, y1: NOW, latest: true, off: new Set(), cs: "thailand-japan" };
+// the whole-database comparison (compare.py): demographic themes, strength scores, peers, case studies; null when not built
+const CP = D.compare;
+if (!CP) CMP.th = "risk:Demographic Shifts", CMP.cs = null;
+const CPT = CP ? Object.fromEntries(CP.themes.map(t => [t.id, t])) : {};
+// responses on a demographic theme: "plan id#number", read by the same patterns as the scores
+const CPM = {};
+function cpMem(t) {
+  if (!CPM[t]) { const s = new Set(); Object.entries(CP.members[t] || {}).forEach(([p, ns]) => ns.forEach(n => s.add(p + "#" + n))); CPM[t] = s; }
+  return CPM[t];
+}
 // the documents a country brings to the comparison: in force at some point in the window, and (by default) only the
 // latest medium-term plan, vision, UNGA statement and budget in it; sector plans cover different sectors, so all in the window count
 function cmpPlans(c) {
@@ -1908,13 +1945,16 @@ function cmpPlans(c) {
   return { keep, on: keep.filter(i => !CMP.off.has(i)), outN };
 }
 { const j = CTY.findIndex(c => c.slug === "japan"), t = CTY.findIndex(c => c.slug === "thailand"); CMP.c = [j, t].filter(i => i >= 0); CMP.from = CMP.c[0]; CMP.to = CMP.c[1]; }
+if (CP) cpSetCase(CMP.cs);
 const ORIC = { transformative: "var(--gold)", proactive: "var(--people)", BAU: "var(--line)" };
 function cmpThemes() {
-  return [["all", "All responses"], ...D.risks.map(r => ["risk:" + r, "Storm: " + r]),
+  return [["all", "All responses"], ...(CP ? CP.themes.filter(x => x.id.startsWith("t:")).map(x => [x.id, "Demographic: " + x.label]) : []),
+    ...D.risks.map(r => ["risk:" + r, "Storm: " + r]),
     ...ORDER.flatMap(([pc, sps]) => sps.map(sc => ["sp:" + sc, "RHDR subpillar: " + SP[sc].name]))];
 }
 function cmpTest() {
   const t = CMP.th;
+  if (t.startsWith("t:") && CP) { const m = cpMem(t); return r => m.has(PLN[r[0]].id + "#" + r[17][0]); }
   if (t.startsWith("risk:")) { const k = t.slice(5); return r => r[9].includes(k); }
   if (t.startsWith("sp:")) { const k = t.slice(3); return r => r[4] && F[r[4]] && F[r[4]].subpillar_code === k; }
   return () => true;
@@ -1925,8 +1965,78 @@ function dedupe(rows) {
   rows.forEach(r => { const k = r[15] + "|" + r[14]; const o = m.get(k); if (!o || PLN[r[0]].start > PLN[o[0]].start) m.set(k, r); });
   return [...m.values()];
 }
+const fmtN = (v, d = 1) => v == null ? "–" : (+v).toFixed(d);
+const cpSlug = c => CTY[c].slug;
+function cpCase() {
+  if (!CP) { $("#cp-cases").innerHTML = ""; $("#cp-case").innerHTML = ""; return; }
+  $("#cp-cases").innerHTML = `<span class="eyebrow">Case studies</span>` + CP.cases.map(k => { const x = CP.texts[k.id] || {}; return `<button type="button" class="rchip" aria-pressed="${CMP.cs === k.id}" data-case="${esc(k.id)}">${esc((x.title || k.id).split(":")[0])}</button>`; }).join("") +
+    `<button type="button" class="rchip" aria-pressed="${!CMP.cs}" data-case="">Your own pick</button>`;
+  const k = CP.cases.find(x => x.id === CMP.cs), x = k && CP.texts[k.id];
+  if (!k || !x) { $("#cp-case").innerHTML = ""; return; }
+  const ci = s => CP.countries[s] || {}, L = ci(k.learner), T = ci(k.teacher), st = k.at_stage;
+  const stage = st ? `${T.name} had ${L.name}'s share of people 65 and over (${fmtN(L.pop65)}%) in ${st.year}, at ${st.gdp_ppp ? "$" + Math.round(st.gdp_ppp).toLocaleString() + " GDP per person (PPP); " + L.name + " has $" + Math.round(L.gdp_ppp).toLocaleString() + " today, " + Math.round(100 * L.gdp_ppp / st.gdp_ppp) + "% of that" : "$" + Math.round(st.gdp_usd).toLocaleString() + " GDP per person (constant 2015 US$); " + L.name + " has $" + Math.round(st.learner_gdp_usd).toLocaleString() + " today"}.` : "";
+  const li = a => (a || []).map(s => `<li>${esc(s)}</li>`).join("");
+  $("#cp-case").innerHTML = `<div class="cp-case"><h3>${esc(x.title)}</h3><p class="lead">${esc(x.headline)}</p>
+    <p class="muted">${esc(k.why)} ${esc(stage)}</p>
+    <h4>What the plans show</h4><ul>${li(x.shows)}</ul>
+    <h4>What one could take from the other</h4><ul>${li(x.lessons)}</ul>
+    <h4>Does it add up?</h4><p>${esc(x.adds_up)}</p>
+    ${x.gaps && x.gaps.length ? `<h4>Documents to collect</h4><ul>${li(x.gaps)}</ul>` : ""}
+    <p class="muted">Written by hand from the comparison data on 3 December 2026; the tables below update live. Scores: 0 to 100, strength on the theme among the countries with any response on it.</p></div>`;
+}
+function cpSetCase(id) {
+  CMP.cs = id || null;
+  const k = CP && CP.cases.find(x => x.id === id);
+  if (k) {
+    const L = CTY.findIndex(c => c.slug === k.learner), T = CTY.findIndex(c => c.slug === k.teacher);
+    CMP.c = [L, T].filter(i => i >= 0); CMP.th = k.theme; CMP.from = T; CMP.to = L; CMP.off.clear(); CMP.latest = true;
+    CMP.y0 = NOW - 5; CMP.y1 = NOW;
+  }
+}
+// strength on the theme: the selected countries and the strongest ten, with what the score rests on
+function cpStrength(cs) {
+  const th = CMP.th, has = CP && CP.score[cpSlug(cs[0] ?? 0)] && th in CP.score[cpSlug(cs[0] ?? 0)];
+  if (!CP || !has) { $("#cp-sp").textContent = CP ? "Pick a demographic theme, a storm or an RHDR subpillar to see strength scores." : "The comparison data (compare.py) is not in this build."; $("#cp-str").innerHTML = ""; $("#cp-teach").innerHTML = ""; return; }
+  const T = CPT[th] || {}, demo = th.startsWith("t:");
+  const all = Object.keys(CP.score).filter(s => CP.score[s][th] > 0).sort((a, b) => CP.score[b][th] - CP.score[a][th]);
+  const rank = Object.fromEntries(all.map((s, i) => [s, i + 1]));
+  const sel = new Set(cs.map(cpSlug));
+  const show = [...new Set([...all.slice(0, 10), ...sel])].sort((a, b) => CP.score[b][th] - CP.score[a][th]);
+  $("#cp-sp").textContent = `Strength on ${(T.label || th).toLowerCase()}, read from each country's latest national plan (at least 30 responses): the mean of four percentile ranks among the ${all.length} countries with any response on it, for the share of the plan's responses on the theme, the share of its levers they reach, the share with a quantified target or monitoring, and the share of the country's plans that cover it. "With sector plans" adds the sector plans in force beside it (Asia-Pacific only). It measures what plans commit to, not results. Your countries are highlighted; the strongest ten are always listed.`;
+  const ex = T.exposure, exl = { pop65: "65 and over", pop014: "Under 15", tfr: "Births per woman" }[ex];
+  $("#cp-str").innerHTML = `<thead><tr><th>#</th><th>Country</th><th>Income</th><th>RHDR</th>${demo ? `<th>${exl}</th>` : ""}<th>Score</th><th></th><th>With sector plans</th><th>Responses</th>${demo ? "<th>Measures</th>" : ""}<th>Levers</th><th>Target or monitoring</th><th>Plans covering</th></tr></thead><tbody>` +
+    show.map(s => { const c = CP.countries[s], r = CP.raw[s][th], sc = CP.score[s][th];
+      return `<tr class="${sel.has(s) ? "sel" : ""}"><td>${rank[s] || "–"}</td><td>${esc(c.name)}</td><td>${esc(c.inc || "–")}</td><td>${c.rhdr ? c.rhdr.toFixed(3) : "–"}</td>${demo ? `<td>${fmtN(c[ex], ex === "tfr" ? 2 : 1)}</td>` : ""}<td>${fmtN(sc)}</td><td class="bar"><i style="width:${sc * 0.8}px"></i></td><td>${fmtN(CP.score_sector[s][th])}</td><td>${r.n} of ${r.of}</td>${demo ? `<td>${r.measures} · ${r.measures_of ? (100 * r.measures / r.measures_of).toFixed(1) + "%" : "–"}</td>` : ""}<td>${r.nodes}</td><td>${r.spec}</td><td>${r.editions_on} of ${r.editions}</td></tr>`; }).join("") + `</tbody>`;
+  // who the learner could learn from: faces the problem at least as much, scores higher; same or next income group first
+  const L = CMP.to ?? cs[0], tc = L != null && CP.teachers[cpSlug(L)] && CP.teachers[cpSlug(L)][th];
+  if (tc && (tc.peers.length || tc.others.length)) {
+    const chip = x => { const i = CTY.findIndex(c => c.slug === x.c); return i < 0 ? "" : `<button type="button" class="rchip" aria-pressed="${cs.includes(i)}" data-cc="${i}" title="score ${x.score}, policy-twin similarity ${x.sim}">${esc(CTY[i].name)} <span>${fmtN(x.score, 0)}</span></button>`; };
+    $("#cp-teach").innerHTML = `<span class="eyebrow">${esc(CTY[L].name)} could learn from</span>${tc.peers.map(chip).join("")}${tc.others.length ? `<span class="eyebrow">further off in income</span>${tc.others.map(chip).join("")}` : ""}`;
+  } else $("#cp-teach").innerHTML = demo && L != null ? `<span class="muted">No country faces ${esc((T.label || "").toLowerCase())} at least as much as ${esc(CTY[L].name)} and scores higher.</span>` : "";
+}
+// each national plan and vision on the theme, oldest first
+function cpTimeline(cs, test) {
+  $("#cp-tl").innerHTML = cs.map(c => {
+    const ps = PLN.map((p, i) => i).filter(i => PLN[i].c === c && (PLN[i].doc_type === "ndp" || PLN[i].doc_type === "vision")).sort((a, b) => PLN[a].start - PLN[b].start || PLN[a].end - PLN[b].end);
+    const v = ps.map(i => { const rs = ROWS.filter(r => r[0] === i); const on = rs.filter(test).length; return [i, on, rs.length ? on / rs.length : 0]; });
+    const mx = Math.max(0.0001, ...v.map(x => x[2]));
+    return `<div><h4>${esc(CTY[c].name)}</h4>${v.map(([i, on, s]) => `<div class="row${PLN[i].doc_type === "vision" ? " v" : ""}" title="${esc(PLN[i].title || "")}: ${on} of ${PLN[i].n}"><span>${PLN[i].start}–${PLN[i].end}${PLN[i].doc_type === "vision" ? " v" : ""}</span><span><i style="width:${100 * s / mx}%"></i></span><span>${on}</span></div>`).join("") || `<p class="muted">No national plan.</p>`}</div>`;
+  }).join("");
+}
+// step S: strengths and weaknesses, written by the model from the comparison (s_run.py)
+function cpStrengths(cs) {
+  if (!CP) { $("#cp-sw").innerHTML = ""; return; }
+  const S = CP.strengths, lab = t => (CPT[t] && CPT[t].label) || t;
+  if (!S) { $("#cp-sw").innerHTML = `<h3>Strengths and weaknesses</h3><p class="muted">Step S (s_run.py) writes each country's strengths, weaknesses and what it could offer or take from its peers, from the comparison above. It has not been run for this build yet.</p>`; return; }
+  $("#cp-sw").innerHTML = `<h3>Strengths and weaknesses</h3>` + cs.map(c => { const x = S[cpSlug(c)]; if (!x) return `<div class="cp-sw"><h4>${esc(CTY[c].name)}</h4><p class="muted">Not in this run.</p></div>`;
+    return `<div class="cp-sw"><h4>${esc(CTY[c].name)}</h4><p>${esc(x.headline)}</p>
+      ${(x.strengths || []).map(s => `<p><b>Strong: ${esc(lab(s.theme))}.</b> ${esc(s.why)}</p><ul>${(s.offers || []).map(o => `<li>For ${esc(o.peer)}: ${esc(o.what)} <span class="muted">${esc(o.fit)}</span></li>`).join("")}</ul>`).join("")}
+      ${(x.weaknesses || []).map(s => `<p><b>Thin: ${esc(lab(s.theme))}.</b> ${esc(s.why)}</p><ul>${(s.learn_from || []).map(o => `<li>From ${esc(o.teacher)}: ${esc(o.what)} <span class="muted">${esc(o.fit)}</span></li>`).join("")}</ul>`).join("")}
+      ${x.change ? `<p><b>Over time.</b> ${esc(x.change)}</p>` : ""}${x.caveats ? `<p class="muted">${esc(x.caveats)}</p>` : ""}</div>`; }).join("");
+}
 function drawCompare() {
   const test = cmpTest(), cs = CMP.c;
+  cpCase();
   const all = {}, th = {};
   const docs = {};
   cs.forEach(c => { docs[c] = cmpPlans(c); const on = new Set(docs[c].on); all[c] = dedupe(ROWS.filter(r => r[15] === c && on.has(r[0]))); th[c] = all[c].filter(test); });
@@ -1951,13 +2061,16 @@ function drawCompare() {
     const ori = ["transformative", "proactive", "BAU"].map(k => [k, nat.filter(r => r[8] === k).length]);
     const hi = nat.filter(r => rUrg(r) === "high").length, qt = nat.filter(r => r[17][6] & 2).length;
     const srcN = X.sources.filter(x => active.has(x.k)).map(x => `${SRCL[x.k] || x.label} ${t.filter(r => srcOf(PLN[r[0]]) === x.k).length}`).join(" · ");
-    return `<div class="cp-card"><h3>${esc(CTY[c].name)}</h3><div class="tag">${esc(CTY[c].region)} · ${esc(grpTag(c))}</div>
+    const cx = CP && CP.countries[cpSlug(c)], tw = cx ? cx.twins.slice(0, 3).map(([s, v]) => (CP.countries[s] || {}).name || s).join(", ") : "";
+    const ctx = cx ? `<dl class="cp-ctx"><dt>65 and over</dt><dd>${fmtN(cx.pop65)}% · ${esc(cx.stage65.split(" ")[0])}</dd><dt>Under 15</dt><dd>${fmtN(cx.pop014)}%</dd><dt>Births per woman</dt><dd>${fmtN(cx.tfr, 2)}</dd><dt>GDP per person, PPP</dt><dd>${cx.gdp_ppp ? "$" + Math.round(cx.gdp_ppp).toLocaleString() : "–"}</dd>${CP.score[cpSlug(c)][CMP.th] !== undefined ? `<dt>Strength on the theme</dt><dd>${fmtN(CP.score[cpSlug(c)][CMP.th], 0)}</dd>` : ""}</dl><div class="tag">Policy twins: ${esc(tw)}</div>` : "";
+    return `<div class="cp-card"><h3>${esc(CTY[c].name)}</h3><div class="tag">${esc(CTY[c].region)} · ${esc(grpTag(c))}</div>${ctx}
       <div class="tag">${docs[c].on.length} documents, ${docs[c].on.length ? Math.min(...docs[c].on.map(i => PLN[i].start)) + "–" + Math.max(...docs[c].on.map(i => PLN[i].end)) : "none"}</div>
       <dl><dt>Responses on the theme</dt><dd>${t.length.toLocaleString()} · ${fmtPct(t.length / (a.length || 1))}</dd><dt class="muted">by source</dt><dd class="muted">${srcN}</dd>
       <dt>High urgency</dt><dd>${nat.length ? fmtPct(hi / nn) : "–"}</dd><dt>Quantified target</dt><dd>${nat.length ? fmtPct(qt / nn) : "–"}</dd></dl>
       ${nat.length ? `<div class="cp-ori">${ori.map(([k, n]) => `<i style="width:${100 * n / nn}%;background:${ORIC[k]}" title="${k}: ${n}"></i>`).join("")}</div>
       <div class="tag">${ori.map(([k, n]) => `${k} ${fmtPct(n / nn)}`).join(" · ")}</div>` : `<div class="tag">no national-plan response on this theme</div>`}</div>`;
   }).join("");
+  cpStrength(cs); cpTimeline(cs, test); cpStrengths(cs);
   // framework families by country
   const sh = (c, f) => th[c].length ? th[c].filter(f).length / th[c].length : 0;
   const gs = D.groups.filter(g => cs.some(c => th[c].some(r => r[4] && F[r[4]] && F[r[4]].group_id === g.group_id)));
@@ -1991,12 +2104,13 @@ function drawCompare() {
     (list.length > 60 ? `<p class="muted">and ${list.length - 60} more levers or families</p>` : "");
 }
 $("#compare").addEventListener("click", e => {
+  const k = e.target.closest("[data-case]"); if (k) { cpSetCase(k.dataset.case); drawCompare(); return; }
   const x = e.target.closest("[data-cx]"); if (x) { CMP.c = CMP.c.filter(c => c !== +x.dataset.cx); drawCompare(); return; }
-  const a = e.target.closest("[data-cc]"); if (a) { const i = +a.dataset.cc; if (CMP.c.includes(i)) CMP.c = CMP.c.filter(c => c !== i); else if (CMP.c.length < 4) CMP.c.push(i); drawCompare(); return; }
+  const a = e.target.closest("[data-cc]"); if (a) { CMP.cs = null; const i = +a.dataset.cc; if (CMP.c.includes(i)) CMP.c = CMP.c.filter(c => c !== i); else if (CMP.c.length < 4) CMP.c.push(i); drawCompare(); return; }
   const g = e.target.closest("tr[data-cg]"); if (g) { const k = g.dataset.cg; if (CMP.open.has(k)) CMP.open.delete(k); else CMP.open.add(k); drawCompare(); }
 });
 $("#compare").addEventListener("change", e => {
-  if (e.target.id === "cp-th") CMP.th = e.target.value;
+  if (e.target.id === "cp-th") { CMP.th = e.target.value; CMP.cs = null; }
   if (e.target.id === "cp-y0") { CMP.y0 = +e.target.value; if (CMP.y1 < CMP.y0) CMP.y1 = CMP.y0; }
   if (e.target.id === "cp-y1") { CMP.y1 = +e.target.value; if (CMP.y0 > CMP.y1) CMP.y0 = CMP.y1; }
   if (e.target.id === "cp-latest") CMP.latest = e.target.checked;
