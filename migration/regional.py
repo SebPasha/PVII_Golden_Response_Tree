@@ -222,9 +222,19 @@ for r in nat:
     if g and sp: out["grp_sub"].setdefault(g, sp)
 # ---- the four graded scales of the extraction, in order from strongest to weakest
 out["scales"] = {"urg": {"name": "Urgency", "keys": ["high", "medium", "low"]},
-                 "ori": {"name": "Orientation", "keys": ["transformative", "proactive", "reactive", "inactive", "BAU"]},
+                 "ori": {"name": "Orientation", "keys": ["transformative", "proactive", "BAU"]},
                  "st": {"name": "Implementation status", "keys": ["operational", "planned", "aspiration"]},
                  "basis": {"name": "Legal or plan basis", "keys": ["law", "plan", "strategy", "none"]}}
+
+# BAU's further breakdown, reactive or inactive: only documents run on the current prompt carry it
+def bau_split(cs):
+    rs = [r for c in cs for r in by_plan[latest[c]["plan_id"]] if r["response_orientation"] == "BAU" and r.get("bau_kind")]
+    k = Counter(r["bau_kind"] for r in rs)
+    return {"n": len(rs), "countries": len({r["country"] for r in rs}),
+            "reactive": round(k["reactive"] / len(rs), 3) if rs else 0, "inactive": round(k["inactive"] / len(rs), 3) if rs else 0}
+
+
+out["bau_split"] = {"world": bau_split(allc), **{rg: bau_split(members[rg]) for rg in regions}}
 
 # ---- per country, for the map and the country key messages
 OBJ = {"Smarter Growth": "Growth", "People-first Approach": "Wellbeing", "Making Change Happen": "Governance"}
@@ -346,7 +356,7 @@ for c, p in latest.items():
                           "money": pr["ins"].get("Money", 0), "risk": pr["risk_any"], "lever": pr["lever"],
                           "mch": pr["pil"].get("Making Change Happen", 0), "growth": pr["pil"].get("Smarter Growth", 0),
                           "people": pr["pil"].get("People-first Approach", 0)},
-                    "sc": {k: pr[k] for k in ("urg", "ori", "st", "basis", "ins")}}
+                    "sc": {k: pr[k] for k in ("urg", "ori", "st", "basis", "ins")}, "bau": bau_split([c])}
 out["countries"] = countries
 
 # ---- per region (or group), the families its plans give most to, as chains over the member countries' latest plans

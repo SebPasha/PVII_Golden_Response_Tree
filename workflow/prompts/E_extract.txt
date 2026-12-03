@@ -232,6 +232,7 @@ Classify each strategy at the strategy level: how it responds to its PRIMARY ris
 whether it changes who or what the service reaches.
 Assign EXACTLY ONE of four values: inactive / reactive / proactive / transformative.
 Output one value only, never a list, never a score or number.
+(Reactive and inactive together are what is reported as business-as-usual, BAU.)
 
 THE FOUR CATEGORIES
 

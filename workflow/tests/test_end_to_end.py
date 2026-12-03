@@ -94,7 +94,8 @@ def test_two_editions_stack_without_loss_and_show_what_carried(world, data):
     farm, digi = s["Mechanise farming"], s["Digitise services"]
     assert io.as_list(farm["related_risks"]) == ["Climate Change"]
     assert io.as_list(farm["risk_evidence"]) == ["Mechanise farming"]
-    assert (farm["response_orientation"], digi["response_orientation"]) == ("transformative", "reactive")
+    assert (farm["response_orientation"], digi["response_orientation"]) == ("transformative", "BAU")
+    assert (farm["bau_kind"], digi["bau_kind"]) == ("", "reactive")
     assert digi["response_evidence"] == ""
     assert io.as_list(farm["sdg_targets"]) == ["2.3"] and farm["sdg_primary_dimension"]
     assert (farm["stated_urgency"], farm["legal_or_plan_basis"]) == ("high", "none")
@@ -107,7 +108,7 @@ def test_two_editions_stack_without_loss_and_show_what_carried(world, data):
     guards = io.read_json(os.path.join(P.plan_dir("testland_ndp_2017-2021"), "run.json"))[
         "extract"]["guards"]
     assert guards == {"risk dropped: no quote found": 2, "SDG target not official": 2,
-                      "response set to reactive: no quote found": 1}
+                      "response set to BAU: no quote found": 1}
     c = stack.stack_country("testland")
     assert len(c["strategies"]) == 2 + 2 and len(c["risks"]) == 4
     assert {s["period_start"] for s in c["strategies"]} == {"2017", "2022"}
