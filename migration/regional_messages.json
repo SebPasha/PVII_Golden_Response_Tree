@@ -1,88 +1,105 @@
 {
+ "_note": "Written by hand from regional.json after the December 2026 remap (3 Dec 2026 build). Read again after any rebuild that changes the data.",
  "cross": [
   {
    "h": "Asia-Pacific plans lean toward governing and delivery",
-   "t": "In the 33 Asia-Pacific countries, Making Change Happen holds 26% of the latest national plan's responses, against 22% in the 14 comparator countries. The gap comes from delivery: agility and delivery capability is 8.8% against 6.9%, and authorised flexibility is 4.4% against 2.6%. Tackling structural exclusion goes the other way, at 3.0% against 5.9%, about half the comparator share."
+   "t": "In the 33 Asia-Pacific countries, Making Change Happen holds 27% of the latest national plan's responses, against 23% in the 14 comparator countries. Most of the gap is delivery: agility and delivery capability is 8.9% against 7.8%, and authorised flexibility is 3.7% against 2.9%. Tackling structural exclusion goes the other way, at 3.7% against 5.3%."
   },
   {
    "h": "Climate is the region's storm, and ageing is rising up the list",
-   "t": "Climate change is tied to 16% of Asia-Pacific responses, against 11% in the comparators, and it leads in all four Asia-Pacific regions. The climate framework family holds only 5% of responses, so the risk is named more often than it is answered. Demographic shifts are tied to 4.9% of Asia-Pacific responses, against 2.8% in the comparators, and 11.6% in East Asia, the highest of any region."
+   "t": "Climate change is tied to 16% of Asia-Pacific responses, against 11% in the comparators, and it is the risk named most in all four Asia-Pacific regions. The climate framework family holds only 5.5% of responses, so the risk is named more often than it is answered. Demographic shifts are tied to 4.9% of Asia-Pacific responses, against 2.8% in the comparators, and to 11.6% in East Asia, the highest of any region."
   },
   {
    "h": "More urgent and a little more transformative than the comparators",
    "t": "Asia-Pacific plans mark 23% of their responses as high urgency, about twice the comparators' 12%, with East Asia highest at 35%. Of the responses, 23% are transformative and 65% are business as usual, against 20% and 70% in the comparators. Those labels come from the national plans only. Sector plans, UNGA statements and budgets carry neither label."
   },
   {
-   "h": "Asia-Pacific acts through organisations, rarely through money",
-   "t": "Nearly half of Asia-Pacific responses (47%) work through organisations: programmes, agencies and capacity. Only 6.8% use money such as grants, subsidies or tax measures, against 10.5% in the comparators. In the Pacific the figure is 3.9%, the lowest of any region, while Europe and Central Asia reaches 19%. Spending choices show up in budgets rather than in the plans, and the lever panel now ties the two where the match is clear."
+   "h": "Asia-Pacific acts through organisations, less through money",
+   "t": "Nearly half of Asia-Pacific responses (46%) work through organisations: programmes, agencies, facilities and training. Only 9% use money such as grants, subsidies, loans or tax measures, against 12% in the comparators. The Pacific (5%) and South-East Asia (6%) use money least; East Asia (19%) and Europe and Central Asia (20%) most. Spending choices show up in budgets rather than in the plans, and the lever panel ties the two where the match is clear."
   },
   {
-   "h": "Asia leads on targets, but most responses still can't be tracked",
-   "t": "About a quarter of Asia-Pacific responses (26%) carry a quantified target, and 20% say how they will be monitored, against 23% and 16% in the comparators. South Asia (34%) and East Asia (32%) lead on targets. South-East Asia (19%) and the Pacific (21%) trail and sit closer to the Arab States and Latin America and the Caribbean (14% each). This holds back the RHDR Making Change Happen pillar across the region."
+   "h": "South and East Asia lead on targets; South-East Asia and the Pacific trail",
+   "t": "About a quarter of Asia-Pacific responses (26%) carry a quantified target, and 21% say how they will be monitored, against 23% and 16% in the comparators. South Asia (34%) and East Asia (32%) lead on targets. South-East Asia (20%) and the Pacific (21%) trail, closer to the Arab States (14%) and Latin America and the Caribbean (14%). Without targets, the RHDR Making Change Happen pillar cannot be tracked."
   }
  ],
  "regions": {
-  "South-East Asia": {
-   "h": "Growth through clusters, skills and jobs, lighter on health",
+  "Asia-Pacific": {
+   "h": "Delivery, knowledge and infrastructure, under climate pressure",
    "b": [
-    "The region's plans favour linkages, clusters and cities (6.2% against 5.1%), knowledge (7.2% against 6.6%) and rapid resource mobilisation (3.9% against 3.1%). Jobs, places and mobility is above the average in 7 of 9 countries.",
-    "Health is light: long and healthy life is 4.2% against 5.1%, and only one country is above the average. Climate change is the risk named most, tied to 17% of responses.",
-    "Across seven countries' plan series, later plans put more on delivery capability (up about 1 point) and less on capabilities and domestic integration."
+    "Read as one group, the 33 Asia-Pacific plans sit close to the all-country average on most families, so the differences between its four sub-regions matter more than the group as a whole. Choose a sub-region above to see them.",
+    "Against the comparators, the group gives more to Making Change Happen (27% against 23%), knowledge, infrastructure and long-term planning, and less to tackling structural exclusion, decent standard of living and rural producers.",
+    "Climate change is the storm named most (16% of responses), followed by environmental degradation (10%). Responses are more often high urgency (23% against 12%) and less often use money (9% against 12%)."
+   ]
+  },
+  "South-East Asia": {
+   "h": "Delivery capability, skills and enterprise, lighter on health and climate",
+   "b": [
+    "The region's plans favour agility and delivery capability (10.1% against 8.6%) and authorised flexibility (4.3% against 3.5%, above the average in 7 of 9 countries). Knowledge, rapid resource mobilisation and enterprise and finance (above the average in 6 of 9) follow.",
+    "Health is light: long and healthy life is 4.0% against 5.1%, with only two countries above the average. The climate family is light too (4.6% against 5.4%), although climate change is the risk named most, tied to 17% of responses.",
+    "Half of all responses (51%) work through organisations, and only 6% through money. Across seven countries' plan series, later plans put less on future generations (down about 2 points) and on domestic integration."
    ]
   },
   "South Asia": {
-   "h": "The most specific plans, leaning to skills, trade and accountable government",
+   "h": "The most specific plans, leaning to skills, trade and digital delivery",
    "b": [
-    "South Asian plans are the easiest to place: 67% of responses reach a lever (63% on average), and 34% carry a quantified target (25% on average).",
-    "They lean to authorised flexibility (above the average in 7 of 9 countries), knowledge, reaching foreign markets and accountability. They put less on enterprise finance and on upgrading.",
-    "Across seven plan series, delivery capability is rising (up about 2 points) and domestic integration is falling (down about 3 points)."
+    "South Asian plans carry the most quantified targets: 34% of responses (25% on average), and 23% name how they will be monitored.",
+    "They lean to knowledge (8.6% against 6.9%, above the average in 8 of 9 countries), digitally-enabled delivery (8 of 9), reaching foreign markets (7 of 9) and natural capital. They put less on decent standard of living, market rules and property rights, and enterprise finance.",
+    "Across seven plan series, standard governance responses are rising (up about 2 points) and domestic integration is falling (down about 3 points)."
    ]
   },
   "East Asia": {
    "h": "Upgrading for export, under ageing and technology pressure",
    "b": [
-    "Export-led responses make up 13% of the latest plans (8% on average). Upgrading and innovation (9.3% against 5.1%) and linkages, clusters and cities are above the average in 4 of 5 countries. In plan series, export-led growth is rising (up about 5 points).",
-    "This is the only region where demographic shifts are among the top risks (12% of responses), alongside technological change (13%) and climate (14%). It also has the most responses marked high urgency (35% against 19%).",
-    "Enterprise finance is below the average in every country, and authorised flexibility is light. The five countries are China, Japan, Mongolia, South Korea and Taiwan."
+    "Export-led responses make up 11% of the latest plans (8% on average), above the average in all five countries, and rising in plan series (up about 2 points). Upgrading and innovation is 7.1% against 4.8%, and risk sensing and early warning is above the average in 4 of 5 countries.",
+    "This is the only region where demographic shifts are among the top risks (12% of responses), alongside climate (14%) and technological change (13%). Half of all responses are tied to a risk, and 35% are marked high urgency (19% on average).",
+    "It uses money (19%) and authority (28%) more than any Asia-Pacific region. Knowledge and rural producers are below the average in every country. The five countries are China, Japan, Mongolia, South Korea and Taiwan."
    ]
   },
   "Pacific": {
-   "h": "Plans for protection and stewardship, less for export growth",
+   "h": "Infrastructure, long-term plans and climate, less for export growth",
    "b": [
-    "Future generations, the subpillar holding climate, natural capital and resilience, is 15% of responses against 13%. Climate is above the average in 7 of 10 countries.",
-    "Market rules and property rights stand out in all 10 countries, and economic and human wealth in 7. Land and resource tenure runs through Pacific plans.",
-    "Export-led growth is half the average (4% against 8%), upgrading and innovation is light (2.6% against 5.1%), and only 4% of responses use money as the instrument."
+    "Infrastructure and connectivity (6.9% against 5.0%), long-term planning (above the average in 8 of 10 countries) and climate (7 of 10) lead. Market rules and property rights stand out in 7 countries: land and resource tenure runs through Pacific plans.",
+    "Export-led growth is half the average (4% against 8%), and upgrading and innovation is light (2.5% against 4.8%, above the average in only one country).",
+    "Climate change is tied to 16% of responses. Only 5% use money as the instrument, the lowest of any region, and 52% work through organisations. Tuvalu's plan yields too few responses to count."
+   ]
+  },
+  "Comparators": {
+   "h": "The comparators: living standards, exclusion and money",
+   "b": [
+    "The 14 comparator countries (five regions outside Asia-Pacific) give more to decent standard of living (8.6% against 7.3%), rural producers, upgrading and innovation, and reaching foreign markets, each above the average in 8 or 9 countries.",
+    "They give less to knowledge, long-term planning, infrastructure, authorised flexibility and accountability, the families where Asia-Pacific leans.",
+    "Fewer responses are high urgency (12%) or transformative (20%), and more use money (12%). Five countries' documents (Estonia, Morocco, Saudi Arabia, the United Arab Emirates and Uzbekistan) yield too few responses to count."
    ]
   },
   "Europe and Central Asia": {
    "h": "Competitiveness, connectivity and money on the table",
    "b": [
-    "Growth responses make up 43% of the latest plans, the highest of any region. Infrastructure and connectivity (7.6% against 4.4%, all three countries above the average), rural producers, reaching foreign markets and enterprise finance lead.",
-    "These plans use money more than any other region (19% of responses against 8%), and 70% of their responses reach a lever.",
+    "Growth responses make up 43% of the latest plans, the highest of any region. Infrastructure and connectivity (7.8% against 5.0%), reaching foreign markets, data sharing and risk sensing are above the average in all three countries.",
+    "These plans use money more than any other region (20% of responses against 10%), 77% of their responses reach a lever, and 29% are transformative.",
     "Three countries are read here: Kazakhstan, Poland and Serbia. Estonia's and Uzbekistan's documents yield too few responses to count."
    ]
   },
   "Arab States": {
    "h": "Resource stewardship and broad economic goals",
    "b": [
-    "Natural capital is twice the average (12.4% against 6.0%). Environmental degradation, resource pressures and climate are the leading risks (14 to 15% of responses each).",
-    "Enterprise finance (6.2% against 3.5%) and broad economic goals that fit no family (12%) are large, while governance is light.",
+    "Natural capital is almost twice the average (10.3% against 5.8%). Environmental degradation, resource pressures and climate are the leading risks (14 to 16% of responses each).",
+    "Enterprise and finance (6.2% against 3.6%) and broad economic goals that fit no family (9%) are large; quantified targets (14%) and high urgency (7%) are low.",
     "This reads as Egypt's Vision 2030 alone. The documents for Morocco, Saudi Arabia and the United Arab Emirates yield too few responses to count, so treat this as a country note, not a regional message."
    ]
   },
   "Africa": {
-   "h": "Living standards, trade and data, with fewer transformative responses",
+   "h": "Rural producers, living standards and upgrading, with fewer transformative responses",
    "b": [
-    "Decent standard of living (8.3% against 6.9%) and rural producers lean above the average. Reaching foreign markets (3.5% against 2.4%) and data sharing (2.3% against 1.1%) are above the average in 4 of 5 countries.",
-    "Natural capital (4.5% against 6.0%), climate and infrastructure are light. Fewer responses are framed as transformative than anywhere except the Arab States (17% against 22%).",
+    "Rural producers (5.7% against 3.2%, above the average in 4 of 5 countries), decent standard of living (9.0% against 7.3%) and upgrading and innovation lean above the average. Data sharing is above it in 4 of 5.",
+    "Infrastructure and connectivity (2.9% against 5.0%), long-term planning and natural capital are light. Only 17% of responses are framed as transformative and 11% as high urgency, and few name monitoring (13%).",
     "Five countries are read here: Ethiopia, Ghana, Kenya, Nigeria and Rwanda. Their national plans and some budgets are in, but no sector plans or UNGA statements."
    ]
   },
   "Latin America and the Caribbean": {
    "h": "The most people-first plans, aimed at exclusion and places",
    "b": [
-    "People-first responses make up 49% of the latest plans, the highest of any region. Tackling structural exclusion is more than double the average (10% against 4%). Spaces, decent standard of living and markets are above the average in all five countries.",
-    "Infrastructure, authorised flexibility and enterprise finance are light.",
+    "People-first responses make up 47% of the latest plans, the highest of any region. Tackling structural exclusion is twice the average (8.7% against 4.2%). Decent standard of living is above the average in all five countries, and spaces and markets in four.",
+    "Enterprise and finance (below the average in every country), infrastructure and knowledge are light.",
     "The fewest responses are tied to a risk (28% against 37%), and the fewest carry a quantified target (14%). The five countries are Brazil, Colombia, Jamaica, Peru and Uruguay."
    ]
   }
