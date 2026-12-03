@@ -23,7 +23,7 @@ MIN_EVIDENCE_CHARS = 8        # PV2 quote_found: a shorter "quote" is not eviden
 # Step E's strategy-level fields, from PV2 prompts 3 and 4. The RHDR category is not among them:
 # it is the tree's subpillar, set by step M.
 CLASS_COLUMNS = ["risk_evidence", "stated_urgency", "sdg_targets",
-                 "sdg_primary_dimension", "response_orientation", "response_evidence", "sector",
+                 "sdg_primary_dimension", "response_orientation", "bau_kind", "response_evidence", "sector",
                  "sector_canonical", "institutional_lead", "implementation_status",
                  "has_timeline", "has_quantified_target", "has_monitoring", "legal_or_plan_basis"]
 
@@ -330,20 +330,24 @@ def classify(s, paragraph, guards):
 
     The guards, each counted: a risk with
     no phrase found in the paragraph is dropped (no quote, no risk); a proactive or
-    transformative score with no phrase found falls to BAU; a target code that is not one of
+    transformative score with no phrase found falls to BAU (reactive); a target code that is not one of
     the 169 official targets is dropped.
     """
     risks, ev, lost = vocab.pair_risks(_list_positional(s.get("related_risks")),
                                        _list_positional(s.get("risk_evidence")),
                                        lambda q: _found(q, paragraph))
     guards["risk dropped: no quote found"] += len(lost)
-    ori = vocab.ORIENTATIONS.get(_str(s.get("response_orientation")).lower(), "BAU")
+    raw = _str(s.get("response_orientation")).lower()
+    ori = vocab.ORIENTATIONS.get(raw, "BAU")
+    kind = raw if raw in vocab.BAU_KINDS else "reactive"   # an act with no named kind is the ordinary, reactive one
     rev = _str(s.get("response_evidence"))
     if ori != "BAU" and not _found(rev, paragraph):
         guards["response set to BAU: no quote found"] += 1
-        ori = "BAU"
+        ori, kind = "BAU", "reactive"
     if ori == "BAU":
         rev = ""
+    else:
+        kind = ""
     targets = []
     for t in _list(s.get("sdg_targets")):
         if t not in vocab.SDG_TARGET_DIMENSIONS:
@@ -357,7 +361,7 @@ def classify(s, paragraph, guards):
         related_risks=risks, risk_evidence=ev,
         stated_urgency=ur if ur in vocab.URGENCIES else "medium",
         sdg_targets=targets, sdg_primary_dimension=vocab.primary_dimension(targets),
-        response_orientation=ori, response_evidence=rev,
+        response_orientation=ori, bau_kind=kind, response_evidence=rev,
         sector=sector, sector_canonical=vocab.sector_canonical(sector),
         institutional_lead=_str(s.get("institutional_lead")),
         implementation_status=st if st in vocab.STATUSES else "aspiration",
@@ -537,8 +541,11 @@ def _merge_class(members, risks):
     category and sector; the response of a member whose quote was found. Each kept risk keeps
     the quote of the first member that evidenced it."""
     targets = _union(m.get("sdg_targets") for m in members)
-    scored = [m for m in members if m.get("response_orientation") in ("proactive", "transformative")]
+    scored = [m for m in members if m.get("response_orientation") in vocab.SCORED]
     ori = _common([m["response_orientation"] for m in scored]) if scored else "BAU"
+    # BAU is inactive only when every member is; one member that acts makes it reactive
+    kinds = [m.get("bau_kind") for m in members if m.get("bau_kind")]
+    kind = "" if ori != "BAU" or not kinds else "inactive" if all(k == "inactive" for k in kinds) else "reactive"
     ev_of = {}
     for m in members:
         for r, q in zip(m.get("related_risks") or [], m.get("risk_evidence") or []):
@@ -548,7 +555,7 @@ def _merge_class(members, risks):
         risk_evidence=[ev_of.get(r, "") for r in risks],
         stated_urgency=_strongest({m.get("stated_urgency") for m in members}, vocab.URGENCIES),
         sdg_targets=targets, sdg_primary_dimension=vocab.primary_dimension(targets),
-        response_orientation=ori,
+        response_orientation=ori, bau_kind=kind,
         response_evidence=next((m["response_evidence"] for m in scored
                                 if m["response_orientation"] == ori), ""),
         sector=sector, sector_canonical=vocab.sector_canonical(sector),
