@@ -4,6 +4,7 @@ gpt-5.4), one call per 25 strategies of one country, in place of the objective-l
     cd migration && python3 map_run.py <out folder of reshape.py> [--dry-run] [--max-cost 30] [--country thailand]
     python3 map_run.py <out>/sector        # likewise the sector plans, UNGA statements or budget lines (sources.py)
     python3 map_run.py <out>/budget --batch 50
+    python3 map_run.py <out>/budget --batch 50 --keep run/mapping_budget.csv   # only lines the earlier answers lack
     python3 map_run.py added --added       # the countries run through the workflow (added/<slug>/<plan>/):
                                            # each plan's strategies.csv is re-placed in place
 
@@ -57,6 +58,8 @@ def main():
     ap.add_argument("--batch", type=int, default=steps.MAP_BATCH, help="strategies per call")
     ap.add_argument("--concurrency", type=int, default=0, help="calls at once (default: the workflow's)")
     ap.add_argument("--added", action="store_true", help="<out> is a folder of workflow plan folders (added/)")
+    ap.add_argument("--keep", default="", help="an earlier mapping.csv: its strategies keep their answers, only the "
+                                               "others are sent, and mapping.csv holds both")
     a = ap.parse_args()
     csv.field_size_limit(10 ** 9)
     if a.added:
@@ -94,8 +97,12 @@ def main():
     for k, u in uniq.items():
         u["parts"] = "" if u["typ"] in ("budget", "unga") else steps.parts_text(
             round_robin(eds.get(k, [])), u["name"])
+    kept = list(csv.DictReader(open(a.keep, encoding="utf-8"))) if a.keep else []
+    have = {r["source_strategy_key"] for r in kept}
     by = collections.defaultdict(list)
     for u in uniq.values():
+        if u["source_strategy_key"] in have:
+            continue
         if not a.country or u["slug"] == a.country:
             by[u["group"]].append(u)
 
@@ -145,7 +152,7 @@ def main():
             print("STOPPED: %s (answers so far are cached; run again to finish)" % stopped)
         return 1 if stopped else 0
 
-    out = []
+    out = [{k: r.get(k, "") for k in COLS} for r in kept]
     for (doc, batch), res in zip(batches, results):
         answers = {}
         for x in res if isinstance(res, list) else []:
@@ -160,7 +167,7 @@ def main():
         w = csv.DictWriter(f, COLS)
         w.writeheader()
         w.writerows(out)
-    rec = {"strategies": len(out), "calls": len(batches), "errors": [e[1] for e in errors][:20],
+    rec = {"strategies": len(out), "kept": len(kept), "calls": len(batches), "errors": [e[1] for e in errors][:20],
            "relation": collections.Counter(r["relation"] for r in out),
            "level": collections.Counter(r["level"] for r in out), "ledger": ledger.as_dict(),
            "tree_version": t.version, "prompt_sha": steps.sha(prompt)}
