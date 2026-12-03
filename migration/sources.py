@@ -474,6 +474,31 @@ def share_text(x):
     return "%s%% of the national budget" % pct(x["_base"] / x["_national"])
 
 
+def one_placement(rows):
+    """One placement for a programme across years. same_programme() aligns the model's answers; this also covers a
+    programme that the earlier run classed as overhead in one year (General Governance by rule) and mapped in
+    another, or that the model left unmapped in one year: the model's placement on the tree wins, the surer first;
+    where the model placed none, the overhead rule's."""
+    from reshape_common import ALSO
+    sure = {"high": 0, "medium": 1, "low": 2}
+    groups = collections.defaultdict(list)
+    for x in rows:
+        groups[(x["slug"], " ".join(re.sub(r"[\W_]+", " ", x["name"].lower().replace("programme", "program")).split()))].append(x)
+    n = 0
+    for xs in groups.values():
+        if len({x["node_id"] for x in xs}) < 2:
+            continue
+        mapped = [x for x in xs if x["node_id"] and x["confidence"] != "rule"] or [x for x in xs if x["node_id"]]
+        win = min(mapped, key=lambda x: (sure.get(x["confidence"], 3), str(x["period_start"])))
+        for x in xs:
+            if x["node_id"] != win["node_id"]:
+                x.update(place(win["node_id"]))
+                x.update({k: win[k] for k in ["relation", "depth_basis", "confidence", "tree_objective"] + list(ALSO)})
+                x["reason"] = "; ".join(y for y in (win["reason"], "placed with the same programme of another year") if y)
+                n += 1
+    print("budget: %d lines given the placement of the same programme in another year" % n)
+
+
 def budget():
     MAP, INS = same_programme(load("mapping_budget.csv")), load("instrument_budget.csv")
     rows, plans, ps, seq = [], {}, [], collections.Counter()
@@ -512,6 +537,7 @@ def budget():
                        page="", paragraph=r["program_code"],
                        intervention=nm, evidence="%s %s %s" % (r["amount"], r["currency_unit"], "· " + r["program_description"] if r["program_description"] else ""),
                        agencies="", primary_risk=""))
+    one_placement(rows)
     write("budget", rows, plans, ps)
     ok = sum(1 for c in cov if c["comparable"])
     print("budget coverage: %d of %d country-years comparable (90-102%%); budget_coverage.csv written" % (ok, len(cov)))

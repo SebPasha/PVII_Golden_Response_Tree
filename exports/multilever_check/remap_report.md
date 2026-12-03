@@ -118,3 +118,4 @@ Maldives 55, India 12, Nigeria 11, Ghana 7, Tonga 5, Bhutan 3, Malaysia 3, Marsh
 - No exact duplicates remain once the code is part of the test (same name, code and amount); the earlier name-and-amount test caught separate lines of different agencies.
 - Budget ties (budget_links.csv): 673 links, 446 responses, 382 budget lines, 25 countries, 87 levers.
 - The built page is in exports/page_remap/ (same layout as gh-pages); GitHub Pages is not refreshed.
+- 3 Dec: one placement per budget programme across years now also covers a programme the earlier run classed as overhead (General Governance by rule) in one year and the model mapped in another (or left unmapped): 417 lines take the placement of the same programme in another year, and no programme name now has two placements. Budget rows on the page left unmapped: 200 (was 368). Budget ties: 680 links, 447 responses, 384 budget lines.
