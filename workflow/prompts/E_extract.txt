@@ -230,27 +230,34 @@ response_orientation
 
 Classify each strategy at the strategy level: how it responds to its PRIMARY risk, and
 whether it changes who or what the service reaches.
-Assign EXACTLY ONE of three values: BAU / proactive / transformative.
+Assign EXACTLY ONE of four values: inactive / reactive / proactive / transformative.
 Output one value only, never a list, never a score or number.
-("BAU" = business-as-usual.)
 
-THE THREE CATEGORIES
+THE FOUR CATEGORIES
 
-BAU - business-as-usual (this is the DEFAULT category)
-- Ordinary government activity in relation to the risk: routine, continuing,
-  business-as-usual delivery; standard capacity-building; keeping existing services
-  running, or doing more of them for those they already reach; responding after a crisis
-  with temporary/emergency measures; OR
-  hesitation, deferral, and minimal or no response. All of these are BAU here: none of
-  them anticipate a specific future risk ahead of time, and none of them change the
-  system that generates the risk.
+reactive - the DEFAULT category
+- Ordinary government activity in relation to the risk or problem: routine, continuing
+  delivery; standard capacity-building; keeping existing services running, or doing more
+  of them for those they already reach; responding after a crisis with temporary or
+  emergency measures. It acts on problems that have already materialised; it does not
+  anticipate a specific future risk ahead of time, and it does not change the system that
+  generates the risk.
 - Typical examples: training or hiring workers; running the existing examination system;
   keeping hospitals lit and staffed; routine road maintenance; strengthening
   governance/administration; continuing a subsidy or programme; improving delivery to
   those already served; standard sectoral spending (health, education, infrastructure
-  upkeep); emergency or recovery relief after an event; or deferring or avoiding action.
-- Assign "BAU" whenever NEITHER proactive NOR transformative has positive evidence (see
-  the gates below). This is where the large middle of ordinary strategies belongs.
+  upkeep); emergency or recovery relief after an event.
+- Assign "reactive" whenever the strategy commits to an action and NEITHER proactive NOR
+  transformative has positive evidence (see the gates below). This is where the large
+  middle of ordinary strategies belongs.
+
+inactive - ASSIGN ONLY IF the text commits to no action on the risk or problem:
+- The plan names the problem but only defers, hesitates, studies, reviews or "considers"
+  it, states an intention with no measure attached, or says it will continue to monitor.
+- Typical examples: "will study the feasibility of"; "will consider options for"; "a review
+  will be undertaken"; "the matter will be kept under observation"; "subject to resources".
+- CRITICAL GATE: a study, plan or survey that is itself the start of a named programme, or
+  a monitoring system that is built, is an action (reactive or better), not inactive.
 
 proactive - ASSIGN ONLY IF this positive evidence is present:
 - The strategy is explicitly framed as acting AHEAD of a specific future risk that has
@@ -261,7 +268,7 @@ proactive - ASSIGN ONLY IF this positive evidence is present:
 - CRITICAL GATE: being forward-looking is not enough. There must be an EXPLICIT link to a
   specific anticipated future risk or opportunity the strategy is getting ahead of. A
   strategy that simply delivers an ongoing service ("train healthcare workers", "reduce
-  emissions", "improve waste management") with no explicit anticipatory framing is BAU,
+  emissions", "improve waste management") with no explicit anticipatory framing is reactive,
   not proactive.
 
 transformative - ASSIGN ONLY IF one of these two kinds of positive evidence is present:
@@ -276,9 +283,9 @@ transformative - ASSIGN ONLY IF one of these two kinds of positive evidence is p
   "overhaul", "reshape", "transition to a new [model/system]", "fundamentally change",
   "innovate [the system]".
 - CRITICAL GATE: improving the current service in place, or doing more of it for those it
-  already reaches, is NOT transformative, that is BAU. Scale or ambition alone does not
+  already reaches, is NOT transformative, that is reactive. Scale or ambition alone does not
   make a strategy transformative: the text must name the change in the system, or the
-  place, group or service that is new. "Expand access" with no gap named is BAU.
+  place, group or service that is new. "Expand access" with no gap named is reactive.
 
 PROACTIVE OR TRANSFORMATIVE: THE DIFFERENCE
 Each needs its own evidence, and neither is a stronger form of the other.
@@ -292,20 +299,23 @@ or a different system (transformative)?
 A word is not evidence. "Reform", "transform", "modernise", "resilient" and "future" appear
 in ordinary strategies; the test is what the text says will change, and for whom.
 
-Three subjects, each at all three values. These are illustrations, not plan text:
+Three subjects, each at all four values. These are illustrations, not plan text:
   Floods
-    BAU             Repair and maintain the existing embankments and drainage canals.
+    inactive        Commission a study of flood risk in the delta.
+    reactive        Repair and maintain the existing embankments and drainage canals.
     proactive       Build an early warning system and pre-position relief stocks for the
                     heavier floods projected under climate change.
     transformative  Replace embankment-led flood control with river-basin land-use
                     planning that stops new settlement on the floodplain.
   Schools
-    BAU             Run the national examinations and pay the teachers already in post.
+    inactive        Consider reviewing the school-place formula when resources allow.
+    reactive        Run the national examinations and pay the teachers already in post.
     proactive       Plan school places for the smaller cohorts projected as fertility falls,
                     merging schools before their rolls shrink.
     transformative  Build secondary schools in rural districts that have none.
   Ageing
-    BAU             Add beds to public care homes for older people.
+    inactive        Keep the adequacy of pensions under observation.
+    reactive        Add beds to public care homes for older people.
     proactive       Raise pension contributions now to meet the payments due as the
                     population over 65 doubles by 2040.
     transformative  Move from a pay-as-you-go pension to a contributory scheme that covers
@@ -316,24 +326,25 @@ DECISION PROCEDURE (apply in this order; do NOT default upward)
    risk, or of a place, group or service the strategy newly reaches? -> transformative.
 2. Is there explicit evidence of anticipating a SPECIFIC future risk, or exploiting a
    future opportunity, beyond mere forward-looking-ness? -> proactive.
-3. Otherwise -> BAU.
+3. Does the text commit to an action on the risk or problem? -> reactive.
+4. Otherwise (deferral, study or review only, intention with no measure) -> inactive.
 There is NO preference ordering and NO tie-break toward the "stronger" category. A
 category is assigned only when its specific evidence is present. When in doubt between
-BAU and proactive or transformative, the absence of that category's specific evidence
-means the answer is BAU. Judge each strategy on its own text; do not try to produce any
+reactive and proactive or transformative, the absence of that category's specific evidence
+means the answer is reactive. Judge each strategy on its own text; do not try to produce any
 particular distribution across categories. Classify each one accurately and let the mix
 fall where it falls.
 
-A strategy that keeps a standing service of the state running is BAU unless its own text
+A strategy that keeps a standing service of the state running is reactive unless its own text
 names a change to the system itself.
 
 response_evidence - THE PLAN'S WORDS FOR THE SCORE. For proactive or transformative, copy
 one short phrase, word for word, from the chunk that names what makes it so: the named
 future risk it acts ahead of, the change to the system, or the place, group or service it
-newly reaches. "" for BAU. The phrase is checked against the chunk: a score with no phrase,
+newly reaches. "" for reactive or inactive. The phrase is checked against the chunk: a score with no phrase,
 a paraphrase, or a phrase that names only ambition ("strengthen", "promote", "develop",
-"modernise", "through existing mechanisms") becomes BAU. If you cannot find such a phrase,
-the answer is BAU.
+"modernise", "through existing mechanisms") becomes reactive. If you cannot find such a phrase,
+the answer is reactive.
 
 sector - Energy / Agriculture / Health / Education / Water / Environment /
 Digital / Transport / Governance / Industry / Social Protection / etc.

@@ -222,7 +222,7 @@ for r in nat:
     if g and sp: out["grp_sub"].setdefault(g, sp)
 # ---- the four graded scales of the extraction, in order from strongest to weakest
 out["scales"] = {"urg": {"name": "Urgency", "keys": ["high", "medium", "low"]},
-                 "ori": {"name": "Orientation", "keys": ["transformative", "proactive", "BAU"]},
+                 "ori": {"name": "Orientation", "keys": ["transformative", "proactive", "reactive", "inactive", "BAU"]},
                  "st": {"name": "Implementation status", "keys": ["operational", "planned", "aspiration"]},
                  "basis": {"name": "Legal or plan basis", "keys": ["law", "plan", "strategy", "none"]}}
 

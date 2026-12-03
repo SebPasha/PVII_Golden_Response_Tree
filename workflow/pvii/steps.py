@@ -330,19 +330,19 @@ def classify(s, paragraph, guards):
 
     The guards, each counted: a risk with
     no phrase found in the paragraph is dropped (no quote, no risk); a proactive or
-    transformative score with no phrase found falls to BAU; a target code that is not one of
+    transformative score with no phrase found falls to reactive; a target code that is not one of
     the 169 official targets is dropped.
     """
     risks, ev, lost = vocab.pair_risks(_list_positional(s.get("related_risks")),
                                        _list_positional(s.get("risk_evidence")),
                                        lambda q: _found(q, paragraph))
     guards["risk dropped: no quote found"] += len(lost)
-    ori = vocab.ORIENTATIONS.get(_str(s.get("response_orientation")).lower(), "BAU")
+    ori = vocab.ORIENTATIONS.get(_str(s.get("response_orientation")).lower(), vocab.ORIENTATION_DEFAULT)
     rev = _str(s.get("response_evidence"))
-    if ori != "BAU" and not _found(rev, paragraph):
-        guards["response set to BAU: no quote found"] += 1
-        ori = "BAU"
-    if ori == "BAU":
+    if ori in vocab.SCORED and not _found(rev, paragraph):
+        guards["response set to reactive: no quote found"] += 1
+        ori = vocab.ORIENTATION_DEFAULT
+    if ori not in vocab.SCORED:
         rev = ""
     targets = []
     for t in _list(s.get("sdg_targets")):
@@ -537,8 +537,10 @@ def _merge_class(members, risks):
     category and sector; the response of a member whose quote was found. Each kept risk keeps
     the quote of the first member that evidenced it."""
     targets = _union(m.get("sdg_targets") for m in members)
-    scored = [m for m in members if m.get("response_orientation") in ("proactive", "transformative")]
-    ori = _common([m["response_orientation"] for m in scored]) if scored else "BAU"
+    scored = [m for m in members if m.get("response_orientation") in vocab.SCORED]
+    # a quoted proactive or transformative member wins; otherwise reactive if any member acts, else inactive
+    ori = _common([m["response_orientation"] for m in scored]) if scored else \
+        ("inactive" if all(m.get("response_orientation") == "inactive" for m in members) else vocab.ORIENTATION_DEFAULT)
     ev_of = {}
     for m in members:
         for r, q in zip(m.get("related_risks") or [], m.get("risk_evidence") or []):

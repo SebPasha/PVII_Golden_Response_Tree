@@ -1720,7 +1720,7 @@ function toDetails() { $("#details").scrollIntoView({ behavior: matchMedia("(pre
 {
   const opt = (id, first, vals) => { $(id).innerHTML = `<option value="">${first}</option>` + vals.map(([v, l]) => `<option value="${v}">${l}</option>`).join(""); };
   opt("#dt-lvl", "Any placement", [["LV", "On a lever"], ["L2", "On a family, no lever"], ["STD", "On a standard branch"], ["NEW", "Unmapped"]]);
-  opt("#dt-ori", "Any orientation", ["BAU", "proactive", "transformative"].map(v => [v, v]));
+  opt("#dt-ori", "Any orientation", ["transformative", "proactive", "reactive", "inactive", "BAU"].map(v => [v, v === "BAU" ? "BAU (reactive or inactive, earlier run)" : v]));
   opt("#dt-urg", "Any urgency", ["high", "medium", "low"].map(v => [v, v + " urgency"]));
   opt("#dt-st", "Any status", ["aspiration", "planned", "operational"].map(v => [v, v]));
   const reset = () => { DT.page = 0; DT.open.clear(); drawDetails(); };
@@ -1895,7 +1895,8 @@ const RG_RCOL = { "South-East Asia": "#c9971a", "South Asia": "#c0602e", "East A
 const RG_METRICS = [["region", "Region"], ["tr", "Transformative responses"], ["hi", "High urgency"], ["qt", "Quantified target"],
   ["money", "Money as the instrument"], ["risk", "Tied to a megatrend risk"], ["mch", "Making Change Happen"], ["people", "People-first Approach"],
   ["growth", "Smarter Growth"], ["lever", "Placed on a lever"]];
-const SC_COL = n => n === 4 ? ["var(--gold)", "color-mix(in srgb, var(--gold) 55%, var(--surface))", "color-mix(in srgb, var(--gold) 25%, var(--surface))", "var(--line)"]
+const SC_COL = n => n === 5 ? ["var(--gold)", "color-mix(in srgb, var(--gold) 55%, var(--surface))", "color-mix(in srgb, var(--gold) 25%, var(--surface))", "color-mix(in srgb, var(--storm) 25%, var(--surface))", "var(--line)"]
+  : n === 4 ? ["var(--gold)", "color-mix(in srgb, var(--gold) 55%, var(--surface))", "color-mix(in srgb, var(--gold) 25%, var(--surface))", "var(--line)"]
   : ["var(--gold)", "color-mix(in srgb, var(--gold) 40%, var(--surface))", "var(--line)"];
 const INS_KEYS = ["Money", "Authority", "Information", "Organisation"];
 const INS_COL = ["var(--gold)", "var(--gov)", "var(--storm)", "var(--people)"];
@@ -1913,7 +1914,7 @@ function scBar(sh, keys, cols, avg) {
 // the four graded scales and the instrument, as stacked bars: this view (thick) over the comparison (thin)
 function scalesBlock(get, getAvg, avgLabel) {
   const rows = Object.entries(RGN.scales).map(([f, m]) => [m.name, m.keys, SC_COL(m.keys.length), get(f), getAvg(f),
-    f === "ori" ? "BAU here also holds the reactive and inactive answers: the extraction folds them into BAU." : f === "urg" ? "Low urgency is almost never given; most responses are medium." : ""]);
+    f === "ori" ? "BAU: the earlier run's answer for reactive and inactive together; documents run through the current workflow give the two apart." : f === "urg" ? "Low urgency is almost never given; most responses are medium." : ""]);
   rows.push(["Instrument", INS_KEYS, INS_COL, get("ins"), getAvg("ins"), ""]);
   return rows.map(([name, keys, cols, sh, av, note]) => `<div class="sc-row"><span class="lab">${esc(name)}</span><div class="sc-bars">${scBar(sh || {}, keys, cols)}${scBar(av || {}, keys, cols, true)}</div>
     <div class="sc-key">${keys.map((k, i) => `<span><i style="background:${cols[i]}"></i>${esc(k)}</span>`).join("")}${note ? `<span>${esc(note)}</span>` : ""}</div></div>`).join("")

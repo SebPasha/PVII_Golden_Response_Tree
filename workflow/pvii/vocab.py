@@ -20,8 +20,12 @@ SDG_GOALS = list(_V["sdg_goals"])
 _SECTOR_MAP = dict(_V["sector_canonical"]["map"])
 
 # PV2's values and, for each, the default an answer outside the list falls to (validate_stage4).
-ORIENTATIONS = {"bau": "BAU", "inactive": "BAU", "reactive": "BAU",
+# The concept note's four-level scale. "BAU" is the earlier run's value for reactive and inactive together
+# (that run did not split them); an answer of BAU from the model now reads as reactive.
+ORIENTATIONS = {"inactive": "inactive", "reactive": "reactive", "bau": "reactive",
                 "proactive": "proactive", "transformative": "transformative"}
+ORIENTATION_DEFAULT = "reactive"
+SCORED = ("proactive", "transformative")   # need a quote from the plan
 STATUSES = ("operational", "planned", "aspiration")          # strongest first
 BASES = ("law", "plan", "strategy", "none")                  # strongest first
 URGENCIES = ("high", "medium", "low")                        # highest first

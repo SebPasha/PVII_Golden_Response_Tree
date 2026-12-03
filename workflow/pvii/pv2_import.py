@@ -207,8 +207,9 @@ def _strategy(plan, c, n, rs):
              quantified_targets=[], named_agencies=agencies,
              stated_urgency=ur if ur in vocab.URGENCIES else "medium",
              sdg_targets=targets, sdg_primary_dimension=vocab.primary_dimension(targets),
-             response_orientation=vocab.ORIENTATIONS.get(
-                 str(c.get("response_orientation") or "").strip().lower(), "BAU"),
+             # the earlier run gave BAU for reactive and inactive together; it stays BAU
+             response_orientation=("BAU" if str(c.get("response_orientation") or "").strip().lower() in ("", "bau")
+                                   else vocab.ORIENTATIONS.get(str(c.get("response_orientation")).strip().lower(), "BAU")),
              response_evidence="", sector=sector, sector_canonical=vocab.sector_canonical(sector),
              institutional_lead=str(c.get("institutional_lead") or "").strip(),
              implementation_status=st if st in vocab.STATUSES else "aspiration",
