@@ -95,6 +95,7 @@ def test_two_editions_stack_without_loss_and_show_what_carried(world, data):
     assert io.as_list(farm["related_risks"]) == ["Climate Change"]
     assert io.as_list(farm["risk_evidence"]) == ["Mechanise farming"]
     assert (farm["response_orientation"], digi["response_orientation"]) == ("transformative", "BAU")
+    assert (farm["bau_kind"], digi["bau_kind"]) == ("", "reactive")
     assert digi["response_evidence"] == ""
     assert io.as_list(farm["sdg_targets"]) == ["2.3"] and farm["sdg_primary_dimension"]
     assert (farm["stated_urgency"], farm["legal_or_plan_basis"]) == ("high", "none")

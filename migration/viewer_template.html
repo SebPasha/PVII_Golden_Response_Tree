@@ -1911,9 +1911,13 @@ function scBar(sh, keys, cols, avg) {
   return `<div class="sc-bar${avg ? " avg" : ""}">${keys.map((k, i) => { const v = sh[k] || 0; return v > 0 ? `<span style="width:${v * 100}%;background:${cols[i]}" title="${esc(k)}: ${rgPct(v, 1)}%">${!avg && v >= 0.09 ? rgPct(v) + "%" : ""}</span>` : ""; }).join("")}</div>`;
 }
 // the four graded scales and the instrument, as stacked bars: this view (thick) over the comparison (thin)
-function scalesBlock(get, getAvg, avgLabel) {
+function bauNote(b) {
+  return b && b.n ? `BAU breaks down into reactive ${rgPct(b.reactive)}% and inactive ${rgPct(b.inactive)}% where the split was run (${b.n} BAU responses${b.countries > 1 ? `, ${b.countries} countries` : ""}).`
+    : "BAU holds reactive and inactive together; the split shows for documents run on the current prompt, none here yet.";
+}
+function scalesBlock(get, getAvg, avgLabel, bau) {
   const rows = Object.entries(RGN.scales).map(([f, m]) => [m.name, m.keys, SC_COL(m.keys.length), get(f), getAvg(f),
-    f === "ori" ? "BAU here also holds the reactive and inactive answers: the extraction folds them into BAU." : f === "urg" ? "Low urgency is almost never given; most responses are medium." : ""]);
+    f === "ori" ? bauNote(bau) : f === "urg" ? "Low urgency is almost never given; most responses are medium." : ""]);
   rows.push(["Instrument", INS_KEYS, INS_COL, get("ins"), getAvg("ins"), ""]);
   return rows.map(([name, keys, cols, sh, av, note]) => `<div class="sc-row"><span class="lab">${esc(name)}</span><div class="sc-bars">${scBar(sh || {}, keys, cols)}${scBar(av || {}, keys, cols, true)}</div>
     <div class="sc-key">${keys.map((k, i) => `<span><i style="background:${cols[i]}"></i>${esc(k)}</span>`).join("")}${note ? `<span>${esc(note)}</span>` : ""}</div></div>`).join("")
@@ -1970,7 +1974,7 @@ function drawCountry() {
   $("#rg-cty").innerHTML = `<div class="km-head"><span class="eyebrow">${esc(reg)}</span><h4>${esc(RGS.c)}: ${esc(x.plan)}, ${x.start}–${x.end}</h4>
     <p class="muted rg-note">${x.n} responses${x.doc_type === "vision" ? " (a long-term vision)" : ""}. The ${x.chains.length} framework families below hold ${rgPct(x.cum)}% of them. ${esc(bud)}${x.thin ? " Too few responses to count in the regional averages." : ""}</p></div>
     <span class="eyebrow">Megatrends the plan names (responses)</span><div class="km-mega">${x.mega.map(([k, v]) => `<span class="${v ? "" : "z"}">${esc(k)}<b>${v}</b></span>`).join("")}</div>
-    <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"])}</details>
+    <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"], x.bau)}</details>
     <div class="km-list">${x.chains.map((k, i) => kmCard(k, i, RGS.c, true)).join("")}</div>`;
 }
 function drawRegional() {
@@ -2002,7 +2006,7 @@ function drawRegional() {
   $("#rg-one").innerHTML = `<div class="rg-head"><div><span class="eyebrow">${isG(r) ? "Group of regions" : esc(r)}</span><h3>${esc(m.h || r)}</h3></div><span class="rg-conf ${cf === "Solid" ? "ok" : ""}" title="${esc(cn)}">${esc(cf)} · ${esc(cn)}</span></div>
     <ul class="rg-msg">${(m.b || []).map(b => `<li>${esc(b)}</li>`).join("")}</ul>
     <div class="rg-facts">${facts}</div>
-    <div class="rg-cols"><div><h4>How the plans act: the four scales and the instrument</h4>${scalesBlock(f => RGN[f].reg[r], f => RGN[f].world, [r, "average of all countries"])}</div>
+    <div class="rg-cols"><div><h4>How the plans act: the four scales and the instrument</h4>${scalesBlock(f => RGN[f].reg[r], f => RGN[f].world, [r, "average of all countries"], (RGN.bau_split || {})[r])}</div>
       <div><h4>RHDR subpillars: share of responses</h4><p class="muted rg-note">Bar: this region. Tick: average. Right: countries above the average.</p>${bars}</div></div>
     <div class="rg-cols"><div><h4>Framework families it leans toward</h4><p class="muted rg-note">Points above the average share; right: countries above the average.</p>${lean(diffs.slice(0, 6), true)}<h4>…and away from</h4>${lean(diffs.slice(-4).reverse(), false)}</div>
       <div><h4>Storms named most</h4><p class="muted rg-note">Share of responses tied to each megatrend. Tick and right: the average.</p>${risks.map(([k, v]) => { const w = RGN.risk.world[k] || 0; return `<div class="rg-bar"><span class="lab">${esc(k)}</span><span class="trk"><i style="width:${v / mxr * 100}%;background:var(--storm)"></i><b style="left:${Math.min(100, w / mxr * 100)}%"></b></span><span class="num">${rgPct(v, 1)}%</span><span class="ab" title="Average">${rgPct(w, 1)}</span></div>`; }).join("")}</div></div>

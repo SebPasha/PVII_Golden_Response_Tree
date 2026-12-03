@@ -80,7 +80,7 @@ def place(node):
 COLS = ["strategy_id", "plan_id", "country", "slug", "region", "doc_type", "edition", "plan_title", "period_start",
         "period_end", "published", "name", "objective", "target_group", "instrument", "pillar", "statement_type",
         "related_risks", "n_mentions", "members", "refs", "quote", "quote_check", "named_agencies", "stated_urgency",
-        "sdg_targets", "response_orientation", "sector", "institutional_lead", "implementation_status",
+        "sdg_targets", "response_orientation", "bau_kind", "sector", "institutional_lead", "implementation_status",
         "has_timeline", "has_quantified_target", "has_monitoring", "legal_or_plan_basis", "tree_version", "relation",
         "objective_id", "tree_objective", "node_id", "level", "depth_basis", "group_id", "group", "family_id", "family",
         "lever_id", "lever", "subpillar", "pillar_rhdr", "target_id", "target_label", "instrument_id",

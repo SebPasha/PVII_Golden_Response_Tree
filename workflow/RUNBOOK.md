@@ -83,7 +83,7 @@ After each plan, the country's tables are restacked under `data/country/<country
 
 ## 5. Check a run
 
-- In `run.json`, `errors` should be empty. Look at `extract.guards` to see how many risks were dropped for a quote not found, and how many scores were set back to BAU.
+- In `run.json`, `errors` should be empty. Look at `extract.guards` to see how many risks were dropped for a quote not found, and how many scores were set back to BAU. Orientation is BAU, proactive or transformative; `bau_kind` says whether a BAU response is reactive or inactive.
 - Read the first 20 rows of `strategies.csv` against the PDF.
 - Look at `relation` in `strategies.csv`: same, differs or new against the tree. A strategy marked `new` lands in `proposals.csv`.
 
