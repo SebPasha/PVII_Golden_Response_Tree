@@ -308,7 +308,10 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 #ct td[data-ck]:hover { outline: 1px solid var(--gold); outline-offset: -1px }
 .todt { font: 500 12.5px var(--body); color: var(--gold); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; justify-self: start }
 /* country forest */
-.forest { margin: 14px 0 6px; background: #06110d; border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px 10px; color: #cfe3d6 }
+.viewcol { min-width: 0 }
+.vtog { margin: 0 0 8px }
+.vtog .muted { font-size: 12px; margin-left: 6px }
+.forest { margin: 0; background: #06110d; border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px 10px; color: #cfe3d6 }
 .forest .fl { font: italic 18px/1.35 var(--body); color: #f1d58a; margin: 0 0 8px }
 .forest .fl small { font: 12px var(--body); font-style: normal; color: #8db8a0; margin-left: 8px }
 .forest svg { width: 100%; height: auto; display: block }
@@ -527,12 +530,6 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
     </div>
   </section>
 
-  <section class="forest" id="forestbox" hidden>
-    <p class="fl" id="fline"></p>
-    <svg id="forest" role="img"></svg>
-    <div class="fkey" id="fkey"></div>
-  </section>
-
   <div class="storms" id="storms" aria-label="Risks"><span class="eyebrow">Storms</span></div>
   <div class="tools">
     <label class="xp-lab" title="A response the mapping also placed on a further lever or family is counted there too"><input type="checkbox" class="xp-tick"> Include extra placements</label>
@@ -541,7 +538,15 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
   </div>
 
   <div class="main">
+    <div class="viewcol">
+    <div class="aud-bar vtog" id="vtog" hidden><span class="eyebrow">View</span><button type="button" class="rchip" data-view="plant" aria-pressed="true">Country plant</button><button type="button" class="rchip" data-view="tree" aria-pressed="false">Tree</button><span class="muted">Select a stem, node or the undergrowth to read it in the panel and list its responses below.</span></div>
+    <section class="forest" id="forestbox" hidden>
+      <p class="fl" id="fline"></p>
+      <svg id="forest" role="img"></svg>
+      <div class="fkey" id="fkey"></div>
+    </section>
     <div class="canvas"><svg id="tree" viewBox="0 -210 1400 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div>
+    </div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
   </div>
 
@@ -2296,9 +2301,12 @@ function refresh() {
   $("#worldbar").hidden = !w; $("#ctrybar").hidden = w;
   if (w) { drawRegions(); drawGroups(); drawYears(); } else { drawCountries(); drawTimeline(); }
   drawTable(); paintCountry();
-  $("#forestbox").hidden = mode !== "country";
-  if (mode === "country") {
-    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, rowsOn(), D, o => { show(o); $(".main").scrollIntoView({ block: "start" }); });
+  // in a country, the plant and the tree share one place, with a toggle (the plant first); the panel beside both
+  const plant = mode === "country" && VIEW === "plant";
+  $("#vtog").hidden = mode !== "country"; $("#forestbox").hidden = !plant; $(".canvas").hidden = plant;
+  document.querySelectorAll("#vtog [data-view]").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === VIEW));
+  if (plant) {
+    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, rowsOn(), D, o => { show(o); if (innerWidth <= 980) $("#panel").scrollIntoView({ block: "start" }); });
     $("#fline").innerHTML = `${esc(k.line)}<small>${esc(CTY[ci].name)}, ${esc(selLabel())}${k.added ? " · plant and scene new for this country, to review" : ""}</small>`;
     $("#fkey").innerHTML = k.key.map(([a, b]) => `<div><b>${a}</b>${esc(b)}</div>`).join("");
   }
@@ -2306,6 +2314,8 @@ function refresh() {
   show(state.q.length >= 2 ? { q: state.q } : state.lv ? { v: state.lv } : state.sel ? { f: state.sel } : state.h ? { h: state.h } : state.d ? { d: state.d } : state.risk ? { r: state.risk } : {});
   try { history.replaceState(null, "", "#" + (un ? "unmapped" : w ? (region ? "region-" + hslug(region) : "world") : hslug(CTY[ci].slug))); } catch (e) {}
 }
+let VIEW = "plant";
+$("#vtog").addEventListener("click", e => { const b = e.target.closest("[data-view]"); if (b && b.dataset.view !== VIEW) { VIEW = b.dataset.view; refresh(); if (VIEW === "tree") { const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2; } } });
 function openCountry(i) { mode = "country"; ci = i; sel.clear(); plansOf(i).forEach(p => sel.add(p)); refresh(); }
 function setRegion(r) { if (mode !== "unmapped") mode = "world"; region = r; refresh(); }
 function colClick(key) {
