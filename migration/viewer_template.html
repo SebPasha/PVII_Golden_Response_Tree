@@ -552,7 +552,15 @@ details.more-txt > summary { cursor: pointer; font-size: 12.5px; color: var(--mu
 .lesson span { font-size: 12.5px; color: var(--muted) }
 .lesson.give { border-left-color: var(--people) }
 .lesson .src { font: 10.5px var(--mono); color: var(--muted) }
-.main.cmode { grid-template-columns: minmax(0, 1fr) minmax(380px, 31%) }
+.main.cmode { grid-template-columns: minmax(0, 1fr) minmax(340px, 28%) }
+/* table under the tree: the tree takes the full width, and the table and the selection sit side by side beneath it */
+.main.cmode.under { grid-template-columns: minmax(0, 1fr) }
+.main.cmode.under .side { position: static; max-height: none; overflow: visible; grid-template-columns: minmax(0, 1.7fr) minmax(320px, 1fr); align-items: start }
+.main.cmode.under .side > .stog { display: none }
+.main.cmode.under .side #ct-p { display: block }
+.main.cmode.under .forest svg { max-height: calc(100vh - 110px) }
+.lay { margin-left: auto; display: inline-flex; gap: 6px; align-items: center }
+@media (max-width: 700px) { .lay { display: none !important } }
 .side #ct th:first-child, .side #ct td:first-child { min-width: 10rem; max-width: 14rem }
 .side #ct th, .side #ct td { padding: 3px 5px; font-size: 12px }
 .side .ct-tools { font-size: 12px }
@@ -760,7 +768,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
   <div class="lessons" id="lessons" hidden></div>
   <div class="main">
     <div class="viewcol">
-    <div class="aud-bar vtog" id="vtog" hidden><span class="eyebrow">View</span><button type="button" class="rchip" data-view="plant" aria-pressed="true">Country plant</button><button type="button" class="rchip" data-view="tree" aria-pressed="false">Tree</button><span class="muted">Select a stem, node or the undergrowth to read it in the panel and list its responses below.</span></div>
+    <div class="aud-bar vtog" id="vtog" hidden><span class="eyebrow">View</span><button type="button" class="rchip" data-view="plant" aria-pressed="true">Country plant</button><button type="button" class="rchip" data-view="tree" aria-pressed="false">Tree</button><span class="muted">Select a stem, node or the undergrowth to read it in the panel and list its responses below.</span><span class="lay" id="lay"><span class="eyebrow">Table</span><button type="button" class="rchip" data-lay="beside" aria-pressed="true">Beside the tree</button><button type="button" class="rchip" data-lay="under" aria-pressed="false">Under the tree</button></span></div>
     <section class="forest" id="forestbox" hidden>
       <p class="fl" id="fline"></p>
       <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
@@ -2635,6 +2643,7 @@ document.querySelectorAll(".zbox").forEach(box => {
 function phoneLayout() {
   document.querySelectorAll(".zbox").forEach(box => zoomTo(box, PHONE.matches ? ZOOM0[box.dataset.key] || 1 : 1));
   if (!PHONE.matches) sheet(false);
+  $(".main").classList.toggle("under", under()); if (mode === "country") setSide(SIDE);
   centerTree();
 }
 (PHONE.addEventListener ? PHONE.addEventListener("change", phoneLayout) : PHONE.addListener(phoneLayout));
@@ -2675,7 +2684,8 @@ function refresh() {
   [".main", "#storms", ".tools", "#ctable"].forEach(q => { $(q).hidden = un; });
   // in a country, the families-by-plan table sits beside the tree (with the selection panel behind a toggle)
   const cm = mode === "country";
-  $(".main").classList.toggle("cmode", cm); $("#stog").hidden = !cm;
+  $(".main").classList.toggle("cmode", cm); $(".main").classList.toggle("under", cm && under()); $("#stog").hidden = !cm;
+  document.querySelectorAll("#lay [data-lay]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lay === LAYOUT));
   if (cm) { if ($("#ctable").parentElement !== $("#side")) $("#side").insertBefore($("#ctable"), $("#panel")); setSide(SIDE); }
   else { if ($("#ctable").parentElement === $("#side")) $(".main").after($("#ctable")); $("#panel").hidden = false; LES = null; state.hl = null; }
   drawLessons();
@@ -2735,8 +2745,18 @@ function lessonPanel(L) {
     ${x ? `<p><a data-case="${esc(L.case)}" class="todt">Open the case study in the Comparator</a></p>` : ""}
     <p><a data-les-off="1" class="todt">Clear the highlight</a></p>`;
 }
+// where the families-by-plan table goes on a computer: beside the tree (table and selection behind a toggle) or under it
+// (the tree full width, the table and the selection both open beneath it); remembered between visits. Phones keep the sheet.
+let LAYOUT = (() => { try { return localStorage.getItem("pvii-layout") || "beside"; } catch (e) { return "beside"; } })();
+const under = () => LAYOUT === "under" && mode === "country" && !PHONE.matches;
+function setLayout(k) {
+  LAYOUT = k; try { localStorage.setItem("pvii-layout", k); } catch (e) {}
+  document.querySelectorAll("#lay [data-lay]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lay === k));
+  $(".main").classList.toggle("under", under()); setSide(SIDE);
+  const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2;
+}
 function setSide(k) { SIDE = k; document.querySelectorAll("#stog [data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === k));
-  if (mode === "country") { $("#ctable").hidden = k !== "table"; $("#panel").hidden = k !== "panel"; } sheetLabel(); }
+  if (mode === "country") { const u = under(); $("#ctable").hidden = !u && k !== "table"; $("#panel").hidden = !u && k !== "panel"; } sheetLabel(); }
 function pickLesson(i) {
   if (LES === i || i === null) { LES = null; state.hl = null; refresh(); return; }
   const L = (PLS[CTY[ci].slug] || [])[i]; if (!L) return;
@@ -2749,6 +2769,7 @@ panel.addEventListener("click", e => {
   if (e.target.closest("[data-les-off]")) { e.preventDefault(); pickLesson(null); return; }
   const c = e.target.closest("[data-case]"); if (c && CP) { e.preventDefault(); cpSetCase(c.dataset.case); mode = "compare"; refresh(); scrollTo(0, 0); }
 });
+$("#lay").addEventListener("click", e => { const b = e.target.closest("[data-lay]"); if (b) setLayout(b.dataset.lay); });
 $("#stog").addEventListener("click", e => { const b = e.target.closest("[data-side]"); if (b) setSide(b.dataset.side); });
 // a node picked on the tree or the plant opens the selection beside it
 document.querySelector(".viewcol").addEventListener("click", e => { if (!(e.target.closest("svg") && e.target.closest("g"))) return; if (mode === "country") setSide("panel"); if (PHONE.matches) sheet(true); });
