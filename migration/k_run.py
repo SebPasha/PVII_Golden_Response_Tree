@@ -29,7 +29,8 @@ MAX_FAMILIES, MAX_STRATEGIES = 16, 8
 PROMPT = """Role
 
 Development economist writing the key messages of one country's national development plan for a regional
-human development report (RHDR).
+human development report (RHDR). The readers are ministers and planning officials with two minutes: each
+message must say in a glance what the plan bets on, against which pressure, for whom, and what is missing.
 
 Input
 
@@ -37,8 +38,9 @@ The plan's strategies, grouped by mechanism family on a policy tree. Each family
 (Growth, Wellbeing or Governance), the levers (literature-backed mechanisms) its strategies sit on, the
 megatrend risks they respond to, their instruments, the groups they target, their weight in the plan
 (mentions) and the national budget placed on the family where there is one (billions of the national
-currency, by year). Then how the plan covers the eleven megatrends, and, where there is one, what the plan document
-itself says about the country's strengths and opportunities.
+currency, by year). Each strategy carries its id in square brackets [..#s12]. Then how the plan covers the
+eleven megatrends, and, where there is one, what the plan document itself says about the country's strengths
+and opportunities.
 
 Task
 
@@ -48,7 +50,8 @@ Task
 2. opportunities: for each megatrend the plan treats as a chance as well as a threat, one line on the
    opportunity, with the strategies that pursue it. Leave out megatrends the plan only defends against.
 3. messages: four to six key messages that together cover most of the plan's weight. Each is one chain:
-   - title: three to six words;
+   - title: three to six words, plain, no jargon (a minister reads it in three seconds);
+   - card: one sentence of at most 20 words: the bet and what it is for (shown first; the rest opens on click);
    - objective: Growth, Wellbeing or Governance;
    - sentence: one sentence of the form "Facing <risks or domestic pressures>, and building on <advantage>,
      <country> works through <mechanism> to <objective>, using <instruments> for <groups>." Keep it under 55
@@ -61,10 +64,17 @@ Task
    - targets: the groups of people it is for;
    - gap: one sentence on what is missing, where something is: a megatrend named but not answered, only
      Information instruments where the problem needs money or rules, a priority with little or no budget,
-     no group named. "" when nothing stands out.
+     no group named. "" when nothing stands out;
+   - evidence: the ids of the two to five strategies that carry the message most (from the input only), so a
+     reader can open them and the page can light them up on the tree.
 4. summary: two sentences on what the plan as a whole bets on.
+5. to_check: background facts you believe matter but that nothing in the input supports (a law, a date, a
+   programme, an outcome). Write each as a question for a researcher. Never put them in a message.
 
-Use only the input. Do not invent numbers. Write in plain English. Say RHDR, never HDI.
+Rules: use only the input. Every number, year, law and programme in a message must appear in the input; a
+plan commits, it does not prove, so write "commits to", not "has achieved". Order the messages by weight in
+the plan, heaviest first, and do not call one "the main" message unless its weight shows it. Plain English.
+Say RHDR, never HDI.
 
 Output
 
@@ -73,8 +83,9 @@ A valid JSON object only, no markdown and no commentary:
 {"comparative_advantages": [{"advantage": "", "evidence": [""]}],
  "opportunities": [{"megatrend": "", "opportunity": "", "evidence": [""]}],
  "messages": [{"title": "", "objective": "", "sentence": "", "risks": [], "pressures": "", "advantage": "",
-               "families": [], "levers": [], "instruments": [], "targets": [], "gap": ""}],
- "summary": ""}
+               "families": [], "levers": [], "instruments": [], "targets": [], "gap": "", "card": "",
+               "evidence": []}],
+ "summary": "", "to_check": [""]}
 """
 
 COMPARE = """Role
@@ -138,7 +149,8 @@ def chain_text(res, ctx):
         if c["budget_bn"]:
             lines.append("  budget (bn, by year): " + json.dumps(c["budget_bn"]))
         for s in c["strategies"][:MAX_STRATEGIES]:
-            lines.append("    * %s (%d)%s" % (s["name"], s["mentions"], (" [%s]" % ", ".join(s["risks"])) if s["risks"] else ""))
+            lines.append("    * %s (%d)%s [%s]" % (s["name"], s["mentions"], (" risks: %s" % ", ".join(s["risks"])) if s["risks"] else "",
+                                                 s.get("id", "")))
     lines += ["", "MEGATRENDS (strategies, mentions)"]
     for m, v in res["risk_coverage"].items():
         lines.append("- %s: %d, %d" % (m, v["strategies"], v["mentions"]))
@@ -158,11 +170,13 @@ def clean(ans, res):
     fams = {c["family_id"] for c in res["chains"]}
     levs = {k.split(" ")[0] for c in res["chains"] for k, _ in c["levers"]}
     weight = {c["family_id"]: c["mentions"] for c in res["chains"]}
+    sids = {s.get("id") for c in res["chains"][:MAX_FAMILIES] for s in c["strategies"][:MAX_STRATEGIES]}
     ans = ans if isinstance(ans, dict) else {}
     for m in ans.get("messages") or []:
         m["families"] = [f for f in m.get("families") or [] if f in fams]
         m["levers"] = [x for x in m.get("levers") or [] if x in levs]
         m["risks"] = [x for x in m.get("risks") or [] if x in km.MEGATRENDS]
+        m["evidence"] = [x.strip("[]") for x in m.get("evidence") or [] if x.strip("[]") in sids]
         m["mentions"] = sum(weight[f] for f in m["families"])
         m["share"] = round(m["mentions"] / (res["mentions"] or 1), 3)
         if m.get("objective") not in ("Growth", "Wellbeing", "Governance"):

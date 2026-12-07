@@ -10,8 +10,11 @@ Step K (k_run.py) writes each country's key messages from its own plan; step S s
 others. Its input is what compare.py found: the country's demographic and income context, its peers (income
 group, RHDR group, demographic stage, policy twins), its strength on each theme and how that moved from plan to
 plan, the countries it could learn from on its weak themes and the ones it could help on its strong themes,
-with the levers in question and the responses behind them. The model writes the prose and judges whether a
-lesson fits the learner's income and institutions; it may not add levers, countries or numbers.
+with the levers in question and the responses behind them, the older countries that stood at its ageing stage
+decades ago with their dated reforms (reform_milestones.csv), and the neighbours answering the same storms.
+The model writes short lesson cards, each tagged with the policymaker question it answers (QUESTIONS below,
+peer_questions.md) and the source ids it rests on, and judges whether a lesson fits the learner's income and
+institutions; it may not add levers, countries, dates or numbers. clean() drops any source the input lacks.
 Writes <folder>/s_out/<country>.json and <folder>/strengths.json (all, also copied to run/strengths.json), which
 the page's Comparator tab reads.
 Answers are cached like the mapping's, so a run that stops can be started again and pays only for the rest.
@@ -19,68 +22,131 @@ Answers are cached like the mapping's, so a run that stops can be started again 
 import argparse
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "workflow"))
 from pvii import config, llm, steps  # noqa: E402
 
+# The questions a policymaker asks when setting their country beside others (peer_questions.md has the reasoning).
+# Every card names the question it answers, so the page can group and filter by question.
+QUESTIONS = {
+    "Q1": "Where are our plans ahead of, or behind, countries like us?",
+    "Q2": "What are we exposed to that our plans under-answer?",
+    "Q3": "Are our plans moving the right way, plan to plan?",
+    "Q4": "Who has already faced our problem, and at what income and stage?",
+    "Q5": "What exactly do they do that we do not?",
+    "Q6": "How sure can we be that it works?",
+    "Q7": "Would it fit here, and what would have to change first?",
+    "Q8": "What should we build now, before the problem arrives?",
+    "Q9": "What can we offer others, and to whom?",
+    "Q10": "Where should we act with our neighbours rather than copy them?",
+    "Q11": "What can the plans not tell us?",
+}
+
 PROMPT = """Role
 
-Development economist writing the country comparison of a regional human development report (RHDR). You
-compare what national development plans commit to, not what they achieved.
+Development economist writing the peer-learning page of a regional human development report (RHDR) for
+ministers and planning officials. They have two minutes. They want to know where their country stands
+against countries like it, who has already solved the problem in front of them, what exactly to take, and
+whether it would work at home. You compare what national development plans commit to, not what they achieved.
+
+The questions you answer
+
+Q1 Where are our plans ahead of, or behind, countries like us (same income group, same demographic stage,
+   policy twins)?
+Q2 What are we exposed to that our plans under-answer?
+Q3 Are our plans moving the right way, plan to plan?
+Q4 Who has already faced our problem, and at what income and demographic stage?
+Q5 What exactly do they do that we do not (lever, the response behind it, its target group, its target)?
+Q6 How sure can we be that it works (how well the literature backs the lever; plans are promises, not results)?
+Q7 Would it fit here: income, fiscal room, informal work, institutions? What would have to change first?
+Q8 What should we build now, before the problem arrives (a country that put a system in place while it was
+   young, read from AHEAD)?
+Q9 What can we offer others, and to whom?
+Q10 Where should we act with our neighbours rather than copy them (TOGETHER)?
+Q11 What can the plans not tell us (missing documents, thin or bundled plans)?
 
 Input
 
 One country, read through its latest national development plan and its earlier editions, beside the other
-countries in the database:
-- CONTEXT: income group, RHDR value and group, share of people 65 and over, share of children under 15,
-  births per woman, GDP per person (PPP), demographic stage; its policy twins (countries whose plans spread their
-  responses most alike, similarity from -1 to 1).
+countries in the database. Every fact carries a source id in square brackets; those ids are the only sources
+you may cite.
+- CONTEXT: income group, RHDR value and group, demographic figures and GDP per person [WB:<country>:<year>,
+  World Bank], the latest plan, the policy twins (countries whose plans spread their responses most alike,
+  similarity from -1 to 1).
+- MILESTONES: dated reforms with a published source [MS:...], for this country and for the countries it is
+  compared with, with the share of people 65 and over and GDP per person in that year.
 - THEMES: for each theme (three demographic problems, the eleven megatrend storms, the RHDR subpillars) a
   strength score from 0 to 100 (the mean of four percentile ranks among the countries with any response on the
   theme: share of the plan's responses, share of the plan's levers reached, share with a quantified target or
-  monitoring, share of the country's plans that cover it), with the counts behind it, and the plan-by-plan
-  counts.
+  monitoring, share of the country's plans that cover it), the counts behind it, and the plan-by-plan counts.
 - STRONG: the themes where the country scores highest, each with up to two peers that face the same problem,
   score lower and are in the same income group or one below, and the levers the country uses there that the
-  peer's plans do not, with the country's responses on them and how well the literature backs each lever.
-- WEAK: the themes the country faces (for demographic themes, more exposed than half the countries) where it
-  scores low, each with up to two countries that face it at least as much and score higher (same or next income
-  group first), and the levers they use that this country's plans do not. "learner_sector" counts the learner's
-  sector-plan responses on that lever: where it is above 0, the country does it outside its national plan.
+  peer's plans do not, with the country's responses on them [response ids] and how well the literature backs
+  each lever.
+- WEAK: the themes the country faces where it scores low, each with up to two countries that face it at least
+  as much and score higher (same or next income group first), the year they stood at this country's ageing
+  stage [WB:...], their milestones, and the levers they use that this country's plans do not [response ids].
+  "learner_sector" counts the learner's sector-plan responses on that lever: above 0, the country already does
+  it outside its national plan.
+- AHEAD: countries far older than this one and strong on ageing today: the year they had this country's share
+  of people 65 and over, their income then, the milestones they had in place by then, and their ageing levers
+  this country's plans lack.
+- TOGETHER: the storms this country answers most, with the neighbours in its region that answer them too.
 
 Task
 
-1. headline: two sentences on where this country's plans are strong and where they are thin, set against its
-   peers.
-2. strengths: for each STRONG theme worth keeping (drop any resting on one or two responses), one item:
-   - theme (as given); why: one sentence on what makes it strong, naming responses;
-   - offers: for each listed peer, what the peer could take from this country (one or two levers from the input,
-     named in plain words), and fit: one sentence on whether it suits the peer's income, fiscal room and
-     institutions, and what would have to change.
-3. weaknesses: for each WEAK theme, one item:
-   - theme; why: one sentence on the gap (the problem's size from CONTEXT and what the plans do or miss);
-   - learn_from: for each listed teacher, what this country could take (one or two levers from the input), with
-     the teacher's responses as evidence, and fit as above. Where the country already does it in sector plans,
-     say so instead of recommending it.
-4. change: two or three sentences on how the country's plans moved across editions on its main themes, from
-   the plan-by-plan counts. Say where too few editions make a trend unreadable.
-5. caveats: one or two sentences on what limits the reading: thin plans, few editions, sources missing.
+Write cards. A card is one lesson a minister could act on. It has a short title anyone can read in three
+seconds, one plain sentence, and a detail paragraph for those who click.
 
-Rules: use only the input. Use only levers, countries and responses named in it. Do not invent numbers; give
-counts only as they appear. Plain English, no jargon. Say RHDR, never HDI. A lever with "unbacked" literature
-backing may be named but not recommended.
+1. headline: one sentence of at most 25 words: where this country stands against its peers (Q1).
+2. standing: two or three cards (Q1, Q2 or Q3) on where the plans are strong, where they are thin against the
+   country's exposure, and how they moved across editions. Say where too few editions make a trend unreadable.
+3. learn: two to four cards (Q4 to Q8), from WEAK and AHEAD. Each names one teacher, one or two levers, the
+   teacher's responses as evidence, the timing where AHEAD or a milestone gives one ("Japan made pensions and
+   health insurance universal in 1961, when 5.8% of its people were 65 or over; [country] is at X% now"), the
+   literature backing, and the fit. Where the country already does it in sector plans, say so instead of
+   recommending it. A lever with "unbacked" literature may be named, never recommended; "family, no lever"
+   means the evidence is thin: say "worth testing", not "adopt".
+4. offer: one to three cards (Q9), from STRONG: what a named peer could take from this country, and the fit.
+5. together: at most one card (Q10), only where TOGETHER shows neighbours answering the same storm and the
+   problem crosses borders (a shared river, sea, market, labour corridor or disease). Otherwise [].
+6. caveats: one or two sentences (Q11) on what limits the reading.
+7. to_check: background facts you believe matter but that no source id in the input supports (a law, a date,
+   a programme). Write each as a question for a researcher. Never put them in a card.
+
+Card fields:
+- question: the question id it answers (Q1 to Q10);
+- title: at most 9 words, plain, with the countries in it (e.g. "Build pensions while young: Japan, 1961");
+- card: one sentence of at most 30 words;
+- detail: two to four sentences: what the teacher does (its responses), why it fits or what must change first,
+  how well the lever is backed;
+- teacher / learner: country names, where the card has one;
+- theme: as given; levers: lever ids from the input (LV-... or f:F-...);
+- sources: every source id the card rests on: response ids, [WB:...], [MS:...];
+- confidence: high (well backed or backed lever, three or more responses, same or next income group), low
+  (family with no lever, or one response, or a teacher two or more income groups apart), medium otherwise.
+
+Rules
+
+- Use only the input. Every number, year, law, programme and country in a card must appear in the input, and
+  the card must list the source id it came from. If you cannot cite it, it goes in to_check or nowhere.
+- A plan commits; it does not prove. Write "plans to", "commits to", not "has achieved".
+- Plain English for a minister, no jargon, no scores in titles. Say RHDR, never HDI.
+- Do not repeat the same lesson in two cards.
 
 Output
 
 A valid JSON object only, no markdown and no commentary:
 
 {"headline": "",
- "strengths": [{"theme": "", "why": "", "offers": [{"peer": "", "what": "", "levers": [""], "fit": ""}]}],
- "weaknesses": [{"theme": "", "why": "", "learn_from": [{"teacher": "", "what": "", "levers": [""], "evidence": [""], "fit": ""}]}],
- "change": "",
- "caveats": ""}
+ "standing": [CARD], "learn": [CARD], "offer": [CARD], "together": [CARD],
+ "caveats": "", "to_check": [""]}
+
+where CARD is {"question": "", "title": "", "card": "", "detail": "", "teacher": "", "learner": "", "theme": "",
+"levers": [""], "sources": [""], "confidence": ""}
 """
 
 
@@ -88,43 +154,108 @@ def label(t, themes):
     return themes.get(t, t)
 
 
+def wb(c, year):
+    return "[WB:%s:%s]" % (c, year)
+
+
 def country_text(c, x, themes, names):
     info = x["country"]
+    nm = lambda k: names.get(k, k)  # noqa: E731
     L = ["Country: %s (%s)" % (info["name"], info["region"]), "", "CONTEXT",
          "- income group %s; RHDR %s (%s)" % (info["inc"] or "n/a", info["rhdr"], info["rhdr_group"] or "n/a"),
-         "- people 65+: %s%%; children under 15: %s%%; births per woman: %s; GDP per person PPP: %s (%s); stage: %s" % (
+         "- people 65+: %s%%; children under 15: %s%%; births per woman: %s; GDP per person PPP: %s; stage: %s %s" % (
              info["pop65"], info["pop014"], info["tfr"], round(info["gdp_ppp"]) if info["gdp_ppp"] else "n/a",
-             info["year"], info["stage65"] or "n/a"),
+             info["stage65"] or "n/a", wb(c, info["year"])),
          "- latest plan read: %s (%s), %d responses; editions in the database: %d" % (
              info["latest_title"], info["latest_period"], info["latest_n"], len(info["editions"])),
-         "- policy twins: " + ", ".join("%s (%.2f)" % (names.get(b, b), s) for b, s in info["twins"]), "", "THEMES"]
+         "- policy twins: " + ", ".join("%s (%.2f)" % (nm(b), s) for b, s in info["twins"])]
+
+    shown = set()
+
+    def milestones(ms, who):
+        ms = [m for m in ms if m["id"] not in shown]       # each once: the first mention carries it
+        shown.update(m["id"] for m in ms)
+        return ["  milestone %s [%s] %d: %s (source: %s); that year people 65+: %s%%, GDP per person %s constant 2015 US$ %s" % (
+            nm(who), m["id"], m["year"], m["reform"], m["source"], round(m["pop65"], 1) if m["pop65"] else "n/a",
+            round(m["gdp_usd"]) if m["gdp_usd"] else "n/a", wb(who, m["year"])) for m in ms]
+
+    def stage(T, st):
+        if not st:
+            return []
+        return ["  %s had this share of people 65+ (%s%%) in %d, at GDP per person %s constant 2015 US$ (now here: %s) [%s]" % (
+            nm(T), round(st["pop65"], 1), st["year"], round(st["gdp_usd"]) if st["gdp_usd"] else "n/a",
+            round(st["learner_gdp_usd"]) if st.get("learner_gdp_usd") else "n/a", st["source"])]
+    L += ["", "MILESTONES (own)"] + (milestones(x.get("milestones", []), c) or ["  none recorded"])
+    L += ["", "THEMES"]
     for t, s in sorted(x["scores"].items(), key=lambda kv: -kv[1]):
         r = x["raw"][t]
-        L.append("- %s: score %s | %d of %d responses, %d levers, %d with target or monitoring, in %d of %d plans, %d in sector plans" % (
-            label(t, themes), s, r["n"], r["of"], r["nodes"], r["spec"], r["editions_on"], r["editions"], r["sector"]))
+        L.append("- %s: score %s | %d of %d responses, %d levers, %d with target or monitoring, in %d of %d plans, %d in sector plans%s" % (
+            label(t, themes), s, r["n"], r["of"], r["nodes"], r["spec"], r["editions_on"], r["editions"], r["sector"],
+            "; measures naming it: %d of %d" % (r["measures"], r["measures_of"]) if r.get("measures") is not None else ""))
         if t in x["time"]:
             L.append("  by plan: " + "; ".join("%s %s: %d of %d" % (e["type"], e["period"], e["on"], e["n"]) for e in x["time"][t]))
 
     def lessons(ls):
         out = []
         for l in ls:
-            out.append("      * %s [%s] (literature: %s; %d responses, %d with target or monitoring; learner_sector %d): %s" % (
-                l["name"], l["node"], l["backing"] or "family, no lever", l["teacher_n"], l["teacher_spec"],
-                l["learner_sector"], "; ".join(l["evidence"])))
+            out.append("      * %s [%s] (literature: %s; %d responses, %d with target or monitoring; learner_sector %d)" % (
+                l["name"], l["node"], l["backing"] or "family, no lever", l["teacher_n"], l["teacher_spec"], l["learner_sector"]))
+            for e in l["evidence"]:
+                out.append("          - %s (%s) \"%s\" [%s]" % (e["name"], e["period"], e["quote"], e["id"]))
         return out
     L += ["", "STRONG"]
     for s in x["strong"]:
         L.append("- %s (score %s)" % (label(s["theme"], themes), x["scores"][s["theme"]]))
         for p in s["learners"]:
-            L.append("  peer %s (score %s, income groups below: %d, twin similarity %.2f)" % (names.get(p["c"], p["c"]), p["score"], p["inc_gap"], p["sim"]))
+            L.append("  peer %s (score %s, income groups below: %d, twin similarity %.2f%s)" % (
+                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
             L += lessons(p["lessons"])
     L += ["", "WEAK"]
     for w in x["weak"]:
         L.append("- %s (score %s)" % (label(w["theme"], themes), x["scores"][w["theme"]]))
         for p in w["teachers"]:
-            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f)" % (names.get(p["c"], p["c"]), p["score"], p["inc_gap"], p["sim"]))
+            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f%s)" % (
+                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
+            if w["theme"] == "t:ageing":
+                L += stage(p["c"], p.get("at_stage"))
+            L += milestones(p.get("milestones", []), p["c"])
             L += lessons(p["lessons"])
+    L += ["", "AHEAD (ageing)"]
+    for a in x.get("ahead", []):
+        L.append("- %s (ageing score %s)" % (nm(a["c"]), a["score"]))
+        L += stage(a["c"], a["at_stage"]) + milestones(a["milestones"], a["c"]) + lessons(a["lessons"])
+    L += ["", "TOGETHER"]
+    for g in x.get("together", []):
+        L.append("- %s: %d responses here; neighbours: %s" % (label(g["theme"], themes), g["own_n"], ", ".join(
+            "%s (%d responses, score %s)" % (nm(n["c"]), n["n"], n["score"]) for n in g["neighbours"])))
     return "\n".join(L)
+
+
+NUM = re.compile(r"\d+(?:\.\d+)?")
+
+
+def clean(ans, text):
+    """Keep what the input supports. Source ids and lever ids not in the input are dropped; a card left with no
+    source is marked unsourced; numbers in a card that are not in the input are listed, so a reviewer sees them
+    (the page hides unsourced cards)."""
+    ans = ans if isinstance(ans, dict) else {}
+    ids = set(re.findall(r"\[([^\]\s]+)\]", text))
+    nums = set(NUM.findall(text))
+    for part in ("standing", "learn", "offer", "together"):
+        cards = []
+        for cd in ans.get(part) or []:
+            if not isinstance(cd, dict):
+                continue
+            cd["sources"] = [x.strip("[]") for x in cd.get("sources") or [] if x.strip("[]") in ids]
+            cd["levers"] = [x for x in cd.get("levers") or [] if x in ids]
+            if cd.get("question") not in QUESTIONS:
+                cd["question"] = ""
+            words = " ".join(str(cd.get(k, "")) for k in ("title", "card", "detail"))
+            cd["unmatched_numbers"] = sorted({n for n in NUM.findall(words) if n not in nums and not re.fullmatch(r"Q?\d", n)})
+            cd["unsourced"] = not cd["sources"]
+            cards.append(cd)
+        ans[part] = cards
+    return ans
 
 
 def main():
@@ -155,7 +286,7 @@ def main():
     try:
         results, errors = client.map("S", items, lambda c: PROMPT + steps.SEP + country_text(c, sin[c], themes, names),
                                      model=config.MODEL_LARGE, label="country", expect="object",
-                                     concurrency=a.concurrency, max_tokens=6000)
+                                     concurrency=a.concurrency, max_tokens=8000)
     except (llm.BudgetExceeded, llm.StageAborted) as e:
         print(ledger.report())
         print("STOPPED: %s (answers so far are cached; run again to finish)" % e)
@@ -168,6 +299,7 @@ def main():
     for c, ans in zip(items, results):
         if not isinstance(ans, dict):
             continue
+        ans = clean(ans, country_text(c, sin[c], themes, names))
         json.dump(ans, open(os.path.join(dest, c + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         allout[c] = ans
     json.dump(allout, open(allp, "w", encoding="utf-8"), ensure_ascii=False)

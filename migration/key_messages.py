@@ -54,7 +54,7 @@ def chains(rows, budget):
                                  "budget_bn": {}})
         n = int(r["n_mentions"] or 1)
         c["mentions"] += n
-        c["strategies"].append({"name": r["name"], "mentions": n, "lever": r["lever"],
+        c["strategies"].append({"id": r["strategy_id"], "name": r["name"], "mentions": n, "lever": r["lever"],
                                 "instrument": r.get("instrument_label") or r.get("instrument", ""), "target": r["target_label"] or r["target_group"],
                                 "risks": json.loads(r["related_risks"] or "[]"),
                                 "orientation": r["response_orientation"]})

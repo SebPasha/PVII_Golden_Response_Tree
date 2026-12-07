@@ -1,5 +1,5 @@
 {
- "_note": "Hand-written readings of the four case studies (3 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py).",
+ "_note": "Hand-written readings of the four case studies (3 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Any fact from outside the plans (a law, a date) must come from reform_milestones.csv, with its source, and be listed under 'sources'.",
  "cases": {
   "thailand-japan": {
    "title": "Thailand and Japan: ageing before rich",
@@ -16,23 +16,37 @@
     "Help households save for old age: Japan's household asset formation and pension fund management (financial sector lever, backed); Thailand's 13th plan only 'encourages retirement savings'."
    ],
    "adds_up": "Mostly. Every Japanese item the tool surfaces is a real current policy (care fee revisions, care worker pay, pension revision, dementia, older workers), and Thailand's items match its known programmes (elderly welfare, retirement savings, social insurance for informal workers, long-term care under universal health coverage). Three things distort it: Thailand's 13th plan bundles about a dozen ageing measures into 3 broad responses, so counting responses undercounts it; its National Plan on the Elderly is missing, so Thailand looks weaker than it is; and Japan is read only through three annual Basic Policies with no sector plans, so its founding reforms (care insurance from 2000) are taken for granted rather than shown.",
-   "gaps": ["Thailand: 3rd National Plan on the Elderly (2023-2037)", "Japan: General Principles Concerning Measures for the Ageing Society (2024)", "Japan, for a stage-matched comparison: Gold Plan (1989, 1994) and the Long-Term Care Insurance Act (1997)"]
+   "gaps": [
+    "Thailand: 3rd National Plan on the Elderly (2023-2037)",
+    "Japan: General Principles Concerning Measures for the Ageing Society (2024)",
+    "Japan, for a stage-matched comparison: Gold Plan (1989, 1994) and the Long-Term Care Insurance Act (1997)"
+   ]
   },
   "bangladesh-japan": {
    "title": "Bangladesh and Japan: youth bulge against ageing",
-   "headline": "Opposite ends of the transition: 28% of Bangladeshis are under 15, against 11% in Japan. Bangladesh's latest plan is among the strongest on youth jobs (3rd of 47), and Japan's is the strongest on ageing. Japan is not the teacher on youth; its lesson for Bangladesh is timing: Japan made pensions and health insurance universal in 1961, at about Bangladesh's share of older people today.",
+   "headline": "Opposite ends of the transition: 28% of Bangladeshis are under 15, against 11% in Japan. Bangladesh's latest plan is among the strongest on youth jobs (3rd of 47), and Japan's is the strongest on ageing. Japan is not the teacher on youth; its lesson for Bangladesh is timing: Japan made pensions and health insurance universal in 1961, when 5.8% of its people were 65 or over; Bangladesh is at 6.7% today.",
    "shows": [
     "Youth strength: Bangladesh 77 (3rd of 47), Japan 51 (24th). Bangladesh's youth responses rise to 35 of 554 in the 2026-2031 plan (from 21 in 2011-2015): skills and vocational training, overseas employment, youth entrepreneurship, labour-market information.",
     "Ageing strength: Japan 83 (1st), Bangladesh 72 (6th). Bangladesh's latest plan already has 15 ageing responses: the universal pension scheme for private-sector workers, elderly and palliative care, caregiver training.",
     "Japan had Bangladesh's share of people 65 and over (6.7%) in 1967; its GDP per person then was about six times Bangladesh's today (constant US dollars)."
    ],
    "lessons": [
-    "Build the old-age system while the population is young: universal pensions and health insurance before ageing (Japan 1961). Bangladesh's 2026-2031 plan starts on this; the lesson is to fund and extend it, especially to informal workers.",
+    "Build the old-age system while the population is young: universal pensions and health insurance before ageing (Japan 1961, per Japan's health ministry; Japan's 2026 Basic Policy still commits to 'maintain universal health insurance and universal pensions'). Bangladesh's 2026-2031 plan starts on this; the lesson is to fund and extend it, especially to informal workers.",
     "Plan the care workforce early: Japan's plans now struggle to train and keep care workers; Bangladesh's caregiver training is a start.",
     "The other way round, little transfers: Japan's youth responses are about child protection, child-rearing and regional revitalisation, a different problem from youth jobs."
    ],
    "adds_up": "Yes for Bangladesh: its youth and skills emphasis matches its demographic-dividend strategy, and the ageing items (universal pension scheme from 2023) are real. As a pair it works as a timeline, not a teacher and learner. Some youth matches in Bangladesh's sector plans come from the climate adaptation plan (youth volunteering), which is wide.",
-   "gaps": ["Bangladesh: National Youth Policy (2017)", "Bangladesh: National Population Policy (2012)", "Japan: Children's Future Strategy (2023)"]
+   "gaps": [
+    "Bangladesh: National Youth Policy (2017)",
+    "Bangladesh: National Population Policy (2012)",
+    "Japan: Children's Future Strategy (2023)"
+   ],
+   "sources": [
+    "Japan 1961: Ministry of Health, Labour and Welfare, Social Security in Japan, https://www.mhlw.go.jp/www1/english/ssp_in_j/services/3rd.html (reform_milestones.csv: japan-1961-uhc-pension)",
+    "Shares of people 65 and over: World Bank WDI SP.POP.65UP.TO.ZS (Japan 1961 5.8%, 1967 6.7%; Bangladesh 2025 6.7%), country_context.csv",
+    "Japan's commitment today: Basic Policy 2026, p.32, 'Maintain universal health insurance and universal pensions.' (japan_ndp_2026-2026#pv2r3547)",
+    "Bangladesh universal pension: Universal Pension Management Act 2023 (reform_milestones.csv: bangladesh-2023-upension)"
+   ]
   },
   "thailand-bangladesh": {
    "title": "Thailand and Bangladesh: closest policy twins",
@@ -48,7 +62,10 @@
     "Long-term care: Bangladesh's plan adds elderly and palliative care with no named way to pay for it; Thailand runs care for dependent older people through its universal health coverage scheme, a model worth studying."
    ],
    "adds_up": "Partly. The twin finding holds and supports pairing them. On ageing the response count points the wrong way (the younger country seems to cover it more) and the measure count puts it right: Thailand's 13th plan is short and bundles measures, and its elderly plan is missing. On youth the gap is real on both counts (0.4% of Thailand's measures against 2.4% of Bangladesh's).",
-   "gaps": ["Thailand: 3rd National Plan on the Elderly (2023-2037)", "Thailand: National Youth Development Plan (2023-2027)"]
+   "gaps": [
+    "Thailand: 3rd National Plan on the Elderly (2023-2037)",
+    "Thailand: National Youth Development Plan (2023-2027)"
+   ]
   },
   "china-japan": {
    "title": "China and Japan: the classic pair",
@@ -65,7 +82,10 @@
     "China to Japan: moving state capital into pension funds and building a silver economy industry, both on a scale Japan does not attempt."
    ],
    "adds_up": "Yes. The Chinese items match known policy (retirement age delay from 2025, long-term care insurance pilots, the 2024 silver economy guideline, childcare subsidies), and the trend over four plans is real. As with Thailand, Japan's own founding reforms are older than its plans in the database, so the comparison shows what Japan does now, not what it did at China's stage.",
-   "gaps": ["China: 14th Five-Year Plan for National Ageing and Elderly Care Services (2021-2025)", "Japan: General Principles Concerning Measures for the Ageing Society (2024)"]
+   "gaps": [
+    "China: 14th Five-Year Plan for National Ageing and Elderly Care Services (2021-2025)",
+    "Japan: General Principles Concerning Measures for the Ageing Society (2024)"
+   ]
   }
  }
 }
