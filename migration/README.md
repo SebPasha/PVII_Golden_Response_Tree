@@ -16,8 +16,8 @@ Python 3.9+ and `pip install -r ../requirements.txt`.
     ./run_migration.sh
 
 This takes about two minutes and makes no model calls. It uses the mapping and instrument answers from the paid runs, which are saved in
-`run/`. The page lands in `../data/migration_out/page/index.html`, with `rows_*.js` and `detail/` beside it;
-keep those together when you publish it.
+`run/`. The page lands in `../data/migration_out/page/index.html`, with `rows_*.js`, `detail/` and the app files
+(`manifest.webmanifest`, `sw.js`, `icon*`) beside it; keep those together when you publish it.
 
 To redo the paid steps as well (gpt-5.4 through Azure, keys in `workflow/.env` as in the main README):
 
@@ -85,13 +85,20 @@ source and year, and marks the periods that are guessed.
 
 The shared copy is GitHub Pages: the `gh-pages` branch of this repo serves
 https://sebpasha.github.io/PVII_Golden_Response_Tree/ (note: anyone with the link can open it). To update it, copy
-`index.html`, `rows_*.js` and `detail/` from `../data/migration_out/page/` onto that branch, remove any
-`detail/*.js` the new build no longer writes, and push.
+`index.html`, `rows_*.js`, `detail/`, `manifest.webmanifest`, `sw.js` and the `icon*` files from
+`../data/migration_out/page/` onto that branch, remove any `detail/*.js` the new build no longer writes, and push.
+
+On a phone the page works as an app: a tab bar at the bottom, the selection panel as a sheet that slides up, a tree
+and plant that pan and pinch-zoom, and the details table as cards. From the GitHub Pages link it can be added to the
+home screen (Safari: Share, then Add to Home Screen; Chrome: Install app) and then opens full screen and keeps working
+offline for whatever was already opened. The app files are in `app/`; `viewer.py` copies them beside the page and
+names the offline cache after the build, so a phone picks up a new page the next time it is opened online.
 
 ## What is in the folder
 
 - `pv2_data/`: the earlier run's data the scripts read (see above).
 - `added/`: countries run through the current workflow, one folder of plan outputs each (step above).
+- `app/`: what makes the page installable on a phone (manifest, icons, `sw.js` for the offline cache).
 - `run/`: the mapping and instrument answers of the paid runs (`mapping*.csv`, `instrument*.csv`,
   run reports `mapping_run*.json`).
 - `plans.csv`, `placement_summary.csv`: the national-plan outputs of the last build, for reference.

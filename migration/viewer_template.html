@@ -1,5 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
 <meta charset="utf-8">
 <title>Mother Tree World</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#edf1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111914" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Golden Tree">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -562,6 +574,142 @@ details.more-txt > summary { cursor: pointer; font-size: 12.5px; color: var(--mu
 .bgfact { font-size: 12.5px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 6px; margin-top: 6px }
 .bgfact b { color: var(--economy) }
 sup.bg { color: var(--economy); font-weight: 600 }
+
+/* Phone (December 2026): the page as an app. A tab bar at the bottom, the selection panel as a sheet that slides up,
+   a tree and plant that pan and pinch-zoom in their own box, and the details table as cards. Above 700px nothing changes. */
+.mode .ico, .mode .sh, .sheet-h, .zctl, #install { display: none }
+@media (max-width: 700px) {
+  body { font-size: 14.5px; padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px));
+    padding-top: max(10px, env(safe-area-inset-top, 0px)); padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)) }
+  .wrap { gap: 10px; grid-template-columns: minmax(0, 1fr) }
+  .wrap > *, .outline, .tl, .ctry, .panel, #side, .rg-one, .km, .cp-case { min-width: 0 }
+  .outline, .tl, .ctry, .panel, #side, .rg-one, .km { grid-template-columns: minmax(0, 1fr) }
+  h1 { font-size: 24px }
+  h2 { font-size: 18px }
+  header { gap: 8px }
+  header .sub { font-size: 13px }
+  .counts { gap: 14px; flex-wrap: wrap }
+  .counts b { font-size: 18px }
+  .banner { font-size: 12.5px; padding: 8px 12px }
+  #install { display: inline-flex; gap: 6px; align-items: center; font: 500 13px var(--body); color: var(--ink); background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 999px; padding: 6px 12px }
+  #install[hidden] { display: none }
+  /* inputs at 16px, so iOS does not zoom the page when one is focused */
+  input, select, textarea { font-size: 16px !important }
+  .rchip, .cloud { min-height: 34px; padding-top: 6px; padding-bottom: 6px }
+  .clear { padding: 6px 2px }
+  /* tab bar */
+  .modes { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; flex-wrap: nowrap; justify-self: stretch; max-width: none;
+    border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 4px max(6px, env(safe-area-inset-right, 0px)) calc(4px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
+    background: color-mix(in srgb, var(--surface) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px) }
+  .mode { flex: 1 1 0; min-width: 0; display: grid; justify-items: center; gap: 2px; padding: 6px 2px 4px; min-height: 52px; font: 500 11px var(--body); border-radius: 10px }
+  .mode .lg { display: none }
+  .mode .sh { display: block; white-space: nowrap }
+  .mode .ico { display: block; width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+  .mode[aria-selected="true"] { background: var(--gold-soft); color: var(--ink) }
+  .mode[aria-selected="true"] .ico { stroke: var(--gold); stroke-width: 2 }
+  /* chip rows scroll sideways instead of wrapping into many lines */
+  #srcs, #regions, #grpf, .storms, #aud-src, #aud-reg, #cp-cases, #cp-pick { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px }
+  #srcs::-webkit-scrollbar, #regions::-webkit-scrollbar, #grpf::-webkit-scrollbar, .storms::-webkit-scrollbar { display: none }
+  #srcs > *, #regions > *, #grpf > *, .storms > *, #aud-src > *, #aud-reg > *, #cp-cases > *, #cp-pick > * { flex: none }
+  .tl { padding: 10px 12px }
+  .cfilt select, .aud-bar select { max-width: 100%; min-width: 0 }
+  .cfilt label { max-width: 100%; min-width: 0 }
+  .cfilt label select { flex: 1 1 auto }
+  .tools #q { width: 100% }
+  /* tree and plant: a box that pans with one finger and zooms with two (or the buttons) */
+  .main { gap: 10px }
+  .canvas, .zw { position: relative }
+  .canvas { overflow: visible }
+  .zbox { overflow: auto; max-height: 68vh; max-height: 68dvh; touch-action: pan-x pan-y; overscroll-behavior: contain; -webkit-overflow-scrolling: touch }
+  .zbox svg, .main.cmode .zbox svg { min-width: 0 !important; max-height: none !important }
+  .zctl { display: flex; position: absolute; right: 8px; bottom: 8px; z-index: 5; gap: 4px }
+  .zctl button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 92%, transparent);
+    color: var(--ink); font: 600 18px/1 var(--body); box-shadow: 0 1px 4px rgba(0,0,0,.12) }
+  .zctl button.fit { font-size: 11px; font-weight: 500 }
+  .forest { padding: 10px 10px 8px }
+  .forest .fl { font-size: 15px }
+  .forest .zctl button { background: rgba(6,17,13,.85); color: #f1d58a; border-color: #2c3a31 }
+  /* the selection panel (and, in a country, the families-by-plan table) as a bottom sheet */
+  #side { position: fixed; left: 0; right: 0; top: auto; bottom: calc(61px + env(safe-area-inset-bottom, 0px)); z-index: 30; max-height: none; overflow: auto; overscroll-behavior: contain;
+    background: var(--surface); border-top: 1px solid var(--line); border-radius: 16px 16px 0 0; box-shadow: 0 -6px 24px rgba(0,0,0,.16); padding: 0 10px 12px; gap: 6px }
+  body.sheet-open #side { max-height: 72vh; max-height: 72dvh }
+  body:not(.sheet-open) #side > :not(.sheet-h) { display: none !important }
+  .sheet-h { display: flex; position: sticky; top: 0; z-index: 2; width: 100%; align-items: center; gap: 10px; background: var(--surface); border: 0; padding: 14px 4px 10px;
+    font: 600 14px var(--body); color: var(--ink); text-align: left; touch-action: none }
+  .sheet-h::before { content: ""; position: absolute; left: 50%; top: 5px; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: var(--line) }
+  .sheet-h span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+  .sheet-h b { font: 500 12px var(--mono); color: var(--muted) }
+  #side .panel { border: 0; padding: 4px 2px; background: none }
+  #side #ctable { border: 0; padding: 4px 0 }
+  .side #ct th:first-child, .side #ct td:first-child, #ct th:first-child, #ct td:first-child { min-width: 9.5rem; max-width: 12rem }
+  .outline { padding: 12px 12px; border-radius: 10px }
+  /* regional messages */
+  .kpis { gap: 8px }
+  .kpi { padding: 8px 10px }
+  .kpi b { font-size: 21px }
+  .kpi span { font-size: 12px }
+  .rg-top .rg-map svg { height: auto }
+  .rg-pick { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 8px }
+  .rg-pick select { width: 100% }
+  .km-row { grid-template-columns: 1.8em minmax(0, 1fr); gap: 4px 8px; padding: 10px }
+  .km-row .bar, .km-row .pc { grid-column: 2 }
+  .km-wrap .km { margin-left: 0 }
+  .km-lanes { grid-template-columns: minmax(0, 1fr) }
+  .rg-bar { grid-template-columns: minmax(80px, 8.5em) minmax(0, 1fr) 2.8em 2.4em; gap: 6px }
+  .rg-lean li { grid-template-columns: minmax(0, 1fr) auto }
+  .rg-lean li .ab { grid-column: 1 / -1 }
+  .sc-row { grid-template-columns: minmax(0, 1fr) }
+  .sc-key { grid-column: 1 }
+  .rg-msg, .rg-comp { padding-left: 16px }
+  /* comparator */
+  .cp-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
+  .cp-card { padding: 10px }
+  .cp-docs { grid-template-columns: minmax(0, 1fr) }
+  .cp-case { padding: 10px 12px }
+  .cp-tl { grid-template-columns: minmax(0, 1fr) }
+  /* details table: one card per response, sort buttons in a row that scrolls */
+  #details .ct-scroll { overflow: visible }
+  #dt, #dt thead, #dt tbody { display: block; width: 100% }
+  #dt thead tr { display: flex; gap: 4px 14px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; border-bottom: 1px solid var(--line) }
+  #dt thead th { border: 0; padding: 4px 0; flex: none }
+  #dt thead button { padding: 6px 0 }
+  #dt tr.dr { display: flex; flex-wrap: wrap; gap: 3px 10px; padding: 10px 2px; border-bottom: 1px solid var(--line) }
+  #dt tr.dr td { display: block; border: 0; padding: 0; min-width: 0 !important; max-width: none !important; font-size: 12px; color: var(--muted); white-space: normal }
+  #dt tr.dr td[data-k="name"] { flex: 1 1 100%; order: -1; font-size: 14px; color: var(--ink) }
+  #dt tr.dr td[data-k="fam"], #dt tr.dr td[data-k="lev"], #dt tr.dr td[data-k="why"], #dt tr.dr td[data-k="bud"] { flex: 1 1 100%; color: var(--ink); font-size: 12.5px }
+  #dt tr.dr td[data-k="lev"]:not(:empty)::before { content: "Lever · "; color: var(--muted) }
+  #dt tr.dr td[data-k="bud"]:not(:empty)::before { content: "Budget · "; color: var(--muted) }
+  #dt tr.dr td[data-k="lev"]:empty, #dt tr.dr td[data-k="bud"]:empty { display: none }
+  #dt tr.dr td[data-k="obj"], #dt tr.dr td[data-k="tgt"], #dt tr.dr td[data-k="ins"], #dt tr.dr td[data-k="sector"], #dt tr.dr td[data-k="gfam"],
+  #dt tr.dr td[data-k="also"], #dt tr.dr td[data-k="ori"], #dt tr.dr td[data-k="urg"], #dt tr.dr td[data-k="st"], #dt tr.dr td[data-k="n"] { display: none }
+  #dt tr.dx, #dt tr.dx > td { display: block; padding: 10px 8px 12px }
+  #dt tbody > tr:not(.dr):not(.dx) { display: block }
+  .psgt { display: block; overflow-x: auto }
+  .psgt td.ev { min-width: 14rem }
+  .dt-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px }
+  .dt-tools #dt-q { grid-column: 1 / -1; width: 100% }
+  .dt-tools select { width: 100% }
+  .dt-pager { gap: 10px }
+  .dt-pager button { padding: 8px 4px }
+  /* timeline */
+  /* header: the intro on the first tab, the reading guide with the tree, the counts not at all (the tiles have them) */
+  header .counts { display: none }
+  body:not([data-mode="regional"]) header .sub, body[data-mode="regional"] header details.how, body[data-mode="compare"] header details.how,
+  body[data-mode="audit"] header details.how { display: none }
+  body:not([data-mode="regional"]) header h1 { font-size: 20px }
+  /* tiles in one row that scrolls */
+  .kpis { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding-bottom: 2px }
+  .kpis::-webkit-scrollbar { display: none }
+  .kpi { scroll-snap-align: start }
+  .cfilt .grp { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100% }
+  .cfilt .grp > * { flex: none }
+  .forest .zctl { position: static; justify-content: flex-end; margin-top: 6px }
+  .cp-docs label { grid-template-columns: auto minmax(0, 1fr) }
+  .cp-docs label small { grid-column: 2 }
+  #aud-tlbox { display: flex; align-items: flex-start }
+  #aud-tl-lab { display: block; position: sticky; left: 0; z-index: 1; flex: none; box-shadow: 3px 0 6px -3px rgba(0,0,0,.18) }
+  #aud-tl { flex: none }
+}
 </style>
 
 <div class="wrap">
@@ -574,15 +722,16 @@ sup.bg { color: var(--economy); font-weight: 600 }
       <details class="how"><summary>How to read the tree</summary><p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
     </div>
     <div class="counts" id="counts"></div>
+    <button type="button" id="install" hidden>Install the app</button>
   </header>
 
   <section class="ctry" id="ctry">
     <div class="modes" role="tablist" aria-label="View">
-      <button type="button" class="mode" id="m-reg" role="tab" aria-selected="true">Regional messages</button>
-      <button type="button" class="mode" id="m-world" role="tab" aria-selected="false">Mother tree</button>
-      <button type="button" class="mode" id="m-ctry" role="tab" aria-selected="false">Country explorer</button>
-      <button type="button" class="mode" id="m-cmp" role="tab" aria-selected="false">Comparator</button>
-      <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false">Timeline</button>
+      <button type="button" class="mode" id="m-reg" role="tab" aria-selected="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="lg">Regional messages</span><span class="sh" aria-hidden="true">Regions</span></button>
+      <button type="button" class="mode" id="m-world" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><circle cx="6.5" cy="11.5" r="3.2"/><circle cx="17.5" cy="11.5" r="3.2"/><path d="M12 13v8M9 21h6"/></svg><span class="lg">Mother tree</span><span class="sh" aria-hidden="true">Tree</span></button>
+      <button type="button" class="mode" id="m-ctry" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-7M12 14c-4 0-6-3-6-7 3 0 6 2 6 7zM12 12c0-4 2.5-6.5 6-6.5 0 3.8-2 6.5-6 6.5z"/></svg><span class="lg">Country explorer</span><span class="sh" aria-hidden="true">Country</span></button>
+      <button type="button" class="mode" id="m-cmp" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M9 20V4M15 20v-7M20 20V8"/></svg><span class="lg">Comparator</span><span class="sh" aria-hidden="true">Compare</span></button>
+      <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="lg">Timeline</span><span class="sh" aria-hidden="true">Timeline</span></button>
       <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden><span id="m-un-n" hidden></span></button>
     </div>
     <div class="chipsel" id="srcs" aria-label="Sources"></div>
@@ -614,12 +763,13 @@ sup.bg { color: var(--economy); font-weight: 600 }
     <div class="aud-bar vtog" id="vtog" hidden><span class="eyebrow">View</span><button type="button" class="rchip" data-view="plant" aria-pressed="true">Country plant</button><button type="button" class="rchip" data-view="tree" aria-pressed="false">Tree</button><span class="muted">Select a stem, node or the undergrowth to read it in the panel and list its responses below.</span></div>
     <section class="forest" id="forestbox" hidden>
       <p class="fl" id="fline"></p>
-      <svg id="forest" role="img"></svg>
+      <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
       <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
-    <div class="canvas"><svg id="tree" viewBox="0 -210 1400 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div>
+    <div class="canvas"><div class="zbox"><svg id="tree" viewBox="0 -210 1400 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
     </div>
     <div class="side" id="side">
+      <button type="button" class="sheet-h" id="sheet-h" aria-expanded="false" aria-controls="side"><span id="sheet-t">Selection</span><b id="sheet-b">Open</b></button>
       <div class="aud-bar stog" id="stog" hidden><span class="eyebrow">Beside the tree</span><button type="button" class="rchip" data-side="table" aria-pressed="true">Families by plan</button><button type="button" class="rchip" data-side="panel" aria-pressed="false">Selection</button></div>
       <aside class="panel" id="panel" aria-live="polite"></aside>
     </div>
@@ -640,7 +790,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
     <div class="aud-bar" id="aud-reg"></div>
     <div class="aud-bar"><span class="eyebrow">View</span><button type="button" class="rchip" data-av="tl">By year</button><button type="button" class="rchip" data-av="tab">Counts table</button></div>
     <div class="aud-key" id="aud-key"></div>
-    <div class="ct-scroll" id="aud-tlbox"><svg id="aud-tl" role="img" aria-label="Documents run, by country, source and year"></svg></div>
+    <div class="ct-scroll" id="aud-tlbox"><svg id="aud-tl-lab" aria-hidden="true" hidden></svg><svg id="aud-tl" role="img" aria-label="Documents run, by country, source and year"></svg></div>
     <div class="ct-scroll" id="aud-tabbox" hidden><table id="aud"></table></div>
     <div id="aud-list"></div>
   </section>
@@ -723,6 +873,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
 </div>
 
 <script>
+const PHONE = matchMedia("(max-width: 700px)");
 const D = /*TREE_DATA*/null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -1140,6 +1291,7 @@ function show(o) {
   else if (CM && !Object.keys(o).length) h = countryOverview();
   panel.innerHTML = h;
   panel.scrollTop = 0;
+  sheetLabel();
   paint();
   drawDetails();
 }
@@ -1833,7 +1985,7 @@ function drawDetails() {
   $("#dt").innerHTML = `<thead><tr>${cols.map(c => `<th${c.k === DT.sort ? ` aria-sort="${DT.dir > 0 ? "ascending" : "descending"}"` : ""}${c.cls === "num" ? ' class="num"' : ""}><button type="button" data-sort="${c.k}"${c.title ? ` title="${c.title}"` : ""}>${c.h}</button></th>`).join("")}</tr></thead><tbody>${
     view.length ? view.map(r => {
       const op = DT.open.has(r[18]);
-      return `<tr class="dr${op ? " open" : ""}" data-i="${r[18]}" tabindex="0" aria-expanded="${op}">${cols.map(c => `<td${c.cls ? ` class="${c.cls}"` : ""}>${c.t ? c.t(r) : esc(c.v(r))}</td>`).join("")}</tr>` +
+      return `<tr class="dr${op ? " open" : ""}" data-i="${r[18]}" tabindex="0" aria-expanded="${op}">${cols.map(c => `<td data-k="${c.k}"${c.cls ? ` class="${c.cls}"` : ""}>${c.t ? c.t(r) : esc(c.v(r))}</td>`).join("")}</tr>` +
         (op ? `<tr class="dx"><td colspan="${cols.length}">${dtDetail(r)}</td></tr>` : "");
     }).join("") : `<tr><td colspan="${cols.length}" class="muted">${(state.o || {}).d ? "Nothing is placed on a dropped lever." : "No response matches."}</td></tr>`}</tbody>`;
   $("#dt-pager").innerHTML = `<span>${rows.length ? (DT.page * DT.size + 1).toLocaleString() : 0}–${Math.min(rows.length, (DT.page + 1) * DT.size).toLocaleString()} of ${rows.length.toLocaleString()}</span>
@@ -1949,6 +2101,16 @@ function drawAuditTimeline() {
   svg.setAttribute("viewBox", `0 0 ${W} ${y + 4}`);
   svg.style.minWidth = Math.max(760, W * 0.75) + "px";
   svg.innerHTML = ax + g;
+  // on a phone the names stay in view while the years scroll sideways: a copy of the label column, pinned left,
+  // and the box starts with this year three quarters across
+  const lab = $("#aud-tl-lab"), mw = Math.max(760, W * 0.75);
+  if (PHONE.matches) {
+    const lw = mw * (LW - 4) / W;
+    lab.setAttribute("viewBox", `0 0 ${LW - 4} ${y + 4}`);
+    lab.innerHTML = `<rect width="${LW}" height="${y + 4}" fill="var(--surface)"/>` + g;
+    lab.style.width = lw + "px"; svg.style.marginLeft = -lw + "px"; lab.removeAttribute("hidden");
+    if (!AUD.sx) { AUD.sx = 1; const bx = $("#aud-tlbox"); const nx = (X0(Math.min(nowY, y1)) * mw / W) - lw; requestAnimationFrame(() => { bx.scrollLeft = Math.max(0, nx - (bx.clientWidth - lw) * 0.75); }); }
+  } else { lab.setAttribute("hidden", ""); svg.style.marginLeft = ""; }
 }
 function drawAudit() {
   drawAuditBars();
@@ -2417,8 +2579,83 @@ $("#compare").addEventListener("change", e => {
   drawCompare();
 });
 
+
+// ---------- phone: tab bar, bottom sheet, a tree and plant that pan and zoom, install ----------
+// Nothing here changes the page above 700px wide.
+function sheet(open) {
+  document.body.classList.toggle("sheet-open", !!open);
+  $("#sheet-h").setAttribute("aria-expanded", !!open); $("#sheet-b").textContent = open ? "Close" : "Open";
+  if (open) $("#side").scrollTop = 0;
+}
+function sheetLabel() {
+  const h = mode === "country" && SIDE === "table" ? "Families by plan" : ((panel.querySelector("h2") || {}).textContent || "Selection");
+  $("#sheet-t").textContent = h.trim();
+}
+{
+  const hd = $("#sheet-h"); let y0 = null;
+  hd.addEventListener("click", () => sheet(!document.body.classList.contains("sheet-open")));
+  hd.addEventListener("touchstart", e => { y0 = e.touches[0].clientY; }, { passive: true });
+  hd.addEventListener("touchend", e => { if (y0 === null) return; const dy = e.changedTouches[0].clientY - y0; y0 = null;
+    if (Math.abs(dy) > 30) { e.preventDefault(); sheet(dy < 0); } });
+  // a new tab starts at the top, with the sheet closed
+  $(".modes").addEventListener("click", e => { if (PHONE.matches && e.target.closest(".mode")) { sheet(false); scrollTo(0, 0); requestAnimationFrame(centerTree); } });
+}
+const ZOOM0 = { tree: 2.4, forest: 1 };
+function zoomTo(box, z, cx, cy) {
+  const svg = box.querySelector("svg"), r = box.getBoundingClientRect();
+  z = Math.max(1, Math.min(6, z));
+  if (cx === undefined) { cx = r.width / 2; cy = r.height / 2; }
+  const fx = (box.scrollLeft + cx) / (box.scrollWidth || 1), fy = (box.scrollTop + cy) / (box.scrollHeight || 1);
+  box.dataset.z = z; svg.style.width = PHONE.matches ? z * 100 + "%" : "";
+  box.scrollLeft = fx * box.scrollWidth - cx; box.scrollTop = fy * box.scrollHeight - cy;
+}
+function centerTree() {
+  const box = PHONE.matches ? $(".canvas .zbox") : $(".canvas");
+  box.scrollLeft = (box.scrollWidth - box.clientWidth) / 2;
+}
+document.querySelectorAll(".zbox").forEach(box => {
+  const key = box.querySelector("svg").id; let pin = null, raf = 0;
+  const dist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  box.addEventListener("touchstart", e => { if (e.touches.length === 2) pin = { d: dist(e.touches), z: +box.dataset.z || 1 }; }, { passive: true });
+  box.addEventListener("touchmove", e => {
+    if (!pin || e.touches.length !== 2) return;
+    e.preventDefault();
+    const t = [...e.touches], r = box.getBoundingClientRect(), z = pin.z * dist(t) / pin.d;
+    const cx = (t[0].clientX + t[1].clientX) / 2 - r.left, cy = (t[0].clientY + t[1].clientY) / 2 - r.top;
+    cancelAnimationFrame(raf); raf = requestAnimationFrame(() => zoomTo(box, z, cx, cy));
+  }, { passive: false });
+  box.addEventListener("touchend", e => { if (e.touches.length < 2) pin = null; });
+  box.parentElement.querySelector(".zctl").addEventListener("click", e => {
+    const b = e.target.closest("[data-zm]"); if (!b) return;
+    const d = +b.dataset.zm, z = +box.dataset.z || 1;
+    zoomTo(box, d === 0 ? 1 : d > 0 ? z * 1.5 : z / 1.5);
+  });
+  box.dataset.key = key;
+});
+function phoneLayout() {
+  document.querySelectorAll(".zbox").forEach(box => zoomTo(box, PHONE.matches ? ZOOM0[box.dataset.key] || 1 : 1));
+  if (!PHONE.matches) sheet(false);
+  centerTree();
+}
+(PHONE.addEventListener ? PHONE.addEventListener("change", phoneLayout) : PHONE.addListener(phoneLayout));
+// install: Android and desktop Chrome offer a prompt; on an iPhone the page says how (once, until closed)
+{
+  let ask = null; const b = $("#install");
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); ask = e; b.hidden = false; });
+  b.addEventListener("click", () => {
+    if (ask) { ask.prompt(); ask = null; b.hidden = true; return; }
+    b.textContent = "In Safari: Share, then Add to Home Screen"; setTimeout(() => { b.hidden = true; try { localStorage.setItem("gt-ios-hint", "1"); } catch (e) {} }, 6000);
+  });
+  let seen = false; try { seen = !!localStorage.getItem("gt-ios-hint"); } catch (e) {}
+  if (!standalone && !seen && /iPhone|iPad|iPod/.test(navigator.userAgent) && /^https?:$/.test(location.protocol) && window.top === window) b.hidden = false;
+  // the offline cache (sw.js beside the page); not where the page is shown inside another page
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && window.top === window)
+    addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
 // ---------- state ----------
 function refresh() {
+  document.body.dataset.mode = mode;
   const au = mode === "audit", rgm = mode === "regional", cmp = mode === "compare", side = au || rgm || cmp;
   $("#m-aud").setAttribute("aria-selected", au); $("#m-reg").setAttribute("aria-selected", rgm); $("#m-cmp").setAttribute("aria-selected", cmp);
   $("#audit").hidden = !au; $("#regional").hidden = !rgm; $("#compare").hidden = !cmp;
@@ -2452,7 +2689,7 @@ function refresh() {
   $("#vtog").hidden = mode !== "country"; $("#forestbox").hidden = !plant; $(".canvas").hidden = plant;
   document.querySelectorAll("#vtog [data-view]").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === VIEW));
   if (plant) {
-    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, rowsOn(), D, o => { show(o); if (innerWidth <= 980) $("#panel").scrollIntoView({ block: "start" }); });
+    const k = Forest.draw($("#forest"), CTY[ci].slug, CTY[ci].name, rowsOn(), D, o => { show(o); if (PHONE.matches) sheet(true); else if (innerWidth <= 980) $("#panel").scrollIntoView({ block: "start" }); });
     $("#fline").innerHTML = `${esc(k.line)}<small>${esc(CTY[ci].name)}, ${esc(selLabel())}${k.added ? " · plant and scene new for this country, to review" : ""}</small>`;
     $("#fkey").innerHTML = k.key.map(([a, b]) => `<div><b>${a}</b>${esc(b)}</div>`).join("");
   }
@@ -2461,7 +2698,7 @@ function refresh() {
   try { history.replaceState(null, "", "#" + (un ? "unmapped" : w ? (region ? "region-" + hslug(region) : "world") : hslug(CTY[ci].slug))); } catch (e) {}
 }
 let VIEW = "plant";
-$("#vtog").addEventListener("click", e => { const b = e.target.closest("[data-view]"); if (b && b.dataset.view !== VIEW) { VIEW = b.dataset.view; refresh(); if (VIEW === "tree") { const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2; } } });
+$("#vtog").addEventListener("click", e => { const b = e.target.closest("[data-view]"); if (b && b.dataset.view !== VIEW) { VIEW = b.dataset.view; refresh(); if (VIEW === "tree") { centerTree(); } } });
 // ---------- lessons from peers (compare.json peer_lessons), above the country's tree ----------
 const PLS = (CP && CP.peer_lessons) || {};
 let LES = null, SIDE = "table";
@@ -2499,13 +2736,13 @@ function lessonPanel(L) {
     <p><a data-les-off="1" class="todt">Clear the highlight</a></p>`;
 }
 function setSide(k) { SIDE = k; document.querySelectorAll("#stog [data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === k));
-  if (mode === "country") { $("#ctable").hidden = k !== "table"; $("#panel").hidden = k !== "panel"; } }
+  if (mode === "country") { $("#ctable").hidden = k !== "table"; $("#panel").hidden = k !== "panel"; } sheetLabel(); }
 function pickLesson(i) {
   if (LES === i || i === null) { LES = null; state.hl = null; refresh(); return; }
   const L = (PLS[CTY[ci].slug] || [])[i]; if (!L) return;
   LES = i; state.hl = new Set(L.nodes.map(n => n.node)); VIEW = "tree"; refresh(); setSide("panel");
   panel.innerHTML = lessonPanel(L); panel.scrollTop = 0;
-  const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2;
+  centerTree();
 }
 $("#lessons").addEventListener("click", e => { const b = e.target.closest("[data-les]"); if (b) pickLesson(+b.dataset.les); });
 panel.addEventListener("click", e => {
@@ -2514,7 +2751,7 @@ panel.addEventListener("click", e => {
 });
 $("#stog").addEventListener("click", e => { const b = e.target.closest("[data-side]"); if (b) setSide(b.dataset.side); });
 // a node picked on the tree or the plant opens the selection beside it
-document.querySelector(".viewcol").addEventListener("click", e => { if (mode === "country" && e.target.closest("svg") && e.target.closest("g")) setSide("panel"); });
+document.querySelector(".viewcol").addEventListener("click", e => { if (!(e.target.closest("svg") && e.target.closest("g"))) return; if (mode === "country") setSide("panel"); if (PHONE.matches) sheet(true); });
 function openCountry(i) { if (i !== ci) { LES = null; state.hl = null; } mode = "country"; ci = i; sel.clear(); plansOf(i).forEach(p => sel.add(p)); refresh(); }
 function setRegion(r) { if (mode !== "unmapped") mode = "world"; region = r; refresh(); }
 function colClick(key) {
@@ -2567,5 +2804,5 @@ $("#ct").addEventListener("click", e => {
   else if (h === "world" || rg) { if (rg) region = rg; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
   else { mode = RGN ? "regional" : "world"; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
 }
-const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2;
+phoneLayout();
 </script>
