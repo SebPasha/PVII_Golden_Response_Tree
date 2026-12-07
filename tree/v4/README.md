@@ -89,14 +89,22 @@ The literature review of the levers (`PVII_mother_tree_v4_levers_review.xlsx`, u
 
 Five families are left with no lever: F-21 Tourism export destinations, F-39 Hazard and exposure sensing, F-41 Scenario and futures work, F-42 Development planning, F-48 Coordination across agencies and levels. The 73 Thai 13th Plan strategies that sat on a dropped lever now sit on the lever's family (the viewer says so in the strategy's reason); they are not re-mapped, so the 13th Plan's share on a lever falls from 451 of 519 to 378. The review's other recommendations (fix citation, move, drop for single literature rows; split verdicts) are not applied here.
 
-## Merged to suit the UNDP platform tree (decided 7 December 2026)
+## Merged to suit the UNDP platform tree (7 December 2026)
 
-Sebastian decided that this tree follows the version on the UNDP platform (`undp-cdo-studio/ai-unveils-public-platform-app`, branch `claude/tree-validation-agent-loop-5eec9b`, 1 December 2026). That version is built on our v4 and keeps growing there. It differs from ours in five ways:
+Sebastian decided that this tree follows the version on the UNDP platform and lets it keep growing there. That version lives in `undp-cdo-studio/ai-unveils-public-platform-app`, branch `claude/tree-validation-agent-loop-5eec9b` at 0803319 (Raphael Schönball, 1 December 2026), and is built on our v4. On 7 December 2026 its levers were applied here as they are. `inputs/undp_levers.json` holds the copy of them that `build.py` reads. The tree now has 239 levers:
 
-- It restores 28 of the 31 levers dropped on 10 November.
-- It adds 10 new levers, LV-N01 to LV-N10, which models proposed from the Thai 13th Plan.
-- Its joins_not tests name lever ids instead of pathway ids.
-- A strategy can have up to three homes, with the primary one first.
-- No lever, family, group or subpillar is renamed or moved. The framework-family level (the 33 groups behind RHDR and the Future-Ready Governance Index) stays.
+- **All 31 levers dropped on 10 November are back.** LV-177, LV-178 and LV-190 had already come back on 25 November; the other 28 came back now. `inputs/lever_drops.json` lists all 31 under `restored`, and none under `dropped`. Every family has levers again.
+- **10 new levers, LV-N01 to LV-N10.** On the platform, a planner model (terra) proposed them from the Thai 13th Plan strategies that its run left on a family, and a decision owner model (deepseek) accepted them. Each sits last in its family, with `source` and `added_why` filled. They have no pathway, no evidence and no backing grade (`not graded`). The three levers the platform removed afterwards as duplicates are listed in `meta.undp_alignment`.
+- **joins_not names lever ids.** It uses the platform's wording, which names sibling levers by id and drops references to the lever's own pathways. Our earlier wording, by pathway id, is kept in `joins_not_pathways`.
+- **Nothing else changed.** No lever, family, group, subpillar or pillar was renamed or moved. The framework-family level (the 33 groups, with the RHDR documents and the Future-Ready Governance Index as their `basis`) stays.
 
-`undp_merge_review.md` holds the full comparison and the points where we disagree: 4 of the restored levers, 7 of the new levers, the reuse of LV-N ids, and how shares are counted when a strategy has several homes. The tree files and the page have not changed yet. They will change once Sebastian has gone through those points, and this section will then say what was applied.
+On 7 December the rebuilt tree was checked against the platform's file: the names, joins_when, joins_not and families of all 229 numbered levers match. The viewer and the workflow read the new tree, and the workflow's tests pass.
+
+Our disagreements are recorded and not applied. They are in `undp_merge_review.md`, so they can go to the platform team as a review:
+
+- 4 of the restored levers: LV-173, LV-096, LV-160 and LV-109.
+- 8 of the new levers: N02, N07, N08 and N09, the one held (N01), and the three that need a fix (N03, N05 and N06).
+- The new lever ids are given by position, so the same id can be reused.
+- How shares are counted when a strategy has several homes.
+
+The Thai 13th Plan strategies that sat on a restored lever are back on it in the viewer. The 45-country migration and the page are not rebuilt yet. Their mapping ran on the 198-lever tree, so the restored and new levers hold no migrated strategy until the next mapping run.

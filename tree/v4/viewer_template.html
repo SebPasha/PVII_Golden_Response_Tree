@@ -500,7 +500,7 @@ const O = o => `data-o='${esc(JSON.stringify(o))}'`;
 function crumb(parts) { return `<div class="crumb">${parts.map(([l, o]) => o ? `<a ${O(o)}>${esc(l)}</a>` : esc(l)).join(" › ")}</div>`; }
 // joins tests name levers (LV-xxx) and families (F-xx): link them
 function linkIds(s) {
-  return esc(s).replace(/\b(LV-\d{3})\b/g, (m, id) => V[id] ? `<a class="jl" ${O({ v: id })} title="${esc(V[id].lever)}">${m}</a>` : m)
+  return esc(s).replace(/\b(LV-(?:\d{3}|N\d{2}))\b/g, (m, id) => V[id] ? `<a class="jl" ${O({ v: id })} title="${esc(V[id].lever)}">${m}</a>` : m)
     .replace(/\b(F-\d{2})\b/g, (m, id) => F[id] ? `<a class="jl" ${O({ f: id })} title="${esc(F[id].family)}">${m}</a>` : m);
 }
 function leverRow(lid, cnt) {

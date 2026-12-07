@@ -1,7 +1,7 @@
 # Migration: the earlier PV2 run on mother tree v4
 
 These scripts take the strategies of the earlier 45-country PV2 run and put them into the current
-method: the current strategy format, one plan edition at a time, placed on mother tree v4 (198 levers).
+method: the current strategy format, one plan edition at a time, placed on mother tree v4 (198 levers when it was run; the tree has 239 since 7 December 2026, and the restored and new levers hold no migrated strategy until the next mapping run).
 They cover four sources: national plans, sector plans, UNGA general-debate statements and budget
 programme lines. They also build the page that shows the result (mother tree by region, country
 explorer, Audit tab).

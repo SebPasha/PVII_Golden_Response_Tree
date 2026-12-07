@@ -1,6 +1,6 @@
 # Tree v4 against the UNDP platform's tree (7 December 2026)
 
-Sebastian decided to follow the UNDP platform's version of the tree and let it keep growing. This file records how the two trees differ and where we disagree with the platform's version, judged on where a lever belongs and what the evidence says, not only on how thin the literature is. Nothing in `tree_v4.json` or on the page has changed yet: the changes wait for Sebastian's read of the disagreements below.
+Sebastian decided to follow the UNDP platform's version of the tree and let it keep growing. This file records how the two trees differ and where we disagree with the platform's version, judged on where a lever belongs and what the evidence says, not only on how thin the literature is. **Applied 7 December 2026:** Sebastian asked for the platform's levers to be applied as they are (all 28 restored and all 10 new levers, with the platform's joins_not) and for our disagreements to be recorded, not applied. `tree_v4.json` now has 239 levers. The disagreements below stand as our review for the platform team.
 
 **Compared**
 
@@ -80,14 +80,6 @@ Each proposal saw only its own family, so the checks below are mostly against le
   - When the loop sharpens a definition at a framework level (pillar, subpillar, group or family), send it to us as a proposal rather than applying it in their version alone.
 - **Their review tree is out of date.** `lib/golden-tree/tree.json` has 198 levers, so the review of 24 November ran without LV-177, 178 and 190 and without the 28 restored levers. This needs syncing; we do not disagree with anything in it.
 
-## Applying it
+## Applied
 
-Once Sebastian has settled the disagreements:
-
-- `build.py` takes the 28 levers back, except where the table above says otherwise.
-- The agreed LV-N levers are added with their ids kept.
-- joins_not moves to lever ids.
-- `inputs/lever_drops.json` keeps the levers that stay dropped.
-- The workflow, the migration and the page are rebuilt.
-
-The note in `README.md` (section "Merged to suit the UNDP platform tree") will then be updated with what was applied.
+Applied on 7 December 2026 as described in `README.md`, section "Merged to suit the UNDP platform tree". None of the disagreements above was applied. If the platform team accepts any of them, the change comes back to us through `inputs/undp_levers.json`.

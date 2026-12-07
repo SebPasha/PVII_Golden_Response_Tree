@@ -28,7 +28,7 @@ import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 V3 = os.path.join(os.path.dirname(HERE), "v3", "tree_v3.json")
-BUILT = "2026-11-10"
+BUILT = "2026-12-07"
 # Framework anchors the readers flagged as weak on 3 November 2026 (discussed, but thinly).
 WEAK_ANCHORS = {"LV-005", "LV-007", "LV-013", "LV-017", "LV-019", "LV-022", "LV-026", "LV-040", "LV-049", "LV-050",
                 "LV-064", "LV-078", "LV-079", "LV-081", "LV-082", "LV-085", "LV-094", "LV-097", "LV-104", "LV-111",
@@ -314,8 +314,41 @@ def load_lever_drops():
     return {d["lever_id"]: d for d in json.load(open(DROPS_FILE, encoding="utf-8"))["dropped"]}
 
 
+UNDP_FILE = os.path.join(HERE, "inputs", "undp_levers.json")
+
+
+def load_undp():
+    """The UNDP platform's levers (decision of 7 December 2026): its joins_not in lever ids, and its new levers."""
+    if not os.path.exists(UNDP_FILE):
+        return {"joins_not": {}, "new_levers": []}
+    return json.load(open(UNDP_FILE, encoding="utf-8"))
+
+
+def new_lever(x, fam):
+    """A lever added on the UNDP platform (LV-N..): no pathway, no graded evidence yet."""
+    lv = {"lever_id": x["id"], "level": "L3", "lever": x["label"], "lever_full": x["full"],
+          "family_id": fam["family_id"], "family": fam["family"], "group_id": fam["group_id"], "group": fam["group"],
+          "subpillar": fam["subpillar"], "subpillar_code": fam["subpillar_code"], "pillar": fam["pillar"],
+          "joins_when": x["joins_when"], "joins_not": x["joins_not"], "joins_not_pathways": "",
+          "pathway_ids": [], "n_pathways": 0, "pathways": "", "text_cues": "", "risks": [], "entry_points": [],
+          "evidence": "", "source": "UNDP platform, new lever (planner terra, decision owner deepseek), from: "
+          + "; ".join(x.get("proposedFrom") or []), "added_why": x.get("added", "")}
+    lv.update(EMPTY_EVIDENCE)
+    lv.update({k: ([] if k == "framework_refs" else "") for k in FRAMEWORK_KEYS})
+    lv.update(dict(EMPTY_THESIS))
+    lv["framework_status"] = "none"
+    lv["theory_anchor_ids"], lv["theory_n"] = fam["theory_anchor_ids"], fam["theory_n"]
+    lv["thai_strategies"] = 0
+    lv["backing_score"], lv["backing_grade"] = "", "not graded"
+    return lv
+
+
 def main():
     drops = load_lever_drops()
+    undp = load_undp()
+    new_by_family = collections.defaultdict(list)
+    for x in undp["new_levers"]:
+        new_by_family[x["family"]].append(x)
     dropped = []
     lever_evidence = load_lever_evidence()
     framework_refs = load_framework_refs()
@@ -384,6 +417,11 @@ def main():
             lever["thai_strategies"] = thai.get(lid, 0)
             lever["backing_score"], lever["backing_grade"] = backing(lever)
             apply_check(lever, checks.get(lid))
+            lever["source"] = "tree v4"
+            lever["joins_not_pathways"] = lever["joins_not"]
+            if lid in undp["joins_not"]:
+                # the UNDP platform's wording: sibling levers by id, no reference to the lever's own pathways
+                lever["joins_not"] = undp["joins_not"][lid]
             if lid in drops:
                 # the pathways stay as literature under the family, with no lever above them
                 for m in members:
@@ -398,7 +436,11 @@ def main():
             for m in members:
                 paths[m]["lever_id"] = lid
                 paths[m]["lever"] = lever["lever"]
+        for x in new_by_family.pop(fid, []):
+            levers[x["id"]] = new_lever(x, fam)
+            fam["lever_ids"].append(x["id"])
         fam["n_levers"] = len(fam["lever_ids"])
+    assert not new_by_family, "new levers in unknown families: %s" % dict(new_by_family)
     for g in groups.values():
         g["n_levers"] = sum(families[f]["n_levers"] for f in g["family_ids"])
 
@@ -419,7 +461,7 @@ def main():
                "sdg_targets", "risks", "theory_anchors", "theory_anchor_ids", "theory_n"])
     write_csv(os.path.join(HERE, "levers_v4.csv"), levers.values(),
               ["lever_id", "lever", "level", "family_id", "family", "group_id", "group", "subpillar", "pillar",
-               "lever_full", "joins_when", "joins_not", "n_pathways", "pathway_ids", "pathways", "evidence",
+               "lever_full", "joins_when", "joins_not", "joins_not_pathways", "source", "added_why", "n_pathways", "pathway_ids", "pathways", "evidence",
                "intervention_evidence", "evidence_finding", "evidence_strength", "evidence_design", "evidence_fit",
                "evidence_basis", "evidence_checked", "evidence_verified", "evidence_url",
                "framework_source", "framework_where", "framework_says", "framework_refs",
@@ -443,7 +485,11 @@ def main():
                                    "channel. The pathways' text cues are an advisory flag, never a veto.",
                      "source": "tree v3 (the reviewer's framework over v2's pathways, deep check of 30 October) with "
                                "the bridge face of 3 November; LEVER_MERGES in build.py", "merged_pathways": merged_away,
-                     "dropped_levers": dropped},
+                     "dropped_levers": dropped,
+                     "undp_alignment": {k: undp.get(k) for k in ("source", "applied", "decision")} | {
+                         "new_levers": [x["id"] for x in undp["new_levers"]],
+                         "removed_new_levers": [x["id"] for x in (undp.get("removed_new_levers") or {}).get("removed", [])],
+                         "review": "tree/v4/undp_merge_review.md"}},
             "pillars": v3["pillars"], "subpillars": v3["subpillars"], "holding": v3["holding"],
             "groups": list(groups.values()), "families": list(families.values()),
             "levers": list(levers.values()), "pathways": list(paths.values()),
@@ -462,7 +508,7 @@ def main():
         if empty:
             print("families left with no lever: %s" % ", ".join(empty))
     if checks:
-        print("literature check: %s" % dict(collections.Counter(l["check_verdict"] for l in levers.values())))
+        print("literature check: %s" % dict(collections.Counter(l.get("check_verdict", "not checked") for l in levers.values())))
     print("backing: %s; families with no theory anchor: %d" % (
         dict(collections.Counter(l["backing_grade"] for l in levers.values())),
         sum(1 for f in families.values() if not f["theory_n"])))

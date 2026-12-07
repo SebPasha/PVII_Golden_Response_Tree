@@ -35,7 +35,7 @@ def lever_ids(text):
     prev = None
     while prev != out:
         prev = out
-        out = re.sub(r"\b(LV-\d{3})((?:,\s*|\s+and\s+|\s+or\s+))\1\b", r"\1", out)
+        out = re.sub(r"\b(LV-(?:\d{3}|N\d{2}))((?:,\s*|\s+and\s+|\s+or\s+))\1\b", r"\1", out)
     return out
 
 
