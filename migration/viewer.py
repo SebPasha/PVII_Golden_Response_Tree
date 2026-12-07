@@ -10,6 +10,7 @@ table under the tree lists the strategies behind whatever is selected, sortable,
 underlying data. The passage text under a strategy is too large for the page, so it goes in a folder
 detail/ beside the page (one file per national plan edition, and one per country for each other source, from passages.csv), which the page reads when a
 strategy is opened. Reads ../tree/v4/tree_v4.json, viewer_template.html and forest.js (the country forest) here. No model calls.
+The files in app/ (manifest, icons, sw.js) are copied beside the page, so it installs on a phone's home screen.
 """
 import csv
 import json
@@ -248,6 +249,17 @@ html = html.replace("/*FOREST*/", open(os.path.join(HERE, "forest.js"), encoding
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(html)
+# the files that make the page a phone app (manifest, icons, offline cache) go beside it; the cache is named after
+# this build, so a phone drops the old copy when a new page is published
+import hashlib, shutil
+APP = os.path.join(HERE, "app")
+for fn in os.listdir(APP):
+    dst = os.path.join(os.path.dirname(os.path.abspath(OUT)), fn)
+    if fn == "sw.js":
+        open(dst, "w", encoding="utf-8").write(open(os.path.join(APP, fn), encoding="utf-8").read().replace(
+            "__VERSION__", hashlib.sha1(html.encode("utf-8")).hexdigest()[:10]))
+    else:
+        shutil.copyfile(os.path.join(APP, fn), dst)
 print("wrote %s: %d countries, %d plans, %d rows, %d on a lever, %.0f KB" % (
     os.path.basename(OUT), len(countries), len(plans), len(out), sum(1 for r in out if r[5]), len(html) / 1024))
 for k in list(blobs)[1:]:
