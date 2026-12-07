@@ -31,6 +31,19 @@ STATUSES = ("operational", "planned", "aspiration")          # strongest first
 BASES = ("law", "plan", "strategy", "none")                  # strongest first
 URGENCIES = ("high", "medium", "low")                        # highest first
 MAX_RISKS = 3
+# The concept note scores urgency from -1 to 1 and averages it over strategies.
+URGENCY_SCORE = {"high": 1, "medium": 0, "low": -1}
+
+
+def urgency_of(values):
+    """One urgency for several statements: the mean of their scores (high +1, medium 0, low -1),
+    high above +0.5, low below -0.5, else medium; '' when none is given. Used where statements are
+    folded into one strategy, so that its urgency does not rise with the number folded."""
+    xs = [URGENCY_SCORE[str(x).strip().lower()] for x in values if str(x or "").strip().lower() in URGENCY_SCORE]
+    if not xs:
+        return ""
+    mean = sum(xs) / len(xs)
+    return "high" if mean > 0.5 else "low" if mean < -0.5 else "medium"
 
 
 def canonical(value, choices):

@@ -14,10 +14,10 @@
    "kl": "of responses tied to climate change (comparators 11%)"
   },
   {
-   "h": "Twice as urgent as the comparators",
-   "t": "Asia-Pacific plans mark 23% of their responses as high urgency, about twice the comparators' 12%, with East Asia highest at 35%. Of the responses, 23% are transformative and 65% are business as usual, against 20% and 70% in the comparators. Those labels come from the national plans only. Sector plans, UNGA statements and budgets carry neither label.",
-   "k": "23%",
-   "kl": "of responses marked high urgency (comparators 12%)"
+   "h": "Urgency hardly separates plans",
+   "t": "Read as the average of the passages behind each response, only 1% of responses are high urgency in Asia-Pacific and in the comparators; 97% read as medium. The earlier 23% against 12% counted a response as urgent when any one of its passages was, so it grew with the number of passages pooled. Of the responses, 23% are transformative and 65% are business as usual, against 20% and 70% in the comparators. Those labels come from the national plans only. Sector plans, UNGA statements and budgets carry neither label.",
+   "k": "1%",
+   "kl": "of responses high urgency (comparators 1%)"
   },
   {
    "h": "Organisations, not money",
@@ -38,7 +38,7 @@
    "b": [
     "Read as one group, the 33 Asia-Pacific plans sit close to the all-country average on most families, so the differences between its four sub-regions matter more than the group as a whole. Choose a sub-region above to see them.",
     "Against the comparators, the group gives more to Making Change Happen (27% against 23%), knowledge, infrastructure and long-term planning, and less to tackling structural exclusion, decent standard of living and rural producers.",
-    "Climate change is the storm named most (16% of responses), followed by environmental degradation (10%). Responses are more often high urgency (23% against 12%) and less often use money (9% against 12%)."
+    "Climate change is the storm named most (16% of responses), followed by environmental degradation (10%). Responses less often use money (9% against 12%)."
    ]
   },
   "South-East Asia": {
@@ -61,7 +61,7 @@
    "h": "Industrial upgrading for export",
    "b": [
     "Industrial upgrading leads on both counts. Upgrading and innovation is the largest framework family in East Asian plans (7.1% of responses, against 4.8% on average; only the standard governance branch, which fits no family, is larger), and export-led growth is the subpillar furthest above the average (11% against 8%, above it in all five countries, and up about 2 points across plan series). Risk sensing and early warning is above the average in 4 of 5 countries.",
-    "Climate (14% of responses) and technological change (13%) are the storms named most. Demographic shifts come third (12%): East Asia is the only region where they reach the top three. Half of all responses are tied to a risk, and 35% are marked high urgency (19% on average).",
+    "Climate (14% of responses) and technological change (13%) are the storms named most. Demographic shifts come third (12%): East Asia is the only region where they reach the top three. Half of all responses are tied to a risk.",
     "It uses money (19%) and authority (28%) more than any Asia-Pacific region. Knowledge and rural producers are below the average in every country. The five countries are China, Japan, Mongolia, South Korea and Taiwan."
    ]
   },
@@ -78,7 +78,7 @@
    "b": [
     "The 14 comparator countries (five regions outside Asia-Pacific) give more to decent standard of living (8.6% against 7.3%), rural producers, upgrading and innovation, and reaching foreign markets, each above the average in 8 or 9 countries.",
     "They give less to knowledge, long-term planning, infrastructure, authorised flexibility and accountability, the families where Asia-Pacific leans.",
-    "Fewer responses are high urgency (12%) or transformative (20%), and more use money (12%). Five countries' documents (Estonia, Morocco, Saudi Arabia, the United Arab Emirates and Uzbekistan) yield too few responses to count."
+    "Fewer responses are transformative (20%), and more use money (12%). Five countries' documents (Estonia, Morocco, Saudi Arabia, the United Arab Emirates and Uzbekistan) yield too few responses to count."
    ]
   },
   "Europe and Central Asia": {
@@ -93,7 +93,7 @@
    "h": "Resources first (one country)",
    "b": [
     "Natural capital is almost twice the average (10.3% against 5.8%). Environmental degradation, resource pressures and climate are the leading risks (14 to 16% of responses each).",
-    "Enterprise and finance (6.2% against 3.6%) and broad economic goals that fit no family (9%) are large; quantified targets (14%) and high urgency (7%) are low.",
+    "Enterprise and finance (6.2% against 3.6%) and broad economic goals that fit no family (9%) are large; quantified targets (14%) are few.",
     "This reads as Egypt's Vision 2030 alone. The documents for Morocco, Saudi Arabia and the United Arab Emirates yield too few responses to count, so treat this as a country note, not a regional message."
    ]
   },
@@ -101,7 +101,7 @@
    "h": "Farmers and living standards",
    "b": [
     "Rural producers (5.7% against 3.2%, above the average in 4 of 5 countries), decent standard of living (9.0% against 7.3%) and upgrading and innovation lean above the average. Data sharing is above it in 4 of 5.",
-    "Infrastructure and connectivity (2.9% against 5.0%), long-term planning and natural capital are light. Only 17% of responses are framed as transformative and 11% as high urgency, and few name monitoring (13%).",
+    "Infrastructure and connectivity (2.9% against 5.0%), long-term planning and natural capital are light. Only 17% of responses are framed as transformative, and few name monitoring (13%).",
     "Five countries are read here: Ethiopia, Ghana, Kenya, Nigeria and Rwanda. Their national plans and some budgets are in, but no sector plans or UNGA statements."
    ]
   },

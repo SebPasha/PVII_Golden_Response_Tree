@@ -23,6 +23,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from reshape_common import COLS, REGION, LV, FAM, GRP, SUB, place  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, "..", "workflow"))
+from pvii.vocab import urgency_of  # noqa: E402
 
 PLAN_COLS = ["plan_id", "country", "slug", "region", "doc_type", "edition", "plan_title", "period_start", "period_end",
              "published", "language", "status", "period_source", "source_documents", "n_strategies", "n_on_lever",
@@ -109,6 +111,9 @@ def main():
         docs = set()
         for r in st:
             r.update(region=reg, source_strategy_key=r["strategy_id"], n_editions=1, first_edition=r["plan_id"])
+            # urgency as the mean over the strategy's own statements, so it does not rise with their number
+            r["stated_urgency"] = urgency_of(rows[m].get("stated_urgency") for m in jl(r.get("members")) if m in rows) \
+                or r.get("stated_urgency", "")
             live(r)
             new[lane]["s"].append(r)
             for rid in jl(r.get("members")):

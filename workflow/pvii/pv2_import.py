@@ -205,7 +205,9 @@ def _strategy(plan, c, n, rs):
              refs=sorted({r.get("Ref", "") for r in rs if r.get("Ref")}),
              quote=quote, quote_en="", quote_check=QUOTE_CHECK if quote else "",
              quantified_targets=[], named_agencies=agencies,
-             stated_urgency=ur if ur in vocab.URGENCIES else "medium",
+             # from this plan's own passages, not PV2's merged value (its rule kept the highest)
+             stated_urgency=vocab.urgency_of(r.get("stated_urgency") for r in rs)
+             or (ur if ur in vocab.URGENCIES else "medium"),
              sdg_targets=targets, sdg_primary_dimension=vocab.primary_dimension(targets),
              response_orientation=vocab.ORIENTATIONS.get(
                  str(c.get("response_orientation") or "").strip().lower(), "BAU"),

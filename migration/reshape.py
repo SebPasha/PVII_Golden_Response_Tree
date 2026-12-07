@@ -33,6 +33,8 @@ import sys
 
 import openpyxl  # noqa: F401
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "workflow"))
+from pvii.vocab import urgency_of  # noqa: E402  (the passages' mean, not the earlier run's highest)
 from reshape_common import REGION, NAMES, COLS, LV, FAM, GRP, SUB, PIL, HOLD, tree, place, norm, jl, sheet_rows, also  # noqa: E402,F401
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -219,6 +221,7 @@ for slug in sorted(by_slug):
     ref, at = {}, collections.defaultdict(list)
     for sheet, r in sheet_rows(os.path.join(SRC, "llm", slug, slug + "_strategy_rows.xlsx"), all_sheets=True):
         k = r.get("ref number")
+        r["_sheet"] = sheet   # Results or Dropped
         ref[k] = str(r.get("Ref") or "")
         at[k].append(r)
     comp = {}
@@ -263,7 +266,7 @@ for slug in sorted(by_slug):
                                             period_source=src, source_documents=set(), n_strategies=0,
                                             n_on_lever=0, tree_version="v4"))
             first = first or pid
-            members, refs, agencies, risks_e, quote, ps = [], [], [], set(), "", []
+            members, refs, agencies, risks_e, quote, ps, urg = [], [], [], set(), "", [], []
             for k in per[ed]:
                 pl["source_documents"].add(ref[k].split(" · ")[0])
                 if len(refs) < 5:
@@ -282,6 +285,8 @@ for slug in sorted(by_slug):
                         if m not in agencies:
                             agencies.append(m)
                     risks_e.update([r.get("primary_risk")] + jl(r.get("related_risks")))
+                    if r.get("_sheet", "Results") != "Dropped":
+                        urg.append(r.get("stated_urgency"))
                     if not quote and r.get("_sheet", "Results") != "Dropped":
                         quote = str(r.get("intervention_evidence") or "")
             risks = [x for x in risks_u if x in risks_e]
@@ -293,7 +298,7 @@ for slug in sorted(by_slug):
                        pillar=u["ndp_milestone"], statement_type="commitment",
                        related_risks=risks, n_mentions=len(per[ed]), members=members, refs=refs, quote=quote,
                        quote_check="from the earlier run", named_agencies=agencies[:12],
-                       stated_urgency=u["stated_urgency"], sdg_targets=[x.strip() for x in u["sdg_targets"].split(";") if x.strip()],
+                       stated_urgency=urgency_of(urg) or u["stated_urgency"], sdg_targets=[x.strip() for x in u["sdg_targets"].split(";") if x.strip()],
                        response_orientation=u["response_orientation"], sector=u["sector"],
                        institutional_lead=u["institutional_lead"], implementation_status=u["implementation_status"],
                        has_timeline=u["has_timeline"], has_quantified_target=u["has_quantified_target"],

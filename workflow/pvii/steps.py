@@ -532,7 +532,7 @@ def _union(lists):
 
 
 def _strongest(values, order):
-    """The first of `order` that any member holds: highest urgency, strongest status, basis."""
+    """The first of `order` that any member holds: the strongest status or basis."""
     return next((o for o in order if o in values), order[-1])
 
 
@@ -546,15 +546,20 @@ def _common(values):
 
 
 def _merge_class(members, risks):
-    """Step 4's fields for a folded strategy, merged the PV2 way (4_strategy_clean rule 9):
-    union of SDG targets; the highest urgency; the strongest status and basis; the most common
-    category and sector; the response of a member whose quote was found. Each kept risk keeps
-    the quote of the first member that evidenced it."""
+    """Step 4's fields for a folded strategy: union of SDG targets; the strongest status and basis
+    (facts: a law or a running programme named once holds for the whole strategy); the most common
+    sector. Urgency and orientation are judgments of each statement, so they follow the members as
+    a whole, as the concept note averages over strategies: urgency is the members' mean (high +1,
+    medium 0, low -1) rounded, ties to medium; the strategy is proactive or transformative only when
+    more than half its members are, and then takes the more common of the two. The earlier rule
+    (PV2 4_strategy_clean rule 9: highest urgency, any scored member scores the strategy) made a
+    strategy's scale rise with the number of statements folded into it. Each kept risk keeps the
+    quote of the first member that evidenced it."""
     targets = _union(m.get("sdg_targets") for m in members)
     scored = [m for m in members if m.get("response_orientation") in vocab.SCORED]
-    ori = _common([m["response_orientation"] for m in scored]) if scored else "BAU"
-    # BAU is inactive only when every member is; one member that acts makes it reactive
-    kinds = [m.get("bau_kind") for m in members if m.get("bau_kind")]
+    ori = _common([m["response_orientation"] for m in scored]) if len(scored) * 2 > len(members) else "BAU"
+    # BAU is inactive only when every member is; one member that acts (a scored one too) makes it reactive
+    kinds = [m.get("bau_kind") for m in members if m.get("bau_kind")] + ["reactive" for _ in scored]
     kind = "" if ori != "BAU" or not kinds else "inactive" if all(k == "inactive" for k in kinds) else "reactive"
     ev_of = {}
     for m in members:
@@ -563,7 +568,7 @@ def _merge_class(members, risks):
     sector = _common([m.get("sector") for m in members])
     return dict(
         risk_evidence=[ev_of.get(r, "") for r in risks],
-        stated_urgency=_strongest({m.get("stated_urgency") for m in members}, vocab.URGENCIES),
+        stated_urgency=vocab.urgency_of([m.get("stated_urgency") for m in members]),
         sdg_targets=targets, sdg_primary_dimension=vocab.primary_dimension(targets),
         response_orientation=ori, bau_kind=kind,
         response_evidence=next((m["response_evidence"] for m in scored
