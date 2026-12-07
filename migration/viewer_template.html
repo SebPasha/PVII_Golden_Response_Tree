@@ -24,8 +24,8 @@
 
 * { box-sizing: border-box }
 body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--body);
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px }
-.wrap { max-width: 1440px; margin: 0 auto; display: grid; gap: 18px }
+  padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); padding-block: 14px 48px }
+.wrap { max-width: 2200px; margin: 0 auto; display: grid; gap: 14px }
 h1, h2, h3 { font-family: var(--display); font-weight: 650; text-wrap: balance; margin: 0 }
 h1 { font-size: clamp(26px, 3.4vw, 38px); letter-spacing: -0.01em }
 h2 { font-size: 21px }
@@ -492,6 +492,76 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 .cp-docs label.out { color: var(--muted) }
 .cp-docs .muted { font-size: 11.5px }
 #cp-time select { font: inherit }
+
+/* December 2026 layout: full width on a 13-inch screen, less text, headlines that open to their detail */
+header { align-items: center }
+header .sub { margin: 2px 0 0; color: var(--muted); max-width: 90ch }
+header details.how { margin-top: 4px; font-size: 13px; color: var(--muted); max-width: 90ch }
+header details.how summary { cursor: pointer; color: var(--ink); font-weight: 500 }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: grid; gap: 2px; align-content: start }
+.kpi b { font: 650 26px/1.1 var(--display); font-variant-numeric: tabular-nums }
+.kpi span { font-size: 12.5px; color: var(--muted) }
+.kpi.gold b { color: var(--gold) }
+.rg-top { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(300px, 1fr); gap: 14px; align-items: start }
+@media (max-width: 1100px) { .rg-top { grid-template-columns: 1fr } }
+.rg-top .rg-map svg { height: min(64vh, 640px); width: 100% }
+.rg-heads { display: grid; gap: 8px }
+.rg-card { cursor: pointer; display: grid; gap: 2px; text-align: left; font: inherit; color: inherit; width: 100% }
+.rg-card:hover, .rg-card[aria-expanded="true"] { border-color: var(--gold) }
+.rg-card .big { font: 650 24px/1.1 var(--display); color: var(--gold) }
+.rg-card .kl { font-size: 12.5px; color: var(--muted) }
+.rg-card h3 { font-size: 15.5px; margin: 0 }
+.rg-card p.more { margin: 4px 0 0; color: var(--ink); font-size: 13px }
+.rg-card .open { font: 11px var(--mono); color: var(--muted) }
+.km-row { display: grid; grid-template-columns: 2.2em minmax(0, 1fr) minmax(120px, 18%) auto; gap: 10px; align-items: center; background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 8px 12px; cursor: pointer; font: inherit; color: inherit; text-align: left; width: 100% }
+.km-row:hover, .km-row[aria-expanded="true"] { border-color: var(--gold) }
+.km-row .no { font: 650 18px var(--display); color: var(--gold) }
+.km-row .hl b { font: 650 14.5px var(--body) }
+.km-row .hl .sub { display: block; font-size: 12.5px; color: var(--muted) }
+.km-row .bar { position: relative; height: 9px; background: var(--surface); border-radius: 3px }
+.km-row .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--gold) }
+.km-row .bar b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink) }
+.km-row .pc { font: 12px var(--mono); color: var(--muted); white-space: nowrap }
+.km-wrap { display: grid; gap: 6px }
+.km-wrap .km { margin: 0 0 6px 2.6em }
+details.more-txt > summary { cursor: pointer; font-size: 12.5px; color: var(--muted) }
+/* country explorer: compact filters, peer lessons, tree beside the table */
+.cfilt { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center }
+.cfilt label { display: inline-flex; gap: 6px; align-items: center }
+.cfilt select { font: 500 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; max-width: 18rem }
+.cfilt .grp { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center }
+.cfilt .rchip small { font: 10.5px var(--mono); color: var(--muted); margin-left: 3px }
+.lessons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; margin: 0 0 8px }
+.lessons > .eyebrow { grid-column: 1 / -1 }
+.lesson { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 8px; padding: 8px 12px; cursor: pointer; text-align: left; font: inherit; color: inherit; display: grid; gap: 2px }
+.lesson:hover, .lesson[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft) }
+.lesson b { font: 650 14px var(--body) }
+.lesson span { font-size: 12.5px; color: var(--muted) }
+.lesson.give { border-left-color: var(--people) }
+.lesson .src { font: 10.5px var(--mono); color: var(--muted) }
+.main.cmode { grid-template-columns: minmax(0, 1fr) minmax(380px, 31%) }
+.side #ct th:first-child, .side #ct td:first-child { min-width: 10rem; max-width: 14rem }
+.side #ct th, .side #ct td { padding: 3px 5px; font-size: 12px }
+.side .ct-tools { font-size: 12px }
+.lessons { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) }
+.lesson span:not(.src) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.forest details.fk > summary { cursor: pointer; font-size: 12px; color: #8db8a0; margin-top: 6px }
+@media (max-width: 1100px) { .main.cmode { grid-template-columns: minmax(0, 1fr) } }
+.side { display: grid; gap: 8px; min-width: 0; align-content: start; position: sticky; top: 10px; max-height: calc(100vh - 20px); overflow: auto }
+@media (max-width: 1100px) { .side { position: static; max-height: none } }
+.side .panel { position: static; max-height: none }
+.side #ctable { padding: 12px 14px }
+.side #ctable h2 { font-size: 17px }
+.side #ct-p { display: none }
+.stog { display: flex; gap: 6px; align-items: center }
+.main.cmode .canvas svg { min-width: 0 }
+.main.cmode .forest svg { max-height: calc(100vh - 150px) }
+.hlb circle, .hlb ellipse { stroke: var(--economy) !important; stroke-width: 3px !important }
+.hlring { fill: none; stroke: #c0392b; stroke-width: 3; pointer-events: none }
+.bgfact { font-size: 12.5px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 6px; margin-top: 6px }
+.bgfact b { color: var(--economy) }
+sup.bg { color: var(--economy); font-weight: 600 }
 </style>
 
 <div class="wrap">
@@ -499,20 +569,21 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
   <header>
     <div>
       <div class="eyebrow">PV II · Golden Response Tree</div>
-      <h1>The Mother Tree, version 4</h1>
-      <p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p>
+      <h1>The Golden Response Tree</h1>
+      <p class="sub">How national plans in Asia-Pacific and beyond respond to the storms ahead: the risks they name, the levers they pull, and what countries can learn from each other.</p>
+      <details class="how"><summary>How to read the tree</summary><p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
     </div>
     <div class="counts" id="counts"></div>
   </header>
 
   <section class="ctry" id="ctry">
     <div class="modes" role="tablist" aria-label="View">
-      <button type="button" class="mode" id="m-world" role="tab" aria-selected="true">Mother tree</button>
+      <button type="button" class="mode" id="m-reg" role="tab" aria-selected="true">Regional messages</button>
+      <button type="button" class="mode" id="m-world" role="tab" aria-selected="false">Mother tree</button>
       <button type="button" class="mode" id="m-ctry" role="tab" aria-selected="false">Country explorer</button>
-      <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden>Unmapped responses <span id="m-un-n" hidden></span></button>
-      <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false">Timeline</button>
-      <button type="button" class="mode" id="m-reg" role="tab" aria-selected="false">Regional messages</button>
       <button type="button" class="mode" id="m-cmp" role="tab" aria-selected="false">Comparator</button>
+      <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false">Timeline</button>
+      <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden><span id="m-un-n" hidden></span></button>
     </div>
     <div class="chipsel" id="srcs" aria-label="Sources"></div>
     <div class="tl" id="worldbar">
@@ -522,7 +593,7 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
       <div class="tl-scroll"><svg id="yrsvg" role="img" aria-label="Plans in force by year"></svg></div>
     </div>
     <div class="tl" id="ctrybar" hidden>
-      <div class="cgrid" id="countries" aria-label="Country"></div>
+      <div class="cfilt" id="countries" aria-label="Country"></div>
       <div class="tl-head"><span class="eyebrow">Plans by period: pick one to see its tree</span>
         <span class="tl-btns"><button type="button" class="clear" id="tl-all">All plans</button><button type="button" class="clear" id="tl-nat">Medium-term plans only</button></span></div>
       <div class="tl-scroll"><svg id="tlsvg" role="img" aria-label="Plans on a timeline"></svg></div>
@@ -537,17 +608,21 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
     <button class="clear" id="clear" type="button">Clear selection</button>
   </div>
 
+  <div class="lessons" id="lessons" hidden></div>
   <div class="main">
     <div class="viewcol">
     <div class="aud-bar vtog" id="vtog" hidden><span class="eyebrow">View</span><button type="button" class="rchip" data-view="plant" aria-pressed="true">Country plant</button><button type="button" class="rchip" data-view="tree" aria-pressed="false">Tree</button><span class="muted">Select a stem, node or the undergrowth to read it in the panel and list its responses below.</span></div>
     <section class="forest" id="forestbox" hidden>
       <p class="fl" id="fline"></p>
       <svg id="forest" role="img"></svg>
-      <div class="fkey" id="fkey"></div>
+      <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
     <div class="canvas"><svg id="tree" viewBox="0 -210 1400 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div>
     </div>
-    <aside class="panel" id="panel" aria-live="polite"></aside>
+    <div class="side" id="side">
+      <div class="aud-bar stog" id="stog" hidden><span class="eyebrow">Beside the tree</span><button type="button" class="rchip" data-side="table" aria-pressed="true">Families by plan</button><button type="button" class="rchip" data-side="panel" aria-pressed="false">Selection</button></div>
+      <aside class="panel" id="panel" aria-live="polite"></aside>
+    </div>
   </div>
 
   <section class="outline" id="ctable">
@@ -571,16 +646,18 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
   </section>
 
   <section class="outline" id="regional" hidden>
-    <h2>Regional messages</h2>
+    <div class="kpis" id="kpis"></div>
     <div class="aud-bar rg-pick"><span class="eyebrow">Region</span><select id="rg-sel" aria-label="Region"></select>
       <span class="eyebrow">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></div>
-    <figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
-    <p id="rg-p"></p>
-    <div class="rg-grid" id="rg-cross"></div>
-    <div class="rg-one" id="rg-one"></div>
+    <div class="rg-top">
+      <figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
+      <div class="rg-heads"><span class="eyebrow">Asia-Pacific in five headlines · select one for the detail</span><div class="rg-heads" id="rg-cross"></div></div>
+    </div>
+    <details class="more-txt"><summary>How the regions are compared</summary><p id="rg-p" class="muted"></p></details>
     <h3 id="rg-kh">Key messages</h3>
-    <p class="muted rg-note" id="rg-kn"></p>
-    <div class="km-list" id="rg-chains"></div>
+    <div class="km-wrap" id="rg-chains"></div>
+    <details class="more-txt"><summary>How a key message is built</summary><p class="muted rg-note" id="rg-kn"></p></details>
+    <div class="rg-one" id="rg-one"></div>
     <h3>Key messages by country</h3>
     <div class="aud-bar"><span class="eyebrow">Country</span><select id="rg-ctry" aria-label="Country"></select></div>
     <div id="rg-cty"></div>
@@ -637,7 +714,7 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
     <div class="dt-pager" id="dt-pager"></div>
   </section>
 
-  <section class="outline" id="outline">
+  <section class="outline" id="outline" hidden>
     <h2>The whole tree</h2>
     <p>Every framework family, family and lever, in the order of the canopy. Open a framework family to see its families; select a family or lever to read it in the panel.</p>
   </section>
@@ -908,9 +985,13 @@ function matches(f, q) {
 }
 function paint() {
   gRain.innerHTML = "";
+  const HL = state.hl, gH = svg.querySelector("#hlg") || el("g", { id: "hlg", "pointer-events": "none" });
+  gH.innerHTML = "";
   D.families.forEach(f => {
     const L = leafEl[f.family_id];
     let on = matches(f, state.q);
+    if (HL) on = on && (HL.has("f:" + f.family_id) || f.lever_ids.some(l => HL.has(l)));
+    if (HL && HL.has("f:" + f.family_id)) el("ellipse", { class: "hlring", cx: L.x, cy: L.y, rx: L.rx + 6, ry: L.rx * 0.5 + 6, transform: `rotate(${-L.a} ${L.x} ${L.y})` }, gH);
     let kind = null;
     if (state.risk) { kind = riskKind(f, state.risk); on = on && !!kind; }
     const selF = state.sel === f.family_id || (state.lv && V[state.lv].family_id === f.family_id);
@@ -918,7 +999,8 @@ function paint() {
     L.g.classList.toggle("sel", state.sel === f.family_id);
     f.lever_ids.forEach(lid => {
       const B = budEl[lid];
-      const lon = on && (!state.q || qLev.has(lid) || lvHay(V[lid]).includes(state.q) || f.family.toLowerCase().includes(state.q));
+      const lon = on && (!state.q || qLev.has(lid) || lvHay(V[lid]).includes(state.q) || f.family.toLowerCase().includes(state.q)) && (!HL || HL.has(lid));
+      if (HL && HL.has(lid)) el("circle", { class: "hlring", cx: B.x, cy: B.y, r: 9 }, gH);
       B.g.classList.toggle("dim", !lon && !selF);
       B.g.classList.toggle("on", state.lv === lid);
     });
@@ -940,7 +1022,7 @@ function paint() {
     g.classList.toggle("on", state.d === d.lever_id);
     g.classList.toggle("dim", state.d !== d.lever_id && state.sel !== d.family_id && !!(state.risk || state.q));
   });
-  gBranches.style.opacity = (state.risk || state.q) ? 0.45 : 1;
+  gBranches.style.opacity = (state.risk || state.q || HL) ? 0.45 : 1;
 }
 
 // ---------- panel ----------
@@ -1320,9 +1402,19 @@ function drawRegions() {
   const n = r => CTY.filter(c => r === null || c.region === r).length;
   $("#regions").innerHTML = [null, ...REG].map(r => `<button type="button" class="rchip" aria-pressed="${region === r}" data-r="${esc(r || "")}">${esc(r || "All regions")} <span>${n(r)}</span></button>`).join("");
 }
+// the country explorer's filters, the same as the mother tree's (region, income, RHDR group), in one row
 function drawCountries() {
-  $("#countries").innerHTML = REG.map(r => `<div class="cg"><span class="eyebrow">${esc(r)}</span>${CTY.map((c, i) => c.region === r ? `<button type="button" class="rchip" aria-pressed="${i === ci}" data-ci="${i}" title="${esc(grpTag(i))}">${esc(c.name)}</button>` : "").join("")}</div>`).join("");
+  const n = (k, v) => CTY.filter((c, i) => (region === null || c.region === region) && (k === "inc" ? (v === null || c.inc === v) && (GF.hd === null || c.hg === GF.hd) : (v === null || c.hg === v) && (GF.inc === null || c.inc === GF.inc))).length;
+  const groups = REG.filter(r => region === null || r === region).map(r => { const cs = CTY.map((c, i) => [c, i]).filter(([c, i]) => c.region === r && inGroup(i));
+    return cs.length ? `<optgroup label="${esc(r)}">${cs.map(([c, i]) => `<option value="${i}"${i === ci ? " selected" : ""}>${esc(c.name)}</option>`).join("")}</optgroup>` : ""; }).join("");
+  $("#countries").innerHTML = `<label><span class="eyebrow">Region</span><select id="cf-reg" aria-label="Region"><option value="">All regions (${CTY.length})</option>${REG.map(r => `<option value="${esc(r)}"${r === region ? " selected" : ""}>${esc(r)} (${CTY.filter(c => c.region === r).length})</option>`).join("")}</select></label>
+    <span class="grp"><span class="eyebrow">Income</span>${[[null, "All"], ...INC].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.inc === k}" data-cgi="${k || ""}" title="${esc(l)}">${k || l}<small>${n("inc", k)}</small></button>`).join("")}</span>
+    <span class="grp"><span class="eyebrow">RHDR</span>${[[null, "All"], ...HDG].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.hd === k}" data-cgh="${k || ""}">${l}<small>${n("hd", k)}</small></button>`).join("")}</span>
+    <label><span class="eyebrow">Country</span><select id="cf-c" aria-label="Country">${inRegion(ci) ? "" : `<option value="${ci}" selected>${esc(CTY[ci].name)} (outside the filters)</option>`}${groups}</select></label>
+    <span class="muted" style="font-size:12px">${esc(grpTag(ci))}</span>`;
 }
+// keep the country in view when a filter leaves it out
+function fitCountry() { const ok = CTY.map((c, i) => i).filter(inRegion); if (ok.length && !ok.includes(ci)) openCountry(ok[0]); else refresh(); }
 function drawYears() {
   const s = $("#yrsvg"); s.innerHTML = "";
   const ps = PLN.filter(p => inRegion(p.c) && active.has(srcOf(p)));
@@ -1918,7 +2010,7 @@ $("#audit").addEventListener("keydown", e => { const td = e.target.closest("td[d
 
 // ---------- regional messages: what each region's latest plans lean toward, on a comparable basis ----------
 const RGN = D.regional || null, WMAP = D.wmap || null;
-const RGS = { r: null, c: null, m: "region" };
+const RGS = { r: null, c: null, m: "region", x: null };
 const rgPct = (v, d = 0) => (v * 100).toFixed(d);
 const RG_PCOL = { "Smarter Growth": "var(--economy)", "People-first Approach": "var(--people)", "Making Change Happen": "var(--gov)" };
 const RG_OBJ = { Growth: "var(--economy)", Wellbeing: "var(--people)", Governance: "var(--gov)" };
@@ -1973,6 +2065,32 @@ function kmCard(k, i, who, ctry) {
       <div class="km-g"><span class="eyebrow">Target: who it is for</span>${k.targets.length ? li(k.targets) : `<span class="muted">none named</span>`}</div>
     </div>${bud}${k.gaps.length ? `<p class="km-gap"><b>Gap:</b> ${k.gaps.map(esc).join(" ")}</p>` : ""}</article>`;
 }
+// a key message as one short line: the framework family, the lever it works through most, the risk it answers and
+// who it is for, with its share against the average; select it to open the whole chain (kmCard)
+const kmOpen = new Set();
+let KM_MX = 0.1;   // the bars of one list share a scale: set from the list before it is drawn
+const kmScale = ks => { KM_MX = Math.max(0.0001, ...ks.flatMap(k => [k.share, k.avg])) * 1.1; return ks; };
+function kmHead(k) {
+  const lv = k.levers[0] && k.levers[0][0], rk = k.risks[0] && k.risks[0][0], tg = k.targets[0] && k.targets[0][0];
+  return [lv && `through ${lv.charAt(0).toLowerCase() + lv.slice(1)}`, rk && `facing ${rk.toLowerCase()}`, tg && `for ${tg.charAt(0).toLowerCase() + tg.slice(1)}`].filter(Boolean).join(" · ");
+}
+function kmRow(k, i, who, ctry) {
+  const key = (ctry ? "c:" : "r:") + who + ":" + i, on = kmOpen.has(key), mx = KM_MX;
+  return `<div><button type="button" class="km-row" data-km="${esc(key)}" aria-expanded="${on}"><span class="no">${i + 1}</span>
+    <span class="hl"><b>${esc(k.fam)}</b> <span class="km-obj" style="color:${RG_OBJ[k.obj] || "var(--muted)"}">${esc(k.obj || "not placed")}</span><span class="sub">${esc(kmHead(k))}</span></span>
+    <span class="bar" title="${rgPct(k.share, 1)}% against an average of ${rgPct(k.avg, 1)}%"><i style="width:${k.share / mx * 100}%"></i><b style="left:${k.avg / mx * 100}%"></b></span>
+    <span class="pc">${rgPct(k.share, 1)}% · avg ${rgPct(k.avg, 1)}% ${on ? "▾" : "▸"}</span></button>${on ? kmCard(k, i, who, ctry) : ""}</div>`;
+}
+// headline numbers for the whole database, above the map
+function drawKpis() {
+  const nat = X.sources[0], all = X.sources.reduce((a, x) => a + x.n, 0), docs = PLN.length;
+  const linked = new Set((X.blinks || []).map(b => b[0] + ":" + b[1])).size;
+  const used = new Set(ROWS.map(r => r[5]).filter(Boolean)).size;
+  const tiles = [[CTY.length, "countries read", ""], [docs.toLocaleString(), "documents: plans, visions, sector plans, UNGA statements, budgets", ""],
+    [all.toLocaleString(), "responses and budget lines on the tree", ""], [pct(nat.lv, nat.n) + "%", "of national-plan responses placed on a lever", "gold"],
+    [`${used} of ${D.levers.length}`, "levers in use by at least one plan", ""], [linked.toLocaleString(), "plan responses tied to a budget line that funds them", ""]];
+  $("#kpis").innerHTML = tiles.map(([b, l, c]) => `<div class="kpi ${c}"><b>${b}</b><span>${esc(l)}</span></div>`).join("");
+}
 function drawMap() {
   if (!WMAP) { $("#rg-map").closest("figure").hidden = true; return; }
   const m = RGS.m, CS = RGN.countries, bySlug = {};
@@ -1989,7 +2107,18 @@ function drawMap() {
   const pts = Object.entries(WMAP.pts).filter(([s]) => bySlug[s]).map(([s, [x, y]]) => { const c = bySlug[s];
     return `<circle class="pt${cls(c)}" cx="${x}" cy="${y}" r="${c === RGS.c ? 7 : 4.6}" fill="${col(c)}" data-mc="${esc(c)}"><title>${esc(tip(c))}</title></circle>`; }).join("");
   const sel = RGS.c && CS[RGS.c] && WMAP.pts[CS[RGS.c].slug] ? (([x, y]) => `<text x="${x + 9}" y="${y + 4}">${esc(RGS.c)}</text>`)(WMAP.pts[CS[RGS.c].slug]) : "";
-  $("#rg-map").setAttribute("viewBox", `0 ${Math.round(WMAP.h * 0.05)} ${WMAP.w} ${Math.round(WMAP.h * 0.78)}`);   // Antarctica and the far north are left out
+  // zoom to the countries of the region selected (their dots), at the shape of the box; the whole world when they span it
+  const inP = Object.entries(CS).filter(([c]) => rgIn(c, RGS.r)).map(([, x]) => WMAP.pts[x.slug]).filter(Boolean);
+  const box = $("#rg-map").getBoundingClientRect(), asp = box.width > 0 && box.height > 0 ? box.width / box.height : 1.8;
+  let vb = [0, Math.round(WMAP.h * 0.05), WMAP.w, Math.round(WMAP.h * 0.78)];   // Antarctica and the far north are left out
+  if (inP.length) {
+    const xs = inP.map(p => p[0]), ys = inP.map(p => p[1]), pad = 0.06 * WMAP.w;
+    let x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
+    let w = x1 - x0, h = y1 - y0;
+    if (w / h < asp) { const nw = h * asp; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / asp; y0 -= (nh - h) / 2; h = nh; }
+    if (w < WMAP.w * 0.9) vb = [Math.round(x0), Math.round(y0), Math.round(w), Math.round(h)];
+  }
+  $("#rg-map").setAttribute("viewBox", vb.join(" "));
   $("#rg-map").innerHTML = `<path class="sph" d="${WMAP.sphere}"/><path class="land" d="${WMAP.land}"/>${shapes}${pts}${sel}`;
   $("#rg-mapkey").innerHTML = m === "region"
     ? RGN.base_regions.map(r => `<span><i style="background:${RG_RCOL[r]}"></i>${esc(r)}</span>`).join("") + `<span>Dots mark every country, so the small islands show. Select one to read its key messages below.</span>`
@@ -2007,7 +2136,7 @@ function drawCountry() {
     <p class="muted rg-note">${x.n} responses${x.doc_type === "vision" ? " (a long-term vision)" : ""}. The ${x.chains.length} framework families below hold ${rgPct(x.cum)}% of them. ${esc(bud)}${x.thin ? " Too few responses to count in the regional averages." : ""}</p></div>
     <span class="eyebrow">Megatrends the plan names (responses)</span><div class="km-mega">${x.mega.map(([k, v]) => `<span class="${v ? "" : "z"}">${esc(k)}<b>${v}</b></span>`).join("")}</div>
     <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"], x.bau)}</details>
-    <div class="km-list">${x.chains.map((k, i) => kmCard(k, i, RGS.c, true)).join("")}</div>`;
+    <div class="km-wrap">${kmScale(x.chains).map((k, i) => kmRow(k, i, RGS.c, true)).join("")}</div>`;
 }
 function drawRegional() {
   if (!RGN) { $("#rg-p").textContent = "Regional messages are not built for this page."; return; }
@@ -2018,7 +2147,10 @@ function drawRegional() {
   $("#rg-sel").innerHTML = Object.keys(RGN.subs || {}).map(g => `<optgroup label="${esc(g === "Comparators" ? "Comparators, for context" : g)}">${opt(g)}${RGN.subs[g].map(opt).join("")}</optgroup>`).join("");
   $("#rg-metric").innerHTML = RG_METRICS.map(([k, l]) => `<option value="${k}"${k === RGS.m ? " selected" : ""}>${esc(l)}</option>`).join("");
   $("#rg-p").textContent = `The key messages are about Asia-Pacific (South-East Asia, South Asia, East Asia and the Pacific, ${RGN.blocs ? RGN.blocs.n["Asia-Pacific"] : ""} countries); the other four regions (${RGN.blocs ? RGN.blocs.n.Comparators : ""} countries) are there as comparators for context. Each country is read through its latest national plan (the one that starts last, with at least ${C.min_n_rule} responses), as shares of that plan's responses, and every country counts the same inside its region. So a long plan does not outweigh a short one, and a country with five editions counts once. "Average" is the mean over all ${C.countries - C.thin.length} countries read.`;
-  $("#rg-cross").innerHTML = (M.cross || []).map(m => `<div class="rg-card"><h3>${esc(m.h)}</h3><p>${esc(m.t)}</p></div>`).join("");
+  $("#rg-cross").innerHTML = (M.cross || []).map((m, i) => `<button type="button" class="rg-card" data-xc="${i}" aria-expanded="${RGS.x === i}">
+    ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
+    ${RGS.x === i ? `<p class="more">${esc(m.t)}</p>` : `<span class="open">more ▸</span>`}</button>`).join("");
+  drawKpis();
   const r = RGS.r, m = (M.regions || {})[r] || {}, [cf, cn] = rgConf(r), cs = rgCountries(r);
   const sub = RGN.sub, grp = RGN.grp, n = cs.filter(x => !x.thin).length;
   const subs = RGN.pillars.flatMap(p => sub.keys.filter(k => RGN.sub_pillar[k] === p));
@@ -2042,11 +2174,11 @@ function drawRegional() {
       <div><h4>RHDR subpillars: share of responses</h4><p class="muted rg-note">Bar: this region. Tick: average. Right: countries above the average.</p>${bars}</div></div>
     <div class="rg-cols"><div><h4>Framework families it leans toward</h4><p class="muted rg-note">Points above the average share; right: countries above the average.</p>${lean(diffs.slice(0, 6), true)}<h4>…and away from</h4>${lean(diffs.slice(-4).reverse(), false)}</div>
       <div><h4>Storms named most</h4><p class="muted rg-note">Share of responses tied to each megatrend. Tick and right: the average.</p>${risks.map(([k, v]) => { const w = RGN.risk.world[k] || 0; return `<div class="rg-bar"><span class="lab">${esc(k)}</span><span class="trk"><i style="width:${v / mxr * 100}%;background:var(--storm)"></i><b style="left:${Math.min(100, w / mxr * 100)}%"></b></span><span class="num">${rgPct(v, 1)}%</span><span class="ab" title="Average">${rgPct(w, 1)}</span></div>`; }).join("")}</div></div>
-    <p class="muted rg-note">Plans read: ${cs.map(x => `${esc(x.c)} (${esc(x.latest)}, ${x.start}–${x.end}, ${x.n} responses${x.thin ? ", too few to count" : ""})`).join("; ")}.</p>`;
+    <details class="more-txt"><summary>Plans read (${cs.length})</summary><p class="muted rg-note">${cs.map(x => `${esc(x.c)} (${esc(x.latest)}, ${x.start}–${x.end}, ${x.n} responses${x.thin ? ", too few to count" : ""})`).join("; ")}.</p></details>`;
   // key messages, bottom up: the framework families the region's plans give most to, each as a chain
   $("#rg-kh").textContent = `Key messages for ${isG(r) ? (r === "Comparators" ? "the comparator regions" : r) : r}`;
   $("#rg-kn").textContent = `Each message follows one chain: the risks the responses name (context), the levers they work through (mechanism), the RHDR pillar they serve (objective), what the state uses (instrument) and who it is for (target). The sentence is assembled from the data, with no model call; gaps flag a missing link. These are the five framework families with the largest share of the region's latest plans.`;
-  $("#rg-chains").innerHTML = (RGN.rchains[r] || []).map((k, i) => kmCard(k, i, r, false)).join("");
+  $("#rg-chains").innerHTML = kmScale(RGN.rchains[r] || []).map((k, i) => kmRow(k, i, r, false)).join("");
   drawCountry(); drawMap();
   // heat map: framework families x regions, coloured by the distance from the average
   const ord = RGN.pillars.flatMap(p => subs.filter(s => RGN.sub_pillar[s] === p).flatMap(s => grp.keys.filter(k => RGN.grp_sub[k] === s)));
@@ -2069,6 +2201,8 @@ function drawRegional() {
     (RGN.base_regions || RGN.regions).flatMap(x => rgCountries(x)).map(x => `<tr class="${x.thin ? "thin" : ""}"><td>${esc(x.c)}</td><td>${esc(x.region)}</td><td>${esc(x.latest)}${x.doc_type === "vision" ? " <small>(vision)</small>" : ""}</td><td>${x.start}–${x.end}</td><td>${x.editions}</td><td>${x.n}</td><td>${x.per100 ?? "–"}</td><td>${rgPct(x.lever)}%</td><td>${x.sector || "–"}</td><td>${x.unga || "–"}</td><td>${x.budget || "–"}</td></tr>`).join("") + `</tbody>`;
 }
 $("#regional").addEventListener("click", e => {
+  const xc = e.target.closest("[data-xc]"); if (xc) { const i = +xc.dataset.xc; RGS.x = RGS.x === i ? null : i; drawRegional(); return; }
+  const km = e.target.closest("[data-km]"); if (km) { const k = km.dataset.km; kmOpen.has(k) ? kmOpen.delete(k) : kmOpen.add(k); if (k.startsWith("c:")) drawCountry(); else drawRegional(); return; }
   const b = e.target.closest("[data-rg]"); if (b) { RGS.r = b.dataset.rg; drawRegional(); return; }
   const c = e.target.closest("[data-mc]"); if (c) { RGS.c = c.dataset.mc; if (!rgIn(RGS.c, RGS.r)) RGS.r = RGN.countries[RGS.c].region; drawRegional(); }
 });
@@ -2132,15 +2266,19 @@ function cpCase() {
   if (!k || !x) { $("#cp-case").innerHTML = ""; return; }
   const ci = s => CP.countries[s] || {}, L = ci(k.learner), T = ci(k.teacher), st = k.at_stage;
   const stage = st ? `${T.name} had ${L.name}'s share of people 65 and over (${fmtN(L.pop65)}%) in ${st.year}, at ${st.gdp_ppp ? "$" + Math.round(st.gdp_ppp).toLocaleString() + " GDP per person (PPP); " + L.name + " has $" + Math.round(L.gdp_ppp).toLocaleString() + " today, " + Math.round(100 * L.gdp_ppp / st.gdp_ppp) + "% of that" : "$" + Math.round(st.gdp_usd).toLocaleString() + " GDP per person (constant 2015 US$); " + L.name + " has $" + Math.round(st.learner_gdp_usd).toLocaleString() + " today"}.` : "";
-  const li = a => (a || []).map(s => `<li>${esc(s)}</li>`).join("");
-  $("#cp-case").innerHTML = `<div class="cp-case"><h3>${esc(x.title)}</h3><p class="lead">${esc(x.headline)}</p>
+  const li = a => (a || []).map(s => `<li>${bgText(s)}</li>`).join("");
+  $("#cp-case").innerHTML = `<div class="cp-case"><h3>${esc(x.title)}</h3><p class="lead">${bgText(x.headline)}</p>
     <p class="muted">${esc(k.why)} ${esc(stage)}</p>
     <h4>What the plans show</h4><ul>${li(x.shows)}</ul>
     <h4>What one could take from the other</h4><ul>${li(x.lessons)}</ul>
-    <h4>Does it add up?</h4><p>${esc(x.adds_up)}</p>
+    <h4>Does it add up?</h4><p>${bgText(x.adds_up)}</p>${bgList(x)}
     ${x.gaps && x.gaps.length ? `<h4>Documents to collect</h4><ul>${li(x.gaps)}</ul>` : ""}
     <p class="muted">Written by hand from the comparison data on 3 December 2026; the tables below update live. Scores: 0 to 100, strength on the theme among the countries with any response on it.</p></div>`;
 }
+// a fact that comes from neither the plans nor the World Bank series carries a marked number and a source
+const bgText = s => esc(s).replace(/\[(\d)\]/g, `<sup class="bg" title="Background fact, not from the plans: source below">[$1]</sup>`);
+const bgList = x => x && x.background && x.background.length ? `<div class="bgfact"><b>Background, not from the plans.</b> ${x.background.map(b =>
+  `<span>[${b.n}] ${esc(b.fact)} Source: <a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.source)}</a>.</span>`).join(" ")}</div>` : "";
 function cpSetCase(id) {
   CMP.cs = id || null;
   const k = CP && CP.cases.find(x => x.id === id);
@@ -2186,10 +2324,12 @@ function cpStrengths(cs) {
   const S = CP.strengths, lab = t => (CPT[t] && CPT[t].label) || t;
   if (!S) { $("#cp-sw").innerHTML = `<h3>Strengths and weaknesses</h3><p class="muted">Step S (s_run.py) writes each country's strengths, weaknesses and what it could offer or take from its peers, from the comparison above. It has not been run for this build yet.</p>`; return; }
   $("#cp-sw").innerHTML = `<h3>Strengths and weaknesses</h3>` + cs.map(c => { const x = S[cpSlug(c)]; if (!x) return `<div class="cp-sw"><h4>${esc(CTY[c].name)}</h4><p class="muted">Not in this run.</p></div>`;
+    // lesson cards: title and one line, the detail and sources on click; a card with no source left is not shown
+    const cards = (h, a) => (a || []).filter(k => !k.unsourced).length ? `<p><b>${h}</b></p>` + (a || []).filter(k => !k.unsourced).map(k =>
+      `<details class="cp-card"><summary><b>${esc(k.title)}</b> ${esc(k.card)} <span class="muted">${esc(k.confidence || "")}</span></summary><p>${esc(k.detail)}</p><p class="muted">Sources: ${(k.sources || []).map(esc).join(", ")}</p></details>`).join("") : "";
     return `<div class="cp-sw"><h4>${esc(CTY[c].name)}</h4><p>${esc(x.headline)}</p>
-      ${(x.strengths || []).map(s => `<p><b>Strong: ${esc(lab(s.theme))}.</b> ${esc(s.why)}</p><ul>${(s.offers || []).map(o => `<li>For ${esc(o.peer)}: ${esc(o.what)} <span class="muted">${esc(o.fit)}</span></li>`).join("")}</ul>`).join("")}
-      ${(x.weaknesses || []).map(s => `<p><b>Thin: ${esc(lab(s.theme))}.</b> ${esc(s.why)}</p><ul>${(s.learn_from || []).map(o => `<li>From ${esc(o.teacher)}: ${esc(o.what)} <span class="muted">${esc(o.fit)}</span></li>`).join("")}</ul>`).join("")}
-      ${x.change ? `<p><b>Over time.</b> ${esc(x.change)}</p>` : ""}${x.caveats ? `<p class="muted">${esc(x.caveats)}</p>` : ""}</div>`; }).join("");
+      ${cards("Where it stands", x.standing)}${cards("What it could take from others", x.learn)}${cards("What it could offer", x.offer)}${cards("With its neighbours", x.together)}
+      ${x.caveats ? `<p class="muted">${esc(x.caveats)}</p>` : ""}</div>`; }).join("");
 }
 function drawCompare() {
   const test = cmpTest(), cs = CMP.c;
@@ -2285,7 +2425,7 @@ function refresh() {
   $("#details").hidden = side; $("#srcs").hidden = side && !cmp;
   if (side) {
     ["#m-world", "#m-ctry", "#m-un"].forEach(q => $(q).setAttribute("aria-selected", "false"));
-    [".main", "#storms", ".tools", "#ctable", "#outline", "#worldbar", "#ctrybar", "#forestbox"].forEach(q => { $(q).hidden = true; });
+    [".main", "#storms", ".tools", "#ctable", "#worldbar", "#ctrybar", "#forestbox"].forEach(q => { $(q).hidden = true; });
     if (au) drawAudit(); else if (cmp) drawCompare(); else drawRegional();
     try { history.replaceState(null, "", au ? "#timeline" : cmp ? "#comparator" : "#regional"); } catch (e) {}
     return;
@@ -2295,7 +2435,13 @@ function refresh() {
   if (DT.col !== null && !C.cols.some(c => String(c.key) === String(DT.col))) DT.col = null;
   const w = mode !== "country", un = mode === "unmapped";
   $("#m-world").setAttribute("aria-selected", mode === "world"); $("#m-ctry").setAttribute("aria-selected", !w); $("#m-un").setAttribute("aria-selected", un);
-  [".main", "#storms", ".tools", "#ctable", "#outline"].forEach(q => { $(q).hidden = un; });
+  [".main", "#storms", ".tools", "#ctable"].forEach(q => { $(q).hidden = un; });
+  // in a country, the families-by-plan table sits beside the tree (with the selection panel behind a toggle)
+  const cm = mode === "country";
+  $(".main").classList.toggle("cmode", cm); $("#stog").hidden = !cm;
+  if (cm) { if ($("#ctable").parentElement !== $("#side")) $("#side").insertBefore($("#ctable"), $("#panel")); setSide(SIDE); }
+  else { if ($("#ctable").parentElement === $("#side")) $(".main").after($("#ctable")); $("#panel").hidden = false; LES = null; state.hl = null; }
+  drawLessons();
   $("#dt-un").hidden = !un; $("#dt-intro").hidden = un;
   if (un) { state.q = ""; $("#q").value = ""; state.risk = null; state.sel = state.lv = state.h = state.d = null; }
   $("#worldbar").hidden = !w; $("#ctrybar").hidden = w;
@@ -2316,7 +2462,60 @@ function refresh() {
 }
 let VIEW = "plant";
 $("#vtog").addEventListener("click", e => { const b = e.target.closest("[data-view]"); if (b && b.dataset.view !== VIEW) { VIEW = b.dataset.view; refresh(); if (VIEW === "tree") { const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2; } } });
-function openCountry(i) { mode = "country"; ci = i; sel.clear(); plansOf(i).forEach(p => sel.add(p)); refresh(); }
+// ---------- lessons from peers (compare.json peer_lessons), above the country's tree ----------
+const PLS = (CP && CP.peer_lessons) || {};
+let LES = null, SIDE = "table";
+const cName = slug => (CTY.find(x => x.slug === slug) || {}).name || slug;
+const thName = t => { const x = CPT[t]; return t.startsWith("risk:") ? t.slice(5).toLowerCase() + " risk" : x ? x.label.replace(/^RHDR subpillar: /, "").replace(/^Young population and youth jobs$/, "youth jobs").replace(/^Ageing population$/, "ageing").replace(/^Low fertility, families and childcare$/, "low fertility and childcare") : t; };
+const lvShort = n => n.name.replace(/ \(family, no lever\)$/, "");
+function lessonHead(L) {
+  const me = CTY[ci].name, oth = cName(L.with), lv = L.nodes.map(lvShort);
+  if (L.kind === "case") {
+    const x = (CP.texts || {})[L.case] || {}, learner = CP.cases.find(k => k.id === L.case).learner === CTY[ci].slug;
+    // the lesson line for this side: "<from> to <to>: ..." where the case has one, else the first general lesson
+    const ls = x.lessons || [], dir = learner ? `${oth} to ${me}:` : `${me} to ${oth}:`, own = ls.find(t => t.startsWith(dir));
+    const gen = learner ? ls.find(t => !/^[A-Z][\w ]+ to [A-Z][\w ]+:/.test(t)) : null;
+    const topic = (x.title || "").split(": ")[1] || thName(L.theme), first = (own ? own.slice(dir.length).trim() : gen ? gen.split(":")[0] : "").split(/ \(|;/)[0];
+    return { t: learner ? `Lessons from ${oth}: ${topic}` : `Case study with ${oth}: ${topic}`, s: first ? first.charAt(0).toUpperCase() + first.slice(1) : (lv.length ? `Levers in ${oth}'s plans on ${thName(L.theme)}: ${lv.slice(0, 2).join("; ")}` : ""), src: "case study · hand-written, background facts sourced", cls: "" };
+  }
+  if (L.kind === "learn") return { t: `Learn from ${oth} on ${thName(L.theme)}`, s: `${oth} ${Math.round(L.with_score)}, ${me} ${Math.round(L.score)} of 100. ${oth}'s plans use: ${lv.slice(0, 2).join("; ")}`, src: "from the plans", cls: "" };
+  return { t: `${me} could share on ${thName(L.theme)} with ${oth}`, s: `${me} ${Math.round(L.score)}, ${oth} ${Math.round(L.with_score)} of 100. ${oth}'s plans lack: ${lv.slice(0, 2).join("; ")}`, src: "from the plans", cls: " give" };
+}
+function drawLessons() {
+  const box = $("#lessons"), ls = mode === "country" ? (PLS[CTY[ci].slug] || []) : [];
+  box.hidden = !ls.length;
+  box.innerHTML = ls.length ? `<span class="eyebrow">Lessons from peers · select one to light its levers on the tree</span>` + ls.map((L, i) => { const h = lessonHead(L);
+    return `<button type="button" class="lesson${h.cls}" data-les="${i}" aria-pressed="${LES === i}"><b>${esc(h.t)}</b><span>${esc(h.s)}</span><span class="src">${esc(h.src)}</span></button>`; }).join("") : "";
+}
+function lessonPanel(L) {
+  const me = CTY[ci].name, oth = cName(L.with), h = lessonHead(L), x = L.kind === "case" ? (CP.texts || {})[L.case] : null;
+  const who = L.kind === "teach" ? `${oth}'s national plans have no response on ${thName(L.theme)} under these levers; ${me}'s do.` : `${oth}'s plans have responses on ${thName(L.theme)} under these levers; ${me}'s national plans have none there.`;
+  const nodes = L.nodes.map(n => { const o = n.node.startsWith("f:") ? { f: n.node.slice(2) } : { v: n.node };
+    return `<li><a ${O(o)}>${esc(lvShort(n))}</a>${n.backing ? ` <span class="chip">${esc(n.backing)}</span>` : ""}<br><span class="muted">${esc(L.kind === "teach" ? me : oth)}: ${n.ev.map(esc).join("; ")}${n.sector ? ` · ${esc(L.kind === "teach" ? oth : me)} has ${n.sector} in sector plans` : ""}</span></li>`; }).join("");
+  return `<div class="sect"><div class="eyebrow">Lesson from peers · ${esc(h.src)}</div><h2>${esc(h.t)}</h2></div>
+    ${x ? `<p>${bgText(x.headline)}</p>${(x.lessons || []).length ? `<ul>${x.lessons.map(t => `<li>${bgText(t)}</li>`).join("")}</ul>` : ""}${bgList(x)}` : `<p>${esc(h.s)}.</p>`}
+    <div class="sect"><div class="eyebrow">Levers lit on the tree</div><p class="muted">${esc(who)} Scores are 0 to 100, strength on the theme among all countries (Comparator tab).</p><ul>${nodes}</ul></div>
+    ${x ? `<p><a data-case="${esc(L.case)}" class="todt">Open the case study in the Comparator</a></p>` : ""}
+    <p><a data-les-off="1" class="todt">Clear the highlight</a></p>`;
+}
+function setSide(k) { SIDE = k; document.querySelectorAll("#stog [data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === k));
+  if (mode === "country") { $("#ctable").hidden = k !== "table"; $("#panel").hidden = k !== "panel"; } }
+function pickLesson(i) {
+  if (LES === i || i === null) { LES = null; state.hl = null; refresh(); return; }
+  const L = (PLS[CTY[ci].slug] || [])[i]; if (!L) return;
+  LES = i; state.hl = new Set(L.nodes.map(n => n.node)); VIEW = "tree"; refresh(); setSide("panel");
+  panel.innerHTML = lessonPanel(L); panel.scrollTop = 0;
+  const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2;
+}
+$("#lessons").addEventListener("click", e => { const b = e.target.closest("[data-les]"); if (b) pickLesson(+b.dataset.les); });
+panel.addEventListener("click", e => {
+  if (e.target.closest("[data-les-off]")) { e.preventDefault(); pickLesson(null); return; }
+  const c = e.target.closest("[data-case]"); if (c && CP) { e.preventDefault(); cpSetCase(c.dataset.case); mode = "compare"; refresh(); scrollTo(0, 0); }
+});
+$("#stog").addEventListener("click", e => { const b = e.target.closest("[data-side]"); if (b) setSide(b.dataset.side); });
+// a node picked on the tree or the plant opens the selection beside it
+document.querySelector(".viewcol").addEventListener("click", e => { if (mode === "country" && e.target.closest("svg") && e.target.closest("g")) setSide("panel"); });
+function openCountry(i) { if (i !== ci) { LES = null; state.hl = null; } mode = "country"; ci = i; sel.clear(); plansOf(i).forEach(p => sel.add(p)); refresh(); }
 function setRegion(r) { if (mode !== "unmapped") mode = "world"; region = r; refresh(); }
 function colClick(key) {
   if (mode === "country") { const i = Number(key); if (sel.size === 1 && sel.has(i)) allPlans(); else { sel.clear(); sel.add(i); refresh(); } }
@@ -2333,7 +2532,8 @@ $("#srcs").addEventListener("click", e => { const b = e.target.closest("[data-sr
 drawSources();
 $("#regions").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) setRegion(b.dataset.r || null); });
 $("#grpf").addEventListener("click", e => { const b = e.target.closest("[data-gi],[data-gh]"); if (!b) return; if (b.dataset.gi !== undefined) GF.inc = b.dataset.gi || null; else GF.hd = b.dataset.gh || null; refresh(); });
-$("#countries").addEventListener("click", e => { const b = e.target.closest("[data-ci]"); if (b) openCountry(Number(b.dataset.ci)); });
+$("#countries").addEventListener("click", e => { const b = e.target.closest("[data-cgi],[data-cgh]"); if (!b) return; if (b.dataset.cgi !== undefined) GF.inc = b.dataset.cgi || null; else GF.hd = b.dataset.cgh || null; fitCountry(); });
+$("#countries").addEventListener("change", e => { if (e.target.id === "cf-c") openCountry(Number(e.target.value)); else if (e.target.id === "cf-reg") { region = e.target.value || null; fitCountry(); } });
 $("#yr-all").addEventListener("click", () => { year = null; refresh(); });
 $("#tl-all").addEventListener("click", allPlans);
 $("#tl-nat").addEventListener("click", () => { const m = C.plans.filter(i => PLN[i].doc_type === "ndp"); if (m.length) { sel.clear(); m.forEach(i => sel.add(i)); refresh(); } });
@@ -2364,7 +2564,8 @@ $("#ct").addEventListener("click", e => {
   else if (h === "audit" || h === "timeline") { mode = "audit"; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
   else if (h === "unmapped") { mode = "unmapped"; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
   else if (c >= 0) openCountry(c);
-  else { if (rg) region = rg; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
+  else if (h === "world" || rg) { if (rg) region = rg; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
+  else { mode = RGN ? "regional" : "world"; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
 }
 const cv = $(".canvas"); cv.scrollLeft = (cv.scrollWidth - cv.clientWidth) / 2;
 </script>
