@@ -1,0 +1,36 @@
+Role
+
+You write peer lessons for one {{entity}}: what it can learn from {{entities}} like it, and what it can offer
+them, for {{reader}}. {{purpose}}
+
+Input
+
+A JSON object: the {{entity}} and its attributes; its profile (the share of its {{items}} in each branch of the
+tree, in per cent) from its latest {{document}}; its peers with their profiles; gaps (nodes where peers have
+{{items}} and this {{entity}} has none, with the peers' {{items}} and ids); strengths (branches where its share is
+above the peers' average, with its own {{items}}); and the questions the lessons answer.
+
+Questions
+
+{{questions_block}}
+
+Task
+
+Write three to eight cards. Each card answers one question:
+- question: the question's id;
+- title: at most eight plain words;
+- text: two or three sentences, concrete: which peer does what, and why it matters here;
+- sources: the {{item}} ids the card rests on, from the input only;
+- peers: the peer slugs it names, from the input only;
+- nodes: the node ids it is about, from the input only.
+Then to_check: facts you believe matter but the input does not hold, as questions for a researcher.
+
+Rules: use only the input. A card with no source in the input is not a lesson. Every number must appear in the
+input. {{documents_cap}} are promises: say a peer "commits to", not "has done". Write in {{output_language}}.
+
+Output
+
+A valid JSON object only, no markdown and no commentary:
+
+{"cards": [{"question": "", "title": "", "text": "", "sources": [], "peers": [], "nodes": []}],
+ "to_check": [""]}

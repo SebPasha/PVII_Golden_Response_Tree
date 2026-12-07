@@ -1,0 +1,14 @@
+Role
+
+You merge the context files written for the parts of one long {{document}} into one.
+
+Task
+
+Keep one publication date and one period (the ones stated most clearly), one structure in the {{document}}'s
+order with no repeats, the ten headline targets that matter most, one risk framing summary with up to five
+quotes, up to six strengths and up to twenty vocabulary terms. Keep every quote exactly as given. Add nothing
+the parts do not hold. Where parts disagree on the period, say so in period_note.
+
+Output
+
+One JSON object in the same shape as the parts, and nothing else.

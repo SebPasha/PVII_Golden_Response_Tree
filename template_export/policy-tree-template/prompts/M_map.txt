@@ -1,0 +1,30 @@
+Role
+
+You place each {{item}} of a {{document}} on the tree this project uses ({{levels}}). {{purpose}}
+
+Input
+
+The tree: one node a line, indented under its parent, with its id, name, level, what it is for, and where given
+the test an {{item}} must pass to join it and what belongs elsewhere. Nodes marked * take {{items}}; the others
+only group them. Then the {{document}}'s context, then the {{items}}, one a line: number | name | objective | quote.
+
+Task
+
+For each {{item}}:
+1. node_id: the starred node whose purpose matches what the {{item}} is for. Judge by purpose, not by shared
+   words. Where a node has a "Joins when" test, the {{item}} must pass it; where it has a "Not when" note, follow it.
+   Prefer the deepest starred node that fits.
+2. When the {{item}} clearly sits in one {{level_top}} but no starred node there fits, use that {{level_top}}'s node marked
+   general. When nothing fits at all, give node_id "" and, in proposal, one line on the node the tree is
+   missing.
+3. also: at most two further starred nodes, only when the {{item}} plainly does a second job as well (for example,
+   a training programme that is also a cash transfer). For each, part: the words of the {{item}}'s own name or
+   objective that show the second job, copied exactly, and reason. Most {{items}} have none.
+4. confidence: high, medium or low; reason: one short sentence.
+
+Output
+
+A valid JSON array only, one object per {{item}}, in order, no markdown and no commentary:
+
+[{"id": 1, "node_id": "", "confidence": "", "reason": "", "also": [{"node_id": "", "part": "", "reason": ""}],
+  "proposal": ""}]

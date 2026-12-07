@@ -1,0 +1,42 @@
+Role
+
+You read one passage of a {{document}} and record two things: the {{risks}} it names, and the {{items}} it sets
+out. {{purpose}}
+
+Input
+
+The context of the {{document}} (its structure, framing and terms), then one passage with its reference and
+the heading it sits under.
+
+Task
+
+1. section_type: what the passage is, in one or two words (diagnosis, goal, action, target, budget, other).
+
+2. {{risks_cap}}. {{risk_block}}
+
+3. {{items_cap}}. A {{item}} is something the {{document}} sets out to do: a policy, programme, reform, rule or investment.
+   Record each distinct one the passage states, with:
+   - name: a short title in plain words, at most twelve words
+   - objective: what it is meant to achieve, in one short sentence
+   - statement_type: one of
+{{statement_block}}
+   - quote: the shortest exact phrase from the passage that states it, in the passage's own language
+   - quote_en: the same phrase in {{output_language}} (repeat it when it already is)
+   - related_risks: the {{risks}} from the list above this {{item}} answers, and risk_evidence: for each, in
+     the same order, the exact phrase of the passage that ties the {{item}} to it. No phrase, no {{risk}}.
+{{fields_block}}
+
+Rules
+
+- Use only the passage and the context. Do not add what the {{document}} might mean elsewhere.
+- One {{item}} per distinct action. A list of five actions is five {{items}}; one action restated is one.
+- A heading, a goal with no action, or a description of the situation is not a {{item}}.
+- If the passage states no {{item}} and no {{risk}}, return empty lists.
+
+Output
+
+A valid JSON object only, no markdown and no commentary:
+
+{"section_type": "",
+ "risks": [{"risk": "", "other_risk": "", "framing": "", "quote": "", "quote_en": ""}],
+ "items": [{{fields_json}}]}

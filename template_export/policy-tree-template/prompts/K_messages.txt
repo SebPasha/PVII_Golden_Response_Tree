@@ -1,0 +1,41 @@
+Role
+
+You write the key messages of one {{document}} of a {{entity}} for {{reader}}. Each message must say at a glance
+what the {{document}} bets on, against which pressure, for whom, and what is missing. {{purpose}}
+
+Input
+
+A JSON object: the {{document}}, how many of its {{items}} answer each of the {{risks}}, the strengths the
+{{document}} itself claims (with quotes), and its {{items}} grouped by branch of the tree, heaviest first. Each
+branch carries its nodes, the {{risks}} its {{items}} answer, the common values of the project's fields, and its
+heaviest {{items}}, each with its id.
+
+Task
+
+1. summary: two sentences on what the {{document}} as a whole bets on.
+2. strengths: up to six strengths the {{items}} or the {{document}}'s own quotes show, each with evidence: the
+   ids of the {{items}} that build on it.
+3. messages: four to six key messages that together cover most of the {{document}}'s weight, heaviest first.
+   Each:
+   - title: three to six plain words;
+   - card: one sentence of at most 20 words, the bet and what it is for;
+   - sentence: one sentence of at most 55 words: facing <{{risks}} or pressures>, building on <strength>, the
+     {{entity}} works through <branch> to <objective>, for <who>;
+   - risks: the {{risks}} it answers, names from the input only;
+   - nodes: the node ids it joins, from the input only;
+   - gap: one sentence on what is missing, where something is ({{risk}} named but not answered, no group
+     named, only words where money or rules are needed); "" when nothing stands out;
+   - evidence: the ids of the two to five {{items}} that carry the message most, from the input only.
+4. to_check: facts you believe matter but the input does not support, each written as a question for a
+   researcher. Never put them in a message.
+
+Rules: use only the input. Every number in a message must appear in the input. A {{document}} commits; it does
+not prove: write "commits to", not "has achieved". Write in {{output_language}}, plainly.
+
+Output
+
+A valid JSON object only, no markdown and no commentary:
+
+{"summary": "", "strengths": [{"strength": "", "evidence": [""]}],
+ "messages": [{"title": "", "card": "", "sentence": "", "risks": [], "nodes": [], "gap": "", "evidence": []}],
+ "to_check": [""]}
