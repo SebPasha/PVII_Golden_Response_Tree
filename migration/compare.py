@@ -307,7 +307,7 @@ def main():
                         "backing": lv["backing_grade"] if lv else "", "gap": node not in l_on,
                         "learner_other": l_any.get(node, 0), "learner_sector": l_sec.get(node, 0),
                         "teacher_n": len(ev), "teacher_spec": sum(r["_spec"] for r in ev),
-                        "evidence": [{"name": r["name"], "plan": r["plan_id"], "period": "%s-%s" % (r["period_start"], r["period_end"]),
+                        "evidence": [{"id": r["strategy_id"], "name": r["name"], "plan": r["plan_id"], "period": "%s-%s" % (r["period_start"], r["period_end"]),
                                       "orientation": r["response_orientation"], "target": r["has_quantified_target"] == "Y",
                                       "objective": r["objective"], "quote": (r["quote"] or "")[:300]} for r in ev[:6]]})
         out.sort(key=lambda x: (not x["gap"], -x["teacher_n"], -x["teacher_spec"]))
@@ -434,8 +434,55 @@ def main():
         return pct_rank({x: (countries[x].get(th["exposure"]) or 0) * sign for x in countries})[c] >= 50
 
     def slim(ls, n=6):
+        # each response keeps its id and a short quote, so step S can cite it and the page can open it
         return [{k: x[k] for k in ("node", "name", "backing", "gap", "learner_sector", "teacher_n", "teacher_spec")} |
-                {"evidence": [e["name"] + " (" + e["period"] + ")" for e in x["evidence"][:3]]} for x in ls if x["gap"]][:n]
+                {"evidence": [{"id": e["id"], "name": e["name"], "period": e["period"], "quote": e["quote"][:160]}
+                              for e in x["evidence"][:3]]} for x in ls if x["gap"]][:n]
+
+    # dated reforms with a published source (reform_milestones.csv, hand-kept): the only history step S may cite,
+    # each with the country's share of people 65 and over and its income in that year
+    ms_by_c = defaultdict(list)
+    for m in load(os.path.join(HERE, "reform_milestones.csv")):
+        y = int(m["year"])
+        row = ctx.get(m["slug"], {}).get(y, {})
+        ms_by_c[m["slug"]].append({"id": "MS:" + m["id"], "year": y, "reform": m["reform"], "source": m["source_title"],
+                                   "url": m["source_url"], "pop65": float(row["pop65"]) if row.get("pop65") else None,
+                                   "gdp_usd": float(row["gdp_usd"]) if row.get("gdp_usd") else None})
+
+    def stage(T, L):
+        a = at_stage(T, L)
+        return a and {**a, "source": "WB:%s:%d" % (T, a["year"])}
+
+    def ahead(c, k=3):
+        """Countries already well past this country's ageing stage and strong on ageing now: when they stood where it
+        stands, and what they had put in place by then (milestones). Read for timing, not for copying today's plan."""
+        v = countries[c]["pop65"]
+        if v is None:
+            return []
+        out = []
+        for T, ti in countries.items():
+            if T == c or ti["pop65"] is None or ti["pop65"] < v + 5 or score[T]["t:ageing"] < 60:
+                continue
+            st = stage(T, c)
+            first = min((y for y in ctx[T] if ctx[T][y].get("pop65") not in (None, "")), default=None)
+            # a teacher already past the stage when the series starts (1960) gives no year to read timing from
+            if st and st["year"] != first and st["year"] <= (countries[c]["year"] or 9999) - 10:
+                out.append({"c": T, "score": score[T]["t:ageing"], "at_stage": st, "milestones": ms_by_c.get(T, []),
+                            "lessons": slim(lessons(T, c, "t:ageing"), 4)})
+        return sorted(out, key=lambda x: -x["score"])[:k]
+
+    def together(c, k=3):
+        """Neighbours in the same region answering the same storms: where acting together may beat copying."""
+        region = countries[c]["region"]
+        storms = sorted((t for t in theme_ids if t.startswith("risk:") and raw[c][t]["n"]), key=lambda t: -raw[c][t]["n"])[:3]
+        out = []
+        for t in storms:
+            nb = sorted((x for x in countries if x != c and countries[x]["region"] == region and raw[x][t]["n"]),
+                        key=lambda x: -score[x][t])[:k]
+            if nb:
+                out.append({"theme": t, "own_n": raw[c][t]["n"],
+                            "neighbours": [{"c": x, "score": score[x][t], "n": raw[x][t]["n"]} for x in nb]})
+        return out
     s_input = {}
     for c in countries:
         ranked = sorted(theme_ids, key=lambda t: -score[c][t])
@@ -446,11 +493,18 @@ def main():
             "country": countries[c] | {"twins": out["countries"][c]["twins"]},
             "scores": {t: score[c][t] for t in theme_ids}, "raw": {t: raw[c][t] for t in theme_ids},
             "time": {t: [edition_view(p, t) | {"nodes": None} for p in by_c[c]] for t in set(strong + weak + demo)},
-            "strong": [{"theme": t, "learners": [{**L, "lessons": slim(lessons(c, L["c"], t))} for L in learners(c, t)[:2]]}
+            "milestones": ms_by_c.get(c, []),
+            "strong": [{"theme": t, "learners": [{**L, "lessons": slim(lessons(c, L["c"], t)), "at_stage": stage(c, L["c"]),
+                                                   "same_region": countries[L["c"]]["region"] == countries[c]["region"]}
+                                                  for L in learners(c, t)[:2]]}
                        for t in strong],
-            "weak": [{"theme": t, "teachers": [{**T, "lessons": slim(lessons(T["c"], c, t))}
+            "weak": [{"theme": t, "teachers": [{**T, "lessons": slim(lessons(T["c"], c, t)), "at_stage": stage(T["c"], c),
+                                                "milestones": ms_by_c.get(T["c"], []),
+                                                "same_region": countries[T["c"]]["region"] == countries[c]["region"]}
                                                for T in (teachers(c, t)["peers"] + teachers(c, t)["others"])[:2]]}
-                     for t in weak]}
+                     for t in weak],
+            "together": together(c),
+            "ahead": ahead(c)}
     json.dump(s_input, open(os.path.join(src, "s_input.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
     # "lessons from peers" for the top of each country's explorer page (7 Dec 2026): the case studies the country is
