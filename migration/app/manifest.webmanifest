@@ -1,0 +1,17 @@
+{
+  "name": "Golden Response Tree",
+  "short_name": "Golden Tree",
+  "description": "How national plans respond to the storms ahead: the risks they name, the levers they pull, and what countries can learn from each other.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf1eb",
+  "theme_color": "#1c2a21",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
