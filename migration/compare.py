@@ -452,6 +452,43 @@ def main():
                                                for T in (teachers(c, t)["peers"] + teachers(c, t)["others"])[:2]]}
                      for t in weak]}
     json.dump(s_input, open(os.path.join(src, "s_input.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
+    # "lessons from peers" for the top of each country's explorer page (7 Dec 2026): the case studies the country is
+    # in, then, for each weak theme, the strongest teacher with levers the country's plans lack, then one strength it
+    # could pass on. Each names the levers, so the page can light them on the tree. All read from the plans.
+    def slim_node(x):
+        return {"node": x["node"], "name": x["name"], "backing": x["backing"], "n": x["teacher_n"],
+                "sector": x["learner_sector"], "ev": x["evidence"][:2]}
+    # storms so rarely named in plans that a low score says little: no "learn from" headline on them
+    QUIET = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
+    peer = {}
+    for c in countries:
+        items = []
+        for cs in cases:
+            if c in (cs["learner"], cs["teacher"]):
+                other = cs["teacher"] if c == cs["learner"] else cs["learner"]
+                ls = cs["lessons" if c == cs["learner"] else "reverse"][cs["theme"]]
+                items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
+                              "nodes": [slim_node(x) for x in slim(ls, 4)]})
+        seen = {(x["theme"], x["with"]) for x in items}
+        for w in s_input[c]["weak"]:
+            if w["theme"] in QUIET:
+                continue
+            for T in w["teachers"]:
+                if T["lessons"] and (w["theme"], T["c"]) not in seen:
+                    items.append({"kind": "learn", "theme": w["theme"], "with": T["c"], "score": score[c][w["theme"]],
+                                  "with_score": T["score"], "nodes": [slim_node(x) for x in T["lessons"][:4]]})
+                    break
+        for st in s_input[c]["strong"]:
+            if st["theme"] in QUIET:
+                continue
+            Ls = [L for L in st["learners"] if L["lessons"]]
+            if Ls:
+                items.append({"kind": "teach", "theme": st["theme"], "with": Ls[0]["c"], "score": score[c][st["theme"]],
+                              "with_score": Ls[0]["score"], "nodes": [slim_node(x) for x in Ls[0]["lessons"][:4]]})
+                break
+        peer[c] = items[:4]
+    out["peer_lessons"] = peer
     path = os.path.join(src, "compare.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=None, separators=(",", ":"))
     print("wrote %s: %d countries, %d themes, %d case studies, %.0f KB" % (path, len(countries), len(theme_ids), len(cases),

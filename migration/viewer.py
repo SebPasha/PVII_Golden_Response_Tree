@@ -232,7 +232,7 @@ data["wmap"] = json.load(open(_wm, encoding="utf-8")) if os.path.exists(_wm) els
 _cp = os.path.join(SRC, "compare.json")
 if os.path.exists(_cp):
     _c = json.load(open(_cp, encoding="utf-8"))
-    data["compare"] = {k: _c[k] for k in ("themes", "countries", "score", "score_sector", "raw", "teachers", "cases", "members",
+    data["compare"] = {k: _c.get(k) for k in ("themes", "countries", "score", "score_sector", "raw", "teachers", "cases", "members", "peer_lessons",
                                           "context_source")}
     _cs = os.path.join(HERE, "case_studies.json")
     data["compare"]["texts"] = json.load(open(_cs, encoding="utf-8"))["cases"] if os.path.exists(_cs) else {}
