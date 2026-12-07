@@ -349,11 +349,11 @@ def classify(s, paragraph, guards):
     guards["risk dropped: no quote found"] += len(lost)
     raw = _str(s.get("response_orientation")).lower()
     ori = vocab.ORIENTATIONS.get(raw, "BAU")
-    kind = raw if raw in vocab.BAU_KINDS else "reactive"   # an act with no named kind is the ordinary, reactive one
+    kind = raw if raw in vocab.BAU_KINDS else "inactive"   # BAU with no named kind: the default, inactive
     rev = _str(s.get("response_evidence"))
     if ori != "BAU" and not _found(rev, paragraph):
         guards["response set to BAU: no quote found"] += 1
-        ori, kind = "BAU", "reactive"
+        ori, kind = "BAU", "reactive"   # it claimed more than an act, so at least an act
     if ori == "BAU":
         rev = ""
     else:
