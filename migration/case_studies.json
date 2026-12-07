@@ -1,5 +1,5 @@
 {
- "_note": "Hand-written readings of the four case studies (3 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py).",
+ "_note": "Hand-written readings of the four case studies (3 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Facts that come from neither the plans nor the World Bank series are listed under 'background' with a source; the page marks them.",
  "cases": {
   "thailand-japan": {
    "title": "Thailand and Japan: ageing before rich",
@@ -15,24 +15,54 @@
     "Build and keep the care workforce: training, pay and retention of care workers (health worker lever, backed). Thailand does this only in its health sector plan.",
     "Help households save for old age: Japan's household asset formation and pension fund management (financial sector lever, backed); Thailand's 13th plan only 'encourages retirement savings'."
    ],
-   "adds_up": "Mostly. Every Japanese item the tool surfaces is a real current policy (care fee revisions, care worker pay, pension revision, dementia, older workers), and Thailand's items match its known programmes (elderly welfare, retirement savings, social insurance for informal workers, long-term care under universal health coverage). Three things distort it: Thailand's 13th plan bundles about a dozen ageing measures into 3 broad responses, so counting responses undercounts it; its National Plan on the Elderly is missing, so Thailand looks weaker than it is; and Japan is read only through three annual Basic Policies with no sector plans, so its founding reforms (care insurance from 2000) are taken for granted rather than shown.",
-   "gaps": ["Thailand: 3rd National Plan on the Elderly (2023-2037)", "Japan: General Principles Concerning Measures for the Ageing Society (2024)", "Japan, for a stage-matched comparison: Gold Plan (1989, 1994) and the Long-Term Care Insurance Act (1997)"]
+   "adds_up": "Mostly. Every Japanese item the tool surfaces is a real current policy (care fee revisions, care worker pay, pension revision, dementia, older workers), and Thailand's items match its known programmes (elderly welfare, retirement savings, social insurance for informal workers, long-term care under universal health coverage). Three things distort it: Thailand's 13th plan bundles about a dozen ageing measures into 3 broad responses, so counting responses undercounts it; its National Plan on the Elderly is missing, so Thailand looks weaker than it is; and Japan is read only through three annual Basic Policies with no sector plans, so its founding reforms (long-term care insurance from 2000 [1]) are taken for granted rather than shown.",
+   "gaps": [
+    "Thailand: 3rd National Plan on the Elderly (2023-2037)",
+    "Japan: General Principles Concerning Measures for the Ageing Society (2024)",
+    "Japan, for a stage-matched comparison: Gold Plan (1989, 1994) and the Long-Term Care Insurance Act (1997)"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Japan's long-term care insurance started in April 2000 (Act of 1997). Not in any plan in the database.",
+     "source": "Ministry of Health, Labour and Welfare, Long-Term Care Insurance System of Japan",
+     "url": "https://www.mhlw.go.jp/english/policy/care-welfare/care-welfare-elderly/dl/ltcisj_e.pdf"
+    }
+   ]
   },
   "bangladesh-japan": {
    "title": "Bangladesh and Japan: youth bulge against ageing",
-   "headline": "Opposite ends of the transition: 28% of Bangladeshis are under 15, against 11% in Japan. Bangladesh's latest plan is among the strongest on youth jobs (3rd of 47), and Japan's is the strongest on ageing. Japan is not the teacher on youth; its lesson for Bangladesh is timing: Japan made pensions and health insurance universal in 1961, at about Bangladesh's share of older people today.",
+   "headline": "Opposite ends of the transition: 28% of Bangladeshis are under 15, against 11% in Japan. Bangladesh's latest plan is among the strongest on youth jobs (3rd of 47), and Japan's is the strongest on ageing. Japan is not the teacher on youth; its lesson for Bangladesh is timing: Japan made pensions and health insurance universal in 1961 [1], when 5.8% of its people were 65 or over, a little below Bangladesh's 6.7% today.",
    "shows": [
     "Youth strength: Bangladesh 77 (3rd of 47), Japan 51 (24th). Bangladesh's youth responses rise to 35 of 554 in the 2026-2031 plan (from 21 in 2011-2015): skills and vocational training, overseas employment, youth entrepreneurship, labour-market information.",
     "Ageing strength: Japan 83 (1st), Bangladesh 72 (6th). Bangladesh's latest plan already has 15 ageing responses: the universal pension scheme for private-sector workers, elderly and palliative care, caregiver training.",
     "Japan had Bangladesh's share of people 65 and over (6.7%) in 1967; its GDP per person then was about six times Bangladesh's today (constant US dollars)."
    ],
    "lessons": [
-    "Build the old-age system while the population is young: universal pensions and health insurance before ageing (Japan 1961). Bangladesh's 2026-2031 plan starts on this; the lesson is to fund and extend it, especially to informal workers.",
+    "Build the old-age system while the population is young: Japan made health insurance and pensions universal in 1961 [1], before it aged. Bangladesh's 2026-2031 plan starts on this with its universal pension scheme [2]; the lesson is to fund and extend it, especially to informal workers.",
     "Plan the care workforce early: Japan's plans now struggle to train and keep care workers; Bangladesh's caregiver training is a start.",
     "The other way round, little transfers: Japan's youth responses are about child protection, child-rearing and regional revitalisation, a different problem from youth jobs."
    ],
-   "adds_up": "Yes for Bangladesh: its youth and skills emphasis matches its demographic-dividend strategy, and the ageing items (universal pension scheme from 2023) are real. As a pair it works as a timeline, not a teacher and learner. Some youth matches in Bangladesh's sector plans come from the climate adaptation plan (youth volunteering), which is wide.",
-   "gaps": ["Bangladesh: National Youth Policy (2017)", "Bangladesh: National Population Policy (2012)", "Japan: Children's Future Strategy (2023)"]
+   "adds_up": "Yes for Bangladesh: its youth and skills emphasis matches its demographic-dividend strategy, and the ageing items (universal pension scheme from 2023 [2]) are real. As a pair it works as a timeline, not a teacher and learner. Some youth matches in Bangladesh's sector plans come from the climate adaptation plan (youth volunteering), which is wide.",
+   "gaps": [
+    "Bangladesh: National Youth Policy (2017)",
+    "Bangladesh: National Population Policy (2012)",
+    "Japan: Children's Future Strategy (2023)"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Japan reached universal health insurance and universal pensions in 1961 (National Health Insurance Act 1958, National Pension Act 1959). Not in any plan in the database: Japan is read only through its 2024-2026 Basic Policies.",
+     "source": "Ikegami et al., Japanese universal health coverage: evolution, achievements, and challenges, The Lancet 378 (2011)",
+     "url": "https://doi.org/10.1016/S0140-6736(11)60828-3"
+    },
+    {
+     "n": 2,
+     "fact": "Bangladesh launched its Universal Pension Scheme in August 2023. The 2026-2031 plan names the scheme; the launch date is background.",
+     "source": "UN Bangladesh, Fulfilling social protection for older persons in Bangladesh",
+     "url": "https://bangladesh.un.org/en/node/248154"
+    }
+   ]
   },
   "thailand-bangladesh": {
    "title": "Thailand and Bangladesh: closest policy twins",
@@ -44,11 +74,22 @@
    ],
    "lessons": [
     "Bangladesh to Thailand: a named youth employment programme in the national plan (skills, job matching, entrepreneurship), and pensions and elderly care written into the national plan rather than left to sector plans.",
-    "Thailand to Bangladesh: social insurance for informal workers (Thailand's voluntary scheme), which Bangladesh's plan also has; and early, community-based long-term care, which Thailand's health plan sets out.",
+    "Thailand to Bangladesh: social insurance for informal workers (Thailand's voluntary Section 40 scheme [1]), which Bangladesh's plan also has; and early, community-based long-term care, which Thailand's health plan sets out.",
     "Long-term care: Bangladesh's plan adds elderly and palliative care with no named way to pay for it; Thailand runs care for dependent older people through its universal health coverage scheme, a model worth studying."
    ],
    "adds_up": "Partly. The twin finding holds and supports pairing them. On ageing the response count points the wrong way (the younger country seems to cover it more) and the measure count puts it right: Thailand's 13th plan is short and bundles measures, and its elderly plan is missing. On youth the gap is real on both counts (0.4% of Thailand's measures against 2.4% of Bangladesh's).",
-   "gaps": ["Thailand: 3rd National Plan on the Elderly (2023-2037)", "Thailand: National Youth Development Plan (2023-2027)"]
+   "gaps": [
+    "Thailand: 3rd National Plan on the Elderly (2023-2037)",
+    "Thailand: National Youth Development Plan (2023-2027)"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Thailand's Section 40 of the Social Security Act is a voluntary scheme for informal workers. The name of the scheme is background; the plans speak of social insurance for informal workers.",
+     "source": "OECD, Financing social protection ... and formalisation in Thailand (2025)",
+     "url": "https://www.oecd.org/en/publications/2025/07/financing-social-protection-through-general-tax-revenues-social-security-contributions-and-formalisation-in-thailand_505905e4.html"
+    }
+   ]
   },
   "china-japan": {
    "title": "China and Japan: the classic pair",
@@ -64,8 +105,25 @@
     "Older workers and co-payments: employment services for older workers (well backed) and fairer medical co-payments for older people.",
     "China to Japan: moving state capital into pension funds and building a silver economy industry, both on a scale Japan does not attempt."
    ],
-   "adds_up": "Yes. The Chinese items match known policy (retirement age delay from 2025, long-term care insurance pilots, the 2024 silver economy guideline, childcare subsidies), and the trend over four plans is real. As with Thailand, Japan's own founding reforms are older than its plans in the database, so the comparison shows what Japan does now, not what it did at China's stage.",
-   "gaps": ["China: 14th Five-Year Plan for National Ageing and Elderly Care Services (2021-2025)", "Japan: General Principles Concerning Measures for the Ageing Society (2024)"]
+   "adds_up": "Yes. The Chinese items match known policy (retirement age delay from 2025 [1], long-term care insurance pilots, the 2024 silver economy guideline [2], childcare subsidies), and the trend over four plans is real. As with Thailand, Japan's own founding reforms are older than its plans in the database, so the comparison shows what Japan does now, not what it did at China's stage.",
+   "gaps": [
+    "China: 14th Five-Year Plan for National Ageing and Elderly Care Services (2021-2025)",
+    "Japan: General Principles Concerning Measures for the Ageing Society (2024)"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "China's statutory retirement age rises gradually from 1 January 2025 (NPC Standing Committee decision, September 2024).",
+     "source": "China Daily, 14 September 2024",
+     "url": "https://www.chinadaily.com.cn/a/202409/14/WS66e4f8c5a3103711928a8034.html"
+    },
+    {
+     "n": 2,
+     "fact": "State Council guideline on the silver economy, January 2024.",
+     "source": "english.www.gov.cn, 16 January 2024",
+     "url": "https://english.www.gov.cn/policies/latestreleases/202401/16/content_WS65a5b709c6d0868f4e8e31cc.html"
+    }
+   ]
   }
  }
 }
