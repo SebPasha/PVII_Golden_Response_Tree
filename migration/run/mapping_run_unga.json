@@ -1,33 +1,36 @@
 {
  "strategies": 1395,
+ "kept": 0,
  "calls": 69,
  "errors": [],
  "relation": {
-  "placed": 1395
+  "placed": 1394,
+  "new": 1
  },
  "level": {
-  "L2": 348,
-  "STD": 751,
-  "L3": 296
+  "L2": 376,
+  "STD": 658,
+  "L3": 360,
+  "": 1
  },
  "ledger": {
   "stages": {
    "M": {
     "calls": 69,
     "cache_hits": 0,
-    "in": 1467070,
-    "out": 99365,
-    "cost": 2.827487499999999,
+    "in": 1609555,
+    "out": 99442,
+    "cost": 3.0063637500000002,
     "errors": 0,
     "est_in": 0,
     "est_out": 0,
     "est_cost": 0.0,
-    "seconds": 304.8,
-    "p95_seconds": 27.0
+    "seconds": 271.6,
+    "p95_seconds": 21.1
    }
   },
   "calls": 69,
-  "cost": 2.827487,
+  "cost": 3.006364,
   "cache_hits": 0,
   "dry_run": false
  },
