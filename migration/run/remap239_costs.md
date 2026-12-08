@@ -12,4 +12,10 @@ Dry-run estimate was $186.80; actual cost was about 55% of that.
 | Added countries | 1,790 | 82 | 4.15 | 1170 (65.4%) | 378 (21.1%) | 241 (13.5%) | 1 (0.1%) | 0 |
 | **Remap total** | | 2,098 | **103.27** | | | | | |
 
-Step S: see below.
+
+
+## Step S
+
+s_run.py on ../data/migration_out (after the remap and run_migration.sh, with main's compare.py at 7b7aff9): 53 countries, 53 calls, **$2.65** (dry run $3.79), 0 errors. Wrote run/strengths.json.
+
+**Total for the day: $105.92** (remap $103.27 + step S $2.65).
