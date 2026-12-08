@@ -86,9 +86,11 @@ you may cite.
   score lower and are in the same income group or one below, and the levers the country uses there that the
   peer's plans do not, with the country's responses on them [response ids] and how well the literature backs
   each lever.
-- WEAK: the themes the country faces where it scores low, each with up to two countries that face it at least
-  as much and score higher (same or next income group first), the year they stood at this country's ageing
-  stage [WB:...], their milestones, and the levers they use that this country's plans do not [response ids].
+- WEAK: the themes the country faces where it scores low, across demography, the storms and the RHDR subpillars,
+  with how exposed the country is where a World Bank series measures it [WB:...], each with up to two countries
+  that face it at least as much and score higher (same or next income group first), their exposure, the year they
+  stood at this country's ageing stage (ageing only) [WB:...], their milestones, and the levers they use that this
+  country's plans do not [response ids].
   "learner_sector" counts the learner's sector-plan responses on that lever: above 0, the country already does
   it outside its national plan.
 - AHEAD: countries far older than this one and strong on ageing today: the year they had this country's share
@@ -107,7 +109,9 @@ seconds, one plain sentence, and a detail paragraph for those who click.
 3. learn: two to four cards (Q4 to Q8), from WEAK and AHEAD. Each names one teacher, one or two levers, the
    teacher's responses as evidence, the timing where AHEAD or a milestone gives one ("Japan made pensions and
    health insurance universal in 1961, when 5.8% of its people were 65 or over; [country] is at X% now"), the
-   literature backing, and the fit. Where the country already does it in sector plans, say so instead of
+   literature backing, and the fit. Cover the whole tree: at most one learn card on a demographic problem
+   (ageing, fertility, youth, demographic shifts) unless WEAK holds nothing else; take the others from the
+   storms and the RHDR subpillars in WEAK. Where the country already does it in sector plans, say so instead of
    recommending it. A lever with "unbacked" literature may be named, never recommended; "family, no lever"
    means the evidence is thin: say "worth testing", not "adopt".
 4. offer: one to three cards (Q9), from STRONG: what a named peer could take from this country, and the fit.
@@ -211,11 +215,15 @@ def country_text(c, x, themes, names):
                 nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
             L += lessons(p["lessons"])
     L += ["", "WEAK"]
+    ex = lambda e: "%s %s [%s]" % (e["label"], e["value"], e["source"]) if e else "no series"  # noqa: E731
     for w in x["weak"]:
         L.append("- %s (score %s)" % (label(w["theme"], themes), x["scores"][w["theme"]]))
+        if w.get("exposure"):
+            L.append("  exposure here: %s, more than %d%% of the countries" % (ex(w["exposure"]), w["exposure"]["percentile"]))
         for p in w["teachers"]:
-            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f%s)" % (
-                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
+            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f%s%s)" % (
+                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else "",
+                "; exposure there: " + ex(p["exposure"]) if p.get("exposure") else ""))
             if w["theme"] == "t:ageing":
                 L += stage(p["c"], p.get("at_stage"))
             L += milestones(p.get("milestones", []), p["c"])
