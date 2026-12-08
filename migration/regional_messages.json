@@ -1,5 +1,5 @@
 {
- "_note": "Written by hand from regional.json after the December 2026 remap (3 Dec 2026 build); headings shortened and the risk ranking corrected 7 Dec 2026. h: heading, k: the number shown big, kl: what it counts, t: the detail. Read again after any rebuild that changes the data.",
+ "_note": "Written by hand from regional.json after the December 2026 remap (3 Dec 2026 build); headings shortened and the risk ranking corrected 7 Dec 2026; storm card rewritten 8 Dec 2026 to treat all 11 storms alike (storm trend from regional.json trend.risk_delta). h: heading, k: the number shown big, kl: what it counts, t: the detail. Read again after any rebuild that changes the data.",
  "cross": [
   {
    "h": "Governing and delivery come first",
@@ -8,8 +8,8 @@
    "kl": "of responses on Making Change Happen (comparators 23%)"
   },
   {
-   "h": "Climate is the storm; demography ranks fifth",
-   "t": "Climate change is tied to 16% of Asia-Pacific responses, against 11% in the comparators, and it is the risk named most in all four Asia-Pacific regions. The climate framework family holds only 5.5% of responses, so the risk is named more often than it is answered. Demographic shifts come fifth of the 11 storms (4.9% of responses), behind environmental degradation (10.1%), technological change (6.4%) and resource and energy pressures (6.1%). Only in East Asia do they reach the top three (11.6%, third after climate and technological change). From each country's first to its latest plan, technological change is the storm rising fastest (up 2.9 points, in 21 of 24 countries); demographic shifts rise 1.0 point (18 of 24).",
+   "h": "Climate leads; technology rises fastest",
+   "t": "Climate change is tied to 16% of Asia-Pacific responses, against 11% in the comparators, and it is the storm named most in all four Asia-Pacific regions. The climate framework family holds only 5.5% of responses, so the risk is named more often than it is answered. Next come environmental degradation (10.1%), technological change (6.4%), resource and energy pressures (6.1%) and demographic shifts (4.9%), then biodiversity loss (3.9%), shifts in globalisation (3.8%), democratic backsliding (2.7%) and pandemics (2.6%). Polarisation (1.0%) and populism (almost never) come last. Each sub-region has its own order. East Asia names technological change (13.3%) and demographic shifts (11.6%) almost as often as climate (14.1%). In the Pacific, resource and energy pressures and biodiversity loss come after the environment. From each country's first plan to its latest (28 countries), technological change rises most (up 2.4 points, in 22 countries), then climate change (up 1.4). Environmental degradation falls most (down 2.5), then biodiversity loss (down 1.6).",
    "k": "16%",
    "kl": "of responses tied to climate change (comparators 11%)"
   },
