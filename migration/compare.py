@@ -76,33 +76,6 @@ THEMES = {
     },
 }
 
-# How much a country faces each megatrend storm (World Bank series, context_fetch.py), so that storms are read as
-# the demographic themes are: a teacher faces the storm at least as much, a weak theme counts where the country is
-# exposed (8 Dec 2026, his "all areas brought up to this standard"). Pandemics and the three governance storms have
-# no clean series; they are matched on strength and income alone. A country without the series is not filtered.
-RISK_EXPOSURE = {
-    "risk:Climate Change": {"exposure": "climate_hit", "higher_is_more": True, "short": "Hit by climate extremes",
-                            "exposure_label": "people hit by droughts, floods and extreme temperatures, % of population (1990-2009 average)"},
-    "risk:Environmental Degradation and Pollution": {"exposure": "pm25", "higher_is_more": True, "short": "PM2.5",
-                            "exposure_label": "PM2.5 air pollution, mean annual exposure (micrograms per cubic metre)"},
-    "risk:Resource and Energy Pressures": {"exposure": "energy_imp", "higher_is_more": True, "short": "Energy imports",
-                            "exposure_label": "net energy imports, % of energy use (negative for exporters)"},
-    "risk:Shifts in Globalisation": {"exposure": "trade", "higher_is_more": True, "short": "Trade % GDP",
-                            "exposure_label": "trade, % of GDP"},
-    "risk:Technological Change": {"exposure": "hitech", "higher_is_more": True, "short": "High-tech mfg",
-                            "exposure_label": "medium and high-tech share of manufacturing value added, %"},
-    "risk:Biodiversity Loss": {"exposure": "mammals_thr", "higher_is_more": True, "short": "Threatened mammals",
-                            "exposure_label": "threatened mammal species, number"},
-    "risk:Demographic Shifts": {"exposure": "dep_total", "higher_is_more": True, "short": "Dependency",
-                            "exposure_label": "people under 15 and 65 and over per 100 of working age"},
-}
-SHORT = {"pop65": "65 and over", "pop014": "Under 15", "tfr": "Births per woman"}
-
-
-def expo(t):
-    """The exposure series of a theme (demographic theme or storm), or None."""
-    return THEMES.get(t[2:]) if t.startswith("t:") else RISK_EXPOSURE.get(t)
-
 
 def load(path):
     return list(csv.DictReader(open(path, encoding="utf-8"))) if os.path.exists(path) else []
@@ -239,22 +212,12 @@ def main():
         _, v014 = latest_value(ctx, c, "pop014")
         _, vtfr = latest_value(ctx, c, "tfr")
         _, vgdp = latest_value(ctx, c, "gdp_ppp")
-        ex = {}
-        for th in RISK_EXPOSURE.values():
-            col = th["exposure"]
-            if col == "dep_total":
-                _, a = latest_value(ctx, c, "dep_old")
-                _, b = latest_value(ctx, c, "dep_young")
-                ex[col] = round(a + b, 1) if a is not None and b is not None else None
-                ex[col + "_year"] = latest_value(ctx, c, "dep_old")[0]
-            else:
-                ex[col + "_year"], ex[col] = latest_value(ctx, c, col)
         countries[c] = {"name": ps[0]["country"], "region": ps[0]["region"], "inc": g[0], "rhdr": g[1],
                         "rhdr_group": rhdr_group(g[1]), "latest": latest["plan_id"],
                         "latest_title": latest["plan_title"], "latest_period": "%d-%d" % (latest["start"], latest["end"]),
                         "latest_n": latest["n"], "editions": [p["plan_id"] for p in ps],
                         "year": y65, "pop65": v65, "pop014": v014, "tfr": vtfr, "gdp_ppp": vgdp,
-                        "stage65": stage65(v65), **ex}
+                        "stage65": stage65(v65)}
 
     # strength on every theme, read from the latest national plan ("plans", comparable for every country) and
     # from that plan with the sector plans in force beside it ("with sector plans", Asia-Pacific only)
@@ -350,16 +313,9 @@ def main():
         out.sort(key=lambda x: (not x["gap"], -x["teacher_n"], -x["teacher_spec"]))
         return out[:top]
 
-    def exp_rank(t, c):
-        """Percentile rank of a country's exposure to a storm among the countries that have the series."""
-        th = RISK_EXPOSURE[t]
-        sign = 1 if th["higher_is_more"] else -1
-        vals = {x: countries[x][th["exposure"]] * sign for x in countries if countries[x].get(th["exposure"]) is not None}
-        return pct_rank(vals).get(c, 50.0)
-
     def teachers(L, t, k=5):
         """Countries that face the problem at least as much as L and score higher; same or next income group first."""
-        th = expo(t)
+        th = THEMES.get(t[2:]) if t.startswith("t:") else None
         li = countries[L]
         out = []
         for T, ti in countries.items():
@@ -369,15 +325,10 @@ def main():
             if th:
                 a, b = ti.get(th["exposure"]), li.get(th["exposure"])
                 if a is None or b is None:
-                    if t.startswith("t:"):
-                        continue
-                else:
-                    ahead = a >= b - 1 if th["higher_is_more"] else a <= b + 0.1
-                    if t.startswith("t:"):
-                        if not ahead:
-                            continue
-                    elif not (a >= 0.8 * b if th["higher_is_more"] else a <= 1.25 * b):   # storms: about as exposed or more
-                        continue
+                    continue
+                ahead = a >= b - 1 if th["higher_is_more"] else a <= b + 0.1
+                if not ahead:
+                    continue
             inc_gap = (INC_ORDER.index(ti["inc"]) - INC_ORDER.index(li["inc"])) if ti["inc"] in INC_ORDER and li["inc"] in INC_ORDER else 9
             out.append({"c": T, "score": score[T][t], "inc_gap": inc_gap, "sim": round(sim[L][T], 3)})
         near = [x for x in out if 0 <= x["inc_gap"] <= 1]
@@ -389,7 +340,7 @@ def main():
     def learners(T, t, k=5):
         """Countries T could pass something to on the theme: weaker on it but with some response on it, facing the problem (for the
         demographic themes, more exposed than half the countries), in T's income group or one below."""
-        th = expo(t)
+        th = THEMES.get(t[2:]) if t.startswith("t:") else None
         ti = countries[T]
         out = []
         for L, li in countries.items():
@@ -398,10 +349,7 @@ def main():
             if th:
                 a, b = ti.get(th["exposure"]), li.get(th["exposure"])
                 sign = 1 if th["higher_is_more"] else -1
-                if not t.startswith("t:"):
-                    if b is not None and exp_rank(t, L) < 50:
-                        continue
-                elif a is None or b is None or pct_rank({x: (countries[x].get(th["exposure"]) or 0) * sign for x in countries})[L] < 50:
+                if a is None or b is None or pct_rank({x: (countries[x].get(th["exposure"]) or 0) * sign for x in countries})[L] < 50:
                     continue
             gap = (INC_ORDER.index(ti["inc"]) - INC_ORDER.index(li["inc"])) if ti["inc"] in INC_ORDER and li["inc"] in INC_ORDER else 9
             if 0 <= gap <= 1:
@@ -453,27 +401,18 @@ def main():
                       "reverse": {t: lessons(L, T, t, top=15) for t in pair_themes},
                       "sim": round(sim[L][T], 3)})
 
-    def exposure_rank(c, t):
-        """How exposed a country is to a theme's problem, as a percentile among the countries (None: no series)."""
-        th = expo(t)
-        if not th or countries[c].get(th["exposure"]) is None:
-            return None
-        if t.startswith("t:"):
-            sign = 1 if th["higher_is_more"] else -1
-            return pct_rank({x: (countries[x].get(th["exposure"]) or 0) * sign for x in countries})[c]
-        return exp_rank(t, c)
-
     out = {
-        "themes": [{"id": t, "label": theme_label(t), **({k: expo(t)[k] for k in ("pattern", "exposure", "higher_is_more", "exposure_label")
-                                                          if k in expo(t)} | {"short": expo(t).get("short") or SHORT.get(expo(t)["exposure"], "")}
-                                                        if expo(t) else {})} for t in theme_ids],
+        "themes": [{"id": t, "label": theme_label(t), **({k: THEMES[t[2:]][k] for k in ("pattern", "exposure", "higher_is_more", "exposure_label")}
+                                                        if t.startswith("t:") else {})} for t in theme_ids],
         "countries": {c: {**info, "twins": [[b, round(sim[c][b], 3)] for b in sorted(names, key=lambda b: -sim[c][b]) if b != c][:5],
                           "cluster": cluster_of[c],
                           "strong": [t for t in sorted(theme_ids, key=lambda t: -score[c][t]) if score[c][t] >= 75][:8],
-                          "weak": [t for t in theme_ids if score[c][t] < 40 and (exposure_rank(c, t) or 0) >= 60]}
+                          "weak": [t for t in theme_ids if t.startswith("t:") and THEMES[t[2:]] and score[c][t] < 40 and
+                                   info.get(THEMES[t[2:]]["exposure"]) is not None and
+                                   pct_rank({x: (countries[x].get(THEMES[t[2:]]["exposure"]) or 0) * (1 if THEMES[t[2:]]["higher_is_more"] else -1) for x in countries})[c] >= 60]}
                       for c, info in countries.items()},
         "score": score, "raw": raw, "score_sector": score_s,
-        "teachers": {c: {t: teachers(c, t) for t in theme_ids} for c in countries},
+        "teachers": {c: {t: teachers(c, t) for t in ("t:ageing", "t:fertility", "t:youth")} for c in countries},
         "clusters": cl, "cases": cases,
         # the responses on each demographic theme (national and sector plans), plan id -> numbers in the plan,
         # so the page uses the same reading as the scores
@@ -544,28 +483,12 @@ def main():
                 out.append({"theme": t, "own_n": raw[c][t]["n"],
                             "neighbours": [{"c": x, "score": score[x][t], "n": raw[x][t]["n"]} for x in nb]})
         return out
-    def exposure_of(c, t):
-        th = expo(t)
-        if not th or countries[c].get(th["exposure"]) is None:
-            return None
-        col = th["exposure"]
-        return {"label": th["exposure_label"], "value": countries[c][col], "percentile": round(exposure_rank(c, t)),
-                "source": "WB:%s:%s" % (c, countries[c].get(col + "_year") or countries[c]["year"])}
     s_input = {}
     for c in countries:
         ranked = sorted(theme_ids, key=lambda t: -score[c][t])
         strong = [t for i, t in enumerate(ranked) if score[c][t] >= 60 or (i < 2 and score[c][t] > 0)][:5]
-        # weak themes over the whole tree: the problems the country faces (demography and the storms with a series)
-        # where its plans score under 60, weakest first, at most two of them demographic; then a storm with no series
-        # and the RHDR subpillars where the plans score under 30
-        QUIET_S = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
-        faced = sorted((t for t in theme_ids if expo(t) and (exposure_rank(c, t) or 0) >= 50 and score[c][t] < 60),
-                       key=lambda t: score[c][t])
-        is_demo = lambda t: t.startswith("t:") or t == "risk:Demographic Shifts"
-        weak = [t for t in faced if is_demo(t)][:2] + [t for t in faced if not is_demo(t)][:3]
-        weak += [t for t in sorted(theme_ids, key=lambda t: score[c][t]) if t.startswith("risk:") and not expo(t)
-                 and t not in QUIET_S and score[c][t] < 30][:1]
-        weak += [t for t in sorted(theme_ids, key=lambda t: score[c][t]) if t.startswith("sp:") and score[c][t] < 30][:2]
+        weak = [t for t in demo if exposed(c, t) and score[c][t] < 60] + \
+               [t for t in sorted(theme_ids, key=lambda t: score[c][t]) if t.startswith("risk:") and score[c][t] < 30][:2]
         s_input[c] = {
             "country": countries[c] | {"twins": out["countries"][c]["twins"]},
             "scores": {t: score[c][t] for t in theme_ids}, "raw": {t: raw[c][t] for t in theme_ids},
@@ -575,8 +498,7 @@ def main():
                                                    "same_region": countries[L["c"]]["region"] == countries[c]["region"]}
                                                   for L in learners(c, t)[:2]]}
                        for t in strong],
-            "weak": [{"theme": t, "exposure": exposure_of(c, t), "teachers": [{**T, "lessons": slim(lessons(T["c"], c, t)), "at_stage": stage(T["c"], c),
-                                                "exposure": exposure_of(T["c"], t),
+            "weak": [{"theme": t, "teachers": [{**T, "lessons": slim(lessons(T["c"], c, t)), "at_stage": stage(T["c"], c),
                                                 "milestones": ms_by_c.get(T["c"], []),
                                                 "same_region": countries[T["c"]]["region"] == countries[c]["region"]}
                                                for T in (teachers(c, t)["peers"] + teachers(c, t)["others"])[:2]]}
