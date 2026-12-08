@@ -506,7 +506,37 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 #cp-time select { font: inherit }
 
 /* December 2026 layout: full width on a 13-inch screen, less text, headlines that open to their detail */
-header { align-items: center }
+header { align-items: center; justify-content: flex-start; gap: 10px 20px; position: relative }
+header h1 { font-size: clamp(22px, 2.2vw, 28px) }
+header .modes { justify-self: auto }
+header details.how { margin: 0 0 0 auto }
+header details.how[open] > p { position: absolute; right: 0; top: 100%; z-index: 50; max-width: 70ch; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; box-shadow: 0 8px 24px rgba(0,0,0,.14) }
+/* the filters at the top of every tab: dropdowns, the multi-select ones with "Select all" first */
+.fbar { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 0 }
+.fset { display: contents }
+.fset > .ms-l { align-self: center; margin-left: 4px }
+.ms-l { font: 500 10.5px/1.2 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted) }
+.msel { position: relative }
+.msel > summary, .fsel { list-style: none; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; font: 500 13px var(--body); color: var(--ink); white-space: nowrap; min-height: 32px; box-sizing: border-box }
+.msel > summary::-webkit-details-marker { display: none }
+.msel > summary::after { content: "▾"; color: var(--muted); font-size: 11px }
+.msel > summary b { font-weight: 600; max-width: 16rem; overflow: hidden; text-overflow: ellipsis }
+.msel[open] > summary, .msel > summary:hover, .fsel:hover, .fsel:focus-within { border-color: var(--gold) }
+.fsel select { border: 0; background: transparent; font: 600 13px var(--body); color: var(--ink); padding: 0 2px; max-width: 13rem; cursor: pointer; outline: none }
+.ms-pop { position: absolute; z-index: 60; top: calc(100% + 4px); left: 0; min-width: 230px; max-width: min(380px, 92vw); max-height: min(60vh, 520px); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 28px rgba(0,0,0,.16); padding: 6px }
+.ms-pop label { display: flex; gap: 8px; align-items: center; padding: 5px 8px; border-radius: 6px; font-size: 13px; cursor: pointer; white-space: normal }
+.ms-pop label:hover { background: var(--gold-soft) }
+.ms-pop label small { margin-left: auto; padding-left: 10px; color: var(--muted); font: 11px var(--mono) }
+.ms-pop label.dis { opacity: .45; cursor: default }
+.ms-pop .ms-all { border-bottom: 1px solid var(--line); border-radius: 6px 6px 0 0; margin-bottom: 4px; font-weight: 600 }
+.ms-pop .ms-g { font: 500 10.5px var(--mono); letter-spacing: .06em; color: var(--muted); text-transform: uppercase; padding: 8px 8px 2px }
+.fbar .tools { margin-left: auto; gap: 8px; flex-wrap: nowrap }
+.fbar .tools #q { width: 13rem; min-width: 0 }
+.fbar .tools .xp-lab { white-space: nowrap; font-size: 12.5px }
+.fbar .ftag { font-size: 12px; color: var(--muted) }
+#cp-time select { font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px }
+.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px }
+.cases > .eyebrow { grid-column: 1 / -1 }
 header .sub { margin: 2px 0 0; color: var(--muted); max-width: 90ch }
 header details.how { margin-top: 4px; font-size: 13px; color: var(--muted); max-width: 90ch }
 header details.how summary { cursor: pointer; color: var(--ink); font-weight: 500 }
@@ -624,14 +654,20 @@ sup.bg { color: var(--economy); font-weight: 600 }
   .mode[aria-selected="true"] { background: var(--gold-soft); color: var(--ink) }
   .mode[aria-selected="true"] .ico { stroke: var(--gold); stroke-width: 2 }
   /* chip rows scroll sideways instead of wrapping into many lines */
-  #srcs, #regions, #grpf, .storms, #aud-src, #aud-reg, #cp-cases, #cp-pick { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px }
-  #srcs::-webkit-scrollbar, #regions::-webkit-scrollbar, #grpf::-webkit-scrollbar, .storms::-webkit-scrollbar { display: none }
-  #srcs > *, #regions > *, #grpf > *, .storms > *, #aud-src > *, #aud-reg > *, #cp-cases > *, #cp-pick > * { flex: none }
+  .storms, #cp-cases { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px }
+  .storms::-webkit-scrollbar, #cp-cases::-webkit-scrollbar { display: none }
+  .storms > *, #cp-cases > * { flex: none }
   .tl { padding: 10px 12px }
   .cfilt select, .aud-bar select { max-width: 100%; min-width: 0 }
   .cfilt label { max-width: 100%; min-width: 0 }
   .cfilt label select { flex: 1 1 auto }
   .tools #q { width: 100% }
+  .fbar { gap: 6px }
+  .fbar .tools { margin-left: 0; width: 100% }
+  .fbar .tools #q { min-width: 0; flex: 1 1 auto }
+  .msel > summary b, .fsel select { max-width: 11rem }
+  .ms-pop { position: fixed; left: 8px; right: 8px; top: auto; bottom: calc(70px + env(safe-area-inset-bottom, 0px)); max-width: none; max-height: 60vh; max-height: 60dvh }
+  header details.how { margin-left: 0 }
   /* tree and plant: a box that pans with one finger and zooms with two (or the buttons) */
   .main { gap: 10px }
   .canvas, .zw { position: relative }
@@ -731,17 +767,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
 <div class="wrap">
   <div class="banner" id="banner" hidden></div>
   <header>
-    <div>
-      <div class="eyebrow">PV II · Golden Response Tree</div>
-      <h1>The Golden Response Tree</h1>
-      <p class="sub">How national plans in Asia-Pacific and beyond respond to the storms ahead: the risks they name, the levers they pull, and what countries can learn from each other.</p>
-      <details class="how"><summary>How to read the tree</summary><p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
-    </div>
-    <div class="counts" id="counts"></div>
-    <button type="button" id="install" hidden>Install the app</button>
-  </header>
-
-  <section class="ctry" id="ctry">
+    <h1>The Golden Response Tree</h1>
     <div class="modes" role="tablist" aria-label="View">
       <button type="button" class="mode" id="m-reg" role="tab" aria-selected="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="lg">Regional messages</span><span class="sh" aria-hidden="true">Regions</span></button>
       <button type="button" class="mode" id="m-world" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><circle cx="6.5" cy="11.5" r="3.2"/><circle cx="17.5" cy="11.5" r="3.2"/><path d="M12 13v8M9 21h6"/></svg><span class="lg">Mother tree</span><span class="sh" aria-hidden="true">Tree</span></button>
@@ -750,15 +776,24 @@ sup.bg { color: var(--economy); font-weight: 600 }
       <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="lg">Timeline</span><span class="sh" aria-hidden="true">Timeline</span></button>
       <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden><span id="m-un-n" hidden></span></button>
     </div>
-    <div class="chipsel" id="srcs" aria-label="Sources"></div>
+    <details class="how"><summary>How to read the tree</summary><p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
+    <div class="counts" id="counts" hidden></div>
+    <button type="button" id="install" hidden>Install the app</button>
+  </header>
+
+  <section class="ctry" id="ctry">
+    <div class="fbar" id="fbar"><span class="fset" id="srcs"></span><span class="fset" id="fgrp"></span>
+      <label class="fsel" id="fstorm"><span class="ms-l">Storm</span><select id="f-storm" aria-label="Storm"></select></label>
+      <div class="tools">
+        <input id="q" type="search" placeholder="Search responses, levers and families" aria-label="Search responses, levers and families in view">
+        <label class="xp-lab" title="A response the mapping also placed on a further lever or family is counted there too"><input type="checkbox" class="xp-tick"> Extra placements</label>
+        <button class="clear" id="clear" type="button">Clear</button>
+      </div></div>
     <div class="tl" id="worldbar">
-      <div class="chipsel" id="regions" aria-label="Region"></div>
-      <div class="chipsel" id="grpf" aria-label="Income and RHDR group"></div>
       <div class="tl-head"><span class="eyebrow" id="yr-h"></span><span class="tl-btns"><button type="button" class="clear" id="yr-all" hidden>All years</button></span></div>
       <div class="tl-scroll"><svg id="yrsvg" role="img" aria-label="Plans in force by year"></svg></div>
     </div>
     <div class="tl" id="ctrybar" hidden>
-      <div class="cfilt" id="countries" aria-label="Country"></div>
       <div class="tl-head"><span class="eyebrow">Plans by period: pick one to see its tree</span>
         <span class="tl-btns"><button type="button" class="clear" id="tl-all">All plans</button><button type="button" class="clear" id="tl-nat">Medium-term plans only</button></span></div>
       <div class="tl-scroll"><svg id="tlsvg" role="img" aria-label="Plans on a timeline"></svg></div>
@@ -766,12 +801,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
     </div>
   </section>
 
-  <div class="storms" id="storms" aria-label="Risks"><span class="eyebrow">Storms</span></div>
-  <div class="tools">
-    <label class="xp-lab" title="A response the mapping also placed on a further lever or family is counted there too"><input type="checkbox" class="xp-tick"> Include extra placements</label>
-    <input id="q" type="search" placeholder="Search responses, levers and families in view" aria-label="Search responses, levers and families in view">
-    <button class="clear" id="clear" type="button">Clear selection</button>
-  </div>
+  <div class="storms" id="storms" aria-label="Risks" hidden><span class="eyebrow">Storms</span></div>
 
   <div class="lessons" id="lessons" hidden></div>
   <div class="main">
@@ -791,6 +821,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
     </div>
   </div>
 
+  <div class="cases" id="cases" hidden></div>
   <section class="outline" id="ctable">
     <h2 id="ct-h"></h2>
     <p id="ct-p"></p>
@@ -800,11 +831,10 @@ sup.bg { color: var(--economy); font-weight: 600 }
   </section>
 
   <section class="outline" id="audit" hidden>
-    <h2>Timeline: which documents were run, by country and year</h2>
+    <div class="fbar"><span class="fset" id="aud-src"></span><span class="fset" id="aud-reg"></span>
+      <span class="fset"><span class="ms-l">View</span><button type="button" class="rchip" data-av="tl">By year</button><button type="button" class="rchip" data-av="tab">Counts table</button></span></div>
+    <h2>Which documents were run, by country and year</h2>
     <p id="aud-p"></p>
-    <div class="aud-bar" id="aud-src"></div>
-    <div class="aud-bar" id="aud-reg"></div>
-    <div class="aud-bar"><span class="eyebrow">View</span><button type="button" class="rchip" data-av="tl">By year</button><button type="button" class="rchip" data-av="tab">Counts table</button></div>
     <div class="aud-key" id="aud-key"></div>
     <div class="ct-scroll" id="aud-tlbox"><svg id="aud-tl-lab" aria-hidden="true" hidden></svg><svg id="aud-tl" role="img" aria-label="Documents run, by country, source and year"></svg></div>
     <div class="ct-scroll" id="aud-tabbox" hidden><table id="aud"></table></div>
@@ -812,9 +842,9 @@ sup.bg { color: var(--economy); font-weight: 600 }
   </section>
 
   <section class="outline" id="regional" hidden>
+    <div class="fbar rg-pick"><label class="fsel"><span class="ms-l">Region</span><select id="rg-sel" aria-label="Region"></select></label>
+      <label class="fsel"><span class="ms-l">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></label></div>
     <div class="kpis" id="kpis"></div>
-    <div class="aud-bar rg-pick"><span class="eyebrow">Region</span><select id="rg-sel" aria-label="Region"></select>
-      <span class="eyebrow">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></div>
     <div class="rg-top">
       <div class="rg-left"><figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
         <div class="rg-lead" id="rg-lead"></div></div>
@@ -837,16 +867,14 @@ sup.bg { color: var(--economy); font-weight: 600 }
   </section>
 
   <section class="outline" id="compare" hidden>
-    <h2>Comparator: country case studies</h2>
-    <div class="aud-bar" id="cp-cases"></div>
-    <div id="cp-case"></div>
-    <p id="cp-p"></p>
-    <div class="aud-bar" id="cp-pick"></div>
-    <details class="cp-more"><summary>Choose countries (up to four)</summary><div id="cp-ctry"></div></details>
-    <div class="aud-bar"><span class="eyebrow">Theme</span><select id="cp-th" aria-label="Theme"></select></div>
+    <div class="fbar"><span class="fset" id="cp-pick"></span><label class="fsel"><span class="ms-l">Theme</span><select id="cp-th" aria-label="Theme"></select></label><span class="fset" id="cp-srcs"></span></div>
     <div class="aud-bar" id="cp-time"></div>
+    <details class="more-txt"><summary>How the comparison works</summary><p id="cp-p" class="muted"></p></details>
     <details class="cp-more" id="cp-docbox" open><summary id="cp-docsum">Documents in view</summary><div class="cp-docs" id="cp-docs"></div></details>
     <div class="cp-cards" id="cp-cards"></div>
+    <h3>Case studies</h3>
+    <div class="aud-bar" id="cp-cases"></div>
+    <div id="cp-case"></div>
     <h3>Who is strong on this theme</h3>
     <p class="muted rg-note" id="cp-sp"></p>
     <div class="ct-scroll"><table class="xdoc" id="cp-str"></table></div>
@@ -1132,6 +1160,7 @@ function riskKind(f, r) {
 function setRisk(r) {
   state.risk = r;
   storms.querySelectorAll(".cloud").forEach(b => b.setAttribute("aria-pressed", b.dataset.r === r ? "true" : "false"));
+  { const ss = document.getElementById("f-storm"); if (ss) ss.value = r || ""; }
   paint();
   if (typeof C !== "undefined" && C) drawSky();
   if (r) show({ r }); else if (!state.sel && !state.lv) show({});
@@ -1415,8 +1444,21 @@ function planLabel(p) {
 const hslug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 const plansOf = c => PLN.map((p, i) => i).filter(i => PLN[i].c === c && active.has(srcOf(PLN[i])));
 const onSrc = r => active.has(srcOf(PLN[r[0]]));
+function srcSel() {
+  return msel("src", "Sources", X.sources.map(x => ({ k: x.k, l: x.label, n: loading[x.k] ? "reading…" : failed[x.k] ? "could not be read" : x.n.toLocaleString() })),
+    active.size === X.sources.length ? null : new Set(active), { set: setSources });
+}
+function setSources(on) {
+  const want = on === null ? new Set(X.sources.map(x => x.k)) : on;
+  if (!want.size) { drawSources(); return; }          // at least one source stays on
+  [...active].forEach(k => { if (!want.has(k)) active.delete(k); });
+  const add = [...want].filter(k => !active.has(k));
+  if (!add.length) { afterSource(); return; }
+  add.forEach(k => toggleSource(k));
+}
 function drawSources() {
-  $("#srcs").innerHTML = `<span class="eyebrow">Sources</span>` + X.sources.map(x => `<button type="button" class="rchip" aria-pressed="${active.has(x.k)}" data-src="${x.k}">${esc(x.label)} <span>${loading[x.k] ? "reading…" : failed[x.k] ? "could not be read" : x.n.toLocaleString()}</span></button>`).join("");
+  $("#srcs").innerHTML = srcSel();
+  if (mode === "compare") $("#cp-srcs").innerHTML = srcSel();
 }
 function afterSource() {
   if (mode === "country") { sel.clear(); plansOf(ci).forEach(i => sel.add(i)); }
@@ -1434,21 +1476,63 @@ function toggleSource(k) {
   document.head.appendChild(sc);
 }
 window.PVR = (k, Y) => { if (loaded[k]) return; addRows(Y, false); loaded[k] = true; loading[k] = false; afterSource(); };
+// ---------- dropdown filters (8 Dec 2026): multi-select with "Select all" first; null means everything ----------
+const MS = {};
+let MS_OPEN = null;
+const inS = (S, v) => !S || !S.size || S.has(v);
+function msel(id, label, opts, on, o = {}) {
+  // opts: [{k, l, n, g}] (g starts a group heading); on: Set of keys, or null for all; o.max caps the picks (no Select all)
+  MS[id] = { keys: opts.map(x => x.k), max: o.max || 0, set: o.set };
+  const isOn = k => on === null ? !o.max : on.has(k);   // an empty Set shows nothing ticked (and filters nothing out)
+  const picked = opts.filter(x => isOn(x.k)), all = !o.max && picked.length === opts.length;
+  const val = all ? (o.all || "All") : !picked.length ? (o.none || "All") : picked.length === 1 ? picked[0].l : `${picked.length} selected`;
+  let g0 = null;
+  const rows = opts.map(x => { const gh = x.g && x.g !== g0 ? `<div class="ms-g">${esc(g0 = x.g)}</div>` : "", ck = isOn(x.k), dis = o.max && !ck && picked.length >= o.max;
+    return gh + `<label${dis ? ' class="dis"' : ""}><input type="checkbox" data-ms-k="${esc(x.k)}"${ck ? " checked" : ""}${dis ? " disabled" : ""}><span>${esc(x.l)}</span>${x.n !== undefined && x.n !== null ? `<small>${esc(String(x.n))}</small>` : ""}</label>`; }).join("");
+  return `<details class="msel" data-ms="${id}"${MS_OPEN === id ? " open" : ""}><summary><span class="ms-l">${esc(label)}</span><b>${esc(val)}</b></summary><div class="ms-pop">${o.max ? `<div class="ms-g">Pick up to ${o.max}</div>` : `<label class="ms-all"><input type="checkbox" data-ms-all${all ? " checked" : ""}><span>Select all</span></label>`}${rows}</div></details>`;
+}
+document.addEventListener("change", e => {
+  const d = e.target.closest && e.target.closest(".msel"); if (!d) return;
+  e.stopPropagation();
+  const M = MS[d.dataset.ms]; if (!M) return;
+  MS_OPEN = d.dataset.ms;
+  let on;
+  if (e.target.matches("[data-ms-all]")) on = e.target.checked ? null : new Set();
+  else { on = new Set([...d.querySelectorAll("[data-ms-k]:checked")].map(x => x.dataset.msK)); if (!M.max && on.size === M.keys.length) on = null; }
+  M.set(on);
+}, true);
+document.addEventListener("click", e => { if (!e.target.closest(".msel")) { MS_OPEN = null; document.querySelectorAll(".msel[open]").forEach(d => { d.open = false; }); } });
+document.addEventListener("toggle", e => {
+  const d = e.target; if (!d.classList || !d.classList.contains("msel")) return;
+  if (d.open) { MS_OPEN = d.dataset.ms; document.querySelectorAll(".msel[open]").forEach(x => { if (x !== d) x.open = false; }); }
+  else if (MS_OPEN === d.dataset.ms && d.isConnected) MS_OPEN = null;
+}, true);
+const fsel = (id, label, opts, v) => `<label class="fsel"><span class="ms-l">${esc(label)}</span><select id="${id}" aria-label="${esc(label)}">${opts}</select></label>`;
 // income group and RHDR group filters (country_groups.json): they narrow every view that shows several countries
 const INC = [["LIC", "Low income"], ["LMIC", "Lower-middle income"], ["UMIC", "Upper-middle income"], ["HIC", "High income"]];
 const HDG = [["vh", "Very high"], ["h", "High"], ["m", "Medium"], ["l", "Low"]];
 const hdg = v => v === null || v === undefined ? "" : v >= 0.8 ? "vh" : v >= 0.7 ? "h" : v >= 0.55 ? "m" : "l";
 CTY.forEach(c => { c.hg = hdg(c.hd); });
-const GF = { inc: null, hd: null };
-const inGroup = c => (GF.inc === null || CTY[c].inc === GF.inc) && (GF.hd === null || CTY[c].hg === GF.hd);
+const GF = { inc: null, hd: null };   // Sets of income groups / RHDR groups; null for all
+const inGroup = c => inS(GF.inc, CTY[c].inc) && inS(GF.hd, CTY[c].hg);
 const inRegion = c => (region === null || CTY[c].region === region) && inGroup(c);
 const grpTag = c => [CTY[c].inc || "income group not given", CTY[c].hd ? `RHDR ${HDG.find(x => x[0] === CTY[c].hg)[1].toLowerCase()} (${CTY[c].hd.toFixed(3)})` : "not in the RHDR table"].join(" · ");
-const grpName = () => [GF.inc && INC.find(x => x[0] === GF.inc)[1].toLowerCase(), GF.hd && "RHDR " + HDG.find(x => x[0] === GF.hd)[1].toLowerCase()].filter(Boolean).join(", ");
+const grpName = () => [GF.inc && GF.inc.size && INC.filter(x => GF.inc.has(x[0])).map(x => x[1].toLowerCase()).join(" or "),
+  GF.hd && GF.hd.size && "RHDR " + HDG.filter(x => GF.hd.has(x[0])).map(x => x[1].toLowerCase()).join(" or ")].filter(Boolean).join(", ");
+// the filter bar of the mother tree and the country explorer: region, income group, RHDR group (and the country)
 function drawGroups() {
-  const n = (k, v) => CTY.filter((c, i) => (region === null || c.region === region) && (k === "inc" ? (v === null || c.inc === v) && (GF.hd === null || c.hg === GF.hd) : (v === null || c.hg === v) && (GF.inc === null || c.inc === GF.inc))).length;
-  $("#grpf").innerHTML = `<span class="eyebrow">Income</span>` + [[null, "All"], ...INC].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.inc === k}" data-gi="${k || ""}" title="${esc(l)}">${k || l} <span>${n("inc", k)}</span></button>`).join("") +
-    `<span class="eyebrow" style="margin-left:10px">RHDR group</span>` + [[null, "All"], ...HDG].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.hd === k}" data-gh="${k || ""}">${l} <span>${n("hd", k)}</span></button>`).join("") +
-    `<span class="muted" style="font-size:11.5px;flex-basis:100%">${esc(X.groups_src.income)} RHDR groups: ${esc(X.groups_src.rhdr)}</span>`;
+  const n = (k, v) => CTY.filter(c => (region === null || c.region === region) && (k === "inc" ? c.inc === v && inS(GF.hd, c.hg) : c.hg === v && inS(GF.inc, c.inc))).length;
+  const regOpt = `<option value="">All regions (${CTY.length})</option>${REG.map(r => `<option value="${esc(r)}"${r === region ? " selected" : ""}>${esc(r)} (${CTY.filter(c => c.region === r).length})</option>`).join("")}`;
+  let h = fsel("f-reg", "Region", regOpt) +
+    msel("inc", "Income", INC.map(([k, l]) => ({ k, l, n: n("inc", k) })), GF.inc, { set: on => { GF.inc = on; mode === "country" ? fitCountry() : refresh(); } }) +
+    msel("hd", "RHDR", HDG.map(([k, l]) => ({ k, l, n: n("hd", k) })), GF.hd, { set: on => { GF.hd = on; mode === "country" ? fitCountry() : refresh(); } });
+  if (mode === "country") {
+    const groups = REG.filter(r => region === null || r === region).map(r => { const cs = CTY.map((c, i) => [c, i]).filter(([c, i]) => c.region === r && inGroup(i));
+      return cs.length ? `<optgroup label="${esc(r)}">${cs.map(([c, i]) => `<option value="${i}"${i === ci ? " selected" : ""}>${esc(c.name)}</option>`).join("")}</optgroup>` : ""; }).join("");
+    h += fsel("cf-c", "Country", (inRegion(ci) ? "" : `<option value="${ci}" selected>${esc(CTY[ci].name)} (outside the filters)</option>`) + groups).replace('<label class="fsel">', `<label class="fsel" title="${esc(grpTag(ci) + " · income: " + X.groups_src.income + " RHDR groups: " + X.groups_src.rhdr)}">`);
+  }
+  $("#fgrp").innerHTML = h;
+  $("#f-storm").innerHTML = `<option value="">All storms</option>${D.risks.map(r => `<option value="${esc(r)}"${state.risk === r ? " selected" : ""}>${esc(r)}</option>`).join("")}`;
 }
 
 // the rows and columns in view: a country's plans, or the regions (or one region's countries)
@@ -1567,21 +1651,8 @@ function selLabel() {
 }
 
 // ---------- pickers ----------
-function drawRegions() {
-  const n = r => CTY.filter(c => r === null || c.region === r).length;
-  $("#regions").innerHTML = [null, ...REG].map(r => `<button type="button" class="rchip" aria-pressed="${region === r}" data-r="${esc(r || "")}">${esc(r || "All regions")} <span>${n(r)}</span></button>`).join("");
-}
-// the country explorer's filters, the same as the mother tree's (region, income, RHDR group), in one row
-function drawCountries() {
-  const n = (k, v) => CTY.filter((c, i) => (region === null || c.region === region) && (k === "inc" ? (v === null || c.inc === v) && (GF.hd === null || c.hg === GF.hd) : (v === null || c.hg === v) && (GF.inc === null || c.inc === GF.inc))).length;
-  const groups = REG.filter(r => region === null || r === region).map(r => { const cs = CTY.map((c, i) => [c, i]).filter(([c, i]) => c.region === r && inGroup(i));
-    return cs.length ? `<optgroup label="${esc(r)}">${cs.map(([c, i]) => `<option value="${i}"${i === ci ? " selected" : ""}>${esc(c.name)}</option>`).join("")}</optgroup>` : ""; }).join("");
-  $("#countries").innerHTML = `<label><span class="eyebrow">Region</span><select id="cf-reg" aria-label="Region"><option value="">All regions (${CTY.length})</option>${REG.map(r => `<option value="${esc(r)}"${r === region ? " selected" : ""}>${esc(r)} (${CTY.filter(c => c.region === r).length})</option>`).join("")}</select></label>
-    <span class="grp"><span class="eyebrow">Income</span>${[[null, "All"], ...INC].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.inc === k}" data-cgi="${k || ""}" title="${esc(l)}">${k || l}<small>${n("inc", k)}</small></button>`).join("")}</span>
-    <span class="grp"><span class="eyebrow">RHDR</span>${[[null, "All"], ...HDG].map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${GF.hd === k}" data-cgh="${k || ""}">${l}<small>${n("hd", k)}</small></button>`).join("")}</span>
-    <label><span class="eyebrow">Country</span><select id="cf-c" aria-label="Country">${inRegion(ci) ? "" : `<option value="${ci}" selected>${esc(CTY[ci].name)} (outside the filters)</option>`}${groups}</select></label>
-    <span class="muted" style="font-size:12px">${esc(grpTag(ci))}</span>`;
-}
+function drawRegions() {}
+function drawCountries() { drawGroups(); }
 // keep the country in view when a filter leaves it out
 function fitCountry() { const ok = CTY.map((c, i) => i).filter(inRegion); if (ok.length && !ok.includes(ci)) openCountry(ok[0]); else refresh(); }
 function drawYears() {
@@ -2044,14 +2115,17 @@ function toDetails() { $("#details").scrollIntoView({ behavior: matchMedia("(pre
 
 // ---------- audit: which documents were run, by country and source ----------
 const AUDC = [["ndp", "Medium-term plans"], ["vision", "Long-term visions"], ["sector", "Sector plans"], ["unga", "UNGA statements"], ["budget", "Budgets"]];
-const AUD = { c: null, k: null, y: null, id: null, view: "tl", reg: null, on: new Set(AUDC.map(([k]) => k)) };
+const AUD = { c: null, k: null, y: null, id: null, view: "tl", reg: null, on: new Set(AUDC.map(([k]) => k)) };   // reg: Set of regions or null
 const AUDCOL = { ndp: "var(--gold)", vision: "var(--bark)", sector: "var(--people)", unga: "var(--storm)", budget: "var(--gov)" };
 const audGuess = p => /infer|horizon|one year|undated|config|says/i.test(p.src);
 const audLow = l => l.startsWith("UNGA") ? l : l.toLowerCase();
 function drawAuditBars() {
   const cnt = k => PLN.filter(p => p.doc_type === k).length;
-  $("#aud-src").innerHTML = `<span class="eyebrow">Sources</span>` + AUDC.map(([k, l]) => `<button type="button" class="rchip" aria-pressed="${AUD.on.has(k)}" data-as="${k}">${esc(l)} <span>${cnt(k)}</span></button>`).join("");
-  $("#aud-reg").innerHTML = `<span class="eyebrow">Region</span>` + [null, ...REG].map(r => `<button type="button" class="rchip" aria-pressed="${AUD.reg === r}" data-ar="${esc(r || "")}">${esc(r || "All regions")}</button>`).join("");
+  const reset = () => { AUD.c = AUD.k = AUD.y = AUD.id = null; drawAudit(); };
+  $("#aud-src").innerHTML = msel("asrc", "Sources", AUDC.map(([k, l]) => ({ k, l, n: cnt(k) })), AUD.on.size === AUDC.length ? null : AUD.on,
+    { set: on => { const w = on === null ? new Set(AUDC.map(([k]) => k)) : on; if (w.size) AUD.on = w; reset(); } });
+  $("#aud-reg").innerHTML = msel("areg", "Region", REG.map(r => ({ k: r, l: r, n: CTY.filter(c => c.region === r).length })), AUD.reg,
+    { set: on => { AUD.reg = on; reset(); } });
   document.querySelectorAll("[data-av]").forEach(b => b.setAttribute("aria-pressed", b.dataset.av === AUD.view));
   $("#aud-tlbox").hidden = AUD.view !== "tl"; $("#aud-tabbox").hidden = AUD.view !== "tab"; $("#aud-key").hidden = AUD.view !== "tl";
   $("#aud-key").innerHTML = AUDC.filter(([k]) => AUD.on.has(k)).map(([k, l]) => `<span><i style="background:${AUDCOL[k]}"></i>${esc(l)}${k === "sector" ? ": shade and number give how many are in force that year" : k === "ndp" || k === "vision" ? ": one bar per plan, over its period" : ": one mark per year"}</span>`).join("") +
@@ -2059,7 +2133,7 @@ function drawAuditBars() {
 }
 function drawAuditTimeline() {
   const ks = AUDC.map(([k]) => k).filter(k => AUD.on.has(k));
-  const ps = PLN.filter(p => ks.includes(p.doc_type) && (AUD.reg === null || CTY[p.c].region === AUD.reg));
+  const ps = PLN.filter(p => ks.includes(p.doc_type) && inS(AUD.reg, CTY[p.c].region));
   const svg = $("#aud-tl");
   if (!ps.length) { svg.setAttribute("viewBox", "0 0 760 40"); svg.innerHTML = `<text x="0" y="24" class="ln">No documents for this choice.</text>`; return; }
   const y0 = Math.max(1990, Math.min(...ps.map(p => p.start))), y1 = Math.min(2050, Math.max(...ps.map(p => p.end)));
@@ -2068,7 +2142,7 @@ function drawAuditTimeline() {
   let g = "", y = 26;
   const nowY = new Date().getFullYear();
   REG.forEach(r => {
-    if (AUD.reg !== null && r !== AUD.reg) return;
+    if (!inS(AUD.reg, r)) return;
     const cs = CTY.map((c, i) => i).filter(i => CTY[i].region === r && ps.some(p => p.c === i));
     if (!cs.length) return;
     y += 8; g += `<text x="0" y="${y + 10}" class="rgn">${esc(r.toUpperCase())}</text>`; y += 16;
@@ -2143,16 +2217,16 @@ function drawAudit() {
   const AC = AUDC.filter(([k]) => AUD.on.has(k));
   let h = `<thead><tr><th>Country</th>${AC.map(([, l]) => `<th>${l}</th>`).join("")}<th>All</th></tr></thead><tbody>`;
   REG.forEach(r => {
-    if (AUD.reg !== null && r !== AUD.reg) return;
+    if (!inS(AUD.reg, r)) return;
     h += `<tr class="rg"><td colspan="${AC.length + 2}">${esc(r)}</td></tr>`;
     CTY.forEach((c, i) => {
       if (c.region !== r) return;
       h += `<tr><td><button type="button" class="cn" data-oc="${i}">${esc(c.name)}</button></td>${AC.map(([k]) => cell(by(i, k), i, k)).join("")}${cell(by(i, null), i, "all")}</tr>`;
     });
   });
-  const tot = k => PLN.filter(p => (k === null ? AUD.on.has(p.doc_type) : p.doc_type === k) && (AUD.reg === null || CTY[p.c].region === AUD.reg));
+  const tot = k => PLN.filter(p => (k === null ? AUD.on.has(p.doc_type) : p.doc_type === k) && inS(AUD.reg, CTY[p.c].region));
   const tn = ps => `<td><b>${ps.length}</b><small style="display:block;color:var(--muted);font-weight:400">${ps.reduce((a, p) => a + p.n, 0).toLocaleString()} responses</small></td>`;
-  h += `<tr class="tot"><td>${AUD.reg === null ? `All ${CTY.length} countries` : esc(AUD.reg)}</td>${AC.map(([k]) => tn(tot(k))).join("")}${tn(tot(null))}</tr></tbody>`;
+  h += `<tr class="tot"><td>${!AUD.reg || !AUD.reg.size ? `All ${CTY.length} countries` : esc([...AUD.reg].join(", "))}</td>${AC.map(([k]) => tn(tot(k))).join("")}${tn(tot(null))}</tr></tbody>`;
   $("#aud").innerHTML = h;
   const nC = k => new Set(PLN.filter(p => p.doc_type === k).map(p => p.c)).size;
   $("#aud-p").innerHTML = `Every document on the tree, as plan editions: ${PLN.length} in all, from ${CTY.length} countries. ` +
@@ -2174,9 +2248,6 @@ function drawAuditList() {
 }
 $("#audit").addEventListener("click", e => {
   const o = e.target.closest("[data-oc]"); if (o) { openCountry(Number(o.dataset.oc)); window.scrollTo({ top: 0 }); return; }
-  const sb = e.target.closest("[data-as]");
-  if (sb) { const k = sb.dataset.as; if (AUD.on.has(k)) { if (AUD.on.size > 1) AUD.on.delete(k); } else AUD.on.add(k); AUD.c = AUD.k = AUD.y = AUD.id = null; drawAudit(); return; }
-  const rb = e.target.closest("[data-ar]"); if (rb) { AUD.reg = rb.dataset.ar || null; drawAudit(); return; }
   const vb = e.target.closest("[data-av]"); if (vb) { AUD.view = vb.dataset.av; AUD.c = AUD.k = AUD.y = AUD.id = null; drawAudit(); return; }
   const bar = e.target.closest("[data-ap]");
   if (bar) { const i = Number(bar.dataset.ap); if (AUD.id === i) AUD.c = AUD.k = AUD.id = null; else { AUD.id = i; AUD.c = PLN[i].c; AUD.k = PLN[i].doc_type; } AUD.y = null; drawAudit(); if (AUD.c !== null) $("#aud-list").scrollIntoView({ block: "nearest" }); return; }
@@ -2317,25 +2388,31 @@ function drawCountry() {
     <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"], x.bau)}</details>
     <div class="km-wrap">${kmScale(x.chains).map((k, i) => kmRow(k, i, RGS.c, true)).join("")}</div>`;
 }
-// under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk"): for each
-// storm, the country in the chosen region whose latest plan is strongest on it (compare.py score; at least 3
-// responses on the storm), titles only; one opens to the levers that plan pulls on the storm
-function stormLeader(risk, r) {
+// under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk", and "dynamic
+// depending on country"): for the country chosen on the map, each storm's title names the country in the region whose
+// latest plan is strongest on it (compare.py score, at least 3 responses on the storm); one opens to the levers that
+// plan pulls on the storm, the ones the chosen country's plan lacks first
+function stormLeader(risk, r, me) {
   if (!CP || !CP.storm_levers) return null;
   const t = "risk:" + risk, cs = Object.entries(RGN.countries).filter(([c, x]) => rgIn(c, r) && !x.thin).map(([c, x]) => x.slug);
-  const ok = cs.filter(s => CP.raw[s] && CP.raw[s][t] && CP.raw[s][t].n >= 3).sort((a, b) => CP.score[b][t] - CP.score[a][t]);
-  return ok.length ? { s: ok[0], t, n: CP.raw[ok[0]][t].n, of: CP.raw[ok[0]][t].of, sc: CP.score[ok[0]][t], k: cs.length } : null;
+  const sc = s => (CP.score[s] || {})[t] || 0, ok = cs.filter(s => s !== me && CP.raw[s] && CP.raw[s][t] && CP.raw[s][t].n >= 3).sort((a, b) => sc(b) - sc(a));
+  if (!ok.length) return null;
+  const L = ok[0], self = me && sc(me) >= sc(L) && CP.raw[me] && CP.raw[me][t] && CP.raw[me][t].n >= 3;
+  return { s: self ? me : L, self, t, n: CP.raw[self ? me : L][t].n, of: CP.raw[self ? me : L][t].of, sc: sc(self ? me : L), mine: me ? sc(me) : null };
 }
 function drawLeaders() {
-  const box = $("#rg-lead"), r = RGS.r;
-  const ls = (D.risks || []).map(k => [k, stormLeader(k, r)]).filter(x => x[1]).sort((a, b) => ((RGN.risk.reg[r] || {})[b[0]] || 0) - ((RGN.risk.reg[r] || {})[a[0]] || 0));
+  const box = $("#rg-lead"), r = RGS.r, meName = RGS.c, me = meName && RGN.countries[meName] ? RGN.countries[meName].slug : null;
+  const ls = (D.risks || []).map(k => [k, stormLeader(k, r, me)]).filter(x => x[1]).sort((a, b) => ((RGN.risk.reg[r] || {})[b[0]] || 0) - ((RGN.risk.reg[r] || {})[a[0]] || 0));
   if (!ls.length) { box.innerHTML = ""; return; }
   if (RGS.ld && !ls.some(x => x[0] === RGS.ld)) RGS.ld = null;
-  const L = RGS.ld && ls.find(x => x[0] === RGS.ld)[1], nm = L && cName(L.s);
-  box.innerHTML = `<span class="eyebrow">Learn from the leader on each storm · ${esc(r)} · select one for what it does</span>
-    <div class="ls">${ls.map(([k, x]) => `<button type="button" data-ld="${esc(k)}" aria-pressed="${RGS.ld === k}">${esc(k)} <span>· ${esc(cName(x.s))}</span></button>`).join("")}</div>
-    ${L ? `<div class="ld"><b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100, with ${L.n} of the ${L.of} responses in its latest national plan tied to it. Its plans pull these levers on it most:
-      <ul>${(CP.storm_levers[L.s][L.t] || []).map(([node, name, n]) => `<li>${esc(name.replace(/ \(family, no lever\)$/, ""))} <span class="muted">(${n})</span></li>`).join("")}</ul>
+  const L = RGS.ld && ls.find(x => x[0] === RGS.ld)[1], nm = L && cName(L.s), meN = me ? cName(me) : "";
+  const mine = new Set(me && L ? (CP.storm_levers[me] || {})[L.t] ? CP.storm_levers[me][L.t].map(x => x[0]) : [] : []);
+  const lv = L ? (CP.storm_levers[L.s][L.t] || []).slice().sort((a, b) => mine.has(a[0]) - mine.has(b[0])) : [];
+  box.innerHTML = `<span class="eyebrow">${me ? `Lessons for ${esc(meN)} · ` : ""}the leader on each storm in ${esc(r)} · select a country on the map to change</span>
+    <div class="ls">${ls.map(([k, x]) => `<button type="button" data-ld="${esc(k)}" aria-pressed="${RGS.ld === k}">${esc(k)} <span>· ${x.self ? `${esc(meN)} leads` : esc(cName(x.s))}</span></button>`).join("")}</div>
+    ${L ? `<div class="ld">${L.self ? `<b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100, with ${L.n} of the ${L.of} responses in its latest national plan tied to it. Its plan pulls these levers on it most:`
+      : `<b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100${me ? `, against ${Math.round(L.mine)} for ${esc(meN)}` : ""}. ${L.n} of the ${L.of} responses in its latest national plan are tied to it. Its plan pulls these levers on it most${me ? `; those ${esc(meN)}'s latest plan does not use on it come first` : ""}:`}
+      <ul>${lv.map(([node, name, n]) => `<li>${esc(name.replace(/ \(family, no lever\)$/, ""))} <span class="muted">(${n})${me && !L.self && !mine.has(node) ? ` · not in ${esc(meN)}'s plan on this storm` : ""}</span></li>`).join("")}</ul>
       <a class="todt" data-ld-open="${esc(L.s)}" data-ld-risk="${esc(RGS.ld)}">Open ${esc(nm)} in the country explorer with this storm lit</a></div>` : ""}`;
 }
 $("#rg-lead").addEventListener("click", e => {
@@ -2357,7 +2434,6 @@ function drawRegional() {
     ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
     ${RGS.x === i ? `<p class="more">${esc(m.t)}</p>` : `<span class="open">more ▸</span>`}</button>`).join("");
   drawKpis();
-  drawLeaders();
   const r = RGS.r, m = (M.regions || {})[r] || {}, [cf, cn] = rgConf(r), cs = rgCountries(r);
   const sub = RGN.sub, grp = RGN.grp, n = cs.filter(x => !x.thin).length;
   const subs = RGN.pillars.flatMap(p => sub.keys.filter(k => RGN.sub_pillar[k] === p));
@@ -2386,7 +2462,7 @@ function drawRegional() {
   $("#rg-kh").textContent = `Key messages for ${isG(r) ? (r === "Comparators" ? "the comparator regions" : r) : r}`;
   $("#rg-kn").textContent = `Each message follows one chain: the risks the responses name (context), the levers they work through (mechanism), the RHDR pillar they serve (objective), what the state uses (instrument) and who it is for (target). The sentence is assembled from the data, with no model call; gaps flag a missing link. These are the five framework families with the largest share of the region's latest plans.`;
   $("#rg-chains").innerHTML = kmScale(RGN.rchains[r] || []).map((k, i) => kmRow(k, i, r, false)).join("");
-  drawCountry(); drawMap();
+  drawCountry(); drawMap(); drawLeaders();
   // heat map: framework families x regions, coloured by the distance from the average
   const ord = RGN.pillars.flatMap(p => subs.filter(s => RGN.sub_pillar[s] === p).flatMap(s => grp.keys.filter(k => RGN.grp_sub[k] === s)));
   $("#rg-heat").innerHTML = `<thead><tr><th>Framework family</th><th>Average</th>${RGN.regions.map(x => `<th data-rg="${esc(x)}" class="${x === r ? "on" : ""}">${esc(x)}</th>`).join("")}</tr></thead><tbody>` +
@@ -2415,7 +2491,7 @@ $("#regional").addEventListener("click", e => {
 });
 $("#rg-sel").addEventListener("change", e => { RGS.r = e.target.value; drawRegional(); });
 $("#rg-metric").addEventListener("change", e => { RGS.m = e.target.value; drawMap(); });
-$("#rg-ctry").addEventListener("change", e => { RGS.c = e.target.value; drawCountry(); drawMap(); });
+$("#rg-ctry").addEventListener("change", e => { RGS.c = e.target.value; drawCountry(); drawMap(); drawLeaders(); });
 
 // ---------- comparator: a few countries side by side on one theme, and what one could learn from another ----------
 const CMP = { c: [], th: "t:ageing", from: null, to: null, open: new Set(), y0: NOW - 5, y1: NOW, latest: true, off: new Set(), cs: "thailand-japan" };
@@ -2557,8 +2633,8 @@ function drawCompare() {
       ${docs[c].outN ? `<p class="muted">${docs[c].outN} other ${docs[c].outN === 1 ? "document is" : "documents are"} outside the window${CMP.latest ? " or an older edition" : ""}, or in a source switched off.</p>` : ""}</div>`).join("");
   const thName = (cmpThemes().find(x => x[0] === CMP.th) || ["", ""])[1];
   $("#cp-p").innerHTML = `Pick up to four countries, a theme and a time window. Each country is read through the documents listed under "Documents in view": those in force in the window, from the sources switched on above, by default only the latest edition of each kind, so an old sector plan is not set against a new national plan. A response found in several editions counts once. Orientation, urgency and targets come from the national plans only. The last part lists, lever by lever, what the first country does on the theme and what the second does on the same lever, so gaps stand out.`;
-  $("#cp-pick").innerHTML = `<span class="eyebrow">Countries</span>` + (cs.length ? cs.map(c => `<button type="button" class="rchip" aria-pressed="true" data-cx="${c}" title="Remove">${esc(CTY[c].name)} ×</button>`).join("") : `<span class="muted">none yet</span>`);
-  $("#cp-ctry").innerHTML = REG.map(r => `<div class="cg"><span class="eyebrow">${esc(r)}</span>${CTY.map((c, i) => c.region === r ? `<button type="button" class="rchip" aria-pressed="${cs.includes(i)}" data-cc="${i}" title="${esc(grpTag(i))}">${esc(c.name)}</button>` : "").join("")}</div>`).join("");
+  $("#cp-pick").innerHTML = msel("cpc", "Countries", REG.flatMap(r => CTY.map((c, i) => c.region === r ? { k: String(i), l: c.name, g: r } : null).filter(Boolean)),
+    new Set(cs.map(String)), { max: 4, none: "Pick up to four", set: on => { CMP.cs = null; const want = [...(on || [])].map(Number); CMP.c = CMP.c.filter(c => want.includes(c)).concat(want.filter(c => !CMP.c.includes(c))).slice(0, 4); drawCompare(); } });
   $("#cp-th").innerHTML = cmpThemes().map(([k, l]) => `<option value="${esc(k)}"${k === CMP.th ? " selected" : ""}>${esc(l)}</option>`).join("");
   // cards
   $("#cp-cards").innerHTML = cs.map(c => {
@@ -2615,6 +2691,7 @@ $("#compare").addEventListener("click", e => {
   const g = e.target.closest("tr[data-cg]"); if (g) { const k = g.dataset.cg; if (CMP.open.has(k)) CMP.open.delete(k); else CMP.open.add(k); drawCompare(); }
 });
 $("#compare").addEventListener("change", e => {
+  if (e.target.closest(".msel")) return;
   if (e.target.id === "cp-th") { CMP.th = e.target.value; CMP.cs = null; }
   if (e.target.id === "cp-y0") { CMP.y0 = +e.target.value; if (CMP.y1 < CMP.y0) CMP.y1 = CMP.y0; }
   if (e.target.id === "cp-y1") { CMP.y1 = +e.target.value; if (CMP.y0 > CMP.y1) CMP.y0 = CMP.y1; }
@@ -2706,10 +2783,11 @@ function refresh() {
   const au = mode === "audit", rgm = mode === "regional", cmp = mode === "compare", side = au || rgm || cmp;
   $("#m-aud").setAttribute("aria-selected", au); $("#m-reg").setAttribute("aria-selected", rgm); $("#m-cmp").setAttribute("aria-selected", cmp);
   $("#audit").hidden = !au; $("#regional").hidden = !rgm; $("#compare").hidden = !cmp;
-  $("#details").hidden = side; $("#srcs").hidden = side && !cmp;
+  $("#details").hidden = side; $("#ctry").hidden = side; $("#cases").hidden = true;
+  if (cmp) $("#cp-srcs").innerHTML = srcSel();
   if (side) {
     ["#m-world", "#m-ctry", "#m-un"].forEach(q => $(q).setAttribute("aria-selected", "false"));
-    [".main", "#storms", ".tools", "#ctable", "#worldbar", "#ctrybar", "#forestbox"].forEach(q => { $(q).hidden = true; });
+    [".main", ".lessons", "#ctable", "#worldbar", "#ctrybar", "#forestbox"].forEach(q => { $(q).hidden = true; });
     if (au) drawAudit(); else if (cmp) drawCompare(); else drawRegional();
     try { history.replaceState(null, "", au ? "#timeline" : cmp ? "#comparator" : "#regional"); } catch (e) {}
     return;
@@ -2719,7 +2797,7 @@ function refresh() {
   if (DT.col !== null && !C.cols.some(c => String(c.key) === String(DT.col))) DT.col = null;
   const w = mode !== "country", un = mode === "unmapped";
   $("#m-world").setAttribute("aria-selected", mode === "world"); $("#m-ctry").setAttribute("aria-selected", !w); $("#m-un").setAttribute("aria-selected", un);
-  [".main", "#storms", ".tools", "#ctable"].forEach(q => { $(q).hidden = un; });
+  [".main", ".tools", "#ctable"].forEach(q => { $(q).hidden = un; });
   // in a country, the families-by-plan table sits beside the tree (with the selection panel behind a toggle)
   const cm = mode === "country";
   $(".main").classList.toggle("cmode", cm); $(".main").classList.toggle("under", cm && under()); $("#stog").hidden = !cm;
@@ -2730,7 +2808,8 @@ function refresh() {
   $("#dt-un").hidden = !un; $("#dt-intro").hidden = un;
   if (un) { state.q = ""; $("#q").value = ""; state.risk = null; state.sel = state.lv = state.h = state.d = null; }
   $("#worldbar").hidden = !w; $("#ctrybar").hidden = w;
-  if (w) { drawRegions(); drawGroups(); drawYears(); } else { drawCountries(); drawTimeline(); }
+  drawGroups(); if (w) drawYears(); else drawTimeline();
+  drawCases();
   drawTable(); paintCountry();
   // in a country, the plant and the tree share one place, with a toggle (the plant first); the panel beside both
   const plant = mode === "country" && VIEW === "plant";
@@ -2795,9 +2874,29 @@ function setLayout(k) {
 }
 function setSide(k) { SIDE = k; document.querySelectorAll("#stog [data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === k));
   if (mode === "country") { const u = under(); $("#ctable").hidden = !u && k !== "table"; $("#panel").hidden = !u && k !== "panel"; } sheetLabel(); }
+// the four case studies, under the tree for every country (8 Dec 2026): one the country is in lights its levers;
+// any other opens in the Comparator
+function caseLesson(id) {
+  const k = CP && CP.cases.find(x => x.id === id), me = CTY[ci].slug; if (!k || (me !== k.learner && me !== k.teacher)) return null;
+  const ls = ((me === k.learner ? k.lessons : k.reverse) || {})[k.theme] || [];
+  return { kind: "case", case: id, theme: k.theme, area: "Demography", with: me === k.learner ? k.teacher : k.learner,
+    nodes: ls.filter(x => x.gap).slice(0, 4).map(x => ({ node: x.node, name: x.name, backing: x.backing, n: x.teacher_n, sector: x.learner_sector, ev: (x.evidence || []).slice(0, 2) })) };
+}
+function drawCases() {
+  const box = $("#cases"), me = CTY[ci].slug;
+  box.hidden = mode !== "country" || !CP || !CP.cases.length; if (box.hidden) return;
+  const inv = k => me === k.learner || me === k.teacher;
+  box.innerHTML = `<span class="eyebrow">Case studies</span>` + CP.cases.slice().sort((a, b) => inv(b) - inv(a)).map(k => { const x = CP.texts[k.id] || {};
+    return `<button type="button" class="lesson" data-cs="${esc(k.id)}" aria-pressed="${LES === "c:" + k.id}"><b>${esc(x.title || k.id)}</b><span class="src">${inv(k) ? `${esc(CTY[ci].name)} is in it · lights its levers` : "opens in the Comparator"}</span></button>`; }).join("");
+}
+$("#cases").addEventListener("click", e => {
+  const b = e.target.closest("[data-cs]"); if (!b) return;
+  if (caseLesson(b.dataset.cs)) pickLesson("c:" + b.dataset.cs);
+  else { cpSetCase(b.dataset.cs); mode = "compare"; refresh(); scrollTo(0, 0); }
+});
 function pickLesson(i) {
   if (LES === i || i === null) { LES = null; state.hl = null; refresh(); return; }
-  const L = (PLS[CTY[ci].slug] || [])[i]; if (!L) return;
+  const L = typeof i === "string" ? caseLesson(i.slice(2)) : (PLS[CTY[ci].slug] || [])[i]; if (!L) return;
   LES = i; state.hl = new Set(L.nodes.map(n => n.node)); VIEW = "tree"; refresh(); setSide("panel");
   panel.innerHTML = lessonPanel(L); panel.scrollTop = 0;
   centerTree();
@@ -2824,12 +2923,12 @@ $("#m-un").addEventListener("click", () => { mode = "unmapped"; refresh(); });
 $("#m-aud").addEventListener("click", () => { mode = "audit"; refresh(); });
 $("#m-reg").addEventListener("click", () => { mode = "regional"; refresh(); });
 $("#m-cmp").addEventListener("click", () => { mode = "compare"; refresh(); });
-$("#srcs").addEventListener("click", e => { const b = e.target.closest("[data-src]"); if (b) toggleSource(b.dataset.src); });
 drawSources();
-$("#regions").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) setRegion(b.dataset.r || null); });
-$("#grpf").addEventListener("click", e => { const b = e.target.closest("[data-gi],[data-gh]"); if (!b) return; if (b.dataset.gi !== undefined) GF.inc = b.dataset.gi || null; else GF.hd = b.dataset.gh || null; refresh(); });
-$("#countries").addEventListener("click", e => { const b = e.target.closest("[data-cgi],[data-cgh]"); if (!b) return; if (b.dataset.cgi !== undefined) GF.inc = b.dataset.cgi || null; else GF.hd = b.dataset.cgh || null; fitCountry(); });
-$("#countries").addEventListener("change", e => { if (e.target.id === "cf-c") openCountry(Number(e.target.value)); else if (e.target.id === "cf-reg") { region = e.target.value || null; fitCountry(); } });
+$("#fgrp").addEventListener("change", e => {
+  if (e.target.id === "cf-c") openCountry(Number(e.target.value));
+  else if (e.target.id === "f-reg") { const r = e.target.value || null; if (mode === "country") { region = r; fitCountry(); } else setRegion(r); }
+});
+$("#f-storm").addEventListener("change", e => setRisk(e.target.value || null));
 $("#yr-all").addEventListener("click", () => { year = null; refresh(); });
 $("#tl-all").addEventListener("click", allPlans);
 $("#tl-nat").addEventListener("click", () => { const m = C.plans.filter(i => PLN[i].doc_type === "ndp"); if (m.length) { sel.clear(); m.forEach(i => sel.add(i)); refresh(); } });
@@ -2864,4 +2963,6 @@ $("#ct").addEventListener("click", e => {
   else { mode = RGN ? "regional" : "world"; ci = Math.max(0, CTY.findIndex(x => x.slug === "thailand")); refresh(); }
 }
 phoneLayout();
+// "#regional" and "#audit" are also section ids: keep the browser from scrolling past the tabs to them on load
+addEventListener("load", () => { if (["#regional", "#audit"].includes(location.hash)) scrollTo(0, 0); });
 </script>
