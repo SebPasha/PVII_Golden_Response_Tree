@@ -515,27 +515,46 @@ def main():
                 "sector": x["learner_sector"], "ev": x["evidence"][:2]}
     # storms so rarely named in plans that a low score says little: no "learn from" headline on them
     QUIET = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
+    # Spread across kinds of theme (Sebastian, 8 Dec 2026: "these shouldn't all be demographics, should cover a broad
+    # spectrum"): at most one card per kind (a demographic problem, a storm, an RHDR subpillar) and never two on
+    # one theme; the fourth card is a strength the country could pass on, of a kind not shown yet.
+    kind_of = lambda t: "demo" if t.startswith("t:") else "risk" if t.startswith("risk:") else "sp"
+    def first_teacher(c, t):
+        for T in (teachers(c, t)["peers"] + teachers(c, t)["others"])[:4]:
+            ls = lessons(T["c"], c, t)
+            if ls:
+                return T, ls
+        return None, None
     peer = {}
     for c in countries:
-        items = []
+        items, kinds, themes_used = [], set(), set()
+        # one case study the country is in, if any (they are all on demographic themes)
         for cs in cases:
             if c in (cs["learner"], cs["teacher"]):
                 other = cs["teacher"] if c == cs["learner"] else cs["learner"]
                 ls = cs["lessons" if c == cs["learner"] else "reverse"][cs["theme"]]
                 items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
                               "nodes": [slim_node(x) for x in slim(ls, 4)]})
-        seen = {(x["theme"], x["with"]) for x in items}
-        for w in s_input[c]["weak"]:
-            if w["theme"] in QUIET:
+                kinds.add(kind_of(cs["theme"])); themes_used.add(cs["theme"])
+                break
+        # then the weakest theme of each other kind that a stronger peer can teach
+        for kd in ("demo", "risk", "sp"):
+            if kd in kinds:
                 continue
-            for T in w["teachers"]:
-                if T["lessons"] and (w["theme"], T["c"]) not in seen:
-                    items.append({"kind": "learn", "theme": w["theme"], "with": T["c"], "score": score[c][w["theme"]],
-                                  "with_score": T["score"], "nodes": [slim_node(x) for x in T["lessons"][:4]]})
+            pool = [t for t in theme_ids if kind_of(t) == kd and t not in QUIET and score[c][t] < 60
+                    and (kd != "demo" or exposed(c, t))]
+            for t in sorted(pool, key=lambda t: score[c][t]):
+                T, ls = first_teacher(c, t)
+                if T:
+                    items.append({"kind": "learn", "theme": t, "with": T["c"], "score": score[c][t],
+                                  "with_score": T["score"], "nodes": [slim_node(x) for x in ls[:4]]})
+                    kinds.add(kd); themes_used.add(t)
                     break
-        for st in s_input[c]["strong"]:
-            if st["theme"] in QUIET:
-                continue
+        items = items[:3]
+        # and one strength it could pass on, preferring a kind not shown yet
+        strong = [st for st in s_input[c]["strong"] if st["theme"] not in QUIET and st["theme"] not in themes_used]
+        strong.sort(key=lambda st: kind_of(st["theme"]) in kinds)
+        for st in strong:
             Ls = [L for L in st["learners"] if L["lessons"]]
             if Ls:
                 items.append({"kind": "teach", "theme": st["theme"], "with": Ls[0]["c"], "score": score[c][st["theme"]],
