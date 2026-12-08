@@ -2874,12 +2874,13 @@ function setLayout(k) {
 }
 function setSide(k) { SIDE = k; document.querySelectorAll("#stog [data-side]").forEach(b => b.setAttribute("aria-pressed", b.dataset.side === k));
   if (mode === "country") { const u = under(); $("#ctable").hidden = !u && k !== "table"; $("#panel").hidden = !u && k !== "panel"; } sheetLabel(); }
-// the four case studies, under the tree for every country (8 Dec 2026): one the country is in lights its levers;
+// the case studies, under the tree for every country (8 Dec 2026): one the country is in lights its levers;
 // any other opens in the Comparator
 function caseLesson(id) {
   const k = CP && CP.cases.find(x => x.id === id), me = CTY[ci].slug; if (!k || (me !== k.learner && me !== k.teacher)) return null;
   const ls = ((me === k.learner ? k.lessons : k.reverse) || {})[k.theme] || [];
-  return { kind: "case", case: id, theme: k.theme, area: "Demography", with: me === k.learner ? k.teacher : k.learner,
+  const area = k.theme.startsWith("t:") ? "Demography" : k.theme.startsWith("risk:") ? "Storms" : ({ SMG: "Smarter Growth", PFA: "People-first", MCH: "Making Change Happen" })[(SP[k.theme.slice(3)] || {}).pillar] || "";
+  return { kind: "case", case: id, theme: k.theme, area, with: me === k.learner ? k.teacher : k.learner,
     nodes: ls.filter(x => x.gap).slice(0, 4).map(x => ({ node: x.node, name: x.name, backing: x.backing, n: x.teacher_n, sector: x.learner_sector, ev: (x.evidence || []).slice(0, 2) })) };
 }
 function drawCases() {
