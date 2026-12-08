@@ -508,13 +508,16 @@ def main():
     json.dump(s_input, open(os.path.join(src, "s_input.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
     # "lessons from peers" for the top of each country's explorer page (7 Dec 2026): the case studies the country is
-    # in, then, for each weak theme, the strongest teacher with levers the country's plans lack, then one strength it
-    # could pass on. Each names the levers, so the page can light them on the tree. All read from the plans.
+    # in, then lessons spread over the kinds of theme (8 Dec, Sebastian: not all demographics, a broad spectrum): one
+    # from a weak RHDR subpillar, one from a storm, one demographic theme, each from the strongest teacher with levers
+    # the country's plans lack, then one strength it could pass on, on a kind of theme not yet shown. Each names the
+    # levers, so the page can light them on the tree. All read from the plans.
     def slim_node(x):
         return {"node": x["node"], "name": x["name"], "backing": x["backing"], "n": x["teacher_n"],
                 "sector": x["learner_sector"], "ev": x["evidence"][:2]}
-    # storms so rarely named in plans that a low score says little: no "learn from" headline on them
+    # storms so rarely named in plans that a low score says little: no headline on them
     QUIET = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
+    kind_of = lambda t: t.split(":")[0]          # t (demographic), risk (storm) or sp (RHDR subpillar)
     peer = {}
     for c in countries:
         items = []
@@ -525,23 +528,37 @@ def main():
                 items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
                               "nodes": [slim_node(x) for x in slim(ls, 4)]})
         seen = {(x["theme"], x["with"]) for x in items}
-        for w in s_input[c]["weak"]:
-            if w["theme"] in QUIET:
+        used = {kind_of(x["theme"]) for x in items}
+        # the weak themes of each kind, weakest first: demographic ones the country is exposed to, storms and
+        # subpillars well below the field (a zero is as likely a gap in tagging, so it comes last)
+        weak = {"sp": [t for t in theme_ids if t.startswith("sp:") and score[c][t] < 50],
+                "risk": [t for t in theme_ids if t.startswith("risk:") and t not in QUIET and score[c][t] < 40],
+                "t": [t for t in demo if exposed(c, t) and score[c][t] < 60]}
+        for k in ("sp", "risk", "t"):
+            if k in used:
                 continue
-            for T in w["teachers"]:
-                if T["lessons"] and (w["theme"], T["c"]) not in seen:
-                    items.append({"kind": "learn", "theme": w["theme"], "with": T["c"], "score": score[c][w["theme"]],
-                                  "with_score": T["score"], "nodes": [slim_node(x) for x in T["lessons"][:4]]})
+            for t in sorted(weak[k], key=lambda t: (score[c][t] == 0, score[c][t])):
+                tt = teachers(c, t)
+                hit = None
+                for T in (tt["peers"] + tt["others"])[:2]:
+                    ls = slim(lessons(T["c"], c, t))
+                    if ls and (t, T["c"]) not in seen:
+                        hit = {"kind": "learn", "theme": t, "with": T["c"], "score": score[c][t],
+                               "with_score": T["score"], "nodes": [slim_node(x) for x in ls[:4]]}
+                        break
+                if hit:
+                    items.append(hit); used.add(k)
                     break
-        for st in s_input[c]["strong"]:
-            if st["theme"] in QUIET:
-                continue
+        # one strength to pass on, preferring a kind of theme not shown yet
+        strong = sorted((st for st in s_input[c]["strong"] if st["theme"] not in QUIET),
+                        key=lambda st: kind_of(st["theme"]) in used)
+        for st in strong:
             Ls = [L for L in st["learners"] if L["lessons"]]
             if Ls:
                 items.append({"kind": "teach", "theme": st["theme"], "with": Ls[0]["c"], "score": score[c][st["theme"]],
                               "with_score": Ls[0]["score"], "nodes": [slim_node(x) for x in Ls[0]["lessons"][:4]]})
                 break
-        peer[c] = items[:4]
+        peer[c] = items[:5]
     out["peer_lessons"] = peer
     path = os.path.join(src, "compare.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=None, separators=(",", ":"))
