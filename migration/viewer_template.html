@@ -546,7 +546,8 @@ details.more-txt > summary { cursor: pointer; font-size: 12.5px; color: var(--mu
 .cfilt .rchip small { font: 10.5px var(--mono); color: var(--muted); margin-left: 3px }
 .lessons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; margin: 0 0 8px }
 .lessons > .eyebrow { grid-column: 1 / -1 }
-.lesson { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 8px; padding: 8px 12px; cursor: pointer; text-align: left; font: inherit; color: inherit; display: grid; gap: 2px }
+.lesson { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 8px; padding: 8px 12px; cursor: pointer; text-align: left; font: inherit; color: inherit; display: grid; gap: 2px; align-content: start }
+.lesson .src { align-self: end }
 .lesson:hover, .lesson[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft) }
 .lesson b { font: 650 14px var(--body) }
 .lesson span { font-size: 12.5px; color: var(--muted) }
@@ -2409,9 +2410,10 @@ function cmpPlans(c) {
 if (CP) cpSetCase(CMP.cs);
 const ORIC = { transformative: "var(--gold)", proactive: "var(--people)", BAU: "var(--line)" };
 function cmpThemes() {
-  return [["all", "All responses"], ...(CP ? CP.themes.filter(x => x.id.startsWith("t:")).map(x => [x.id, "Demographic: " + x.label]) : []),
+  // every area on an equal footing (8 Dec 2026): the RHDR subpillars, the storms, then the three demographic themes
+  return [["all", "All responses"], ...ORDER.flatMap(([pc, sps]) => sps.map(sc => ["sp:" + sc, "RHDR subpillar: " + SP[sc].name])),
     ...D.risks.map(r => ["risk:" + r, "Storm: " + r]),
-    ...ORDER.flatMap(([pc, sps]) => sps.map(sc => ["sp:" + sc, "RHDR subpillar: " + SP[sc].name]))];
+    ...(CP ? CP.themes.filter(x => x.id.startsWith("t:")).map(x => [x.id, "Demographic: " + x.label]) : [])];
 }
 function cmpTest() {
   const t = CMP.th;
@@ -2723,10 +2725,10 @@ function lessonHead(L) {
     const ls = x.lessons || [], dir = learner ? `${oth} to ${me}:` : `${me} to ${oth}:`, own = ls.find(t => t.startsWith(dir));
     const gen = learner ? ls.find(t => !/^[A-Z][\w ]+ to [A-Z][\w ]+:/.test(t)) : null;
     const topic = (x.title || "").split(": ")[1] || thName(L.theme), first = (own ? own.slice(dir.length).trim() : gen ? gen.split(":")[0] : "").split(/ \(|;/)[0];
-    return { t: learner ? `Lessons from ${oth}: ${topic}` : `Case study with ${oth}: ${topic}`, s: first ? first.charAt(0).toUpperCase() + first.slice(1) : (lv.length ? `Levers in ${oth}'s plans on ${thName(L.theme)}: ${lv.slice(0, 2).join("; ")}` : ""), src: "case study · hand-written, background facts sourced", cls: "" };
+    return { t: learner ? `Lessons from ${oth}: ${topic}` : `Case study with ${oth}: ${topic}`, s: first ? first.charAt(0).toUpperCase() + first.slice(1) : (lv.length ? `Levers in ${oth}'s plans on ${thName(L.theme)}: ${lv.slice(0, 2).join("; ")}` : ""), src: `${L.area ? L.area + " · " : ""}case study · hand-written, background facts sourced`, cls: "" };
   }
-  if (L.kind === "learn") return { t: `Learn from ${oth} on ${thName(L.theme)}`, s: `${oth} ${Math.round(L.with_score)}, ${me} ${Math.round(L.score)} of 100. ${oth}'s plans use: ${lv.slice(0, 2).join("; ")}`, src: "from the plans", cls: "" };
-  return { t: `${me} could share on ${thName(L.theme)} with ${oth}`, s: `${me} ${Math.round(L.score)}, ${oth} ${Math.round(L.with_score)} of 100. ${oth}'s plans lack: ${lv.slice(0, 2).join("; ")}`, src: "from the plans", cls: " give" };
+  if (L.kind === "learn") return { t: `Learn from ${oth} on ${thName(L.theme)}`, s: `${oth} ${Math.round(L.with_score)}, ${me} ${Math.round(L.score)} of 100. ${oth}'s plans use: ${lv.slice(0, 2).join("; ")}`, src: `${L.area ? L.area + " · " : ""}from the plans`, cls: "" };
+  return { t: `${me} could share on ${thName(L.theme)} with ${oth}`, s: `${me} ${Math.round(L.score)}, ${oth} ${Math.round(L.with_score)} of 100. ${oth}'s plans lack: ${lv.slice(0, 2).join("; ")}`, src: `${L.area ? L.area + " · " : ""}from the plans`, cls: " give" };
 }
 function drawLessons() {
   const box = $("#lessons"), ls = mode === "country" ? (PLS[CTY[ci].slug] || []) : [];

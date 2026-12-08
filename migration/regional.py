@@ -168,8 +168,18 @@ for r in regions:
         if len(ps) >= 2:
             a, b = shares(by_plan[ps[0]["plan_id"]], key_sub), prof[c]["sub"]
             d.append((c, ps[0]["period_start"], latest[c]["period_start"], {k: b.get(k, 0) - a.get(k, 0) for k in set(a) | set(b)}))
+    # the storms too (8 Dec 2026): mean change in the share of responses tied to each, and how many countries rose
+    rd = []
+    for c in members[r]:
+        ps = [p for p in cty[c]["plans"] if by_plan[p["plan_id"]]]
+        if len(ps) >= 2:
+            rs0 = by_plan[ps[0]["plan_id"]]
+            a = Counter(x for q in rs0 for x in json.loads(q["related_risks"] or "[]"))
+            rd.append({k: prof[c]["risk"].get(k, 0) - a.get(k, 0) / len(rs0) for k in out["risk"]["keys"]})
     trend[r] = {"countries": [x[0] for x in d],
-                "delta": {k: statistics.mean(x[3].get(k, 0) for x in d) for k in out["sub"]["keys"]} if d else {}}
+                "delta": {k: statistics.mean(x[3].get(k, 0) for x in d) for k in out["sub"]["keys"]} if d else {},
+                "risk_delta": {k: statistics.mean(x[k] for x in rd) for k in out["risk"]["keys"]} if rd else {},
+                "risk_up": {k: sum(x[k] > 0 for x in rd) for k in out["risk"]["keys"]}, "risk_n": len(rd)}
 out["trend"] = trend
 
 # coverage and comparability, per country
