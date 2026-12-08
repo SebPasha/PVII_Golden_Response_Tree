@@ -1957,7 +1957,7 @@ const DCOLS = [
   { k: "gfam", h: "Framework family", v: r => r[4] ? G[F[r[4]].group_id].group : "", cls: "w0" },
   { k: "fam", h: "Family or branch", v: famOf, cls: "w", t: r => `<span class="sw" style="background:${PCOL[pillarOf(r)] || "var(--line)"}"></span>${esc(famOf(r))}` },
   { k: "lev", h: "Lever", v: r => r[5] ? V[r[5]].lever : "", cls: "w" },
-  { k: "also", h: "Also placed on", v: r => r.main ? "main: " + (r.main[5] ? V[r.main[5]].lever : famOf(r.main)) : alsoTxt(r), cls: "w", title: "Further levers or families the mapping also placed the response on; for a row marked “also placed here”, its main placement" },
+  { k: "also", h: "Secondary levers", v: r => r.main ? "main: " + (r.main[5] ? V[r.main[5]].lever : famOf(r.main)) : alsoTxt(r), cls: "w", title: "Further levers or families the mapping also placed the response on; for a row marked “also placed here”, its main placement" },
   { k: "bud", h: "Budget", v: r => r[17][12] || "", cls: "w", hide: () => !active.has("budget"), title: "Budget lines: the amount as the budget states it; in years whose lines add up to 90–102% of the stated total, its share of its heading (or of the budget where the heading has no total); lines of another kind are marked" },
   { k: "ori", h: "Orientation", v: r => r[8] },
   { k: "urg", h: "Urgency", v: r => RANK[rUrg(r)], t: r => esc(rUrg(r)) },
@@ -2042,7 +2042,8 @@ function dtDetail(r) {
     ${row("Instrument", r[12] ? esc(r[12]) : `<span class="muted">not named in the plan text or by the mapping</span>`)}
     ${row("Budget", x[12] ? esc(x[12]) + (r.main ? ` <span class="muted">· counted on its main lever only</span>` : "") + (/% of/.test(x[12]) ? ` <span class="muted">· shares are shown only for years whose lines add up to 90–102% of the stated total</span>` : "") : "")}
     ${r[3] === "NEW" ? row("On the tree", "Not placed: nothing in the tree fits") : row("On the tree", path.map(([l, o]) => `<a class="jl" ${O(o)}>${esc(l)}</a>`).join(" › ") + ` <span class="muted">· ${esc(OVL[r[3]])}, ${/rule/.test(X.notes[x[11]] || "") || r[17][4] && X.status[r[17][4]] === "overhead" ? "by rule: an overhead line" : "placed by its objective, target and instrument"}</span>`)}
-    ${row("Also placed on", (r.main || r).also.length ? (r.main || r).also.map(g => `<a class="jl" ${O(g[5] ? { v: g[5] } : { f: g[4] })}>${esc(g[5] ? V[g[5]].lever : F[g[4]].family)}</a>${g.why ? ` <span class="muted">· ${esc(g.why)}</span>` : ""}`).join("<br>") : "")}
+    ${r[3] === "NEW" ? "" : row("Secondary levers", (r.main || r).also.length ? (r.main || r).also.map(g => `<a class="jl" ${O(g[5] ? { v: g[5] } : { f: g[4] })}>${esc(g[5] ? V[g[5]].lever : F[g[4]].family)}</a>${g.why ? ` <span class="muted">· ${esc(g.why)}</span>` : ""}`).join("<br>")
+      : `<span class="muted">none: the mapping put this response on its main ${r[5] ? "lever" : "placement"} only (it names up to two more where the response also works through them)</span>`)}
     ${r.main ? row("Shown here as", `a further placement; its main placement is ${esc(r.main[5] ? V[r.main[5]].lever : famOf(r.main))}`) : ""}
     ${row("Storms", r[9].length ? `<span class="chips">${riskChips(r[9])}</span>` : "")}
     ${row("Sector", esc(r[7]))}
