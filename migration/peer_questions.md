@@ -5,14 +5,14 @@ around these questions. Every card step S writes names the question it answers, 
 
 | Id | The question a minister asks | What answers it | Status |
 |---|---|---|---|
-| Q1 | Where are our plans ahead of, or behind, countries like us? | strength scores vs income group, RHDR group, 65+ stage, policy twins (`compare.py`) | answered |
-| Q2 | What are we exposed to that our plans under-answer? | exposure (World Bank) against the theme score; WEAK list | answered |
+| Q1 | Where are our plans ahead of, or behind, countries like us? | strength scores vs income group, RHDR group, the same exposure to the problem, policy twins (`compare.py`) | answered |
+| Q2 | What are we exposed to that our plans under-answer? | exposure against the theme score, for every theme with a series (21 of 24; World Bank, WHO, ND-GAIN, V-Dem, Red List Index); WEAK list | answered |
 | Q3 | Are our plans moving the right way, plan to plan? | plan-by-plan counts per theme | answered where a country has 3+ editions |
-| Q4 | Who has already faced our problem, and at what income and stage? | teachers + the year they had our share of people 65+ and their income then (World Bank, 1960 on) | answered for ageing; not yet for youth or fertility |
+| Q4 | Who has already faced our problem, and at what income and stage? | teachers + the year they stood where we stand on the theme's own series, and their income then | answered for the 11 themes with a steady level series; not for governance, trade, savings or short series |
 | Q5 | What exactly do they do that we do not? | levers where the teacher has responses and we have none, with response ids and quotes | answered |
 | Q6 | How sure can we be that it works? | literature grade of each lever | half: plans are promises; no outcome data yet (suggestion 2) |
 | Q7 | Would it fit here, and what would have to change first? | income gap, twin similarity, sector-plan coverage; the model judges fit | answered, but the fit judgement is the model's |
-| Q8 | What should we build now, before the problem arrives? | AHEAD: older countries, the year they stood where we stand, their dated reforms | answered where `reform_milestones.csv` has rows (5 so far) |
+| Q8 | What should we build now, before the problem arrives? | AHEAD: countries that stood where we stand at least ten years ago (ageing, and each weak theme with a level series), their dated reforms | answered where `reform_milestones.csv` has rows (11 so far: pensions, health, climate, social protection, exports, civil service) |
 | Q9 | What can we offer others, and to whom? | STRONG list: weaker peers in the same or next income group | answered |
 | Q10 | Where should we act with our neighbours rather than copy them? | TOGETHER: same-region countries answering the same storms | candidates only; the model keeps it to cross-border problems |
 | Q11 | What can the plans not tell us? | missing documents, bundled responses, few editions | caveats + `to_check` |
@@ -50,3 +50,20 @@ care insurance (now sourced, 2000), China's retirement age rise (now sourced, 20
    can light up those branches of the tree.
 5. Small fix: the ageing word pattern also catches "aging coal power plants"; add "coal" to its exclusions when
    the case-study numbers are next re-read.
+
+## Every area at the same depth (8 December 2026)
+
+Sebastian: "I am worried there has been an over focus on demographics because of me; I want all areas brought up
+to this standard." What demography had and the other areas now have too:
+
+- **Exposure.** Each storm and RHDR subpillar has a published series of how much a country faces the problem
+  (`compare.py` EXPOSURE, fetched by `context_fetch.py`). Growing Populism and Export-led have none yet (export
+  concentration from UNCTAD is the candidate). The four governance subpillars use World Bank governance indicators
+  as stand-ins until the Future-Ready Governance Index exists. Technological change is read as exposure to
+  automation (high-tech share of manufacturing); the internet series is fetched too, for the other reading.
+- **Word cues.** The storms have word patterns, as the demographic themes do (`RISK_CUES`); subpillars are read
+  through the tree. The measures count now exists for every theme.
+- **Stage matching** reads each theme's own series (`stage_on`), where it is a level that moves steadily.
+- **Milestones and case studies** cover climate, social protection, exports and the civil service, and four case
+  studies sit beside the demographic ones: Thailand-Bangladesh (climate), Indonesia-Brazil (structural exclusion),
+  Cambodia-India (export-led growth), China-Indonesia (delivery capability).
