@@ -2715,7 +2715,7 @@ $("#vtog").addEventListener("click", e => { const b = e.target.closest("[data-vi
 const PLS = (CP && CP.peer_lessons) || {};
 let LES = null, SIDE = "table";
 const cName = slug => (CTY.find(x => x.slug === slug) || {}).name || slug;
-const thName = t => { const x = CPT[t]; return t.startsWith("risk:") ? t.slice(5).toLowerCase() + " risk" : x ? x.label.replace(/^RHDR subpillar: /, "").replace(/^Young population and youth jobs$/, "youth jobs").replace(/^Ageing population$/, "ageing").replace(/^Low fertility, families and childcare$/, "low fertility and childcare") : t; };
+const thName = t => { const x = CPT[t]; return t.startsWith("risk:") ? t.slice(5).toLowerCase() + " risk" : x ? x.label.replace(/^RHDR subpillar: /, "").replace(/^Young population and youth jobs$/, "youth jobs").replace(/^Ageing population$/, "ageing").replace(/^Low fertility, families and childcare$/, "low fertility and childcare").replace(/\b[A-Z](?=[a-z])/g, m => m.toLowerCase()) : t; };
 const lvShort = n => n.name.replace(/ \(family, no lever\)$/, "");
 function lessonHead(L) {
   const me = CTY[ci].name, oth = cName(L.with), lv = L.nodes.map(lvShort);
@@ -2740,7 +2740,7 @@ function lessonPanel(L) {
   const me = CTY[ci].name, oth = cName(L.with), h = lessonHead(L), x = L.kind === "case" ? (CP.texts || {})[L.case] : null;
   const who = L.kind === "teach" ? `${oth}'s national plans have no response on ${thName(L.theme)} under these levers; ${me}'s do.` : `${oth}'s plans have responses on ${thName(L.theme)} under these levers; ${me}'s national plans have none there.`;
   const nodes = L.nodes.map(n => { const o = n.node.startsWith("f:") ? { f: n.node.slice(2) } : { v: n.node };
-    return `<li><a ${O(o)}>${esc(lvShort(n))}</a>${n.backing ? ` <span class="chip">${esc(n.backing)}</span>` : ""}<br><span class="muted">${esc(L.kind === "teach" ? me : oth)}: ${n.ev.map(esc).join("; ")}${n.sector ? ` · ${esc(L.kind === "teach" ? oth : me)} has ${n.sector} in sector plans` : ""}</span></li>`; }).join("");
+    return `<li><a ${O(o)}>${esc(lvShort(n))}</a>${n.backing ? ` <span class="chip">${esc(n.backing)}</span>` : ""}<br><span class="muted">${esc(L.kind === "teach" ? me : oth)}: ${n.ev.map(e => typeof e === "string" ? esc(e) : `${esc(e.name)} <span class="muted">(${esc(e.period)})</span>`).join("; ")}${n.sector ? ` · ${esc(L.kind === "teach" ? oth : me)} has ${n.sector} in sector plans` : ""}</span></li>`; }).join("");
   return `<div class="sect"><div class="eyebrow">Lesson from peers · ${esc(h.src)}</div><h2>${esc(h.t)}</h2></div>
     ${x ? `<p>${bgText(x.headline)}</p>${(x.lessons || []).length ? `<ul>${x.lessons.map(t => `<li>${bgText(t)}</li>`).join("")}</ul>` : ""}${bgList(x)}` : `<p>${esc(h.s)}.</p>`}
     <div class="sect"><div class="eyebrow">Levers lit on the tree</div><p class="muted">${esc(who)} Scores are 0 to 100, strength on the theme among all countries (Comparator tab).</p><ul>${nodes}</ul></div>
