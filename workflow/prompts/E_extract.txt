@@ -256,30 +256,35 @@ reactive - ASSIGN ONLY IF the strategy takes new or extra action on a problem th
 ALREADY materialised:
 - It responds to a crisis, shock or problem that is already here: emergency, relief or
   recovery measures; temporary or short-term fixes; mitigating a current shortfall;
-  doing more of an existing service, or extending it to more people or places, to
-  close a gap that exists now. It does not anticipate a future risk and does not
-  change the system that generates the risk.
+  doing more of an existing service for those it already reaches, to close a gap that
+  exists now. It does not anticipate a future risk, does not reach places or groups the
+  service did not reach, and does not change the system that generates the risk.
 - Signals: "respond", "in response to", "mitigate", "emergency measures",
   "relief", "recovery", "short-term", "temporary", "address the shortage of",
   "following the [event]".
 - Typical examples: relief and reconstruction after a flood; hiring nurses to fill
-  current vacancies; adding beds to clear a waiting list; extending an existing
-  programme to districts it does not yet cover; a stimulus package after a downturn.
+  current vacancies; adding beds to clear a waiting list; a stimulus package after a
+  downturn.
 - CRITICAL GATE: continuing or maintaining what exists, with no new or extra action,
   is inactive, not reactive. A study, plan or survey that is itself the start of a
   named programme, or a monitoring system that is built, is an action (reactive or
   better), not inactive.
 
-proactive - ASSIGN ONLY IF this positive evidence is present:
+proactive - ASSIGN ONLY IF one of these two kinds of positive evidence is present:
 - The strategy is explicitly framed as acting AHEAD of a specific future risk that has
   NOT yet materialised, or as exploiting a specific future opportunity: anticipating,
-  preventing, or preparing for it.
+  preventing, or preparing for it. OR
+- The strategy NEWLY REACHES places or groups: its own text says the service goes to
+  places or people it did not reach before (secondary schools built in rural districts
+  that had none; a road that connects places that were cut off; primary care brought to
+  people without it; a programme extended to informal workers it excluded).
 - Signals: "anticipate", "preventive/prevention of a future [X]", "prepare for", "early
   warning", "future-proof", "pre-emptive", "forward-looking", "build resilience against
   [a named future risk]", "to avoid a future [X]".
 - CRITICAL GATE: being forward-looking in tone is not enough. There must be an EXPLICIT
   link to a specific anticipated future risk or opportunity the strategy is getting
-  ahead of. A strategy that simply delivers or expands a service ("train healthcare
+  ahead of, or a named place or group it newly reaches. "Expand access" with no gap
+  named is not enough. A strategy that simply delivers or expands a service ("train healthcare
   workers", "reduce emissions", "improve waste management") with no explicit
   anticipatory framing is reactive or inactive, not proactive.
 
@@ -291,15 +296,15 @@ transformative - ASSIGN ONLY IF this positive evidence is present:
 - Signals: "systemic change", "structural reform", "reform of [the system/sector]",
   "overhaul", "reshape", "transition to a new [model/system]", "fundamentally change",
   "innovate [the system]", "sustainable change".
-- CRITICAL GATE: improving the current service in place, doing more of it, or extending
-  it to new places or groups is NOT transformative; that is reactive. Scale or ambition
+- CRITICAL GATE: improving the current service in place or doing more of it is NOT
+  transformative; that is reactive. Extending it to new places or groups is proactive. Scale or ambition
   alone does not make a strategy transformative: the text must name what in the system
   changes, or the innovation that is introduced.
 
 PROACTIVE OR TRANSFORMATIVE: THE DIFFERENCE
 Each needs its own evidence, and neither is a stronger form of the other.
-- proactive keeps the system as it is and prepares it for a named future risk: it acts
-  ahead of the risk, inside the arrangements that already exist.
+- proactive keeps the system as it is and prepares it for a named future risk, or takes
+  it to places or groups it did not reach: inside the arrangements that already exist.
 - transformative changes the system that produces or carries the risk: once it is
   delivered, the arrangements are different.
 Ask: once this strategy is delivered, is it the same system, better prepared (proactive),
@@ -319,9 +324,9 @@ Three subjects, each at all four values. These are illustrations, not plan text:
                     planning that stops new settlement on the floodplain.
   Schools
     inactive        Run the national examinations and pay the teachers already in post.
-    reactive        Build secondary schools in rural districts that have none.
-    proactive       Plan school places for the smaller cohorts projected as fertility falls,
-                    merging schools before their rolls shrink.
+    reactive        Hire teachers to fill the vacancies in schools short of staff.
+    proactive       Build secondary schools in rural districts that have none; plan school
+                    places for the smaller cohorts projected as fertility falls.
     transformative  Replace exam-based streaming with a competency-based curriculum and
                     continuous assessment across all schools.
   Ageing
@@ -336,7 +341,8 @@ DECISION PROCEDURE (apply in this order; do NOT default upward)
 1. Is there explicit evidence of structural or systemic change to what generates the
    risk, or of a significant innovation introduced? -> transformative.
 2. Is there explicit evidence of anticipating a SPECIFIC future risk, or exploiting a
-   specific future opportunity, beyond mere forward-looking tone? -> proactive.
+   specific future opportunity, beyond mere forward-looking tone, or of a place or group
+   the service newly reaches? -> proactive.
 3. Does the text commit to new or extra action on a problem that is already here
    (a crisis, a shortfall, a gap now)? -> reactive.
 4. Otherwise (maintaining or continuing what exists, routine delivery, deferral, study or
@@ -350,7 +356,8 @@ fall where it falls.
 
 response_evidence - THE PLAN'S WORDS FOR THE SCORE. For proactive or transformative, copy
 one short phrase, word for word, from the chunk that names what makes it so: the named
-future risk it acts ahead of, or the change to the system or the innovation it introduces.
+future risk it acts ahead of, the place or group it newly reaches, or the change to the
+system or the innovation it introduces.
 "" for reactive or inactive. The phrase is checked against the chunk: a score with no phrase,
 a paraphrase, or a phrase that names only ambition ("strengthen", "promote", "develop",
 "modernise", "through existing mechanisms") becomes BAU. If you cannot find such a phrase,
