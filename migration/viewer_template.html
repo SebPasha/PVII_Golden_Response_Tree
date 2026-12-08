@@ -519,6 +519,13 @@ header details.how summary { cursor: pointer; color: var(--ink); font-weight: 50
 @media (max-width: 1100px) { .rg-top { grid-template-columns: 1fr } }
 .rg-top .rg-map svg { height: min(64vh, 640px); width: 100% }
 .rg-heads { display: grid; gap: 8px }
+.rg-left { display: grid; gap: 10px; min-width: 0 }
+.rg-lead .ls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px }
+.rg-lead button { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--storm); border-radius: 7px; padding: 5px 10px; font: 600 13px var(--body); color: inherit; cursor: pointer; text-align: left }
+.rg-lead button:hover, .rg-lead button[aria-pressed="true"] { border-color: var(--storm); background: var(--storm-soft) }
+.rg-lead button span { font-weight: 400; color: var(--muted) }
+.rg-lead .ld { margin: 8px 0 0; font-size: 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px }
+.rg-lead .ld ul { margin: 4px 0 0; padding-left: 18px }
 .rg-card { cursor: pointer; display: grid; gap: 2px; text-align: left; font: inherit; color: inherit; width: 100% }
 .rg-card:hover, .rg-card[aria-expanded="true"] { border-color: var(--gold) }
 .rg-card .big { font: 650 24px/1.1 var(--display); color: var(--gold) }
@@ -809,7 +816,8 @@ sup.bg { color: var(--economy); font-weight: 600 }
     <div class="aud-bar rg-pick"><span class="eyebrow">Region</span><select id="rg-sel" aria-label="Region"></select>
       <span class="eyebrow">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></div>
     <div class="rg-top">
-      <figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
+      <div class="rg-left"><figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
+        <div class="rg-lead" id="rg-lead"></div></div>
       <div class="rg-heads"><span class="eyebrow">Asia-Pacific in five headlines · select one for the detail</span><div class="rg-heads" id="rg-cross"></div></div>
     </div>
     <details class="more-txt"><summary>How the regions are compared</summary><p id="rg-p" class="muted"></p></details>
@@ -2181,7 +2189,7 @@ $("#audit").addEventListener("keydown", e => { const td = e.target.closest("td[d
 
 // ---------- regional messages: what each region's latest plans lean toward, on a comparable basis ----------
 const RGN = D.regional || null, WMAP = D.wmap || null;
-const RGS = { r: null, c: null, m: "region", x: null };
+const RGS = { r: null, c: null, m: "region", x: null, ld: null };
 const rgPct = (v, d = 0) => (v * 100).toFixed(d);
 const RG_PCOL = { "Smarter Growth": "var(--economy)", "People-first Approach": "var(--people)", "Making Change Happen": "var(--gov)" };
 const RG_OBJ = { Growth: "var(--economy)", Wellbeing: "var(--people)", Governance: "var(--gov)" };
@@ -2309,6 +2317,33 @@ function drawCountry() {
     <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"], x.bau)}</details>
     <div class="km-wrap">${kmScale(x.chains).map((k, i) => kmRow(k, i, RGS.c, true)).join("")}</div>`;
 }
+// under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk"): for each
+// storm, the country in the chosen region whose latest plan is strongest on it (compare.py score; at least 3
+// responses on the storm), titles only; one opens to the levers that plan pulls on the storm
+function stormLeader(risk, r) {
+  if (!CP || !CP.storm_levers) return null;
+  const t = "risk:" + risk, cs = Object.entries(RGN.countries).filter(([c, x]) => rgIn(c, r) && !x.thin).map(([c, x]) => x.slug);
+  const ok = cs.filter(s => CP.raw[s] && CP.raw[s][t] && CP.raw[s][t].n >= 3).sort((a, b) => CP.score[b][t] - CP.score[a][t]);
+  return ok.length ? { s: ok[0], t, n: CP.raw[ok[0]][t].n, of: CP.raw[ok[0]][t].of, sc: CP.score[ok[0]][t], k: cs.length } : null;
+}
+function drawLeaders() {
+  const box = $("#rg-lead"), r = RGS.r;
+  const ls = (D.risks || []).map(k => [k, stormLeader(k, r)]).filter(x => x[1]).sort((a, b) => ((RGN.risk.reg[r] || {})[b[0]] || 0) - ((RGN.risk.reg[r] || {})[a[0]] || 0));
+  if (!ls.length) { box.innerHTML = ""; return; }
+  if (RGS.ld && !ls.some(x => x[0] === RGS.ld)) RGS.ld = null;
+  const L = RGS.ld && ls.find(x => x[0] === RGS.ld)[1], nm = L && cName(L.s);
+  box.innerHTML = `<span class="eyebrow">Learn from the leader on each storm · ${esc(r)} · select one for what it does</span>
+    <div class="ls">${ls.map(([k, x]) => `<button type="button" data-ld="${esc(k)}" aria-pressed="${RGS.ld === k}">${esc(k)} <span>· ${esc(cName(x.s))}</span></button>`).join("")}</div>
+    ${L ? `<div class="ld"><b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100, with ${L.n} of the ${L.of} responses in its latest national plan tied to it. Its plans pull these levers on it most:
+      <ul>${(CP.storm_levers[L.s][L.t] || []).map(([node, name, n]) => `<li>${esc(name.replace(/ \(family, no lever\)$/, ""))} <span class="muted">(${n})</span></li>`).join("")}</ul>
+      <a class="todt" data-ld-open="${esc(L.s)}" data-ld-risk="${esc(RGS.ld)}">Open ${esc(nm)} in the country explorer with this storm lit</a></div>` : ""}`;
+}
+$("#rg-lead").addEventListener("click", e => {
+  const o = e.target.closest("[data-ld-open]");
+  if (o) { const i = CTY.findIndex(x => x.slug === o.dataset.ldOpen); if (i >= 0) { openCountry(i); setRisk(o.dataset.ldRisk); } return; }
+  const b = e.target.closest("[data-ld]"); if (!b) return;
+  RGS.ld = RGS.ld === b.dataset.ld ? null : b.dataset.ld; drawLeaders();
+});
 function drawRegional() {
   if (!RGN) { $("#rg-p").textContent = "Regional messages are not built for this page."; return; }
   const M = RGN.messages || {}, C = RGN.checks;
@@ -2322,6 +2357,7 @@ function drawRegional() {
     ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
     ${RGS.x === i ? `<p class="more">${esc(m.t)}</p>` : `<span class="open">more ▸</span>`}</button>`).join("");
   drawKpis();
+  drawLeaders();
   const r = RGS.r, m = (M.regions || {})[r] || {}, [cf, cn] = rgConf(r), cs = rgCountries(r);
   const sub = RGN.sub, grp = RGN.grp, n = cs.filter(x => !x.thin).length;
   const subs = RGN.pillars.flatMap(p => sub.keys.filter(k => RGN.sub_pillar[k] === p));
@@ -2734,7 +2770,7 @@ function drawLessons() {
   const box = $("#lessons"), ls = mode === "country" ? (PLS[CTY[ci].slug] || []) : [];
   box.hidden = !ls.length;
   box.innerHTML = ls.length ? `<span class="eyebrow">Lessons from peers · select one to light its levers on the tree</span>` + ls.map((L, i) => { const h = lessonHead(L);
-    return `<button type="button" class="lesson${h.cls}" data-les="${i}" aria-pressed="${LES === i}"><b>${esc(h.t)}</b><span>${esc(h.s)}</span><span class="src">${esc(h.src)}</span></button>`; }).join("") : "";
+    return `<button type="button" class="lesson${h.cls}" data-les="${i}" aria-pressed="${LES === i}" title="${esc(h.s)}"><b>${esc(h.t)}</b>${L.area ? `<span class="src">${esc(L.area)}</span>` : ""}</button>`; }).join("") : "";
 }
 function lessonPanel(L) {
   const me = CTY[ci].name, oth = cName(L.with), h = lessonHead(L), x = L.kind === "case" ? (CP.texts || {})[L.case] : null;

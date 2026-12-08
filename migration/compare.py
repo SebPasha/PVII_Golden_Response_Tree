@@ -576,6 +576,23 @@ def main():
             x["area"] = AREA_NAME.get(area(x["theme"]), "")
         peer[c] = items[:6]
     out["peer_lessons"] = peer
+
+    # the levers each country's latest national plan pulls on each storm, most responses first (8 Dec 2026): the
+    # Regional tab names the leading country on each storm under the map, and these say what it does
+    def node_name(node):
+        lv = LEV.get(node)
+        fam = FAM.get(node[2:]) if node.startswith("f:") else None
+        return lv["lever"] if lv else fam["family"] if fam else node
+    out["storm_levers"] = {}
+    for c in countries:
+        lat = rows_by_plan[countries[c]["latest"]]
+        d = {}
+        for t in theme_ids:
+            if t.startswith("risk:"):
+                n = Counter(r["_node"] for r in lat if t in r["_tags"] and r["_node"])
+                if n:
+                    d[t] = [[k, node_name(k), v] for k, v in n.most_common(3)]
+        out["storm_levers"][c] = d
     path = os.path.join(src, "compare.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=None, separators=(",", ":"))
     print("wrote %s: %d countries, %d themes, %d case studies, %.0f KB" % (path, len(countries), len(theme_ids), len(cases),
