@@ -1,11 +1,11 @@
 {
- "_note": "Hand-written readings of the four case studies (3 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Facts that come from neither the plans nor the World Bank series are listed under 'background' with a source; the page marks them.",
+ "_note": "Hand-written readings of the case studies (four demographic ones 3 December 2026; one per other area added 8 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Facts that come from neither the plans nor the World Bank series are listed under 'background' with a source; the page marks them.",
  "cases": {
   "thailand-japan": {
    "title": "Thailand and Japan: ageing before rich",
    "headline": "Thailand is where Japan was in 1998 (16% of people 65 and over) but at 58% of Japan's income then (PPP). Japan's current plans are the strongest in the database on ageing; Thailand's latest national plan barely covers it, because its ageing policy sits in sector plans and its elderly plan is not in the database yet.",
    "shows": [
-    "Ageing strength: Japan 83 (1st of 38 countries with any ageing response), Thailand 44 (21st); with sector plans counted, Thailand rises to 57. Thailand's 13th plan has 3 of 84 responses on ageing, Japan's 2026 Basic Policy 7 of 92. Counted by the measures under the responses, the gap is smaller: 2.3% of Thailand's measures name ageing against 3.0% of Japan's.",
+    "Ageing strength: Japan 83 (1st of 38 countries with any ageing response), Thailand 54 (15th); with sector plans counted, Thailand rises to 58. Thailand's 13th plan has 3 of 84 responses on ageing, Japan's 2026 Basic Policy 7 of 92. Counted by the measures under the responses, the gap is smaller: 2.3% of Thailand's measures name ageing against 3.0% of Japan's.",
     "Thailand's ageing responses peaked in the 12th plan (6 of 144) and fell back in the 13th (3 of 84); its Public Health strategic plan 2017-2036 carries most of the rest (community long-term care, caregiver training, active ageing).",
     "The two plans are not alike in shape (policy-twin similarity -0.11): Japan spreads its weight over fiscal, labour and care reform; Thailand's is closest to Bangladesh's and Sri Lanka's."
    ],
@@ -34,8 +34,8 @@
    "title": "Bangladesh and Japan: youth bulge against ageing",
    "headline": "Opposite ends of the transition: 28% of Bangladeshis are under 15, against 11% in Japan. Bangladesh's latest plan is among the strongest on youth jobs (3rd of 47), and Japan's is the strongest on ageing. Japan is not the teacher on youth; its lesson for Bangladesh is timing: Japan made pensions and health insurance universal in 1961 [1], when 5.8% of its people were 65 or over, a little below Bangladesh's 6.7% today.",
    "shows": [
-    "Youth strength: Bangladesh 77 (3rd of 47), Japan 51 (24th). Bangladesh's youth responses rise to 35 of 554 in the 2026-2031 plan (from 21 in 2011-2015): skills and vocational training, overseas employment, youth entrepreneurship, labour-market information.",
-    "Ageing strength: Japan 83 (1st), Bangladesh 72 (6th). Bangladesh's latest plan already has 15 ageing responses: the universal pension scheme for private-sector workers, elderly and palliative care, caregiver training.",
+    "Youth strength: Bangladesh 77 (3rd of 47), Japan 51 (22nd). Bangladesh's youth responses rise to 35 of 554 in the 2026-2031 plan (from 21 in 2011-2015): skills and vocational training, overseas employment, youth entrepreneurship, labour-market information.",
+    "Ageing strength: Japan 83 (1st), Bangladesh 72 (7th). Bangladesh's latest plan already has 15 ageing responses: the universal pension scheme for private-sector workers, elderly and palliative care, caregiver training.",
     "Japan had Bangladesh's share of people 65 and over (6.7%) in 1967; its GDP per person then was about six times Bangladesh's today (constant US dollars)."
    ],
    "lessons": [
@@ -69,8 +69,8 @@
    "headline": "The data backs the instinct: of all 53 countries, Bangladesh's plan is the one most like Thailand's in how it spreads its responses over the framework (similarity 0.46), and Thailand is Bangladesh's third closest. They are about 20 years apart demographically: Thailand had Bangladesh's share of older people in 2003, at 1.5 times Bangladesh's income today.",
    "shows": [
     "Same shape, different depth: Bangladesh's latest plan has 554 responses, Thailand's 84, so shares are compared, not counts.",
-    "Youth: Bangladesh 77, Thailand 8 (last of 47). Thailand's 13th plan has one youth response.",
-    "Ageing: by responses Bangladesh scores 72 and Thailand 44, even though Thailand is far older. Counted by measures the order flips: 2.3% of Thailand's measures name ageing against 1.3% of Bangladesh's. Thailand bundles its ageing measures into a few broad responses, and the rest of its ageing work is in its health sector plan and its missing elderly plan."
+    "Youth: Bangladesh 77, Thailand 9 (46th of 47). Thailand's 13th plan has one youth response.",
+    "Ageing: by responses Bangladesh scores 72 and Thailand 54, even though Thailand is far older. Counted by measures the order flips: 2.3% of Thailand's measures name ageing against 1.3% of Bangladesh's. Thailand bundles its ageing measures into a few broad responses, and the rest of its ageing work is in its health sector plan and its missing elderly plan."
    ],
    "lessons": [
     "Bangladesh to Thailand: a named youth employment programme in the national plan (skills, job matching, entrepreneurship), and pensions and elderly care written into the national plan rather than left to sector plans.",
@@ -95,9 +95,9 @@
    "title": "China and Japan: the classic pair",
    "headline": "China has Japan's 1996 share of older people (15%) at 64% of Japan's income then (PPP), with fewer births per woman (1.0) than Japan has ever had. Its plans have caught up fast on ageing: responses rose from 4 in the 12th Five-Year Plan to 11 in the 14th, with targets, and the 15th adds childbirth support. Japan's lessons are about care workers, health promotion and paying for care.",
    "shows": [
-    "Ageing strength: Japan 83 (1st), China 66 (10th). China's ageing responses: 4 (2011-2015), 7 (2016-2020), 11 (2021-2025), 8 (2026-2030, fewer but broader: a national ageing strategy, silver economy, pension reform).",
+    "Ageing strength: Japan 83 (1st), China 67 (10th). China's ageing responses: 4 (2011-2015), 7 (2016-2020), 11 (2021-2025), 8 (2026-2030, fewer but broader: a national ageing strategy, silver economy, pension reform).",
     "China names the big reforms: gradual delay of the statutory retirement age, long-term care insurance, a basic elderly care service system, the silver economy. Several carry targets.",
-    "Fertility: Japan 73 (3rd of 14), China 59 (6th). China's 2026-2030 plan adds childbirth support, childcare services and family cost reduction."
+    "Fertility: Japan 73 (3rd of 14), China 57 (6th). China's 2026-2030 plan adds childbirth support, childcare services and family cost reduction."
    ],
    "lessons": [
     "Care workforce: training, pay and retention of care workers (health worker lever, backed), which China's plans do not name.",
@@ -122,6 +122,139 @@
      "fact": "State Council guideline on the silver economy, January 2024.",
      "source": "english.www.gov.cn, 16 January 2024",
      "url": "https://english.www.gov.cn/policies/latestreleases/202401/16/content_WS65a5b709c6d0868f4e8e31cc.html"
+    }
+   ]
+  },
+  "thailand-bangladesh-climate": {
+   "title": "Thailand and Bangladesh on climate: where the poorer country leads",
+   "headline": "Bangladesh is more exposed to climate change than Thailand (ND-GAIN vulnerability 0.54 against 0.44) and its plans answer it more fully: a climate score of 82, 2nd of 50 countries, against Thailand's 61 (15th). Much of Thailand's climate policy sits in its sector plans, which hold 352 climate responses.",
+   "shows": [
+    "Climate strength: Bangladesh 82 (2nd of 50 countries with any climate response), Thailand 61 (15th); counting sector plans, 70 and 57. Bangladesh's 2026-2031 plan has 159 of 554 responses on climate change, 99 of them with a quantified target or monitoring; Thailand's 13th plan has 19 of 84, 6 with a target.",
+    "Both name climate in every plan. Bangladesh: 71 of 356 responses in 2011-2015, 81 of 332 in 2016-2020, 60 of 333 in 2020-2025, 159 of 554 now. Thailand: 32 of 122 in the 11th plan, 24 of 144 in the 12th, 19 of 84 in the 13th.",
+    "Counted by the measures under the responses, Thailand is not behind: 39 of its 779 measures name climate (5.0%), against 200 of Bangladesh's 7,554 (2.6%). Thailand bundles climate measures into fewer, broader responses.",
+    "The two plans are alike in shape (policy-twin similarity 0.26)."
+   ],
+   "lessons": [
+    "Water that holds up under salinity and drought: Bangladesh plans coastal drinking water from desalination and more than 500 large community rainwater tanks (household water supply lever, well backed, 10 responses). Thailand's national plans have none on this lever.",
+    "Green finance and clean technology: Green Bangladesh Bonds, concessional lending and tax incentives for the energy transition, and electric transport corridors (clean technology lever, backed, 9 responses). Thailand does this in its sector plans (15 responses), not in the 13th plan.",
+    "Store water for farming: check dams and hill water storage, river-basin rehabilitation (water storage and irrigation lever, backed, 7 responses).",
+    "Early warning with communities: river-erosion prediction and storm-surge forecasting with community alerts (7 responses). The literature backing of this lever is not graded as backed, so it is worth testing rather than adopting.",
+    "Let communities manage shared water bodies: fishing rights for local fishers and poor communities instead of leases (community co-management lever, backed, 5 responses).",
+    "What Bangladesh could take from Thailand: the Bio-Circular-Green economy model and the move of the car industry to electric vehicles along the whole supply chain."
+   ],
+   "adds_up": "Partly. Bangladesh's plan reads as a list of climate projects with targets (tide gauges, rainwater tanks, check dams), which the score rewards; whether they are funded is a budget question the plans do not answer. Bangladesh has had a dedicated climate trust fund in law since 2010 [1]. Thailand looks weaker than it is: its climate policy sits in its climate master plan and sector plans, and its first Climate Change Act was approved in principle by the Cabinet on 2 December 2025 but is not yet law [2].",
+   "gaps": [
+    "Thailand: Climate Change Master Plan 2015-2050 and the National Adaptation Plan",
+    "Bangladesh: Delta Plan 2100"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Bangladesh's Climate Change Trust Act (Act No. 57 of 2010) set up a trust fund for adaptation, mitigation and climate-related disasters.",
+     "source": "UNEP Law and Environment Assistance Platform (FAOLEX)",
+     "url": "https://leap.unep.org/en/countries/bd/national-legislation/climate-change-trust-act-2010-act-no-57-2010"
+    },
+    {
+     "n": 2,
+     "fact": "Thailand's Cabinet approved the Climate Change Bill in principle on 2 December 2025; it still has to pass Parliament.",
+     "source": "Nishimura & Asahi, Thailand's Climate Change Bill (15 January 2026)",
+     "url": "https://www.nishimura.com/en/knowledge/publications/20260115-118561"
+    }
+   ]
+  },
+  "indonesia-brazil": {
+   "title": "Indonesia and Brazil on exclusion: reaching the people left out",
+   "headline": "Same income group, about as many very poor people (3.7% of Indonesians and 3.0% of Brazilians live on under $3.00 a day). Brazil's plan is 8th of 47 on tackling structural exclusion (score 71); Indonesia's is 37th (32), with 2 of 159 responses on it.",
+   "shows": [
+    "Strength on tackling structural exclusion: Brazil 71 (8th of 47), Indonesia 32 (37th); counting sector plans, 79 and 30. Brazil's 2024-2027 plan has 15 of 121 responses on it, reaching 11 levers; Indonesia's 2025-2029 plan has 2 of 159.",
+    "Indonesia's plans have narrowed: 5 of 187 responses in 2015-2019, 6 of 202 in 2020-2024, 2 of 159 now.",
+    "By measures: 84 of the 715 measures under Brazil's plan (11.7%) sit under responses on this subpillar, against 9 of 1,120 in Indonesia's (0.8%).",
+    "Brazil's poverty rate fell to Indonesia's current level in 2020, at a GDP per person of $17,328 (PPP); Indonesia has $15,091 today.",
+    "The plans are not alike in shape (policy-twin similarity -0.29), so this is a lesson on one subpillar, not on a whole plan."
+   ],
+   "lessons": [
+    "Name the groups and close the gaps: Brazil's plan has responses on racial equality and the rights of traditional peoples, including health policy for the Black population (identity-group gaps lever, thin backing, 3 responses).",
+    "A national care policy: shared responsibility for care between families, state, market and community (care lever, well backed). It frees women's time and supports older people.",
+    "Social insurance for every form of work, informal included (1 response). The literature behind this lever is graded unbacked, so it is a direction to test, not a proven recipe.",
+    "Protection services for women facing violence, and accessibility rights for people with disabilities (1 response each, thin backing).",
+    "What Brazil could take from Indonesia: family resilience and empowerment programmes."
+   ],
+   "adds_up": "Mostly, with two cautions. Brazil is read through one plan (2024-2027), so its score has no history behind it, and its best-known programme, Bolsa Familia (in law since 2004 [1]), is taken as given rather than shown. Indonesia's inclusion policy runs through its social security system (in law since 2004 [2]) and sector plans that the database holds only partly (6 sector responses on this subpillar).",
+   "gaps": [
+    "Indonesia: sector plans on social protection and on disability (its 2020-2024 plan names the Masterplan for Persons with Disabilities)",
+    "Brazil: the earlier multi-year plans (2016-2019, 2020-2023), to see change over time"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Law 10.836 of 9 January 2004 created the Bolsa Familia conditional cash transfer programme.",
+     "source": "Camara dos Deputados, Lei no 10.836 (original publication)",
+     "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-10836-9-janeiro-2004-490604-publicacaooriginal-1-pl.html"
+    },
+    {
+     "n": 2,
+     "fact": "Indonesia's Law 40/2004 on the National Social Security System was adopted on 19 October 2004.",
+     "source": "ILO NATLEX",
+     "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=69781"
+    }
+   ]
+  },
+  "cambodia-india": {
+   "title": "Cambodia and India on exports: plans for exporting and innovating",
+   "headline": "In the same income group, India's plans are the strongest of 52 countries on export-led growth and innovation (score 82); Cambodia's are 45th (32). The gap is mostly research and innovation, which India's plans fund with targets and Cambodia's national plans leave to sector plans.",
+   "shows": [
+    "Strength on export-led growth: India 82 (1st of 52), Cambodia 32 (45th); counting sector plans, 63 and 37. India's 2018-2022 strategy has 25 of 162 responses on it, 15 with a target or monitoring; Cambodia's 2024-2028 plan has 10 of 152, 2 with a target.",
+    "Cambodia names it in every edition (9 of 128 responses in 2009-2013, 17 of 201 in 2014-2018, 14 of 207 in 2019-2023, 10 of 152 now), but its sector plans carry far more: 290 responses on this subpillar, against India's 89.",
+    "By measures: 171 of 1,399 measures in India's strategy (12.2%), 105 of 1,290 in Cambodia's plan (8.1%).",
+    "This subpillar has no exposure measure yet, so the pair is matched on strength and income alone."
+   ],
+   "lessons": [
+    "Fund research with a target: India aims at R&D spending of at least 2% of GDP, shared equally by the public and private sectors (R&D funding lever, backed, 10 responses). Cambodia has this only in sector plans (22 responses).",
+    "Raise agricultural research: from 0.3% to at least 1% of agricultural GDP, with climate-resilient seeds (agricultural research lever, well backed).",
+    "Link universities and firms: commercialising publicly funded research (thin backing, 4 responses).",
+    "Help firms adopt new technology (thin backing); Cambodia does this in sector plans (13 responses).",
+    "What India could take from Cambodia: joining and upgrading in regional value chains, and a national single window for trade."
+   ],
+   "adds_up": "Partly. India is read through two strategy documents (2012-2017 and 2018-2022) and nothing newer; its export-zone law dates from 2005 [1]. Cambodia's export policy lives mainly in its industrial and trade strategies, which is why its sector-plan count is high and its national-plan score low.",
+   "gaps": [
+    "India: a national plan or strategy after 2022",
+    "Cambodia: check that its industrial development policy is among the sector plans read"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "India's Special Economic Zones Act (No. 28 of 2005) came into force on 10 February 2006.",
+     "source": "UNEP Law and Environment Assistance Platform (FAOLEX)",
+     "url": "https://leap.unep.org/en/countries/in/national-legislation/special-economic-zones-act-2005-act-no-28-2005"
+    }
+   ]
+  },
+  "china-indonesia": {
+   "title": "China and Indonesia on delivery: how the state delivers",
+   "headline": "Both upper-middle income. Indonesia's plans score 65 on agility and delivery capability (12th of 53); China's score 25 (47th), although the World Bank rates China's government more effective (0.62 against 0.26). China's plans say what will be delivered more than how the state will deliver it.",
+   "shows": [
+    "Strength on delivery capability: Indonesia 65 (12th of 53), China 25 (47th); counting sector plans, 42 and 25. Indonesia's 2025-2029 plan has 19 of 159 responses on it, 10 with a target or monitoring; China's 2026-2030 plan has 12 of 265, 3 with a target.",
+    "Over time: China 7 of 114 (2011-2015), 10 of 197, 14 of 246, 12 of 265; Indonesia 13 of 187 (2015-2019), 23 of 202, 19 of 159.",
+    "By measures: 170 of 1,120 measures in Indonesia's plan (15.2%), 127 of 3,018 in China's (4.2%).",
+    "The plans are somewhat alike in shape (policy-twin similarity 0.20)."
+   ],
+   "lessons": [
+    "Merit in the civil service: Indonesia's 2025-2029 plan puts merit-based quality of civil servants first (civil service lever, thin backing, 3 responses); it has had a merit-based civil service law since 2014 [1]. China has this in sector plans (5 responses).",
+    "Blended finance and partnerships for public investment, including project-based sukuk (3 responses, thin backing).",
+    "Sustainable public procurement (thin backing) and post-disaster reconstruction (unbacked: worth testing, not adopting).",
+    "What Indonesia could take from China: disaster prevention and national emergency rescue capacity, county-level administrative capacity, and backup power for critical services."
+   ],
+   "adds_up": "With care. The score counts what plans say about the machinery of government. China's five-year plans list outcomes and leave administration to separate State Council documents, so a low score here says more about how the plan is written than about how China delivers. The exposure measure for this subpillar is a stand-in (World Bank Government Effectiveness) until the Future-Ready Governance Index exists.",
+   "gaps": [
+    "China: State Council documents on administrative reform beside the 15th Five-Year Plan",
+    "Indonesia: the bureaucratic reform road map (sector plan)"
+   ],
+   "background": [
+    {
+     "n": 1,
+     "fact": "Indonesia's Law 5/2014 on the civil service (enacted 15 January 2014) requires merit principles in recruitment, placement, promotion and pay.",
+     "source": "The Jakarta Post, 3 February 2014",
+     "url": "https://www.thejakartapost.com/news/2014/02/03/finally-a-new-civil-service-law"
     }
    ]
   }

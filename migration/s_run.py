@@ -8,7 +8,7 @@
 
 Step K (k_run.py) writes each country's key messages from its own plan; step S sets the country beside the
 others. Its input is what compare.py found: the country's demographic and income context, its peers (income
-group, RHDR group, demographic stage, policy twins), its strength on each theme and how that moved from plan to
+group, RHDR group, exposure to each problem, policy twins), its strength on each theme and how that moved from plan to
 plan, the countries it could learn from on its weak themes and the ones it could help on its strong themes,
 with the levers in question and the responses behind them, the older countries that stood at its ageing stage
 decades ago with their dated reforms (reform_milestones.csv), and the neighbours answering the same storms.
@@ -54,16 +54,16 @@ whether it would work at home. You compare what national development plans commi
 
 The questions you answer
 
-Q1 Where are our plans ahead of, or behind, countries like us (same income group, same demographic stage,
-   policy twins)?
+Q1 Where are our plans ahead of, or behind, countries like us (same income group, as exposed to the same
+   problem, policy twins)?
 Q2 What are we exposed to that our plans under-answer?
 Q3 Are our plans moving the right way, plan to plan?
-Q4 Who has already faced our problem, and at what income and demographic stage?
+Q4 Who has already faced our problem, and at what income and at what stage of it?
 Q5 What exactly do they do that we do not (lever, the response behind it, its target group, its target)?
 Q6 How sure can we be that it works (how well the literature backs the lever; plans are promises, not results)?
 Q7 Would it fit here: income, fiscal room, informal work, institutions? What would have to change first?
-Q8 What should we build now, before the problem arrives (a country that put a system in place while it was
-   young, read from AHEAD)?
+Q8 What should we build now, before the problem grows (a country that stood where this one stands on the
+   problem years ago and put a system in place, read from AHEAD)?
 Q9 What can we offer others, and to whom?
 Q10 Where should we act with our neighbours rather than copy them (TOGETHER)?
 Q11 What can the plans not tell us (missing documents, thin or bundled plans)?
@@ -86,14 +86,19 @@ you may cite.
   score lower and are in the same income group or one below, and the levers the country uses there that the
   peer's plans do not, with the country's responses on them [response ids] and how well the literature backs
   each lever.
-- WEAK: the themes the country faces where it scores low, each with up to two countries that face it at least
-  as much and score higher (same or next income group first), the year they stood at this country's ageing
-  stage [WB:...], their milestones, and the levers they use that this country's plans do not [response ids].
+- WEAK: the themes the country faces where it scores low, across demography, the storms and the RHDR subpillars,
+  with how exposed the country is, read from a published series [WB:...], [NDGAIN:...], [WHO:...], [RLI:...] or
+  [VDEM:...], each with up to two countries that face it about as much or more and score higher (same or next
+  income group first), their exposure, the year they stood where this country stands on that series and their
+  income then, their milestones, and the levers they use that this country's plans do not [response ids].
+  The four governance subpillars are measured by stand-in indicators (statistics, regulatory quality,
+  government effectiveness, voice and accountability); say "on a stand-in measure" when you cite them.
   "learner_sector" counts the learner's sector-plan responses on that lever: above 0, the country already does
   it outside its national plan.
 - AHEAD: countries far older than this one and strong on ageing today: the year they had this country's share
   of people 65 and over, their income then, the milestones they had in place by then, and their ageing levers
-  this country's plans lack.
+  this country's plans lack. Then the same for the country's other weak themes: countries that stood where this
+  one stands on the theme's series at least ten years ago and are strong on it now.
 - TOGETHER: the storms this country answers most, with the neighbours in its region that answer them too.
 
 Task
@@ -107,7 +112,9 @@ seconds, one plain sentence, and a detail paragraph for those who click.
 3. learn: two to four cards (Q4 to Q8), from WEAK and AHEAD. Each names one teacher, one or two levers, the
    teacher's responses as evidence, the timing where AHEAD or a milestone gives one ("Japan made pensions and
    health insurance universal in 1961, when 5.8% of its people were 65 or over; [country] is at X% now"), the
-   literature backing, and the fit. Where the country already does it in sector plans, say so instead of
+   literature backing, and the fit. Cover the whole tree: at most one learn card on a demographic problem
+   (ageing, fertility, youth, demographic shifts) unless WEAK holds nothing else; take the others from the
+   storms and the RHDR subpillars in WEAK. Where the country already does it in sector plans, say so instead of
    recommending it. A lever with "unbacked" literature may be named, never recommended; "family, no lever"
    means the evidence is thin: say "worth testing", not "adopt".
 4. offer: one to three cards (Q9), from STRONG: what a named peer could take from this country, and the fit.
@@ -125,7 +132,7 @@ Card fields:
   how well the lever is backed;
 - teacher / learner: country names, where the card has one;
 - theme: as given; levers: lever ids from the input (LV-... or f:F-...);
-- sources: every source id the card rests on: response ids, [WB:...], [MS:...];
+- sources: every source id the card rests on: response ids, [WB:...] and the other series ids, [MS:...];
 - confidence: high (well backed or backed lever, three or more responses, same or next income group), low
   (family with no lever, or one response, or a teacher two or more income groups apart), medium otherwise.
 
@@ -182,6 +189,12 @@ def country_text(c, x, themes, names):
     def stage(T, st):
         if not st:
             return []
+        if st.get("measure", "pop65") != "pop65":
+            return ["  %s stood where this country stands on %s (%s there, %s here now) in %d, at GDP per person %s constant 2015 US$ (now here: %s) %s" % (
+                nm(T), st["label"], round(st["value"], 3), round(st["learner_value"], 3), st["year"],
+                round(st["gdp_usd"]) if st.get("gdp_usd") else "n/a",
+                round(st["learner_gdp_usd"]) if st.get("learner_gdp_usd") else "n/a",
+                " ".join("[%s]" % x for x in dict.fromkeys([st["source"], st["gdp_source"]])))]
         return ["  %s had this share of people 65+ (%s%%) in %d, at GDP per person %s constant 2015 US$ (now here: %s) [%s]" % (
             nm(T), round(st["pop65"], 1), st["year"], round(st["gdp_usd"]) if st["gdp_usd"] else "n/a",
             round(st["learner_gdp_usd"]) if st.get("learner_gdp_usd") else "n/a", st["source"])]
@@ -211,19 +224,27 @@ def country_text(c, x, themes, names):
                 nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
             L += lessons(p["lessons"])
     L += ["", "WEAK"]
+    ex = lambda e: "%s %s [%s]" % (e["label"], e["value"], e["source"]) if e else "no series"  # noqa: E731
     for w in x["weak"]:
         L.append("- %s (score %s)" % (label(w["theme"], themes), x["scores"][w["theme"]]))
+        if w.get("exposure"):
+            L.append("  exposure here: %s, more than %d%% of the countries" % (ex(w["exposure"]), w["exposure"]["percentile"]))
         for p in w["teachers"]:
-            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f%s)" % (
-                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else ""))
-            if w["theme"] == "t:ageing":
-                L += stage(p["c"], p.get("at_stage"))
+            L.append("  teacher %s (score %s, income groups above: %d, twin similarity %.2f%s%s)" % (
+                nm(p["c"]), p["score"], p["inc_gap"], p["sim"], ", same region" if p.get("same_region") else "",
+                "; exposure there: " + ex(p["exposure"]) if p.get("exposure") else ""))
+            L += stage(p["c"], p.get("at_stage"))
             L += milestones(p.get("milestones", []), p["c"])
             L += lessons(p["lessons"])
     L += ["", "AHEAD (ageing)"]
     for a in x.get("ahead", []):
         L.append("- %s (ageing score %s)" % (nm(a["c"]), a["score"]))
         L += stage(a["c"], a["at_stage"]) + milestones(a["milestones"], a["c"]) + lessons(a["lessons"])
+    for t, rows in (x.get("ahead_on") or {}).items():
+        L += ["", "AHEAD (%s)" % label(t, themes)]
+        for a in rows:
+            L.append("- %s (score %s)" % (nm(a["c"]), a["score"]))
+            L += stage(a["c"], a["at_stage"]) + milestones(a["milestones"], a["c"]) + lessons(a["lessons"])
     L += ["", "TOGETHER"]
     for g in x.get("together", []):
         L.append("- %s: %d responses here; neighbours: %s" % (label(g["theme"], themes), g["own_n"], ", ".join(
