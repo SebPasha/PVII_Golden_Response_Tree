@@ -517,10 +517,11 @@ def main():
 
     # "lessons from peers" for the top of each country's explorer page (7 Dec 2026; spread across the whole tree on
     # 8 Dec at Sebastian's comment "should cover broad spectrum"): one lesson per area, at most one of them demographic.
-    # Areas: demography (a case study the country is in, else its weakest exposed demographic theme), the storms, then
+    # Areas: demography (its weakest exposed demographic theme), the storms, then
     # the three RHDR pillars (Smarter Growth, People-first, Making Change Happen); last, one strength it could pass on.
     # For each, the country's weakest theme in the area that has a stronger peer whose plans use levers the country's
-    # plans lack. Each names the levers, so the page can light them on the tree. All read from the plans.
+    # plans lack. Each names the levers, so the page can light them on the tree. All read from the plans. The four
+    # case studies are not among them: the page lists them under the tree for every country (8 Dec 2026).
     def slim_node(x):
         return {"node": x["node"], "name": x["name"], "backing": x["backing"], "n": x["teacher_n"],
                 "sector": x["learner_sector"], "ev": x["evidence"][:2]}
@@ -531,17 +532,7 @@ def main():
     peer = {}
     for c in countries:
         items, used_t, used_w = [], set(), Counter()
-        cs = next((cs for cs in cases if c in (cs["learner"], cs["teacher"])), None)
-        if cs:
-            other = cs["teacher"] if c == cs["learner"] else cs["learner"]
-            ls = cs["lessons" if c == cs["learner"] else "reverse"][cs["theme"]]
-            items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
-                          "nodes": [slim_node(x) for x in slim(ls, 4)]})
-            used_t.add(cs["theme"])
-            used_w[other] += 1
         for a in AREAS:
-            if a == "demo" and items:
-                continue
             cand = [t for t in theme_ids if area(t) == a and t not in QUIET and t not in used_t and score[c][t] < 50
                     and (not t.startswith("t:") or exposed(c, t))]
             got = None
