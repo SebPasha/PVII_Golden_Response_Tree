@@ -1,5 +1,0 @@
-openai>=1.40        # any OpenAI-compatible endpoint, Azure OpenAI included
-pypdf>=4.0          # page counts
-pymupdf>=1.24       # the PDF text layer (free); scans go to Document Intelligence
-tiktoken>=0.7       # token counts for batching and cost estimates
-azure-ai-documentintelligence>=1.0   # optional: only for scanned PDFs

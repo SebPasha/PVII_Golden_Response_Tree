@@ -1,6 +1,0 @@
-{"slug": "southland", "name": "Southland",
- "attributes": {"region": "South", "income": "Middle"},
- "documents": [
-  {"file": "example/documents/southland/plan_2022.md", "doc_type": "plan", "start": 2022, "end": 2026,
-   "language": "en", "title": "National Development Plan 2022-2026"}
- ]}
