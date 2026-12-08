@@ -483,12 +483,20 @@ def main():
                 out.append({"theme": t, "own_n": raw[c][t]["n"],
                             "neighbours": [{"c": x, "score": score[x][t], "n": raw[x][t]["n"]} for x in nb]})
         return out
+    # storms so rarely named in plans that a low score says little: no "learn from" headline on them
+    QUIET = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
+    PIL = {"sp:" + s["code"]: s["pillar"] for s in tree["subpillars"]}
     s_input = {}
     for c in countries:
         ranked = sorted(theme_ids, key=lambda t: -score[c][t])
         strong = [t for i, t in enumerate(ranked) if score[c][t] >= 60 or (i < 2 and score[c][t] > 0)][:5]
+        # weak themes from every area, not demography alone (8 Dec 2026, Sebastian: "all areas brought up to this
+        # standard"): the exposed demographic themes, the two weakest storms, and the weakest subpillar of each pillar
+        by_score = sorted(theme_ids, key=lambda t: score[c][t])
         weak = [t for t in demo if exposed(c, t) and score[c][t] < 60] + \
-               [t for t in sorted(theme_ids, key=lambda t: score[c][t]) if t.startswith("risk:") and score[c][t] < 30][:2]
+               [t for t in by_score if t.startswith("risk:") and t not in QUIET and score[c][t] < 30][:2] + \
+               [next(t for t in by_score if PIL.get(t) == pil) for pil in ("SMG", "PFA", "MCH")
+                if score[c][next(t for t in by_score if PIL.get(t) == pil)] < 50]
         s_input[c] = {
             "country": countries[c] | {"twins": out["countries"][c]["twins"]},
             "scores": {t: score[c][t] for t in theme_ids}, "raw": {t: raw[c][t] for t in theme_ids},
@@ -507,42 +515,84 @@ def main():
             "ahead": ahead(c)}
     json.dump(s_input, open(os.path.join(src, "s_input.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
-    # "lessons from peers" for the top of each country's explorer page (7 Dec 2026): the case studies the country is
-    # in, then, for each weak theme, the strongest teacher with levers the country's plans lack, then one strength it
-    # could pass on. Each names the levers, so the page can light them on the tree. All read from the plans.
+    # "lessons from peers" for the top of each country's explorer page (7 Dec 2026; spread across the whole tree on
+    # 8 Dec at Sebastian's comment "should cover broad spectrum"): one lesson per area, at most one of them demographic.
+    # Areas: demography (a case study the country is in, else its weakest exposed demographic theme), the storms, then
+    # the three RHDR pillars (Smarter Growth, People-first, Making Change Happen); last, one strength it could pass on.
+    # For each, the country's weakest theme in the area that has a stronger peer whose plans use levers the country's
+    # plans lack. Each names the levers, so the page can light them on the tree. All read from the plans.
     def slim_node(x):
         return {"node": x["node"], "name": x["name"], "backing": x["backing"], "n": x["teacher_n"],
                 "sector": x["learner_sector"], "ev": x["evidence"][:2]}
-    # storms so rarely named in plans that a low score says little: no "learn from" headline on them
-    QUIET = {"risk:Growing Populism", "risk:Increased Polarisation", "risk:Democratic Backsliding"}
+
+    def area(t):
+        return "demo" if t.startswith("t:") or t == "risk:Demographic Shifts" else "risk" if t.startswith("risk:") else PIL.get(t, "sp")
+    AREAS = ["demo", "risk", "SMG", "PFA", "MCH"]
     peer = {}
     for c in countries:
-        items = []
-        for cs in cases:
-            if c in (cs["learner"], cs["teacher"]):
-                other = cs["teacher"] if c == cs["learner"] else cs["learner"]
-                ls = cs["lessons" if c == cs["learner"] else "reverse"][cs["theme"]]
-                items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
-                              "nodes": [slim_node(x) for x in slim(ls, 4)]})
-        seen = {(x["theme"], x["with"]) for x in items}
-        for w in s_input[c]["weak"]:
-            if w["theme"] in QUIET:
+        items, used_t, used_w = [], set(), Counter()
+        cs = next((cs for cs in cases if c in (cs["learner"], cs["teacher"])), None)
+        if cs:
+            other = cs["teacher"] if c == cs["learner"] else cs["learner"]
+            ls = cs["lessons" if c == cs["learner"] else "reverse"][cs["theme"]]
+            items.append({"kind": "case", "case": cs["id"], "theme": cs["theme"], "with": other,
+                          "nodes": [slim_node(x) for x in slim(ls, 4)]})
+            used_t.add(cs["theme"])
+            used_w[other] += 1
+        for a in AREAS:
+            if a == "demo" and items:
                 continue
-            for T in w["teachers"]:
-                if T["lessons"] and (w["theme"], T["c"]) not in seen:
-                    items.append({"kind": "learn", "theme": w["theme"], "with": T["c"], "score": score[c][w["theme"]],
-                                  "with_score": T["score"], "nodes": [slim_node(x) for x in T["lessons"][:4]]})
+            cand = [t for t in theme_ids if area(t) == a and t not in QUIET and t not in used_t and score[c][t] < 50
+                    and (not t.startswith("t:") or exposed(c, t))]
+            got = None
+            for t in sorted(cand, key=lambda t: score[c][t]):
+                tt = teachers(c, t)
+                # a peer not yet named on this page first, so the strip does not point at one country throughout
+                for T in sorted(tt["peers"] + tt["others"], key=lambda T: used_w[T["c"]] > 0):
+                    ls = slim(lessons(T["c"], c, t), 4)
+                    if ls:
+                        got = {"kind": "learn", "theme": t, "with": T["c"], "score": score[c][t],
+                               "with_score": T["score"], "nodes": [slim_node(x) for x in ls]}
+                        break
+                if got:
                     break
+            if got:
+                items.append(got)
+                used_t.add(got["theme"])
+                used_w[got["with"]] += 1
+        demo_in = any(area(x["theme"]) == "demo" for x in items)
         for st in s_input[c]["strong"]:
-            if st["theme"] in QUIET:
+            t = st["theme"]
+            if t in QUIET or t in used_t or (demo_in and area(t) == "demo"):
                 continue
             Ls = [L for L in st["learners"] if L["lessons"]]
             if Ls:
-                items.append({"kind": "teach", "theme": st["theme"], "with": Ls[0]["c"], "score": score[c][st["theme"]],
+                items.append({"kind": "teach", "theme": t, "with": Ls[0]["c"], "score": score[c][t],
                               "with_score": Ls[0]["score"], "nodes": [slim_node(x) for x in Ls[0]["lessons"][:4]]})
                 break
-        peer[c] = items[:4]
+        AREA_NAME = {"demo": "Demography", "risk": "Storms", "SMG": "Smarter Growth", "PFA": "People-first",
+                     "MCH": "Making Change Happen"}
+        for x in items:
+            x["area"] = AREA_NAME.get(area(x["theme"]), "")
+        peer[c] = items[:6]
     out["peer_lessons"] = peer
+
+    # the levers each country's latest national plan pulls on each storm, most responses first (8 Dec 2026): the
+    # Regional tab names the leading country on each storm under the map, and these say what it does
+    def node_name(node):
+        lv = LEV.get(node)
+        fam = FAM.get(node[2:]) if node.startswith("f:") else None
+        return lv["lever"] if lv else fam["family"] if fam else node
+    out["storm_levers"] = {}
+    for c in countries:
+        lat = rows_by_plan[countries[c]["latest"]]
+        d = {}
+        for t in theme_ids:
+            if t.startswith("risk:"):
+                n = Counter(r["_node"] for r in lat if t in r["_tags"] and r["_node"])
+                if n:
+                    d[t] = [[k, node_name(k), v] for k, v in n.most_common(3)]
+        out["storm_levers"][c] = d
     path = os.path.join(src, "compare.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=None, separators=(",", ":"))
     print("wrote %s: %d countries, %d themes, %d case studies, %.0f KB" % (path, len(countries), len(theme_ids), len(cases),
