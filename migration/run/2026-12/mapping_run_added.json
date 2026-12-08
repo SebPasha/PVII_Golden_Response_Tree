@@ -1,0 +1,40 @@
+{
+ "strategies": 1790,
+ "plans": 22,
+ "calls": 82,
+ "failed_plans": [],
+ "errors": [],
+ "relation": {
+  "placed": 1789,
+  "new": 1
+ },
+ "level": {
+  "L3": 1100,
+  "L2": 363,
+  "STD": 326,
+  "": 1
+ },
+ "ledger": {
+  "stages": {
+   "M": {
+    "calls": 82,
+    "cache_hits": 0,
+    "in": 1848481,
+    "out": 160296,
+    "cost": 3.913561249999999,
+    "errors": 0,
+    "est_in": 0,
+    "est_out": 0,
+    "est_cost": 0.0,
+    "seconds": 476.5,
+    "p95_seconds": 36.8
+   }
+  },
+  "calls": 82,
+  "cost": 3.913561,
+  "cache_hits": 0,
+  "dry_run": false
+ },
+ "tree_version": "v4",
+ "prompt_sha": "08b92ef1bcde9fd4"
+}
