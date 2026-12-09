@@ -215,8 +215,23 @@ for c in cty:
     tot = sum(bt.values())
     pri = prof[c]["pil"]
     aln = {k: math.log(pri[k] / (bt[k] / tot)) for k in PILLARS if tot and pri.get(k) and bt.get(k)} if tot else {}
+    # two readings that separate plans on the data as extracted (9 Dec 2026): the share of responses that are
+    # proactive or transformative (the 1-4 mean folds two thirds of responses into BAU's 1.5), and the note's other
+    # urgency signal, a sharp rise in how often a risk is discussed: the largest rise in any risk's share of responses
+    # since the country's previous national edition (None where there is only one edition)
+    pt = sum(r["response_orientation"] in ("proactive", "transformative") for r in rs) / len(rs) if rs else None
+    ps = sorted((q for q in cty[c]["plans"] if by_plan[q["plan_id"]] and q["plan_id"] != latest[c]["plan_id"]
+                 and int(q["period_start"]) < p0), key=lambda q: int(q["period_start"]))
+    rise, rise_risk = None, ""
+    if ps:
+        r0 = by_plan[ps[-1]["plan_id"]]
+        a = Counter(x for q in r0 for x in json.loads(q["related_risks"] or "[]"))
+        d = {k: prof[c]["risk"].get(k, 0) - a.get(k, 0) / len(r0) for k in set(prof[c]["risk"]) | set(a)}
+        if d:
+            rise_risk = max(d, key=d.get)
+            rise = d[rise_risk]
     ind_c[c] = {"fot": statistics.mean(o) if o else None, "urg": statistics.mean(u) if u else None, "pri": pri,
-                "aln": aln, "aln_years": sorted({x[0] for x in b})}
+                "aln": aln, "aln_years": sorted({x[0] for x in b}), "pt": pt, "rise": rise, "rise_risk": rise_risk}
 
 
 def ind_mean(cs):
@@ -224,6 +239,8 @@ def ind_mean(cs):
     f = lambda k: [ind_c[c][k] for c in cs if ind_c[c][k] is not None]
     al = [c for c in cs if len(ind_c[c]["aln"]) == 3]
     return {"fot": statistics.mean(f("fot")) if f("fot") else None, "urg": statistics.mean(f("urg")) if f("urg") else None,
+            "pt": statistics.mean(f("pt")) if f("pt") else None, "rise": statistics.mean(f("rise")) if f("rise") else None,
+            "rise_n": len(f("rise")),
             "pri": mean_of([ind_c[c]["pri"] for c in cs], PILLARS),
             "aln": {k: statistics.mean(ind_c[c]["aln"][k] for c in al) for k in PILLARS} if al else {}, "aln_n": len(al), "n": len(cs)}
 
