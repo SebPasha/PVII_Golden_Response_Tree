@@ -241,6 +241,8 @@ if os.path.exists(_cp):
     _c = json.load(open(_cp, encoding="utf-8"))
     data["compare"] = {k: _c.get(k) for k in ("themes", "countries", "score", "score_sector", "raw", "teachers", "cases", "members", "peer_lessons", "storm_levers",
                                           "context_source")}
+    # the page reads a case's pair, theme, reason and stage; its lessons and counts are for step S and the case texts
+    data["compare"]["cases"] = [{k: x[k] for k in ("id", "learner", "teacher", "theme", "why", "at_stage", "sim")} for x in _c.get("cases") or []]
     _cs = os.path.join(HERE, "case_studies.json")
     data["compare"]["texts"] = json.load(open(_cs, encoding="utf-8"))["cases"] if os.path.exists(_cs) else {}
     _st = [p for p in (os.path.join(SRC, "strengths.json"), os.path.join(HERE, "run", "strengths.json")) if os.path.exists(p)]

@@ -7,11 +7,12 @@
     python3 s_run.py ../data/migration_out [--only thailand,japan] [--max-cost 10]
 
 Step K (k_run.py) writes each country's key messages from its own plan; step S sets the country beside the
-others. Its input is what compare.py found: the country's demographic and income context, its peers (income
-group, RHDR group, exposure to each problem, policy twins), its strength on each theme and how that moved from plan to
-plan, the countries it could learn from on its weak themes and the ones it could help on its strong themes,
-with the levers in question and the responses behind them, the older countries that stood at its ageing stage
-decades ago with their dated reforms (reform_milestones.csv), and the neighbours answering the same storms.
+others. Its input is what compare.py found: the country's income and its exposure to every theme's problem, its
+peers (income group, RHDR group, exposure to each problem, policy twins), its strength on each theme and how that
+moved from plan to plan, the countries it could learn from on its weak themes and the ones it could help on its
+strong themes, with the levers in question and the responses behind them, the countries that stood where it stands
+on a theme's series years ago with their dated reforms (reform_milestones.csv), and the neighbours answering the
+same storms. Every theme is presented the same way (9 Dec 2026): demography has no section of its own.
 The model writes short lesson cards, each tagged with the policymaker question it answers (QUESTIONS below,
 peer_questions.md) and the source ids it rests on, and judges whether a lesson fits the learner's income and
 institutions; it may not add levers, countries, dates or numbers. clean() drops any source the input lacks.
@@ -73,11 +74,14 @@ Input
 One country, read through its latest national development plan and its earlier editions, beside the other
 countries in the database. Every fact carries a source id in square brackets; those ids are the only sources
 you may cite.
-- CONTEXT: income group, RHDR value and group, demographic figures and GDP per person [WB:<country>:<year>,
-  World Bank], the latest plan, the policy twins (countries whose plans spread their responses most alike,
-  similarity from -1 to 1).
+- CONTEXT: income group, RHDR value and group, GDP per person [WB:<country>:<year>, World Bank], the latest
+  plan, the policy twins (countries whose plans spread their responses most alike, similarity from -1 to 1), and
+  how exposed the country is to each theme's problem: the value of one published series per theme, where it
+  stands among the countries (percentile, 100 = the most exposed) and a band (low, moderate, high, very high)
+  [WB:...], [NDGAIN:...], [WHO:...], [RLI:...], [VDEM:...] or [VPARTY:...].
 - MILESTONES: dated reforms with a published source [MS:...], for this country and for the countries it is
-  compared with, with the share of people 65 and over and GDP per person in that year.
+  compared with, with GDP per person in that year and the value then of the series of the theme the reform is
+  about (a pension reform: the share of people 65 and over; a climate law: climate vulnerability; ...).
 - THEMES: for each theme (three demographic problems, the eleven megatrend storms, the RHDR subpillars) a
   strength score from 0 to 100 (the mean of four percentile ranks among the countries with any response on the
   theme: share of the plan's responses, share of the plan's levers reached, share with a quantified target or
@@ -87,18 +91,19 @@ you may cite.
   peer's plans do not, with the country's responses on them [response ids] and how well the literature backs
   each lever.
 - WEAK: the themes the country faces where it scores low, across demography, the storms and the RHDR subpillars,
-  with how exposed the country is, read from a published series [WB:...], [NDGAIN:...], [WHO:...], [RLI:...] or
-  [VDEM:...], each with up to two countries that face it about as much or more and score higher (same or next
+  with how exposed the country is, read from a published series [WB:...], [NDGAIN:...], [WHO:...], [RLI:...],
+  [VDEM:...] or [VPARTY:...], each with up to two countries that face it about as much or more and score higher (same or next
   income group first), their exposure, the year they stood where this country stands on that series and their
   income then, their milestones, and the levers they use that this country's plans do not [response ids].
-  The four governance subpillars are measured by stand-in indicators (statistics, regulatory quality,
-  government effectiveness, voice and accountability); say "on a stand-in measure" when you cite them.
+  The four governance subpillars, Export-led and Growing Populism are measured by stand-in indicators
+  (statistics, regulatory quality, government effectiveness, voice and accountability, manufactures' share of
+  exports, populism of the parties voted for at elections to 2019); say "on a stand-in measure" when you cite them.
   "learner_sector" counts the learner's sector-plan responses on that lever: above 0, the country already does
   it outside its national plan.
-- AHEAD: countries far older than this one and strong on ageing today: the year they had this country's share
-  of people 65 and over, their income then, the milestones they had in place by then, and their ageing levers
-  this country's plans lack. Then the same for the country's other weak themes: countries that stood where this
-  one stands on the theme's series at least ten years ago and are strong on it now.
+- AHEAD: for every theme with a series that can be read back in time (the three demographic problems, several
+  storms and subpillars), up to three countries that stood where this one stands on that series at least ten
+  years ago and are strong on the theme now: the year, their income then, the milestones they had in place by
+  then, and their levers on the theme that this country's plans lack. Read for timing, not for copying.
 - TOGETHER: the storms this country answers most, with the neighbours in its region that answer them too.
 
 Task
@@ -112,9 +117,9 @@ seconds, one plain sentence, and a detail paragraph for those who click.
 3. learn: two to four cards (Q4 to Q8), from WEAK and AHEAD. Each names one teacher, one or two levers, the
    teacher's responses as evidence, the timing where AHEAD or a milestone gives one ("Japan made pensions and
    health insurance universal in 1961, when 5.8% of its people were 65 or over; [country] is at X% now"), the
-   literature backing, and the fit. Cover the whole tree: at most one learn card on a demographic problem
-   (ageing, fertility, youth, demographic shifts) unless WEAK holds nothing else; take the others from the
-   storms and the RHDR subpillars in WEAK. Where the country already does it in sector plans, say so instead of
+   literature backing, and the fit. Cover the whole tree, every area alike: at most one learn card per
+   area (demography: ageing, fertility, youth, demographic shifts; the other storms; Smarter Growth; People-first;
+   Making Change Happen) unless WEAK holds nothing else. Where the country already does it in sector plans, say so instead of
    recommending it. A lever with "unbacked" literature may be named, never recommended; "family, no lever"
    means the evidence is thin: say "worth testing", not "adopt".
 4. offer: one to three cards (Q9), from STRONG: what a named peer could take from this country, and the fit.
@@ -170,34 +175,36 @@ def country_text(c, x, themes, names):
     nm = lambda k: names.get(k, k)  # noqa: E731
     L = ["Country: %s (%s)" % (info["name"], info["region"]), "", "CONTEXT",
          "- income group %s; RHDR %s (%s)" % (info["inc"] or "n/a", info["rhdr"], info["rhdr_group"] or "n/a"),
-         "- people 65+: %s%%; children under 15: %s%%; births per woman: %s; GDP per person PPP: %s; stage: %s %s" % (
-             info["pop65"], info["pop014"], info["tfr"], round(info["gdp_ppp"]) if info["gdp_ppp"] else "n/a",
-             info["stage65"] or "n/a", wb(c, info["year"])),
+         "- GDP per person PPP: %s %s" % (round(info["gdp_ppp"]) if info["gdp_ppp"] else "n/a", wb(c, info["year"])),
          "- latest plan read: %s (%s), %d responses; editions in the database: %d" % (
              info["latest_title"], info["latest_period"], info["latest_n"], len(info["editions"])),
-         "- policy twins: " + ", ".join("%s (%.2f)" % (nm(b), s) for b, s in info["twins"])]
+         "- policy twins: " + ", ".join("%s (%.2f)" % (nm(b), s) for b, s in info["twins"]),
+         "- exposure to each theme's problem (percentile among the countries, 100 = the most exposed):"]
+    for t in x["scores"]:
+        e = (x.get("exposure") or {}).get(t)
+        L.append("  %s: %s" % (label(t, themes), "%s %s, percentile %d, %s [%s]" % (
+            e["label"], round(e["value"], 3), e["percentile"], e.get("band") or "", e["source"]) if e else "no series"))
 
     shown = set()
 
     def milestones(ms, who):
         ms = [m for m in ms if m["id"] not in shown]       # each once: the first mention carries it
         shown.update(m["id"] for m in ms)
-        return ["  milestone %s [%s] %d: %s (source: %s); that year people 65+: %s%%, GDP per person %s constant 2015 US$ %s" % (
-            nm(who), m["id"], m["year"], m["reform"], m["source"], round(m["pop65"], 1) if m["pop65"] else "n/a",
+        def at(m):
+            return "".join("%s: %s%s; " % (a["label"], round(a["value"], 3), " [%s]" % a["source"] if a.get("source") else "")
+                           for a in (m.get("at") or {}).values() if a.get("value") is not None)
+        return ["  milestone %s [%s] %d: %s (source: %s); that year %sGDP per person %s constant 2015 US$ %s" % (
+            nm(who), m["id"], m["year"], m["reform"], m["source"], at(m),
             round(m["gdp_usd"]) if m["gdp_usd"] else "n/a", wb(who, m["year"])) for m in ms]
 
     def stage(T, st):
         if not st:
             return []
-        if st.get("measure", "pop65") != "pop65":
-            return ["  %s stood where this country stands on %s (%s there, %s here now) in %d, at GDP per person %s constant 2015 US$ (now here: %s) %s" % (
+        return ["  %s stood where this country stands on %s (%s there, %s here now) in %d, at GDP per person %s constant 2015 US$ (now here: %s) %s" % (
                 nm(T), st["label"], round(st["value"], 3), round(st["learner_value"], 3), st["year"],
                 round(st["gdp_usd"]) if st.get("gdp_usd") else "n/a",
                 round(st["learner_gdp_usd"]) if st.get("learner_gdp_usd") else "n/a",
                 " ".join("[%s]" % x for x in dict.fromkeys([st["source"], st["gdp_source"]])))]
-        return ["  %s had this share of people 65+ (%s%%) in %d, at GDP per person %s constant 2015 US$ (now here: %s) [%s]" % (
-            nm(T), round(st["pop65"], 1), st["year"], round(st["gdp_usd"]) if st["gdp_usd"] else "n/a",
-            round(st["learner_gdp_usd"]) if st.get("learner_gdp_usd") else "n/a", st["source"])]
     L += ["", "MILESTONES (own)"] + (milestones(x.get("milestones", []), c) or ["  none recorded"])
     L += ["", "THEMES"]
     for t, s in sorted(x["scores"].items(), key=lambda kv: -kv[1]):
@@ -236,10 +243,6 @@ def country_text(c, x, themes, names):
             L += stage(p["c"], p.get("at_stage"))
             L += milestones(p.get("milestones", []), p["c"])
             L += lessons(p["lessons"])
-    L += ["", "AHEAD (ageing)"]
-    for a in x.get("ahead", []):
-        L.append("- %s (ageing score %s)" % (nm(a["c"]), a["score"]))
-        L += stage(a["c"], a["at_stage"]) + milestones(a["milestones"], a["c"]) + lessons(a["lessons"])
     for t, rows in (x.get("ahead_on") or {}).items():
         L += ["", "AHEAD (%s)" % label(t, themes)]
         for a in rows:
@@ -317,6 +320,8 @@ def main():
         return 0
     allp = os.path.join(a.out_dir, "strengths.json")
     allout = json.load(open(allp, encoding="utf-8")) if os.path.exists(allp) else {}
+    # a country no longer compared (taken off the platform, excluded_countries.json) leaves the page's cards too
+    allout = {c: v for c, v in allout.items() if c in sin}
     for c, ans in zip(items, results):
         if not isinstance(ans, dict):
             continue
