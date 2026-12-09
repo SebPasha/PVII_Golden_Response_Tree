@@ -547,8 +547,37 @@ header details.how summary { cursor: pointer; color: var(--ink); font-weight: 50
 .kpi.gold b { color: var(--gold) }
 .rg-top { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(300px, 1fr); gap: 14px; align-items: start }
 @media (max-width: 1100px) { .rg-top { grid-template-columns: 1fr } }
-.rg-top .rg-map svg { height: min(64vh, 640px); width: 100% }
+#regional .rg-map svg { height: min(62vh, 620px); width: 100% }
 .rg-heads { display: grid; gap: 8px }
+.rg-big { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px }
+.rg-big .rg-card { padding: 14px 16px; align-content: start }
+.rg-big .rg-card .big { font-size: 34px }
+.rg-big .rg-card h3 { font-size: 17px; line-height: 1.25 }
+#rg-xdet:empty { display: none }
+#rg-xdet { background: var(--surface); border: 1px solid var(--gold); border-radius: 10px; padding: 12px 16px; font-size: 14px; max-width: 110ch }
+#rg-xdet h4 { margin: 0 0 4px; font: 650 15px var(--body) }
+.kpi small { font: 11px var(--mono); color: var(--muted) }
+.kpi .kbar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin: 4px 0 2px }
+.rg-foot { font-size: 12px; margin: 4px 6px 0 }
+.rg-ind { display: grid; gap: 6px }
+.rg-ind4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px }
+@media (max-width: 1100px) { .rg-ind4 { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+@media (max-width: 700px) { .rg-ind4 { grid-template-columns: 1fr } }
+.ind { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; align-content: start }
+.ind h4 { margin: 0; font: 650 14.5px var(--body) }
+.ind p { margin: 0; font-size: 12px; color: var(--muted) }
+.ind .big { font: 650 28px/1 var(--display); color: var(--gold) }
+.ind .scale { position: relative; height: 10px; border-radius: 5px; background: var(--line); margin: 10px 0 18px }
+.ind .scale i { position: absolute; top: -4px; width: 3px; height: 18px; border-radius: 2px; background: var(--gold) }
+.ind .scale b { position: absolute; top: -2px; width: 2px; height: 14px; background: var(--ink); opacity: .55 }
+.ind .scale span { position: absolute; top: 14px; font: 10.5px var(--mono); color: var(--muted); transform: translateX(-50%); white-space: nowrap }
+.ind .scale span:nth-of-type(1) { transform: none }
+.ind .scale span:last-of-type { transform: translateX(-100%) }
+.ind .row { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3.6em; gap: 6px; align-items: center; font-size: 12.5px }
+.ind .row .trk { position: relative; height: 10px; background: var(--bg); border-radius: 3px }
+.ind .row .trk i { position: absolute; top: 0; bottom: 0; border-radius: 3px }
+.ind .row .trk b { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--ink); opacity: .55 }
+.ind .row .num { text-align: right; font: 11.5px var(--mono) }
 .rg-left { display: grid; gap: 10px; min-width: 0 }
 .rg-lead .ls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px }
 .rg-lead button { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--storm); border-radius: 7px; padding: 5px 10px; font: 600 13px var(--body); color: inherit; cursor: pointer; text-align: left }
@@ -700,7 +729,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
   .kpi { padding: 8px 10px }
   .kpi b { font-size: 21px }
   .kpi span { font-size: 12px }
-  .rg-top .rg-map svg { height: auto }
+  #regional .rg-map svg { height: auto }
   .rg-pick { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 8px }
   .rg-pick select { width: 100% }
   .km-row { grid-template-columns: 1.8em minmax(0, 1fr); gap: 4px 8px; padding: 10px }
@@ -844,12 +873,12 @@ sup.bg { color: var(--economy); font-weight: 600 }
   <section class="outline" id="regional" hidden>
     <div class="fbar rg-pick"><label class="fsel"><span class="ms-l">Region</span><select id="rg-sel" aria-label="Region"></select></label>
       <label class="fsel"><span class="ms-l">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></label></div>
+    <div class="rg-heads"><span class="eyebrow">Key messages · Asia-Pacific · select one for the detail</span><div class="rg-big" id="rg-cross"></div><div id="rg-xdet"></div></div>
     <div class="kpis" id="kpis"></div>
-    <div class="rg-top">
-      <div class="rg-left"><figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
-        <div class="rg-lead" id="rg-lead"></div></div>
-      <div class="rg-heads"><span class="eyebrow">Asia-Pacific in five headlines · select one for the detail</span><div class="rg-heads" id="rg-cross"></div></div>
-    </div>
+    <div class="rg-left"><figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
+      <p class="muted rg-foot" id="rg-foot"></p>
+      <div class="rg-lead" id="rg-lead"></div></div>
+    <div class="rg-ind"><span class="eyebrow" id="rg-ind-h"></span><div class="rg-ind4" id="rg-ind"></div></div>
     <details class="more-txt"><summary>How the regions are compared</summary><p id="rg-p" class="muted"></p></details>
     <h3 id="rg-kh">Key messages</h3>
     <div class="km-wrap" id="rg-chains"></div>
@@ -2334,13 +2363,45 @@ function kmRow(k, i, who, ctry) {
 }
 // headline numbers for the whole database, above the map
 function drawKpis() {
-  const nat = X.sources[0], all = X.sources.reduce((a, x) => a + x.n, 0), docs = PLN.length;
-  const linked = new Set((X.blinks || []).map(b => b[0] + ":" + b[1])).size;
+  const r = RGS.r || RGN.regions[0], sc = RGN.scal, o = RGN.ori, rk = RGN.risk.reg[r] || {}, pl = RGN.pil;
+  const top = Object.entries(rk).sort((a, b) => b[1] - a[1])[0] || ["", 0];
+  const pv = k => (pl.reg[r] || {})[k] || 0, pw = k => pl.world[k] || 0;
+  const pbar = `<span class="kbar">${RGN.pillars.map(k => `<i style="width:${pv(k) * 100}%;background:${RG_PCOL[k]}" title="${esc(k)}: ${rgPct(pv(k))}%"></i>`).join("")}</span>`;
+  const avg = v => `<small>average ${v}</small>`;
+  const tiles = [
+    [rgPct(sc.risk_any[r]) + "%", "of responses name a storm they answer", avg(rgPct(sc.risk_any.world) + "%"), "gold"],
+    [rgPct(top[1]) + "%", `tied to ${top[0].toLowerCase()}, the storm named most`, avg(rgPct(RGN.risk.world[top[0]] || 0) + "%"), ""],
+    [rgPct(sc.lever[r]) + "%", "placed on a lever: a mechanism the literature backs", avg(rgPct(sc.lever.world) + "%"), "gold"],
+    [`${rgPct(pv("People-first Approach"))} · ${rgPct(pv("Smarter Growth"))} · ${rgPct(pv("Making Change Happen"))}`, "% on People-first · Smarter Growth · Making Change Happen" + pbar, avg(`${rgPct(pw("People-first Approach"))} · ${rgPct(pw("Smarter Growth"))} · ${rgPct(pw("Making Change Happen"))}`), ""],
+    [rgPct((o.reg[r] || {}).transformative || 0) + "%", "framed as transformative", avg(rgPct(o.world.transformative || 0) + "%"), ""],
+    [rgPct(sc.qt[r]) + "%", "carry a quantified target", avg(rgPct(sc.qt.world) + "%"), ""]];
+  $("#kpis").innerHTML = tiles.map(([b, l, a, c]) => `<div class="kpi ${c}"><b>${b}</b><span>${l.includes("<span") ? l.replace(/^([^<]*)/, (m) => esc(m)) : esc(l)}</span>${a}</div>`).join("");
+  // what the page reads, as a footnote under the map
+  const nat = X.sources[0], all = X.sources.reduce((a, x) => a + x.n, 0), linked = new Set((X.blinks || []).map(b => b[0] + ":" + b[1])).size;
   const used = new Set(ROWS.map(r => r[5]).filter(Boolean)).size;
-  const tiles = [[CTY.length, "countries read", ""], [docs.toLocaleString(), "documents: plans, visions, sector plans, UNGA statements, budgets", ""],
-    [all.toLocaleString(), "responses and budget lines on the tree", ""], [pct(nat.lv, nat.n) + "%", "of national-plan responses placed on a lever", "gold"],
-    [`${used} of ${D.levers.length}`, "levers in use by at least one plan", ""], [linked.toLocaleString(), "plan responses tied to a budget line that funds them", ""]];
-  $("#kpis").innerHTML = tiles.map(([b, l, c]) => `<div class="kpi ${c}"><b>${b}</b><span>${esc(l)}</span></div>`).join("");
+  $("#rg-foot").textContent = `Read: ${CTY.length} countries, ${PLN.length.toLocaleString()} documents (plans, visions, sector plans, UNGA statements, budgets), ${all.toLocaleString()} responses and budget lines on the tree; ${pct(nat.lv, nat.n)}% of national-plan responses on a lever; ${used} of ${D.levers.length} levers in use; ${linked.toLocaleString()} plan responses tied to a budget line that funds them. Figures above: ${r}, each country's latest national plan, countries weighted equally.`;
+}
+// the concept note's four indices, side by side, for the region chosen against the average of all countries
+function drawIndices() {
+  const I = RGN.indices; if (!I) { $(".rg-ind").hidden = true; return; }
+  const r = RGS.r, x = I.reg[r] || {}, w = I.world, PN = { "Smarter Growth": "Smarter Growth", "People-first Approach": "People-first", "Making Change Happen": "Making Change Happen" };
+  $("#rg-ind-h").textContent = `The concept note's four indices · ${r} (${x.n} countries) · tick: average of all ${w.n}`;
+  const scale = (v, a, lo, hi, labs) => { const at = t => ((t - lo) / (hi - lo) * 100).toFixed(1) + "%";
+    return `<div class="scale"><b style="left:${at(a)}"></b><i style="left:${at(v)}"></i>${labs.map(([t, l]) => `<span style="left:${at(t)}">${esc(l)}</span>`).join("")}</div>`; };
+  const fot = x.fot != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot.toFixed(2)}</span>${scale(x.fot, w.fot, 1, 4, [[1, "1 inactive"], [2, "2 reactive"], [4, "4 transformative"]])}
+    <p>Mean over the responses: inactive 1, reactive 2, proactive 3, transformative 4 (average ${w.fot.toFixed(2)}). Business as usual counts 1.5 until inactive and reactive are told apart.</p></div>` : "";
+  const urg = x.urg != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${x.urg >= 0 ? "+" : ""}${x.urg.toFixed(3)}</span>${scale(x.urg, w.urg, -1, 1, [[-1, "−1 low"], [0, "0 medium"], [1, "+1 high"]])}
+    <p>Stated urgency, low −1, medium 0, high 1 (average ${w.urg >= 0 ? "+" : ""}${w.urg.toFixed(3)}). Almost every response reads as medium, so this index barely separates plans yet.</p></div>` : "";
+  const mx = Math.max(...Object.values(x.pri || {}), ...Object.values(w.pri), 0.01);
+  const pri = `<div class="ind"><h4>Policy prioritisation</h4>${RGN.pillars.map(k => `<div class="row"><span>${esc(PN[k])}</span><span class="trk"><i style="left:0;width:${(x.pri[k] || 0) / mx * 100}%;background:${RG_PCOL[k]}"></i><b style="left:${w.pri[k] / mx * 100}%"></b></span><span class="num">${rgPct(x.pri[k] || 0)}%</span></div>`).join("")}
+    <p>Share of responses on each RHDR pillar.</p></div>`;
+  const amx = Math.max(1, ...Object.values(x.aln || {}).map(Math.abs), ...Object.values(w.aln).map(Math.abs));
+  const half = v => Math.abs(v) / amx * 50;
+  const aln = `<div class="ind"><h4>Alignment between plans and budgets</h4>${x.aln_n ? RGN.pillars.map(k => { const v = x.aln[k], a = w.aln[k];
+      return `<div class="row"><span>${esc(PN[k])}</span><span class="trk"><i style="${v >= 0 ? `left:50%;width:${half(v)}%` : `left:${50 - half(v)}%;width:${half(v)}%`};background:${v >= 0 ? "var(--storm)" : "var(--gold)"}"></i><b style="left:${50 + (a >= 0 ? half(a) : -half(a))}%"></b></span><span class="num">${v >= 0 ? "+" : ""}${v.toFixed(2)}</span></div>`; }).join("")
+      : `<p>No country in ${esc(r)} has a budget year inside its latest plan's period whose lines add up to the stated total.</p>`}
+    <p>log(plan share ÷ budget share): 0 aligned; above 0 the budget gives the pillar less than the plan does. ${x.aln_n} of ${x.n} countries have a comparable budget year in the plan's period; programme lines only.</p></div>`;
+  $("#rg-ind").innerHTML = fot + urg + pri + aln;
 }
 function drawMap() {
   if (!WMAP) { $("#rg-map").closest("figure").hidden = true; return; }
@@ -2431,10 +2492,11 @@ function drawRegional() {
   $("#rg-sel").innerHTML = Object.keys(RGN.subs || {}).map(g => `<optgroup label="${esc(g === "Comparators" ? "Comparators, for context" : g)}">${opt(g)}${RGN.subs[g].map(opt).join("")}</optgroup>`).join("");
   $("#rg-metric").innerHTML = RG_METRICS.map(([k, l]) => `<option value="${k}"${k === RGS.m ? " selected" : ""}>${esc(l)}</option>`).join("");
   $("#rg-p").textContent = `The key messages are about Asia-Pacific (South-East Asia, South Asia, East Asia and the Pacific, ${RGN.blocs ? RGN.blocs.n["Asia-Pacific"] : ""} countries); the other four regions (${RGN.blocs ? RGN.blocs.n.Comparators : ""} countries) are there as comparators for context. Each country is read through its latest national plan (the one that starts last, with at least ${C.min_n_rule} responses), as shares of that plan's responses, and every country counts the same inside its region. So a long plan does not outweigh a short one, and a country with five editions counts once. "Average" is the mean over all ${C.countries - C.thin.length} countries read.`;
+  { const x = RGS.x !== null && (M.cross || [])[RGS.x]; $("#rg-xdet").innerHTML = x ? `<h4>${esc(x.h)}</h4>${esc(x.t)}` : ""; }
   $("#rg-cross").innerHTML = (M.cross || []).map((m, i) => `<button type="button" class="rg-card" data-xc="${i}" aria-expanded="${RGS.x === i}">
     ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
-    ${RGS.x === i ? `<p class="more">${esc(m.t)}</p>` : `<span class="open">more ▸</span>`}</button>`).join("");
-  drawKpis();
+    <span class="open">${RGS.x === i ? "less ▴" : "more ▾"}</span></button>`).join("");
+  drawKpis(); drawIndices();
   const r = RGS.r, m = (M.regions || {})[r] || {}, [cf, cn] = rgConf(r), cs = rgCountries(r);
   const sub = RGN.sub, grp = RGN.grp, n = cs.filter(x => !x.thin).length;
   const subs = RGN.pillars.flatMap(p => sub.keys.filter(k => RGN.sub_pillar[k] === p));
