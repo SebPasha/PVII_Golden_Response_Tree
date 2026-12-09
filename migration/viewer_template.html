@@ -445,6 +445,9 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 #aud-tl .hit:hover, #aud-tl .hit.on { stroke: var(--ink); stroke-width: 1.5 }
 #aud-tl .bl { font-size: 10px; fill: #fff; pointer-events: none }
 #aud-tl .cnt { font: 9.5px var(--mono); fill: var(--ink); pointer-events: none }
+#aud-tl .cnm.new { cursor: default }
+#aud-tl .cnm.new tspan, #aud-tl .lnn { font-size: 10px; font-weight: 400; fill: var(--muted); font-style: italic }
+#aud-tl .blc { font-size: 10px; fill: var(--ink); pointer-events: none }
 /* across document types (lever panel) */
 .xdoc { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 4px }
 .xdoc th, .xdoc td { padding: 3px 6px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums }
@@ -831,7 +834,7 @@ sup.bg { color: var(--economy); font-weight: 600 }
   </section>
 
   <section class="outline" id="audit" hidden>
-    <div class="fbar"><span class="fset" id="aud-src"></span><span class="fset" id="aud-reg"></span>
+    <div class="fbar"><span class="fset" id="aud-src"></span><span class="fset" id="aud-reg"></span><span class="fset" id="aud-col"></span>
       <span class="fset"><span class="ms-l">View</span><button type="button" class="rchip" data-av="tl">By year</button><button type="button" class="rchip" data-av="tab">Counts table</button></span></div>
     <h2>Which documents were run, by country and year</h2>
     <p id="aud-p"></p>
@@ -2116,44 +2119,85 @@ function toDetails() { $("#details").scrollIntoView({ behavior: matchMedia("(pre
 
 // ---------- audit: which documents were run, by country and source ----------
 const AUDC = [["ndp", "Medium-term plans"], ["vision", "Long-term visions"], ["sector", "Sector plans"], ["unga", "UNGA statements"], ["budget", "Budgets"]];
-const AUD = { c: null, k: null, y: null, id: null, view: "tl", reg: null, on: new Set(AUDC.map(([k]) => k)) };   // reg: Set of regions or null
+const AUD = { c: null, k: null, y: null, id: null, view: "tl", reg: null, on: new Set(AUDC.map(([k]) => k)), col: true, cx: null };   // reg: Set of regions or null
+// documents collected for the gap list and uploaded to pv2-sources but not run yet (collected_documents.csv): drawn in
+// outline; cx is the selected one(s): { n: country name, k: source, y: year or null, i: index or null }
+const COL = X.collected || [];
+const colOf = (n, k) => COL.map((d, i) => [d, i]).filter(([d]) => d.cn === n && d.k === k);
+const colTip = d => `${d.t}, ${d.s === d.e ? d.s : `${d.s}–${d.e}`}: collected Dec 2026, not run yet${d.part ? " (partial: a draft, summary or the law without its tables)" : ""}\n${d.path}`;
 const AUDCOL = { ndp: "var(--gold)", vision: "var(--bark)", sector: "var(--people)", unga: "var(--storm)", budget: "var(--gov)" };
 const audGuess = p => /infer|horizon|one year|undated|config|says/i.test(p.src);
 const audLow = l => l.startsWith("UNGA") ? l : l.toLowerCase();
 function drawAuditBars() {
   const cnt = k => PLN.filter(p => p.doc_type === k).length;
-  const reset = () => { AUD.c = AUD.k = AUD.y = AUD.id = null; drawAudit(); };
+  const reset = () => { AUD.c = AUD.k = AUD.y = AUD.id = AUD.cx = null; drawAudit(); };
   $("#aud-src").innerHTML = msel("asrc", "Sources", AUDC.map(([k, l]) => ({ k, l, n: cnt(k) })), AUD.on.size === AUDC.length ? null : AUD.on,
     { set: on => { const w = on === null ? new Set(AUDC.map(([k]) => k)) : on; if (w.size) AUD.on = w; reset(); } });
   $("#aud-reg").innerHTML = msel("areg", "Region", REG.map(r => ({ k: r, l: r, n: CTY.filter(c => c.region === r).length })), AUD.reg,
     { set: on => { AUD.reg = on; reset(); } });
+  $("#aud-col").innerHTML = COL.length ? `<button type="button" class="rchip" data-acol aria-pressed="${AUD.col}">Collected, not run yet (${COL.length})</button>` : "";
   document.querySelectorAll("[data-av]").forEach(b => b.setAttribute("aria-pressed", b.dataset.av === AUD.view));
   $("#aud-tlbox").hidden = AUD.view !== "tl"; $("#aud-tabbox").hidden = AUD.view !== "tab"; $("#aud-key").hidden = AUD.view !== "tl";
   $("#aud-key").innerHTML = AUDC.filter(([k]) => AUD.on.has(k)).map(([k, l]) => `<span><i style="background:${AUDCOL[k]}"></i>${esc(l)}${k === "sector" ? ": shade and number give how many are in force that year" : k === "ndp" || k === "vision" ? ": one bar per plan, over its period" : ": one mark per year"}</span>`).join("") +
-    `<span><i style="border:1.5px dashed var(--ink)"></i>Period guessed: inferred, set by hand, only a horizon year given, or the document table disagrees</span><span><i style="border-left:1.5px dashed var(--gold);width:4px;border-radius:0"></i>${new Date().getFullYear()}</span>`;
+    `<span><i style="border:1.5px dashed var(--ink)"></i>Period guessed: inferred, set by hand, only a horizon year given, or the document table disagrees</span><span><i style="border-left:1.5px dashed var(--gold);width:4px;border-radius:0"></i>${new Date().getFullYear()}</span>` +
+    (AUD.col && COL.length ? `<span><i style="border:1.5px solid var(--ink);background:color-mix(in srgb, var(--gold) 18%, transparent)"></i>Collected in December 2026 and in pv2-sources, not run yet: outline in the source's colour, on its own lane under the documents run; dotted outline: partial</span>` : "");
 }
 function drawAuditTimeline() {
   const ks = AUDC.map(([k]) => k).filter(k => AUD.on.has(k));
   const ps = PLN.filter(p => ks.includes(p.doc_type) && inS(AUD.reg, CTY[p.c].region));
+  const cs0 = AUD.col ? COL.filter(d => ks.includes(d.k) && inS(AUD.reg, d.reg)) : [];
   const svg = $("#aud-tl");
-  if (!ps.length) { svg.setAttribute("viewBox", "0 0 760 40"); svg.innerHTML = `<text x="0" y="24" class="ln">No documents for this choice.</text>`; return; }
-  const y0 = Math.max(1990, Math.min(...ps.map(p => p.start))), y1 = Math.min(2050, Math.max(...ps.map(p => p.end)));
+  if (!ps.length && !cs0.length) { svg.setAttribute("viewBox", "0 0 760 40"); svg.innerHTML = `<text x="0" y="24" class="ln">No documents for this choice.</text>`; return; }
+  const y0 = Math.max(1990, Math.min(...ps.map(p => p.start), ...cs0.map(d => d.s))), y1 = Math.min(2050, Math.max(...ps.map(p => p.end), ...cs0.map(d => d.e)));
   const LW = 190, YW = Math.max(16, Math.min(34, Math.round(900 / (y1 - y0 + 1)))), W = LW + (y1 - y0 + 1) * YW + 8;
   const X0 = y => LW + (Math.max(y0, Math.min(y1 + 1, y)) - y0) * YW, LH = 15, BH = 11;
   let g = "", y = 26;
   const nowY = new Date().getFullYear();
   REG.forEach(r => {
     if (!inS(AUD.reg, r)) return;
-    const cs = CTY.map((c, i) => i).filter(i => CTY[i].region === r && ps.some(p => p.c === i));
+    // a row per country: those on the tree, then those with collected documents only
+    const cs = CTY.map((c, i) => [c.name, i]).filter(([n, i]) => CTY[i].region === r && (ps.some(p => p.c === i) || cs0.some(d => d.c === i)))
+      .concat([...new Set(cs0.filter(d => d.c < 0 && d.reg === r).map(d => d.cn))].map(n => [n, -1]))
+      .sort((a, b) => a[0].localeCompare(b[0]));
     if (!cs.length) return;
     y += 8; g += `<text x="0" y="${y + 10}" class="rgn">${esc(r.toUpperCase())}</text>`; y += 16;
-    cs.forEach(ci => {
-      g += `<text x="0" y="${y + 12}" class="cnm" data-oc="${ci}">${esc(CTY[ci].name)}</text>`;
+    cs.forEach(([cn, ci]) => {
+      g += ci >= 0 ? `<text x="0" y="${y + 12}" class="cnm" data-oc="${ci}">${esc(cn)}</text>`
+        : `<text x="0" y="${y + 12}" class="cnm new">${esc(cn)} <tspan>not on the tree yet</tspan></text>`;
       y += 17;
       ks.forEach(k => {
-        const q = ps.filter(p => p.c === ci && p.doc_type === k);
-        if (!q.length) return;
+        const q = ci >= 0 ? ps.filter(p => p.c === ci && p.doc_type === k) : [];
+        const qc = cs0.map(d => [d, COL.indexOf(d)]).filter(([d]) => d.cn === cn && d.k === k);
+        if (!q.length && !qc.length) return;
         const lab = AUDC.find(a => a[0] === k)[1];
+        // the collected documents of this source, on lanes of their own under the documents run
+        const drawCol = () => {
+          if (!qc.length) return;
+          if (q.length) g += `<text x="${LW - 8}" y="${y + 10}" class="lnn" text-anchor="end">collected, not run</text>`;
+          else g += `<text x="${LW - 8}" y="${y + 10}" class="ln" text-anchor="end">${esc(lab)}</text>`;
+          const stroke = (d, on) => `stroke="${AUDCOL[k]}" stroke-width="${on ? 2.2 : 1.5}"${d.part ? ` stroke-dasharray="1.5 2"` : ""}`;
+          const fill = `fill="${AUDCOL[k]}" fill-opacity=".16"`;
+          if (k === "ndp" || k === "vision") {
+            const lanes = [];
+            qc.slice().sort((a, b) => a[0].s - b[0].s || a[0].e - b[0].e).forEach(([d, i]) => {
+              let li = lanes.findIndex(e => e < d.s); if (li < 0) { li = lanes.length; lanes.push(0); } lanes[li] = d.e;
+              const x = X0(d.s), w = Math.max(4, X0(d.e + 1) - x - 2), by = y + li * LH + 1, on = AUD.cx && AUD.cx.i === i;
+              const per = d.s === d.e ? `${d.s}` : `${d.s}–${d.e}`, t = d.t.length * 5.6 < w - 6 ? d.t : per, fits = t.length * 5.6 < w - 6;
+              g += `<rect class="hit" data-acx="${i}" x="${x + 1}" y="${by}" width="${w}" height="${BH + 1}" rx="2" ${fill} ${stroke(d, on)}><title>${esc(colTip(d))}</title></rect>` +
+                (fits ? `<text class="blc" x="${x + 5}" y="${by + 9.5}">${esc(t)}</text>` : "");
+            });
+            y += lanes.length * LH;
+          } else {
+            const per = {}; qc.forEach(([d]) => { for (let a = Math.max(d.s, y0); a <= Math.min(d.e, y1); a++) (per[a] = per[a] || []).push(d); });
+            Object.entries(per).forEach(([a, v]) => {
+              a = +a; const x = X0(a), on = AUD.cx && AUD.cx.i === null && AUD.cx.n === cn && AUD.cx.k === k && AUD.cx.y === a;
+              g += `<rect class="hit" data-acy="${a}" data-acn="${esc(cn)}" data-ack="${k}" x="${x + 1}" y="${y + 1}" width="${YW - 2}" height="${BH + 1}" rx="2" ${fill} ${stroke({ part: v.every(d => d.part) }, on)}><title>${esc(cn)}, ${a}: ${v.length} collected, not run yet\n${v.map(d => esc(colTip(d))).join("\n")}</title></rect>` +
+                (v.length > 1 ? `<text class="cnt" x="${x + YW / 2}" y="${y + 10}" text-anchor="middle">${v.length}</text>` : "");
+            });
+            y += LH;
+          }
+        };
+        if (!q.length) { drawCol(); return; }
         if (k === "ndp" || k === "vision") {
           const lanes = [];
           q.slice().sort((a, b) => a.start - b.start || a.end - b.end).forEach(p => {
@@ -2167,6 +2211,7 @@ function drawAuditTimeline() {
               (fits ? `<text class="bl" x="${x + 5}" y="${by + 9.5}">${esc(t)}</text>` : "");
           });
           y += lanes.length * LH;
+          drawCol();
         } else {
           g += `<text x="${LW - 8}" y="${y + 10}" class="ln" text-anchor="end">${esc(lab)}</text>`;
           const per = {}; q.forEach(p => { for (let a = Math.max(p.start, y0); a <= Math.min(p.end, y1); a++) (per[a] = per[a] || []).push(p); });
@@ -2178,6 +2223,7 @@ function drawAuditTimeline() {
               (v.length > 1 ? `<text class="cnt" x="${x + YW / 2}" y="${y + 10}" text-anchor="middle">${v.length}</text>` : "");
           });
           y += LH;
+          drawCol();
         }
       });
       y += 6;
@@ -2233,11 +2279,20 @@ function drawAudit() {
   $("#aud-p").innerHTML = `Every document on the tree, as plan editions: ${PLN.length} in all, from ${CTY.length} countries. ` +
     AUDC.map(([k, l]) => `${l} ${PLN.filter(p => p.doc_type === k).length} (${nC(k)} countries)`).join(", ") +
     `. The timeline gives each country a row per source, years across, so plans can be compared over time; switch sources and regions on and off above. Select a bar or a year for the documents behind it: their period, where the period was read from, the files they came from and how many of their responses reach a lever. The counts table gives the same documents as totals.` +
-    "";
+    (COL.length ? ` The ${COL.length} documents collected in December 2026 for the gaps (${AUDC.map(([k, l]) => [l, COL.filter(d => d.k === k).length]).filter(x => x[1]).map(([l, n]) => `${n} ${audLow(l)}`).join(", ")}; ${COL.filter(d => d.part).length} of them partial) are in pv2-sources but not run yet: the timeline shows them in outline, ${new Set(COL.filter(d => d.c < 0).map(d => d.cn)).size} countries among them not on the tree yet. Select one for its file.` : "");
   drawAuditList();
 }
 function drawAuditList() {
   const exH = "";
+  if (AUD.cx) {
+    const x = AUD.cx, ds = x.i !== null ? [COL[x.i]] : COL.filter(d => d.cn === x.n && d.k === x.k && (x.y === null || (d.s <= x.y && x.y <= d.e)));
+    const ci = CTY.findIndex(c => c.name === x.n);
+    $("#aud-list").innerHTML = `<h3 style="margin:14px 0 6px">${esc(x.n)}: collected, not run yet${x.y !== null ? `, in force in ${x.y}` : ""} (${ds.length})</h3>
+    <div class="ct-scroll"><table><thead><tr><th>Document</th><th>Source</th><th>Period</th><th>Period read from</th><th>Complete</th><th>File in pv2-sources</th></tr></thead><tbody>` +
+      ds.map(d => `<tr><td>${esc(d.t)}</td><td>${esc(DOCT[d.k])}</td><td>${d.s === d.e ? d.s : `${d.s}–${d.e}`}</td><td${audGuess(d) ? ` class="warn"` : ""}>${esc(d.src)}</td><td>${d.part ? "partial" : "yes"}</td><td><code style="font-size:11px">${esc(d.path)}</code></td></tr>`).join("") +
+      `</tbody></table></div>` + (ci >= 0 ? `<p><button type="button" class="todt" data-oc="${ci}">Open ${esc(x.n)} in the country explorer</button></p>` : `<p class="muted">${esc(x.n)} is not on the tree yet: it shows once its documents are run.</p>`);
+    return;
+  }
   if (AUD.c === null) { $("#aud-list").innerHTML = exH; return; }
   const ps = PLN.map((p, i) => [p, i]).filter(([p, i]) => AUD.id !== null ? i === AUD.id : p.c === AUD.c && (AUD.k === "all" ? AUD.on.has(p.doc_type) : p.doc_type === AUD.k) && (AUD.y === null || (p.start <= AUD.y && AUD.y <= p.end)));
   const lab = (AUD.k === "all" ? "all sources" : audLow(AUDC.find(([k]) => k === AUD.k)[1])) + (AUD.y !== null ? ` in force in ${AUD.y}` : "");
@@ -2249,10 +2304,19 @@ function drawAuditList() {
 }
 $("#audit").addEventListener("click", e => {
   const o = e.target.closest("[data-oc]"); if (o) { openCountry(Number(o.dataset.oc)); window.scrollTo({ top: 0 }); return; }
-  const vb = e.target.closest("[data-av]"); if (vb) { AUD.view = vb.dataset.av; AUD.c = AUD.k = AUD.y = AUD.id = null; drawAudit(); return; }
+  const vb = e.target.closest("[data-av]"); if (vb) { AUD.view = vb.dataset.av; AUD.c = AUD.k = AUD.y = AUD.id = AUD.cx = null; drawAudit(); return; }
+  if (e.target.closest("[data-acol]")) { AUD.col = !AUD.col; AUD.cx = null; drawAudit(); return; }
+  const cb = e.target.closest("[data-acx]"), cy = e.target.closest("[data-acy]");
+  if (cb || cy) {
+    const x = cb ? { n: COL[+cb.dataset.acx].cn, k: COL[+cb.dataset.acx].k, y: null, i: +cb.dataset.acx } : { n: cy.dataset.acn, k: cy.dataset.ack, y: +cy.dataset.acy, i: null };
+    const same = AUD.cx && AUD.cx.n === x.n && AUD.cx.k === x.k && AUD.cx.y === x.y && AUD.cx.i === x.i;
+    AUD.c = AUD.k = AUD.y = AUD.id = null; AUD.cx = same ? null : x;
+    drawAudit(); if (AUD.cx) $("#aud-list").scrollIntoView({ block: "nearest" }); return;
+  }
   const bar = e.target.closest("[data-ap]");
-  if (bar) { const i = Number(bar.dataset.ap); if (AUD.id === i) AUD.c = AUD.k = AUD.id = null; else { AUD.id = i; AUD.c = PLN[i].c; AUD.k = PLN[i].doc_type; } AUD.y = null; drawAudit(); if (AUD.c !== null) $("#aud-list").scrollIntoView({ block: "nearest" }); return; }
+  if (bar) { AUD.cx = null; const i = Number(bar.dataset.ap); if (AUD.id === i) AUD.c = AUD.k = AUD.id = null; else { AUD.id = i; AUD.c = PLN[i].c; AUD.k = PLN[i].doc_type; } AUD.y = null; drawAudit(); if (AUD.c !== null) $("#aud-list").scrollIntoView({ block: "nearest" }); return; }
   const td = e.target.closest("[data-ac]"); if (!td) return;
+  AUD.cx = null;
   const c = Number(td.dataset.ac), k = td.dataset.ak, yr = td.dataset.ay ? Number(td.dataset.ay) : null;
   if (AUD.c === c && AUD.k === k && AUD.y === yr && AUD.id === null) { AUD.c = AUD.k = AUD.y = null; } else { AUD.c = c; AUD.k = k; AUD.y = yr; AUD.id = null; }
   drawAudit(); if (AUD.c !== null) $("#aud-list").scrollIntoView({ block: "nearest" });
