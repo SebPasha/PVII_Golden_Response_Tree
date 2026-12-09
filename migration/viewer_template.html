@@ -624,6 +624,25 @@ header details.how summary { cursor: pointer; color: var(--ink); font-weight: 50
 .rg-card .kl { font-size: 12.5px; color: var(--muted) }
 .rg-card h3 { font-size: 15.5px; margin: 0 }
 .rg-card p.more { margin: 4px 0 0; color: var(--ink); font-size: 13px }
+/* the same top on every tab: key messages as big cards, the detail of the one selected, then the headline numbers */
+.tabtop { display: grid; gap: 10px; min-width: 0 }
+.tabtop:empty, .tabtop[hidden], .rg-ind[hidden] { display: none }
+.xdet:empty { display: none }
+.xdet { background: var(--surface); border: 1px solid var(--gold); border-radius: 10px; padding: 12px 16px; font-size: 14px; display: grid; gap: 8px; min-width: 0 }
+.xdet h4 { margin: 0; font: 650 15px var(--body) }
+.xdet p { margin: 0; max-width: 110ch }
+.xdet .km { border: 0; padding: 0; background: none }
+#top-main .rg-card { background: var(--surface) }
+.top-lead { margin: 0; font-size: 15px; max-width: 120ch; padding-left: 10px; border-left: 3px solid var(--gold) }
+.top-more .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 24px; margin: 8px 0 0; font-size: 13px }
+.top-more ul { margin: 4px 0 0; padding-left: 16px; display: grid; gap: 3px }
+.cpx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 32px; font-size: 13px }
+.cpx h4 { grid-column: 1 / -1 }
+.cpx dl { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; margin: 0 }
+.cpx dd { margin: 0; text-align: right; font: 12px var(--mono) }
+.cpx .tag { font: 11px var(--mono); color: var(--muted); margin: 4px 0 }
+#cp-ind .ind p b { color: var(--ink) }
+@media (max-width: 820px) { .top-more .cols, .cpx { grid-template-columns: 1fr } }
 .rg-card .open { font: 11px var(--mono); color: var(--muted) }
 .km-row { display: grid; grid-template-columns: 2.2em minmax(0, 1fr) minmax(120px, 18%) auto; gap: 10px; align-items: center; background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 8px 12px; cursor: pointer; font: inherit; color: inherit; text-align: left; width: 100% }
 .km-row:hover, .km-row[aria-expanded="true"] { border-color: var(--gold) }
@@ -881,6 +900,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
         <label class="xp-lab" title="A response the mapping also placed on a further lever or family is counted there too"><input type="checkbox" class="xp-tick"> Extra placements</label>
         <button class="clear" id="clear" type="button">Clear</button>
       </div></div>
+    <div class="tabtop" id="top-main"></div>
     <div class="tl" id="worldbar">
       <div class="tl-head"><span class="eyebrow" id="yr-h"></span><span class="tl-btns"><button type="button" class="clear" id="yr-all" hidden>All years</button></span></div>
       <div class="tl-scroll"><svg id="yrsvg" role="img" aria-label="Plans in force by year"></svg></div>
@@ -913,6 +933,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
     </div>
   </div>
 
+  <div class="rg-ind" id="indsec" hidden><span class="eyebrow" id="ind-main-h"></span><div class="rg-ind4" id="ind-main"></div></div>
   <div class="cases" id="cases" hidden></div>
   <section class="outline" id="ctable">
     <h2 id="ct-h"></h2>
@@ -925,8 +946,9 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
   <section class="outline" id="audit" hidden>
     <div class="fbar"><span class="fset" id="aud-src"></span><span class="fset" id="aud-reg"></span>
       <span class="fset"><span class="ms-l">View</span><button type="button" class="rchip" data-av="tl">By year</button><button type="button" class="rchip" data-av="tab">Counts table</button></span></div>
+    <div class="tabtop" id="top-aud"></div>
     <h2>Which documents were run, by country and year</h2>
-    <p id="aud-p"></p>
+    <details class="more-txt"><summary>How to read the timeline</summary><p id="aud-p" class="muted"></p></details>
     <div class="aud-key" id="aud-key"></div>
     <div class="ct-scroll" id="aud-tlbox"><svg id="aud-tl-lab" aria-hidden="true" hidden></svg><svg id="aud-tl" role="img" aria-label="Documents run, by country, source and year"></svg></div>
     <div class="ct-scroll" id="aud-tabbox" hidden><table id="aud"></table></div>
@@ -947,9 +969,6 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
     <div class="km-wrap" id="rg-chains"></div>
     <details class="more-txt"><summary>How a key message is built</summary><p class="muted rg-note" id="rg-kn"></p></details>
     <div class="rg-one" id="rg-one"></div>
-    <h3>Key messages by country</h3>
-    <div class="fbar"><label class="fsel"><span class="ms-l">Country</span><select id="rg-ctry" aria-label="Country"></select></label></div>
-    <div id="rg-cty"></div>
     <h3>Every framework family, by region</h3>
     <p class="muted rg-note">Share of each region's latest-plan responses, in %. Gold above the average, blue below. Open a row for the level beneath; select a region heading to read it above.</p>
     <div class="ct-tools" id="rg-hlv"><span class="eyebrow">Open down to</span><button type="button" class="clear" data-hl="0">Pillars</button><button type="button" class="clear" data-hl="1">Subpillars</button><button type="button" class="clear" data-hl="2">Framework families</button></div>
@@ -959,9 +978,10 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
   <section class="outline" id="compare" hidden>
     <div class="fbar"><span class="fset" id="cp-pick"></span><label class="fsel"><span class="ms-l">Theme</span><select id="cp-th" aria-label="Theme"></select></label><span class="fset" id="cp-srcs"></span></div>
     <div class="aud-bar" id="cp-time"></div>
+    <div class="tabtop" id="top-cmp"></div>
     <details class="more-txt"><summary>How the comparison works</summary><p id="cp-p" class="muted"></p></details>
     <details class="cp-more" id="cp-docbox" open><summary id="cp-docsum">Documents in view</summary><div class="cp-docs" id="cp-docs"></div></details>
-    <div class="cp-cards" id="cp-cards"></div>
+    <div class="rg-ind" id="cp-indsec"><span class="eyebrow">The concept note's four indices · each country's latest national plan</span><div class="rg-ind4" id="cp-ind"></div></div>
     <h3>Case studies</h3>
     <div class="aud-bar" id="cp-cases"></div>
     <div id="cp-case"></div>
@@ -2359,7 +2379,25 @@ function drawAudit() {
     AUDC.map(([k, l]) => `${l} ${PLN.filter(p => p.doc_type === k).length} (${nC(k)} countries)`).join(", ") +
     `. The timeline gives each country a row per source, years across, so plans can be compared over time; switch sources and regions on and off above. Select a bar or a year for the documents behind it: their period, where the period was read from, the files they came from and how many of their responses reach a lever. The counts table gives the same documents as totals.` +
     "";
-  drawAuditList();
+  drawAuditList(); drawTopAud();
+}
+// the Timeline's top: how far the documents compare, as key messages, then what was read
+function drawTopAud() {
+  const C = RGN && RGN.checks; if (!C) { $("#top-aud").innerHTML = ""; return; }
+  const y0 = RGN.coverage.reduce((a, x) => Math.min(a, x.start), 9999), y1 = RGN.coverage.reduce((a, x) => Math.max(a, x.start), 0);
+  const card = (k, h, kl, t) => ({ k, h, kl, t: () => `<h4>${esc(h)}</h4><p>${t}</p>` });
+  const cards = [
+    card(`${C.all_four} of ${C.countries}`, "Uneven sources", "countries have all four sources", `${C.all_four} of ${C.countries} countries have all four sources (national plans, sector plans, UNGA statements, budgets). ${C.outside_ap_no_sector_unga} of the ${C.outside_ap} countries outside Asia-Pacific have no sector plans or UNGA statements, and ${C.national_only} have national plans only. So only national plans compare across all regions, and the Regional tab uses them alone.`),
+    card(`${C.min_n}–${C.max_n}`, "Counts follow document length", "responses in one plan edition", `An edition yields from ${C.min_n} to ${C.max_n} responses, and the count rises with the pages read (rank correlation ${C.rho_pages}). Raw counts mostly measure how long a plan is, so the page compares shares.`),
+    card(String(C.one_edition), "Different kinds of plan", `countries have one edition only; for ${C.vision_latest} the latest is a vision`, `${C.one_edition} countries have one edition only, and for ${C.vision_latest} the latest is a long-term vision rather than a medium-term plan. Visions place less often on a lever (${rgPct(C.vision_lever)}% against ${rgPct(C.ndp_lever)}%). The latest plan read starts as early as ${y0} for some countries and as late as ${y1} for others, and ${esc(C.stale.join(", "))}'s latest plan ended in 2020.`),
+    card(rgPct(C.repeat_rows) + "%", "Repeated responses", "of national-plan rows repeat across editions", `${rgPct(C.repeat_rows)}% of national rows are a response that the earlier run found in more than one edition and that is counted in each. Change between editions is therefore understated.`),
+    card(`${rgPct(C.lever_min)}–${rgPct(C.lever_max)}%`, "Placement differs by country", `on a lever, from ${C.lever_min_c} to ${C.lever_max_c}`, `The share of a country's responses that reaches a lever runs from ${rgPct(C.lever_min)}% (${esc(C.lever_min_c)}) to ${rgPct(C.lever_max)}% (${esc(C.lever_max_c)}). Where it is low, more sits on a family or on a standard branch, which flattens that country's profile.`),
+    card(String(C.thin.length), "Thin documents", `countries under ${C.min_n_rule} responses, left out of averages`, `${esc(C.thin.join(", "))} yield fewer than ${C.min_n_rule} responses in the latest national plan and are left out of the averages.`)];
+  const ps = PLN.filter(p => AUD.on.has(p.doc_type) && inS(AUD.reg, CTY[p.c].region)), by = k => ps.filter(p => p.doc_type === k);
+  const rn = (xs, w) => xs.reduce((a, p) => a + p.n, 0).toLocaleString() + " " + w;
+  const tiles = [[String(new Set(ps.map(p => p.c)).size), "countries", "", "gold"], [ps.length.toLocaleString(), "documents on the tree", rn(ps, "responses and budget lines"), "gold"],
+    ...AUDC.filter(([k]) => AUD.on.has(k)).map(([k, l]) => [by(k).length.toLocaleString(), esc(l.toLowerCase()), rn(by(k), k === "budget" ? "lines" : "responses"), ""])];
+  drawTop("top-aud", "Key messages · what was read, and how far it compares", cards, tiles);
 }
 function drawAuditList() {
   const exH = "";
@@ -2429,7 +2467,7 @@ function kmCard(k, i, who, ctry) {
     const ys = Object.keys(k.budget.on).sort(), f = v => v >= 1000 ? (v / 1000).toLocaleString(undefined, { maximumFractionDigits: 1 }) + "k" : v.toLocaleString(undefined, { maximumFractionDigits: 1 });
     return `<p class="km-f">Budget lines placed on this framework family: ${ys.length > 1 ? `${f(k.budget.on[ys[0]])} in ${ys[0]} to ${f(k.budget.on[ys[ys.length - 1]])} in ${ys[ys.length - 1]}` : `${f(k.budget.on[ys[0]])} in ${ys[0]}`} (${esc(k.budget.cur)}).</p>`;
   })() : "";
-  const meta = ctry ? `${k.n} responses · ${rgPct(k.share, 1)}% of the plan · average ${rgPct(k.avg, 1)}%`
+  const meta = k.live ? `${k.n.toLocaleString()} responses · ${rgPct(k.share, 1)}% of the responses in view · all countries ${rgPct(k.avg, 1)}%` : ctry ? `${k.n} responses · ${rgPct(k.share, 1)}% of the plan · average ${rgPct(k.avg, 1)}%`
     : `${rgPct(k.share, 1)}% of the latest plans · average ${rgPct(k.avg, 1)}% · above it in ${k.above} of ${k.of} · ${k.n} responses`;
   return `<article class="km"><div class="km-h"><b>${i + 1}. ${esc(k.fam)}<span class="km-obj" style="color:${RG_OBJ[k.obj] || "var(--muted)"}">${esc(k.obj || "not placed")}</span></b><small>${meta}</small></div>
     <p class="km-t">${esc(k.text)}</p>
@@ -2437,7 +2475,7 @@ function kmCard(k, i, who, ctry) {
       <div class="km-c"><span class="eyebrow">Context: risks named</span>${k.risks.length ? li(k.risks) : `<span class="muted">none named</span>`}</div>
       <div class="km-m"><span class="eyebrow">Mechanism: levers</span>${li(k.levers)}${k.famonly ? `<span class="muted">+${k.famonly} on a family only</span>` : ""}</div>
       <div class="km-o"><span class="eyebrow">Objective</span><span><b>${esc(k.obj)}</b>: ${esc(k.sub)}</span><span class="muted">${esc(k.pil)}</span>${k.fams.length ? `<span class="muted">Families: ${k.fams.map(([a, b]) => `${esc(a)} (${b})`).join("; ")}</span>` : ""}</div>
-      <div class="km-i"><span class="eyebrow">Instrument</span>${k.cls.length ? `<span>${k.cls.map(([a, b]) => `${esc(a)} ${rgPct(b)}%`).join(" · ")}</span>${li(k.labels)}` : `<span class="muted">none recorded</span>`}</div>
+      <div class="km-i"><span class="eyebrow">Instrument</span>${k.cls.length || k.labels.length ? `${k.cls.length ? `<span>${k.cls.map(([a, b]) => `${esc(a)} ${rgPct(b)}%`).join(" · ")}</span>` : ""}${li(k.labels)}` : `<span class="muted">none recorded</span>`}</div>
       <div class="km-g"><span class="eyebrow">Target: who it is for</span>${k.targets.length ? li(k.targets) : `<span class="muted">none named</span>`}</div>
     </div>${bud}${k.gaps.length ? `<p class="km-gap"><b>Gap:</b> ${k.gaps.map(esc).join(" ")}</p>` : ""}</article>`;
 }
@@ -2457,98 +2495,266 @@ function kmRow(k, i, who, ctry) {
     <span class="bar" title="${rgPct(k.share, 1)}% against an average of ${rgPct(k.avg, 1)}%"><i style="width:${k.share / mx * 100}%"></i><b style="left:${k.avg / mx * 100}%"></b></span>
     <span class="pc">${rgPct(k.share, 1)}% · avg ${rgPct(k.avg, 1)}% ${on ? "▾" : "▸"}</span></button>${on ? kmCard(k, i, who, ctry) : ""}</div>`;
 }
-// headline numbers for the whole database, above the map
+// ---------- the same top on every tab (9 Dec 2026, Sebastian: "I want consistency"): key messages as big cards, the one
+// selected opening underneath, then the headline numbers; then the visual, the four indices and the details ----------
+const TOPS = {};
+const kpiHtml = tiles => tiles.map(([b, l, a, c]) => `<div class="kpi ${c || ""}"><b>${b}</b><span>${l}</span>${a ? `<small>${a}</small>` : ""}</div>`).join("");
+function drawTop(id, label, cards, tiles, lead, extra) {
+  const el = $("#" + id), T = TOPS[id] || (TOPS[id] = { open: null, sig: "" });
+  const sig = label + "|" + cards.map(c => c.h).join("|");
+  if (sig !== T.sig) { T.sig = sig; T.open = null; }
+  T.args = [label, cards, tiles, lead, extra];
+  const o = T.open !== null && cards[T.open];
+  el.innerHTML = (cards.length ? `<div class="rg-heads"><span class="eyebrow">${esc(label)} · select one for the detail</span>${lead ? `<p class="top-lead">${esc(lead)}</p>` : ""}
+    <div class="rg-big">${cards.map((c, i) => `<button type="button" class="rg-card" data-top="${i}" aria-expanded="${T.open === i}">${c.k ? `<span class="big">${esc(c.k)}</span>` : ""}<h3>${esc(c.h)}</h3>${c.kl ? `<span class="kl">${esc(c.kl)}</span>` : ""}<span class="open">${T.open === i ? "less ▴" : "more ▾"}</span></button>`).join("")}</div>
+    <div class="xdet">${o ? o.t() : ""}</div>${extra || ""}</div>` : "") + (tiles && tiles.length ? `<div class="kpis">${kpiHtml(tiles)}</div>` : "");
+}
+// a framework family picked from a card or an index: shown on the tree (the mother tree, or the country's own)
+function treeGroup(gid) {
+  if (mode !== "world" && mode !== "country") $("#m-world").click();
+  else if (mode === "country") { VIEW = "tree"; refresh(); setSide("panel"); }
+  show({ g: gid }); requestAnimationFrame(() => $(".main").scrollIntoView({ block: "start" }));
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".tabtop [data-top]");
+  if (b) { const id = b.closest(".tabtop").id, T = TOPS[id], i = +b.dataset.top; T.open = T.open === i ? null : i; drawTop(id, ...T.args); return; }
+  const g = e.target.closest("[data-top-g]"); if (g) { e.preventDefault(); treeGroup(g.dataset.topG); }
+});
+// the six headline tiles: v is the view, a what it is set against (left out when they are the same)
+function kpiSet(v, a, aLab) {
+  const P3 = ["People-first Approach", "Smarter Growth", "Making Change Happen"], p3 = o => P3.map(k => rgPct((o.pil || {})[k] || 0)).join(" · ");
+  const av = x => a ? `${esc(aLab)} ${x}` : "";
+  const pbar = `<span class="kbar">${RGN.pillars.map(k => `<i style="width:${((v.pil || {})[k] || 0) * 100}%;background:${RG_PCOL[k]}" title="${esc(k)}: ${rgPct((v.pil || {})[k] || 0)}%"></i>`).join("")}</span>`;
+  return [
+    [rgPct(v.risk) + "%", "of responses name a storm they answer", a ? av(rgPct(a.risk) + "%") : "", "gold"],
+    [rgPct(v.top[1]) + "%", v.top[0] ? `tied to ${esc(v.top[0].toLowerCase())}, the storm named most` : "no storm is named", a && v.top[0] ? av(rgPct(a.topOf(v.top[0])) + "%") : "", ""],
+    [rgPct(v.lever) + "%", "placed on a lever: a mechanism the literature backs", a ? av(rgPct(a.lever) + "%") : "", "gold"],
+    [p3(v), "% on People-first · Smarter Growth · Making Change Happen" + pbar, a ? av(p3(a)) : "", ""],
+    [rgPct(v.tr) + "%", "framed as transformative", a ? av(rgPct(a.tr) + "%") : "", ""],
+    [rgPct(v.qt) + "%", "carry a quantified target", a ? av(rgPct(a.qt) + "%") : "", ""]];
+}
+// the same six numbers read live from a set of responses (budget lines carry no orientation or target, so those two
+// are shares of the responses that do)
+function viewStats(rows) {
+  const n = rows.length || 1, rk = {}, pil = {}; let risk = 0, lever = 0, tr = 0, qt = 0, no = 0;
+  rows.forEach(r => {
+    if (r[9].length) risk++; r[9].forEach(x => { rk[x] = (rk[x] || 0) + 1; }); if (r[5]) lever++;
+    const pc = r[4] && F[r[4]] ? SP[F[r[4]].subpillar_code].pillar : r[3] === "STD" ? HPC[r[6]] : null;
+    if (pc && PL[pc]) pil[PL[pc].name] = (pil[PL[pc].name] || 0) + 1;
+    if (r[8]) { no++; if (r[8] === "transformative") tr++; if (r[17][6] & 2) qt++; }
+  });
+  const top = Object.entries(rk).sort((a, b) => b[1] - a[1])[0] || ["", 0];
+  Object.keys(pil).forEach(k => { pil[k] /= n; });
+  return { n: rows.length, risk: risk / n, top: [top[0], top[1] / n], topOf: k => (rk[k] || 0) / n, lever: lever / n, pil, tr: tr / (no || 1), qt: qt / (no || 1) };
+}
+let ALLST = null;
+function allStats() {
+  const sig = [...active].sort().join(",") + ":" + ROWS.length;
+  if (!ALLST || ALLST.sig !== sig) { const rows = ROWS.filter(onSrc), g = {}; rows.forEach(r => { const f = r[4] && F[r[4]]; if (f) g[f.group_id] = (g[f.group_id] || 0) + 1; });
+    ALLST = { sig, st: viewStats(rows), g, n: rows.length || 1 }; }
+  return ALLST;
+}
+// key messages read live from the responses in view: the framework families that hold most of them, each as the same
+// chain as the ones regional.py builds (risks, levers, objective, instrument, target), with no model call
+const OBJ_OF = { "Smarter Growth": "Growth", "People-first Approach": "Wellbeing", "Making Change Happen": "Governance" };
+function liveChains(rows, who, avgOf, max = 5) {
+  const by = {}; rows.forEach(r => { const f = r[4] && F[r[4]]; if (f) (by[f.group_id] = by[f.group_id] || []).push(r); });
+  const n = rows.length || 1, top = (m, k = 3) => Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, k);
+  const cnt = (rs, f) => { const m = {}; rs.forEach(r => [].concat(f(r) || []).forEach(x => { if (x) m[x] = (m[x] || 0) + 1; })); return m; };
+  const lc = x => x && x.slice(0, 2) !== x.slice(0, 2).toUpperCase() ? x.charAt(0).toLowerCase() + x.slice(1) : x;
+  const and = xs => xs.length < 3 ? xs.join(" and ") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1];
+  const CL = / \((Money|Authority|Information|Organisation)\)$/;
+  return Object.entries(by).sort((a, b) => b[1].length - a[1].length).slice(0, max).map(([gid, rs]) => {
+    const g = G[gid], sp = SP[g.subpillar_code], pil = PL[sp.pillar].name, obj = OBJ_OF[pil] || "";
+    const risks = top(cnt(rs, r => r[9])), levers = top(cnt(rs, r => r[5] && V[r[5]].lever)), targets = top(cnt(rs, r => r[11]));
+    const cl = cnt(rs, r => { const m = r[12] && r[12].match(CL); return m && m[1]; }), ncl = Object.values(cl).reduce((a, b) => a + b, 0) || 1;
+    const text = (risks.length ? `Facing ${and(risks.slice(0, 2).map(x => x[0].toLowerCase()))}, ` : "With no megatrend named, ")
+      + `${who ? who + " works" : "the plans in view work"} through ${levers.length ? and(levers.slice(0, 2).map(x => lc(x[0]))) : lc(g.group)}`
+      + (obj ? ` toward ${obj.toLowerCase()} (${sp.name.toLowerCase()})` : "") + (targets.length ? `, for ${and(targets.slice(0, 2).map(x => lc(x[0])))}` : "") + ".";
+    return { live: true, gid, fam: g.group, fams: top(cnt(rs, r => F[r[4]].family)), pil, sub: sp.name, obj, n: rs.length, risks, levers, famonly: rs.filter(r => !r[5]).length,
+      cls: top(cl, 4).map(([k, v]) => [k, v / ncl]), labels: top(cnt(rs, r => r[12] && r[12].replace(CL, ""))), targets, text, gaps: [], share: rs.length / n, avg: avgOf(gid) };
+  });
+}
+const chainCards = (ks, who, ctry) => ks.map((k, i) => { const g = D.groups.find(x => x.group === k.fam);
+  return { k: rgPct(k.share) + "%", h: k.fam, kl: kmHead(k), t: () => kmCard(k, i, who, ctry) + (g ? `<a class="todt" data-top-g="${g.group_id}">Show ${esc(k.fam)} on the tree</a>` : "") }; });
+// step K (k_run.py): the key messages the model wrote for a plan from its responses, where it has been run
+function kCards(K) {
+  const nm = (ids, M, f) => (ids || []).map(i => M[i] ? M[i][f] : i);
+  const ul = xs => xs.length ? `<ul>${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<span class="muted">none named</span>`;
+  return K.messages.map((m, i) => ({ k: rgPct(m.share) + "%", h: m.title, kl: m.card, t: () => {
+    const g = (m.families || []).map(f => F[f] && F[f].group_id).find(Boolean);
+    return `<article class="km"><div class="km-h"><b>${i + 1}. ${esc(m.title)}<span class="km-obj" style="color:${RG_OBJ[m.objective] || "var(--muted)"}">${esc(m.objective || "")}</span></b><small>${rgPct(m.share, 1)}% of the plan · written by the model from the plan's responses (step K)</small></div>
+      <p class="km-t">${esc(m.sentence)}</p>
+      <div class="km-lanes">
+        <div class="km-c"><span class="eyebrow">Context: risks named</span>${ul(m.risks || [])}${m.advantage ? `<span><b>Builds on:</b> ${esc(m.advantage)}</span>` : ""}${m.pressures ? `<span><b>Pressure at home:</b> ${esc(m.pressures)}</span>` : ""}</div>
+        <div class="km-m"><span class="eyebrow">Mechanism: levers</span>${ul(nm(m.levers, V, "lever"))}</div>
+        <div class="km-o"><span class="eyebrow">Objective</span><span><b>${esc(m.objective || "")}</b></span><span class="muted">Families: ${nm(m.families, F, "family").map(esc).join("; ")}</span></div>
+        <div class="km-i"><span class="eyebrow">Instrument</span>${ul(m.instruments || [])}</div>
+        <div class="km-g"><span class="eyebrow">Target: who it is for</span>${ul(m.targets || [])}</div>
+      </div>${m.gap ? `<p class="km-gap"><b>Gap:</b> ${esc(m.gap)}</p>` : ""}
+      ${m.evidence && m.evidence.length ? `<details class="more-txt"><summary>Responses it rests on (${m.evidence.length})</summary><p class="muted rg-note">${m.evidence.map(esc).join(" · ")}</p></details>` : ""}</article>`
+      + (g ? `<a class="todt" data-top-g="${g}">Show ${esc(G[g].group)} on the tree</a>` : "");
+  } }));
+}
+const kExtra = K => `<details class="more-txt top-more"><summary>Comparative advantages, megatrends as opportunities, and what to check</summary><div class="cols">
+    <div><b>Comparative advantages the plan builds on</b><ul>${K.adv.map(a => `<li>${esc(a.a)}</li>`).join("")}</ul></div>
+    <div><b>Megatrends it treats as opportunities</b><ul>${K.opp.map(o => `<li><b>${esc(o.m)}:</b> ${esc(o.o)}</li>`).join("")}</ul></div>
+    <div><b>To check in the plan</b><ul>${K.check.map(q => `<li>${esc(q)}</li>`).join("")}</ul></div></div></details>`;
+// the top of the mother tree and of the country explorer. A country opens on its latest national plan, the basis the
+// Regional tab uses, so the numbers agree across tabs; any other pick of plans, and the mother tree, is read live
+function drawTopMain() {
+  const el = $("#top-main"); el.hidden = mode === "unmapped" || !RGN; if (el.hidden) return;
+  if (mode === "country") {
+    const c = CTY[ci], x = RGN.countries[c.name], K = (D.kmsg || {})[c.slug];
+    const pi = x ? PLN.findIndex(p => p.id === x.plan_id) : -1, pre = !!x && (sel.size === C.plans.length || (sel.size === 1 && sel.has(pi)));
+    if (pre) {
+      const reg = x.region, sc = RGN.scal, plan = `${x.plan}, ${x.start === x.end ? x.start : x.start + "–" + x.end}`;
+      const top = x.mega.slice().sort((a, b) => b[1] - a[1])[0] || ["", 0];
+      const v = { risk: x.m.risk, top: [top[1] ? top[0] : "", top[1] / (x.n || 1)], lever: x.m.lever, tr: x.m.tr, qt: x.m.qt,
+        pil: { "People-first Approach": x.m.people, "Smarter Growth": x.m.growth, "Making Change Happen": x.m.mch } };
+      const a = { risk: sc.risk_any[reg], topOf: k => (RGN.risk.reg[reg] || {})[k] || 0, lever: sc.lever[reg], pil: RGN.pil.reg[reg] || {}, tr: (RGN.ori.reg[reg] || {}).transformative || 0, qt: sc.qt[reg] };
+      const tiles = kpiSet(v, a, reg);
+      if (K && K.plan === x.plan_id) drawTop("top-main", `Key messages · ${c.name} · ${plan} · written by step K from the plan's responses`, kCards(K), tiles, K.summary, kExtra(K));
+      else drawTop("top-main", `Key messages · ${c.name} · latest national plan: ${plan}`, chainCards(x.chains.slice(0, 6), c.name, true), tiles);
+      return;
+    }
+  }
+  const rows = C.rows, A = allStats(), who = mode === "country" ? CTY[ci].name : null;
+  drawTop("top-main", `Key messages · ${who ? who + ", " + selLabel() : C.name} · ${rows.length.toLocaleString()} responses in view`,
+    chainCards(liveChains(rows, who, gid => (A.g[gid] || 0) / A.n), who, false), kpiSet(viewStats(rows), rows.length === A.n ? null : A.st, "all countries"));
+}
+// headline numbers for the region, above the map
 function drawKpis() {
   const r = RGS.r || RGN.regions[0], sc = RGN.scal, o = RGN.ori, rk = RGN.risk.reg[r] || {}, pl = RGN.pil;
   const top = Object.entries(rk).sort((a, b) => b[1] - a[1])[0] || ["", 0];
-  const pv = k => (pl.reg[r] || {})[k] || 0, pw = k => pl.world[k] || 0;
-  const pbar = `<span class="kbar">${RGN.pillars.map(k => `<i style="width:${pv(k) * 100}%;background:${RG_PCOL[k]}" title="${esc(k)}: ${rgPct(pv(k))}%"></i>`).join("")}</span>`;
-  const avg = v => `<small>average ${v}</small>`;
-  const tiles = [
-    [rgPct(sc.risk_any[r]) + "%", "of responses name a storm they answer", avg(rgPct(sc.risk_any.world) + "%"), "gold"],
-    [rgPct(top[1]) + "%", `tied to ${top[0].toLowerCase()}, the storm named most`, avg(rgPct(RGN.risk.world[top[0]] || 0) + "%"), ""],
-    [rgPct(sc.lever[r]) + "%", "placed on a lever: a mechanism the literature backs", avg(rgPct(sc.lever.world) + "%"), "gold"],
-    [`${rgPct(pv("People-first Approach"))} · ${rgPct(pv("Smarter Growth"))} · ${rgPct(pv("Making Change Happen"))}`, "% on People-first · Smarter Growth · Making Change Happen" + pbar, avg(`${rgPct(pw("People-first Approach"))} · ${rgPct(pw("Smarter Growth"))} · ${rgPct(pw("Making Change Happen"))}`), ""],
-    [rgPct((o.reg[r] || {}).transformative || 0) + "%", "framed as transformative", avg(rgPct(o.world.transformative || 0) + "%"), ""],
-    [rgPct(sc.qt[r]) + "%", "carry a quantified target", avg(rgPct(sc.qt.world) + "%"), ""]];
-  $("#kpis").innerHTML = tiles.map(([b, l, a, c]) => `<div class="kpi ${c}"><b>${b}</b><span>${l.includes("<span") ? l.replace(/^([^<]*)/, (m) => esc(m)) : esc(l)}</span>${a}</div>`).join("");
+  $("#kpis").innerHTML = kpiHtml(kpiSet({ risk: sc.risk_any[r], top, lever: sc.lever[r], pil: pl.reg[r] || {}, tr: (o.reg[r] || {}).transformative || 0, qt: sc.qt[r] },
+    { risk: sc.risk_any.world, topOf: k => RGN.risk.world[k] || 0, lever: sc.lever.world, pil: pl.world, tr: o.world.transformative || 0, qt: sc.qt.world }, "average"));
   // what the page reads, as a footnote under the map
   const nat = X.sources[0], all = X.sources.reduce((a, x) => a + x.n, 0), linked = new Set((X.blinks || []).map(b => b[0] + ":" + b[1])).size;
   const used = new Set(ROWS.map(r => r[5]).filter(Boolean)).size;
   $("#rg-foot").textContent = `Read: ${CTY.length} countries, ${PLN.length.toLocaleString()} documents (plans, visions, sector plans, UNGA statements, budgets), ${all.toLocaleString()} responses and budget lines on the tree; ${pct(nat.lv, nat.n)}% of national-plan responses on a lever; ${used} of ${D.levers.length} levers in use; ${linked.toLocaleString()} plan responses tied to a budget line that funds them. Figures above: ${r}, each country's latest national plan, countries weighted equally.`;
 }
-// the concept note's four indices, side by side, for the region chosen against the average of all countries
-function drawIndices() {
-  const I = RGN.indices; if (!I) { $(".rg-ind").hidden = true; return; }
-  const r = RGS.r, x = I.reg[r] || {}, w = I.world, PN = { "Smarter Growth": "Smarter Growth", "People-first Approach": "People-first", "Making Change Happen": "Making Change Happen" };
-  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · <span class="me">blue: ${esc(RGS.c || "")}</span> · tick: average of all ${w.n}`;
-  const cn = RGS.c, cI = (I.countries || {})[cn] || null, cS = v => v == null ? "" : ` · <span class="me">${esc(cn)} ${v}</span>`;
-  const scale = (v, a, lo, hi, labs, cv) => { const at = t => ((t - lo) / (hi - lo) * 100).toFixed(1) + "%";
-    return `<div class="scale"><b style="left:${at(a)}"></b><i style="left:${at(v)}"></i>${cv != null ? `<i class="me" style="left:${at(cv)}" title="${esc(cn)}"></i>` : ""}${labs.map(([t, l]) => `<span style="left:${at(t)}">${esc(l)}</span>`).join("")}</div>`; };
-  // orientation and urgency as read on the data as extracted (9 Dec 2026): the 1-4 mean and the averaged urgency label
-  // barely separate plans, so the cards show the proactive-or-transformative share and the sharpest rise in a risk
+// the concept note's four indices, side by side: one drawing for the Regional tab (a region against all countries, a
+// country marked in blue), the mother tree (the region in view) and the country explorer (the country against its region)
+const IND = {};
+const PNS = { "Smarter Growth": "Smarter Growth", "People-first Approach": "People-first", "Making Change Happen": "Making Change Happen" };
+// a country's own figures in the shape of a region's
+function indCountry(name) {
+  const c = ((RGN.indices || {}).countries || {})[name]; if (!c) return null;
+  const lv = m => Object.fromEntries(Object.entries(m || {}).map(([k, [v, mm, lines]]) => [k, { v, m: mm, n: 1, lines }]));
+  return { ...c, n: 1, rise_n: c.rise != null ? 1 : 0, aln_n: c.aln && Object.keys(c.aln).length === 3 ? 1 : 0, aln_sub: lv(c.aln_sub), aln_grp: lv(c.aln_grp) };
+}
+function indHtml(id, o) {
+  const S = IND[id] || (IND[id] = { pd: [], ad: [] });
+  if (S.key !== o.name) { S.key = o.name; S.pd = []; S.ad = []; }
+  const I = RGN.indices, x = o.x, w = o.w, cn = o.cn, cI = o.cI || null, one = !!o.isC, nm = o.name, wl = esc(o.wLab);
+  const cS = v => v == null ? "" : ` · <span class="me">${esc(cn)} ${v}</span>`;
+  const scale = (v, a, lo, hi, labs, cv) => { const at = t => ((Math.max(lo, Math.min(hi, t)) - lo) / (hi - lo) * 100).toFixed(1) + "%";
+    return `<div class="scale">${a != null ? `<b style="left:${at(a)}"></b>` : ""}<i style="left:${at(v)}"></i>${cv != null ? `<i class="me" style="left:${at(cv)}" title="${esc(cn)}"></i>` : ""}${labs.map(([t, l]) => `<span style="left:${at(t)}">${esc(l)}</span>`).join("")}</div>`; };
+  // orientation and urgency: where the latest plans were read again on the note's own levels (rescore_run.py) the cards show
+  // the 1-4 mean and the -1..1 urgency of the risk described; otherwise the proactive-or-transformative share and the
+  // sharpest rise in a risk
   const cs = Object.values(I.countries || {});
   const rng = k => { const v = cs.map(c => c[k]).filter(z => z != null).sort((p, q) => p - q); return v.length ? [v[Math.floor(v.length * 0.1)], v[Math.ceil(v.length * 0.9) - 1]] : [0, 1]; };
   const [p0, p1] = rng("pt"), [r0, r1] = rng("rise"), rmax = Math.max(0.2, r1 * 1.4), rmin = Math.min(0, r0 * 1.4), sg = v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1);
   const sgn = (v, d) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d);
-  const riseLine = x.rise != null ? ` Sharpest rise in any risk's share of responses since the previous plan: ${sg(x.rise)} points (average ${sg(w.rise)}; ${x.rise_n} of ${x.n} countries have an earlier plan).` : "";
+  const riseLine = x.rise != null ? ` Sharpest rise in any risk's share of responses since the previous plan: ${sg(x.rise)} points${one && x.rise_risk ? `, ${esc(x.rise_risk.toLowerCase())}` : ""} (${wl} ${w.rise != null ? sg(w.rise) : "–"}${one ? "" : `; ${x.rise_n} of ${x.n} countries have an earlier plan`}).` : "";
   let fot, urg;
-  if (x.fot4 != null) {   // the latest plans re-read on the note's own levels (rescore_run.py)
+  if (x.fot4 != null) {
     // the bars show the stretch the countries span (1.5 to 3.5 of 1 to 4; −0.5 to +0.25 of −1 to +1), so they can be told apart
-    const [f0, f1] = rng("fot4"), [u0, u1] = rng("urg5"), L = x.lv || {}, cl = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-    fot = `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot4.toFixed(2)}</span><small class="mev">${cI && cI.fot4 != null ? cS(cI.fot4.toFixed(2)) : ""}</small>${scale(cl(x.fot4, 1.5, 3.5), w.fot4, 1.5, 3.5, [[1.5, "1.5"], [2, "2 reactive"], [3, "3 proactive"], [3.5, "3.5"]], cI && cI.fot4 != null ? cl(cI.fot4, 1.5, 3.5) : null)}
-    <p>Mean on the note's 1 to 4 scale, each response read again: inactive ${rgPct(L.inactive || 0)}%, reactive ${rgPct(L.reactive || 0)}%, proactive ${rgPct(L.proactive || 0)}%, transformative ${rgPct(L.transformative || 0)}% (average ${w.fot4.toFixed(2)}; most countries ${f0.toFixed(2)} to ${f1.toFixed(2)}).</p></div>`;
-    urg = `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sgn(x.urg5, 2)}</span><small class="mev">${cI && cI.urg5 != null ? cS(sgn(cI.urg5, 2)) : ""}</small>${scale(cl(x.urg5, -0.5, 0.25), w.urg5, -0.5, 0.25, [[-0.5, "−0.5"], [-0.25, "−0.25"], [0, "0 noted"], [0.25, "+0.25"]], cI && cI.urg5 != null ? cl(cI.urg5, -0.5, 0.25) : null)}
-    <p>How urgently the plan describes the risk each response meets, from −1 (no risk or problem named) to +1 (a crisis); ${rgPct(x.pressing || 0)}% of responses meet one described as pressing or a crisis (average ${sgn(w.urg5, 2)}; most countries ${sgn(u0, 2)} to ${sgn(u1, 2)}).${riseLine}</p></div>`;
+    const [f0, f1] = rng("fot4"), [u0, u1] = rng("urg5"), L = x.lv || {};
+    fot = `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot4.toFixed(2)}</span><small class="mev">${cI && cI.fot4 != null ? cS(cI.fot4.toFixed(2)) : ""}</small>${scale(x.fot4, w.fot4, 1.5, 3.5, [[1.5, "1.5"], [2, "2 reactive"], [3, "3 proactive"], [3.5, "3.5"]], cI && cI.fot4 != null ? cI.fot4 : null)}
+    <p>Mean on the note's 1 to 4 scale, each response read again: inactive ${rgPct(L.inactive || 0)}%, reactive ${rgPct(L.reactive || 0)}%, proactive ${rgPct(L.proactive || 0)}%, transformative ${rgPct(L.transformative || 0)}% (${wl} ${w.fot4 != null ? w.fot4.toFixed(2) : "–"}; most countries ${f0.toFixed(2)} to ${f1.toFixed(2)}).</p></div>`;
+    urg = `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sgn(x.urg5, 2)}</span><small class="mev">${cI && cI.urg5 != null ? cS(sgn(cI.urg5, 2)) : ""}</small>${scale(x.urg5, w.urg5, -0.5, 0.25, [[-0.5, "−0.5"], [-0.25, "−0.25"], [0, "0 noted"], [0.25, "+0.25"]], cI && cI.urg5 != null ? cI.urg5 : null)}
+    <p>How urgently the plan describes the risk each response meets, from −1 (no risk or problem named) to +1 (a crisis); ${rgPct(x.pressing || 0)}% of responses meet one described as pressing or a crisis (${wl} ${w.urg5 != null ? sgn(w.urg5, 2) : "–"}; most countries ${sgn(u0, 2)} to ${sgn(u1, 2)}).${riseLine}</p></div>`;
   } else {
-    fot = x.pt != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${rgPct(x.pt)}%</span><small class="mev">${cI && cI.pt != null ? cS(rgPct(cI.pt) + "%") : ""}</small>${scale(x.pt, w.pt, 0, 0.6, [[0, "0%"], [0.3, "30%"], [0.6, "60%"]], cI && cI.pt != null ? Math.min(0.6, cI.pt) : null)}
-    <p>Share of responses that are proactive or transformative (average ${rgPct(w.pt)}%; most countries ${rgPct(p0)}% to ${rgPct(p1)}%). The note's 1 to 4 mean (here ${x.fot != null ? x.fot.toFixed(2) : "–"}) waits on inactive and reactive being told apart.</p></div>` : "";
-    urg = x.rise != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sg(x.rise)}</span><small class="mev">${cI && cI.rise != null ? cS(sg(cI.rise)) : ""}</small>${scale(x.rise, w.rise, rmin, rmax, [[0, "0"], [rmax / 2, "+" + (rmax * 50).toFixed(0)], [rmax, "+" + (rmax * 100).toFixed(0) + " points"]], cI && cI.rise != null ? Math.max(rmin, Math.min(rmax, cI.rise)) : null)}
-    <p>Sharpest rise in any risk's share of responses since the previous plan, in points (average ${sg(w.rise)}; most countries ${sg(r0)} to ${sg(r1)}); ${x.rise_n} of ${x.n} countries have an earlier plan. The tone of how risks are described, the note's other test, is not scored yet.</p></div>`
-    : `<div class="ind"><h4>Perception of urgency</h4><p>No country in ${esc(r)} has an earlier national plan to compare with.</p></div>`;
+    fot = x.pt != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${rgPct(x.pt)}%</span><small class="mev">${cI && cI.pt != null ? cS(rgPct(cI.pt) + "%") : ""}</small>${scale(x.pt, w.pt, 0, 0.6, [[0, "0%"], [0.3, "30%"], [0.6, "60%"]], cI && cI.pt != null ? cI.pt : null)}
+    <p>Share of responses that are proactive or transformative (${wl} ${rgPct(w.pt)}%; most countries ${rgPct(p0)}% to ${rgPct(p1)}%). The note's 1 to 4 mean (here ${x.fot != null ? x.fot.toFixed(2) : "–"}) waits on inactive and reactive being told apart.</p></div>` : "";
+    urg = x.rise != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sg(x.rise)}</span><small class="mev">${cI && cI.rise != null ? cS(sg(cI.rise)) : ""}</small>${scale(x.rise, w.rise, rmin, rmax, [[0, "0"], [rmax / 2, "+" + (rmax * 50).toFixed(0)], [rmax, "+" + (rmax * 100).toFixed(0) + " points"]], cI && cI.rise != null ? cI.rise : null)}
+    <p>Sharpest rise in any risk's share of responses since the previous plan, in points${one && x.rise_risk ? `: ${esc(x.rise_risk.toLowerCase())}` : ""} (${wl} ${w.rise != null ? sg(w.rise) : "–"}; most countries ${sg(r0)} to ${sg(r1)})${one ? "" : `; ${x.rise_n} of ${x.n} countries have an earlier plan`}. The tone of how risks are described, the note's other test, is not scored yet.</p></div>`
+    : `<div class="ind"><h4>Perception of urgency</h4><p>${one ? `${esc(nm)} has no earlier national plan to compare with.` : `No country in ${esc(nm)} has an earlier national plan to compare with.`}</p></div>`;
   }
-  const mx = Math.max(...Object.values(x.pri || {}), ...Object.values(w.pri), 0.01);
-  // prioritisation drills down: pillar, then its subpillars, then their framework families (which open on the mother tree)
-  const pd = RGS.pd || [], sub = RGN.sub, grp = RGN.grp;
+  const mx = Math.max(...Object.values(x.pri || {}), ...Object.values(w.pri || {}), 0.01);
+  // prioritisation drills down: pillar, then its subpillars, then their framework families (which open on the tree)
+  const pd = S.pd, sub = RGN.sub, grp = RGN.grp;
   const priRow = (lab, v, a, col, mxx, key) => `<div class="row${key ? " drill" : ""}"${key ? ` data-pd="${esc(key)}" role="button" tabindex="0"` : ""}><span>${esc(lab)}${key ? ' <em>›</em>' : ""}</span><span class="trk"><i style="left:0;width:${v / mxx * 100}%;background:${col}"></i><b style="left:${Math.min(100, a / mxx * 100)}%"></b></span><span class="num">${rgPct(v)}%</span></div>`;
   let priRows, priNote, crumbs = "";
   if (!pd.length) {
-    priRows = RGN.pillars.map(k => priRow(PN[k], x.pri[k] || 0, w.pri[k], RG_PCOL[k], mx, "p:" + k)).join("");
+    priRows = RGN.pillars.map(k => priRow(PNS[k], (x.pri || {})[k] || 0, (w.pri || {})[k] || 0, RG_PCOL[k], mx, "p:" + k)).join("");
     priNote = "Share of responses on each RHDR pillar. Select a pillar to drill down.";
   } else {
-    const P = pd[0].slice(2), S = pd[1] ? pd[1].slice(2) : null, col = RG_PCOL[P];
-    const keys = S ? grp.keys.filter(k => RGN.grp_sub[k] === S) : sub.keys.filter(k => RGN.sub_pillar[k] === P);
-    const src = S ? grp : sub, vr = k => (src.reg[r] || {})[k] || 0, mxx = Math.max(0.005, ...keys.map(vr), ...keys.map(k => src.world[k] || 0));
-    priRows = keys.slice().sort((a, b) => vr(b) - vr(a)).map(k => priRow(k, vr(k), src.world[k] || 0, col, mxx, S ? (k.startsWith("Standard") ? null : "g:" + k) : (k.startsWith("Standard") ? null : "s:" + k))).join("");
-    crumbs = `<div class="pd-crumb"><a data-pd="up:0">All pillars</a> › ${S ? `<a data-pd="up:1">${esc(PN[P])}</a> › ${esc(S)}` : esc(PN[P])}</div>`;
-    priNote = S ? "Share of all responses on each framework family. Select one to open its families and levers on the mother tree." : "Share of all responses on each subpillar. Select one for its framework families.";
+    const P = pd[0].slice(2), Sb = pd[1] ? pd[1].slice(2) : null, col = RG_PCOL[P];
+    const keys = Sb ? grp.keys.filter(k => RGN.grp_sub[k] === Sb) : sub.keys.filter(k => RGN.sub_pillar[k] === P);
+    const vr = Sb ? o.grpV : o.subV, vw = Sb ? o.grpW : o.subW, mxx = Math.max(0.005, ...keys.map(vr), ...keys.map(vw));
+    priRows = keys.slice().sort((a, b) => vr(b) - vr(a)).map(k => priRow(k, vr(k), vw(k), col, mxx, k.startsWith("Standard") ? null : (Sb ? "g:" : "s:") + k)).join("");
+    crumbs = `<div class="pd-crumb"><a data-pd="up:0">All pillars</a> › ${Sb ? `<a data-pd="up:1">${esc(PNS[P])}</a> › ${esc(Sb)}` : esc(PNS[P])}</div>`;
+    priNote = Sb ? "Share of all responses on each framework family. Select one to open its families and levers on the tree." : "Share of all responses on each subpillar. Select one for its framework families.";
   }
   const pri = `<div class="ind"><h4>Policy prioritisation</h4>${crumbs}${priRows}<p>${priNote}</p></div>`;
   // alignment drills down the same way; each figure says how much of the money it covers and what it rests on
-  const ad = RGS.ad || [];
+  const ad = S.ad;
   const alnRow = (lab, v, a, amx, key, note, thinRow) => { const half = t => Math.min(50, Math.abs(t) / amx * 50);
     return `<div class="row${key ? " drill" : ""}${thinRow ? " thin" : ""}"${key ? ` data-ad="${esc(key)}" role="button" tabindex="0"` : ""}><span>${esc(lab)}${key ? ' <em>›</em>' : ""}${note ? `<small>${note}</small>` : ""}</span><span class="trk"><i style="${v >= 0 ? `left:50%;width:${half(v)}%` : `left:${50 - half(v)}%;width:${half(v)}%`};background:${v >= 0 ? "var(--storm)" : "var(--gold)"}"></i>${a != null ? `<b style="left:${50 + (a >= 0 ? half(a) : -half(a))}%"></b>` : ""}</span><span class="num">${v >= 0 ? "+" : ""}${v.toFixed(2)}</span></div>`; };
   let alnRows, alnCrumb = "", alnNote;
-  if (!x.aln_n) { alnRows = `<p>No country in ${esc(r)} has a budget year inside its latest plan's period whose lines add up to the stated total.</p>`; alnNote = ""; }
+  if (!x.aln_n) { alnRows = `<p>${one ? `${esc(nm)} has no budget year inside its latest plan's period whose lines add up to the stated total.` : `No country in ${esc(nm)} has a budget year inside its latest plan's period whose lines add up to the stated total.`}</p>`; alnNote = ""; }
   else if (!ad.length) {
-    const amx = Math.max(1, ...Object.values(x.aln).map(Math.abs), ...Object.values(w.aln).map(Math.abs));
-    alnRows = RGN.pillars.map(k => alnRow(PN[k], x.aln[k], w.aln[k], amx, "p:" + k,
+    const ks = RGN.pillars.filter(k => x.aln[k] != null), wa = w.aln || {};
+    const amx = Math.max(1, ...ks.map(k => Math.abs(x.aln[k])), ...Object.values(wa).map(Math.abs));
+    alnRows = ks.map(k => alnRow(PNS[k], x.aln[k], wa[k], amx, "p:" + k,
       cI && cI.aln && cI.aln[k] != null ? `<span class="me">${esc(cn)} ${cI.aln[k] >= 0 ? "+" : ""}${cI.aln[k].toFixed(2)}</span>` : "")).join("");
-    alnNote = `log(plan share ÷ budget share): 0 aligned; above 0 the budget gives it less than the plan does. ${x.aln_n} of ${x.n} countries have a comparable budget year in the plan's period; programme lines only, each on its main placement. Select a pillar to drill down.`;
+    alnNote = `log(plan share ÷ budget share): 0 aligned; above 0 the budget gives it less than the plan does. ${one ? `Budget years ${(x.aln_years || []).join(", ")}` : `${x.aln_n} of ${x.n} countries have a comparable budget year in the plan's period`}; programme lines only, each on its main placement. Select a pillar to drill down.`;
   } else {
-    const P = ad[0].slice(2), S = ad[1] ? ad[1].slice(2) : null, lv = S ? "aln_grp" : "aln_sub", X = x[lv] || {}, W = w[lv] || {};
-    const keys = Object.keys(X).filter(k => S ? RGN.grp_sub[k] === S : RGN.sub_pillar[k] === P).sort((a, b) => X[b].m - X[a].m);
+    const P = ad[0].slice(2), Sb = ad[1] ? ad[1].slice(2) : null, lv = Sb ? "aln_grp" : "aln_sub", X = x[lv] || {}, W = w[lv] || {};
+    const keys = Object.keys(X).filter(k => Sb ? RGN.grp_sub[k] === Sb : RGN.sub_pillar[k] === P).sort((a, b) => X[b].m - X[a].m);
     const amx = Math.max(1, ...keys.map(k => Math.abs(X[k].v)));
-    alnRows = keys.length ? keys.map(k => { const o = X[k], thinRow = o.n < 3 || o.lines < 10;
-      return alnRow(k, o.v, W[k] ? W[k].v : null, amx, !S && !k.startsWith("Standard") ? "s:" + k : null,
-        `${rgPct(o.m, o.m < 0.01 ? 1 : 0)}% of the money · ${o.n} ${o.n === 1 ? "country" : "countries"}, ${o.lines} lines`, thinRow); }).join("")
-      : `<p>No budget line in ${esc(r)} sits here.</p>`;
-    alnCrumb = `<div class="pd-crumb"><a data-ad="up:0">All pillars</a> › ${S ? `<a data-ad="up:1">${esc(PN[P])}</a> › ${esc(S)}` : esc(PN[P])}</div>`;
-    alnNote = `Each row: the mean log ratio over the countries where both the plan and the budget have it. "Of the money" is its share of the comparable budget; much of the money sits on the standard branches, so a small share does not mean it is out of line. Grey: fewer than 3 countries or 10 budget lines.`;
+    alnRows = keys.length ? keys.map(k => { const q = X[k], thinRow = one ? q.lines < 10 : (q.n < 3 || q.lines < 10);
+      return alnRow(k, q.v, W[k] ? W[k].v : null, amx, !Sb && !k.startsWith("Standard") ? "s:" + k : null,
+        `${rgPct(q.m, q.m < 0.01 ? 1 : 0)}% of the money · ${one ? "" : `${q.n} ${q.n === 1 ? "country" : "countries"}, `}${q.lines} lines`, thinRow); }).join("")
+      : `<p>No budget line in ${esc(nm)} sits here.</p>`;
+    alnCrumb = `<div class="pd-crumb"><a data-ad="up:0">All pillars</a> › ${Sb ? `<a data-ad="up:1">${esc(PNS[P])}</a> › ${esc(Sb)}` : esc(PNS[P])}</div>`;
+    alnNote = one ? `Each row: log(plan share ÷ budget share) where both the plan and the budget have it. "Of the money" is its share of the comparable budget; much of the money sits on the standard branches, so a small share does not mean it is out of line. Grey: fewer than 10 budget lines.`
+      : `Each row: the mean log ratio over the countries where both the plan and the budget have it. "Of the money" is its share of the comparable budget; much of the money sits on the standard branches, so a small share does not mean it is out of line. Grey: fewer than 3 countries or 10 budget lines.`;
   }
   const aln = `<div class="ind"><h4>Alignment between plans and budgets</h4>${alnCrumb}${alnRows}<p>${alnNote}</p></div>`;
-  $("#rg-ind").innerHTML = fot + urg + pri + aln;
+  return fot + urg + pri + aln;
 }
+function drawIndices() {
+  const I = RGN.indices; if (!I) { $("#regional .rg-ind").hidden = true; return; }
+  const r = RGS.r, x = I.reg[r] || {}, w = I.world, cn = RGS.c;
+  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · <span class="me">blue: ${esc(cn || "")}</span> · tick: average of all ${w.n}`;
+  $("#rg-ind").innerHTML = indHtml("rg-ind", { name: r, x, w, wLab: "average", cn, cI: (I.countries || {})[cn] || null,
+    subV: k => (RGN.sub.reg[r] || {})[k] || 0, subW: k => RGN.sub.world[k] || 0, grpV: k => (RGN.grp.reg[r] || {})[k] || 0, grpW: k => RGN.grp.world[k] || 0 });
+  IND["rg-ind"].redraw = drawIndices;
+}
+// the same four cards under the tree: the country against its region, or the region in view against all countries
+function drawIndMain() {
+  const box = $("#indsec"), I = RGN && RGN.indices; box.hidden = true; if (!I || mode === "unmapped") return;
+  let o, h;
+  if (mode === "country") {
+    const name = CTY[ci].name, x = indCountry(name), meta = RGN.countries[name]; if (!x || !meta) return;
+    const reg = meta.region, w = I.reg[reg] || I.world;
+    o = { name, x, w, wLab: reg, isC: true, subV: k => (x.sub || {})[k] || 0, subW: k => (RGN.sub.reg[reg] || {})[k] || 0, grpV: k => (x.grp || {})[k] || 0, grpW: k => (RGN.grp.reg[reg] || {})[k] || 0 };
+    h = `The concept note's four indices · gold: ${esc(name)}, latest national plan · tick: ${esc(reg)} (${w.n} countries)`;
+  } else {
+    const r = region && I.reg[region] ? region : null, x = r ? I.reg[r] : I.world, w = I.world;
+    o = { name: r || "all countries", x, w, wLab: "average", subV: k => ((r ? RGN.sub.reg[r] : RGN.sub.world) || {})[k] || 0, subW: k => RGN.sub.world[k] || 0,
+      grpV: k => ((r ? RGN.grp.reg[r] : RGN.grp.world) || {})[k] || 0, grpW: k => RGN.grp.world[k] || 0 };
+    h = `The concept note's four indices · gold: ${esc(r || "all countries")} (${x.n} countries), latest national plans · tick: average of all ${w.n}`;
+  }
+  box.hidden = false; $("#ind-main-h").innerHTML = h; $("#ind-main").innerHTML = indHtml("ind-main", o); IND["ind-main"].redraw = drawIndMain;
+}
+function indClick(id, t) {
+  const S = IND[id]; if (!S) return;
+  if (t.dataset.pd !== undefined) { const k = t.dataset.pd;
+    if (k.startsWith("up:")) S.pd = S.pd.slice(0, +k.slice(3));
+    else if (k.startsWith("g:")) { const g = D.groups.find(x => x.group === k.slice(2)); if (g) treeGroup(g.group_id); return; }
+    else S.pd = [...S.pd, k];
+  } else { const k = t.dataset.ad; S.ad = k.startsWith("up:") ? S.ad.slice(0, +k.slice(3)) : [...S.ad, k]; }
+  S.redraw();
+}
+["rg-ind", "ind-main"].forEach(id => { const el = $("#" + id);
+  el.addEventListener("click", e => { const t = e.target.closest("[data-pd], [data-ad]"); if (t) indClick(id, t); });
+  el.addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const t = e.target.closest("[data-pd], [data-ad]"); if (t) { e.preventDefault(); indClick(id, t); } }); });
 // map zoom and pan: buttons zoom about the centre, dragging pans; the region fit is the base view
 function mapView() {
   const vb = RGS.vb0; if (!vb) return; const z = RGS.mz || 1, [px, py] = RGS.mp || [0, 0];
@@ -2589,27 +2795,18 @@ function drawMap() {
   }
   RGS.vb0 = vb; mapView();
   $("#rg-map").innerHTML = `<path class="sph" d="${WMAP.sphere}"/><path class="land" d="${WMAP.land}"/>${shapes}${pts}${sel}`;
+  const goC = RGS.c && CTY.some(c => c.name === RGS.c) ? `<span><a class="todt" data-goc="${esc(RGS.c)}">Open ${esc(RGS.c)} in the country explorer ›</a></span>` : "";
   $("#rg-mapkey").innerHTML = m === "region"
-    ? RGN.base_regions.map(r => `<span><i style="background:${RG_RCOL[r]}"></i>${esc(r)}</span>`).join("") + `<span>Dots mark every country, so the small islands show. Select one to read its key messages below.</span>`
+    ? RGN.base_regions.map(r => `<span><i style="background:${RG_RCOL[r]}"></i>${esc(r)}</span>`).join("") + `<span>Dots mark every country, so the small islands show. Select one to mark it on the index cards.</span>` + goC
     : (() => { const inR = Object.entries(CS).filter(([c, x]) => rgIn(c, RGS.r) && !x.thin && x.m[m] != null).sort((a, b) => b[1].m[m] - a[1].m[m]);
         const nm = ([c, x]) => `<a data-mc="${esc(c)}">${esc(c)}</a> ${rgPct(x.m[m])}%`;
         return `<span>${esc(RG_METRICS.find(a => a[0] === m)[1])}: ${rgPct(lo)}%<i class="ramp" style="background:linear-gradient(90deg, var(--storm), color-mix(in srgb, var(--storm) 10%, var(--surface)), color-mix(in srgb, var(--gold) 10%, var(--surface)), var(--gold))"></i>${rgPct(hi)}% · average ${rgPct(avg)}%</span>`
           + (inR.length > 3 ? `<span class="mrank">Highest in ${esc(RGS.r)}: ${inR.slice(0, 3).map(nm).join(", ")} · lowest: ${inR.slice(-3).reverse().map(nm).join(", ")}</span>` : "")
-          + `<span>Grey: too few responses to count. Faded: outside the region selected.</span>`; })();
+          + `<span>Grey: too few responses to count. Faded: outside the region selected.</span>` + goC; })();
 }
 function drawCountry() {
   const CS = RGN.countries, inV = Object.keys(CS).filter(c => rgIn(c, RGS.r)).sort();
   if (!RGS.c || !inV.includes(RGS.c)) RGS.c = inV.slice().sort((a, b) => CS[b].n - CS[a].n)[0];
-  $("#rg-ctry").innerHTML = inV.map(c => `<option value="${esc(c)}"${c === RGS.c ? " selected" : ""}>${esc(c)}${CS[c].thin ? " (few responses)" : ""}</option>`).join("");
-  const x = CS[RGS.c]; if (!x) { $("#rg-cty").innerHTML = ""; return; }
-  const reg = x.region, rs = RGN;
-  const bud = x.budget.lines ? (x.budget.placed ? `${x.budget.lines.toLocaleString()} budget lines over ${x.budget.years} year${x.budget.years > 1 ? "s" : ""}, ${x.budget.placed.toLocaleString()} placed on the tree.`
-    : `Its budget (${x.budget.lines} lines, ${x.budget.years} year${x.budget.years > 1 ? "s" : ""}) has no line placed on a framework family yet, so the cards show no budget.`) : "No budget in the data.";
-  $("#rg-cty").innerHTML = `<div class="km-head"><span class="eyebrow">${esc(reg)}</span><h4>${esc(RGS.c)}: ${esc(x.plan)}, ${x.start}–${x.end}</h4>
-    <p class="muted rg-note">${x.n} responses${x.doc_type === "vision" ? " (a long-term vision)" : ""}. The ${x.chains.length} framework families below hold ${rgPct(x.cum)}% of them. ${esc(bud)}${x.thin ? " Too few responses to count in the regional averages." : ""}</p></div>
-    <span class="eyebrow">Megatrends the plan names (responses)</span><div class="km-mega">${x.mega.map(([k, v]) => `<span class="${v ? "" : "z"}">${esc(k)}<b>${v}</b></span>`).join("")}</div>
-    <details><summary>How ${esc(RGS.c)}'s plan acts, against ${esc(reg)}</summary>${scalesBlock(f => x.sc[f], f => (rs[f] && rs[f].reg[reg]) || {}, [RGS.c, reg + " average"], x.bau)}</details>
-    <div class="km-wrap">${kmScale(x.chains).map((k, i) => kmRow(k, i, RGS.c, true)).join("")}</div>`;
 }
 // under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk", and "dynamic
 // depending on country"): for the country chosen on the map, each storm's title names the country in the region whose
@@ -2691,7 +2888,8 @@ $("#regional").addEventListener("click", e => {
 $("#rg-sel").addEventListener("change", e => { RGS.r = e.target.value; RGS.mz = 1; RGS.mp = [0, 0]; drawRegional(); });
 $(".rg-map .mzc").addEventListener("click", e => { const b = e.target.closest("[data-mz]"); if (!b) return; const k = +b.dataset.mz;
   if (!k) { RGS.mz = 1; RGS.mp = [0, 0]; } else RGS.mz = Math.min(8, Math.max(1, (RGS.mz || 1) * (k > 0 ? 1.6 : 1 / 1.6))); mapView(); });
-$("#rg-mapkey").addEventListener("click", e => { const c = e.target.closest("[data-mc]"); if (!c) return; RGS.c = c.dataset.mc; drawCountry(); drawMap(); drawLeaders(); });
+$("#rg-mapkey").addEventListener("click", e => { const go = e.target.closest("[data-goc]"); if (go) { const i = CTY.findIndex(c => c.name === go.dataset.goc); if (i >= 0) { $("#m-ctry").click(); openCountry(i); scrollTo(0, 0); } return; }
+  const c = e.target.closest("[data-mc]"); if (!c) return; RGS.c = c.dataset.mc; drawCountry(); drawMap(); drawLeaders(); });
 { const svgm = $("#rg-map"); let drag = null;
   svgm.addEventListener("pointerdown", e => { if ((RGS.mz || 1) <= 1) return; drag = { x: e.clientX, y: e.clientY, p: (RGS.mp || [0, 0]).slice(), moved: false }; });
   svgm.addEventListener("pointermove", e => { if (!drag) return; const r = svgm.getBoundingClientRect(), vb = svgm.viewBox.baseVal, k = vb.width / r.width;
@@ -2700,25 +2898,10 @@ $("#rg-mapkey").addEventListener("click", e => { const c = e.target.closest("[da
   const end = () => { if (drag && drag.moved) { svgm.addEventListener("click", ev => ev.stopPropagation(), { capture: true, once: true }); } drag = null; };
   svgm.addEventListener("pointerup", end); svgm.addEventListener("pointerleave", () => { drag = null; }); }
 $("#rg-metric").addEventListener("change", e => { RGS.m = e.target.value; drawMap(); });
-function pdClick(t) {
-  const k = t.dataset.pd;
-  if (k.startsWith("up:")) RGS.pd = (RGS.pd || []).slice(0, +k.slice(3));
-  else if (k.startsWith("g:")) { const g = D.groups.find(x => x.group === k.slice(2)); if (g) { $("#m-world").click(); show({ g: g.group_id }); scrollTo(0, 0); } return; }
-  else RGS.pd = [...(RGS.pd || []), k];
-  drawIndices();
-}
 $("#rg-heat").addEventListener("click", e => { const t = e.target.closest("[data-ho]"); if (!t) return; const k = t.dataset.ho, H = RGS.hopen;
   if (H.has(k)) { H.delete(k); [...H].forEach(x => { if (k.startsWith("P:") && x.startsWith("S:") && RGN.sub_pillar[x.slice(2)] === k.slice(2)) H.delete(x); }); } else H.add(k); drawRegional(); });
 $("#rg-hlv").addEventListener("click", e => { const b = e.target.closest("[data-hl]"); if (!b) return; const lv = +b.dataset.hl, H = RGS.hopen || (RGS.hopen = new Set()); H.clear();
   if (lv >= 1) RGN.pillars.forEach(P => H.add("P:" + P)); if (lv >= 2) RGN.sub.keys.forEach(S => H.add("S:" + S)); drawRegional(); });
-function adClick(t) {
-  const k = t.dataset.ad;
-  RGS.ad = k.startsWith("up:") ? (RGS.ad || []).slice(0, +k.slice(3)) : [...(RGS.ad || []), k];
-  drawIndices();
-}
-$("#rg-ind").addEventListener("click", e => { const t = e.target.closest("[data-pd]"); if (t) pdClick(t); const a = e.target.closest("[data-ad]"); if (a) adClick(a); });
-$("#rg-ind").addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const t = e.target.closest("[data-pd]"), a = e.target.closest("[data-ad]"); if (t || a) { e.preventDefault(); t ? pdClick(t) : adClick(a); } });
-$("#rg-ctry").addEventListener("change", e => { RGS.c = e.target.value; drawCountry(); drawMap(); drawLeaders(); });
 
 // ---------- comparator: a few countries side by side on one theme, and what one could learn from another ----------
 const CMP = { c: [], th: "t:ageing", from: null, to: null, open: new Set(), y0: NOW - 5, y1: NOW, latest: true, off: new Set(), cs: "thailand-japan" };
@@ -2842,6 +3025,24 @@ function cpStrengths(cs) {
       ${cards("Where it stands", x.standing)}${cards("What it could take from others", x.learn)}${cards("What it could offer", x.offer)}${cards("With its neighbours", x.together)}
       ${x.caveats ? `<p class="muted">${esc(x.caveats)}</p>` : ""}</div>`; }).join("");
 }
+// the concept note's four indices for the countries picked, each on its latest national plan
+function cpIndices(cs) {
+  const I = RGN && RGN.indices, box = $("#cp-indsec"); box.hidden = !I || !cs.length; if (box.hidden) return;
+  const xs = cs.map(c => [CTY[c].name, (I.countries || {})[CTY[c].name] || {}]);
+  const row = (lab, v, lo, hi, txt, col) => `<div class="row"><span>${esc(lab)}</span><span class="trk">${v != null ? `<i style="left:0;width:${Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100))}%;background:${col}"></i>` : ""}</span><span class="num">${txt}</span></div>`;
+  const sg = v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1), sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+  const f4 = xs.some(([, x]) => x.fot4 != null);
+  const fot = f4 ? xs.map(([n, x]) => row(n, x.fot4, 1.5, 3.5, x.fot4 != null ? x.fot4.toFixed(2) : "–", "var(--gold)")).join("") + `<p>Mean on the note's 1 to 4 scale (inactive 1, reactive 2, proactive 3, transformative 4), each response read again. Bars run from 1.5 to 3.5.</p>`
+    : xs.map(([n, x]) => row(n, x.pt, 0, 0.6, x.pt != null ? rgPct(x.pt) + "%" : "–", "var(--gold)")).join("") + `<p>Share of responses that are proactive or transformative.</p>`;
+  const urg = f4 ? xs.map(([n, x]) => row(n, x.urg5, -0.5, 0.25, x.urg5 != null ? sgn(x.urg5) : "–", "var(--storm)")).join("") + `<p>How urgently the plan describes the risk each response meets, from −1 (none named) to +1 (a crisis). Bars run from −0.5 to +0.25.</p>`
+    : (() => { const mr = Math.max(0.05, ...xs.map(([, x]) => x.rise || 0)); return xs.map(([n, x]) => row(n, x.rise, 0, mr, x.rise != null ? sg(x.rise) : "–", "var(--storm)")).join("") + `<p>Sharpest rise in any risk's share of responses since the previous plan, in points.</p>`; })();
+  const pri = xs.map(([n, x]) => { let at = 0; const P = x.pri || {};
+    return `<div class="row"><span>${esc(n)}</span><span class="trk">${RGN.pillars.map(k => { const v = (P[k] || 0) * 100, h = `<i style="left:${at}%;width:${v}%;background:${RG_PCOL[k]}" title="${esc(k)}: ${Math.round(v)}%"></i>`; at += v; return h; }).join("")}</span><span class="num"></span></div>`; }).join("")
+    + `<p>${RGN.pillars.map(k => `<b style="color:${RG_PCOL[k]}">■</b> ${esc(PNS[k])}`).join(" · ")}. Share of responses on each RHDR pillar: ${xs.map(([n, x]) => `${esc(n)} ${RGN.pillars.map(k => Math.round(((x.pri || {})[k] || 0) * 100)).join(" · ")}`).join("; ")}.</p>`;
+  const aln = xs.map(([n, x]) => `<p><b>${esc(n)}</b> ${x.aln && Object.keys(x.aln).length ? RGN.pillars.filter(k => x.aln[k] != null).map(k => `${esc(PNS[k])} ${x.aln[k] >= 0 ? "+" : "−"}${Math.abs(x.aln[k]).toFixed(2)}`).join(" · ") : "no comparable budget year"}</p>`).join("")
+    + `<p>log(plan share ÷ budget share): 0 aligned; above 0 the budget gives it less than the plan does.</p>`;
+  $("#cp-ind").innerHTML = `<div class="ind"><h4>Future-oriented thinking</h4>${fot}</div><div class="ind"><h4>Perception of urgency</h4>${urg}</div><div class="ind"><h4>Policy prioritisation</h4>${pri}</div><div class="ind"><h4>Alignment between plans and budgets</h4>${aln}</div>`;
+}
 function drawCompare() {
   const test = cmpTest(), cs = CMP.c;
   cpCase();
@@ -2863,21 +3064,36 @@ function drawCompare() {
   $("#cp-pick").innerHTML = msel("cpc", "Countries", REG.flatMap(r => CTY.map((c, i) => c.region === r ? { k: String(i), l: c.name, g: r } : null).filter(Boolean)),
     new Set(cs.map(String)), { max: 4, none: "Pick up to four", set: on => { CMP.cs = null; const want = [...(on || [])].map(Number); CMP.c = CMP.c.filter(c => want.includes(c)).concat(want.filter(c => !CMP.c.includes(c))).slice(0, 4); drawCompare(); } });
   $("#cp-th").innerHTML = cmpThemes().map(([k, l]) => `<option value="${esc(k)}"${k === CMP.th ? " selected" : ""}>${esc(l)}</option>`).join("");
-  // cards
-  $("#cp-cards").innerHTML = cs.map(c => {
+  // the top, as on every tab: one card a country (its detail on click), then the headline numbers
+  const stat = {};
+  const cards = cs.map(c => {
     const a = all[c], t = th[c], nat = t.filter(r => srcOf(PLN[r[0]]) === "plans"), nn = nat.length || 1;
     const ori = ["transformative", "proactive", "BAU"].map(k => [k, nat.filter(r => r[8] === k).length]);
     const hi = nat.filter(r => rUrg(r) === "high").length, qt = nat.filter(r => r[17][6] & 2).length;
     const srcN = X.sources.filter(x => active.has(x.k)).map(x => `${SRCL[x.k] || x.label} ${t.filter(r => srcOf(PLN[r[0]]) === x.k).length}`).join(" · ");
     const cx = CP && CP.countries[cpSlug(c)], tw = cx ? cx.twins.slice(0, 3).map(([s, v]) => (CP.countries[s] || {}).name || s).join(", ") : "";
-    const ctx = cx ? `<dl class="cp-ctx"><dt>65 and over</dt><dd>${fmtN(cx.pop65)}% · ${esc(cx.stage65.split(" ")[0])}</dd><dt>Under 15</dt><dd>${fmtN(cx.pop014)}%</dd><dt>Births per woman</dt><dd>${fmtN(cx.tfr, 2)}</dd><dt>GDP per person, PPP</dt><dd>${cx.gdp_ppp ? "$" + Math.round(cx.gdp_ppp).toLocaleString() : "–"}</dd>${CPT[CMP.th] && CPT[CMP.th].exposure && !CMP.th.startsWith("t:") ? `<dt title="${esc(CPT[CMP.th].exposure_label || "")}">${esc(CPT[CMP.th].short || "Exposure")}</dt><dd>${cx[CPT[CMP.th].exposure] == null ? "–" : fmtN(cx[CPT[CMP.th].exposure], 2)}</dd>` : ""}${CP.score[cpSlug(c)][CMP.th] !== undefined ? `<dt>Strength on the theme</dt><dd>${fmtN(CP.score[cpSlug(c)][CMP.th], 0)}</dd>` : ""}</dl><div class="tag">Policy twins: ${esc(tw)}</div>` : "";
-    return `<div class="cp-card"><h3>${esc(CTY[c].name)}</h3><div class="tag">${esc(CTY[c].region)} · ${esc(grpTag(c))}</div>${ctx}
-      <div class="tag">${docs[c].on.length} documents, ${docs[c].on.length ? Math.min(...docs[c].on.map(i => PLN[i].start)) + "–" + Math.max(...docs[c].on.map(i => PLN[i].end)) : "none"}</div>
-      <dl><dt>Responses on the theme</dt><dd>${t.length.toLocaleString()} · ${fmtPct(t.length / (a.length || 1))}</dd><dt class="muted">by source</dt><dd class="muted">${srcN}</dd>
-      <dt>High urgency</dt><dd>${nat.length ? fmtPct(hi / nn) : "–"}</dd><dt>Quantified target</dt><dd>${nat.length ? fmtPct(qt / nn) : "–"}</dd></dl>
-      ${nat.length ? `<div class="cp-ori">${ori.map(([k, n]) => `<i style="width:${100 * n / nn}%;background:${ORIC[k]}" title="${k}: ${n}"></i>`).join("")}</div>
-      <div class="tag">${ori.map(([k, n]) => `${k} ${fmtPct(n / nn)}`).join(" · ")}</div>` : `<div class="tag">no national-plan response on this theme</div>`}</div>`;
-  }).join("");
+    const sc = CP && CP.score[cpSlug(c)] ? CP.score[cpSlug(c)][CMP.th] : undefined;
+    stat[c] = { sh: t.length / (a.length || 1), n: t.length, sc, tr: nat.length ? ori[0][1] / nn : null, qt: nat.length ? qt / nn : null };
+    const ctx = cx ? `<dl class="cp-ctx"><dt>65 and over</dt><dd>${fmtN(cx.pop65)}% · ${esc(cx.stage65.split(" ")[0])}</dd><dt>Under 15</dt><dd>${fmtN(cx.pop014)}%</dd><dt>Births per woman</dt><dd>${fmtN(cx.tfr, 2)}</dd><dt>GDP per person, PPP</dt><dd>${cx.gdp_ppp ? "$" + Math.round(cx.gdp_ppp).toLocaleString() : "–"}</dd>${CPT[CMP.th] && CPT[CMP.th].exposure && !CMP.th.startsWith("t:") ? `<dt title="${esc(CPT[CMP.th].exposure_label || "")}">${esc(CPT[CMP.th].short || "Exposure")}</dt><dd>${cx[CPT[CMP.th].exposure] == null ? "–" : fmtN(cx[CPT[CMP.th].exposure], 2)}</dd>` : ""}${sc !== undefined ? `<dt>Strength on the theme</dt><dd>${fmtN(sc, 0)}</dd>` : ""}</dl><div class="tag">Policy twins: ${esc(tw)}</div>` : "";
+    return { k: fmtPct(stat[c].sh), h: CTY[c].name, kl: `${t.length.toLocaleString()} responses on the theme${sc !== undefined ? ` · strength ${fmtN(sc, 0)} of 100` : ""}`,
+      t: () => `<div class="cpx"><h4>${esc(CTY[c].name)} <span class="muted" style="font-weight:400">· ${esc(CTY[c].region)} · ${esc(grpTag(c))}</span></h4>
+        <div>${ctx}</div>
+        <div><dl><dt>Responses on the theme</dt><dd>${t.length.toLocaleString()} · ${fmtPct(t.length / (a.length || 1))}</dd><dt class="muted">by source</dt><dd class="muted">${srcN}</dd>
+          <dt>High urgency</dt><dd>${nat.length ? fmtPct(hi / nn) : "–"}</dd><dt>Quantified target</dt><dd>${nat.length ? fmtPct(qt / nn) : "–"}</dd></dl>
+          <div class="tag">${docs[c].on.length} documents, ${docs[c].on.length ? Math.min(...docs[c].on.map(i => PLN[i].start)) + "–" + Math.max(...docs[c].on.map(i => PLN[i].end)) : "none"}</div></div>
+        <div>${nat.length ? `<div class="cp-ori">${ori.map(([k, n]) => `<i style="width:${100 * n / nn}%;background:${ORIC[k]}" title="${k}: ${n}"></i>`).join("")}</div>
+          <div class="tag">${ori.map(([k, n]) => `${k} ${fmtPct(n / nn)}`).join(" · ")}</div>` : `<div class="tag">no national-plan response on this theme</div>`}</div></div>` };
+  });
+  { const thS = thName.replace(/^[^:]+: /, "").toLowerCase(), tl = [], nmc = c => esc(CTY[c].name);
+    const best = f => cs.filter(c => f(stat[c]) != null).sort((p, q) => f(stat[q]) - f(stat[p]))[0];
+    let c = best(x => x.sh); if (c !== undefined) tl.push([fmtPct(stat[c].sh), `of ${nmc(c)}'s responses are on ${esc(thS)}, the highest share here`, "", "gold"]);
+    c = best(x => x.sc); if (c !== undefined) tl.push([fmtN(stat[c].sc, 0), `of 100: ${nmc(c)} is the strongest on it here`, "", "gold"]);
+    c = best(x => x.tr); if (c !== undefined) tl.push([fmtPct(stat[c].tr), `of ${nmc(c)}'s national-plan responses on it are transformative, the most here`, "", ""]);
+    c = best(x => x.qt); if (c !== undefined) tl.push([fmtPct(stat[c].qt), `of ${nmc(c)}'s carry a quantified target, the most here`, "", ""]);
+    tl.push([String(nOn), `documents in view, in force ${CMP.y0}–${CMP.y1}`, "", ""]);
+    tl.push([cs.reduce((t, k) => t + stat[k].n, 0).toLocaleString(), `responses on the theme across ${cs.length} ${cs.length === 1 ? "country" : "countries"}`, "", ""]);
+    drawTop("top-cmp", `Key messages · ${thName} · ${cs.map(k => CTY[k].name).join(", ")}`, cards, cs.length ? tl : []); }
+  cpIndices(cs);
   cpStrength(cs); cpTimeline(cs, test); cpStrengths(cs);
   // framework families by country
   const sh = (c, f) => th[c].length ? th[c].filter(f).length / th[c].length : 0;
@@ -3031,7 +3247,7 @@ function refresh() {
   document.querySelectorAll("#lay [data-lay]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lay === LAYOUT));
   if (cm) { if ($("#ctable").parentElement !== $("#side")) $("#side").insertBefore($("#ctable"), $("#panel")); setSide(SIDE); }
   else { if ($("#ctable").parentElement === $("#side")) $(".main").after($("#ctable")); $("#panel").hidden = false; LES = null; state.hl = null; }
-  drawLessons();
+  drawLessons(); drawTopMain(); drawIndMain();
   $("#dt-un").hidden = !un; $("#dt-intro").hidden = un;
   if (un) { state.q = ""; $("#q").value = ""; state.risk = null; state.sel = state.lv = state.h = state.d = null; }
   $("#worldbar").hidden = !w; $("#ctrybar").hidden = w;
