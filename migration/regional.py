@@ -259,7 +259,12 @@ def ind_mean(cs):
 
 
 out["indices"] = {"world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},
-                  "countries": {c: {k: v for k, v in ind_c[c].items() if k not in ("pri", "aln_sub", "aln_grp")} for c in cty}}
+                  # each country carries its own drill-down too (the country explorer shows the same four cards)
+                  "countries": {c: {**ind_c[c], "sub": {k: round(v, 4) for k, v in prof[c]["sub"].items()},
+                                    "grp": {k: round(v, 4) for k, v in prof[c]["grp"].items()},
+                                    "aln_sub": {k: [round(v[0], 3), round(v[1], 4), v[2]] for k, v in ind_c[c]["aln_sub"].items()},
+                                    "aln_grp": {k: [round(v[0], 3), round(v[1], 4), v[2]] for k, v in ind_c[c]["aln_grp"].items()}}
+                                for c in cty}}
 
 # coverage and comparability, per country
 cov = []

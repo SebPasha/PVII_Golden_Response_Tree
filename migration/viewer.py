@@ -242,6 +242,33 @@ if os.path.exists(_cp):
 else:
     data["compare"] = None
 
+# step K (k_run.py): the key messages the model wrote for a plan, where it has been run; the country explorer shows
+# them in place of the ones assembled from the data. Evidence ids become the responses' names.
+data["kmsg"] = {}
+_km = os.path.join(HERE, "key_messages", "out", "key_messages.json")
+if os.path.exists(_km):
+    for _pid, _x in json.load(open(_km, encoding="utf-8")).items():
+        _k = _x.get("k") or {}
+        if not _k.get("messages"):
+            continue
+        _nm = {s_["id"]: s_["name"] for c_ in _x.get("chains", []) for s_ in c_.get("strategies", [])}
+
+        def _ev(xs):
+            out = []
+            for e in xs or []:
+                m = re.match(r"^(.*) \[[^\]]+\]$", e)
+                out.append(_nm.get(e) or (m.group(1) if m else e))
+            return out
+        data["kmsg"][_x["slug"]] = {
+            "plan": _pid, "title": _x.get("title", ""), "period": _x.get("period", ""), "n": _x.get("strategies"),
+            "summary": _k.get("summary", ""),
+            "messages": [{**{f: m.get(f) for f in ("title", "objective", "sentence", "risks", "advantage", "pressures", "families", "levers",
+                                                   "instruments", "targets", "gap", "card", "share")}, "evidence": _ev(m.get("evidence"))}
+                         for m in _k["messages"]],
+            "adv": [{"a": a.get("advantage", ""), "ev": _ev(a.get("evidence"))} for a in _k.get("comparative_advantages", [])],
+            "opp": [{"m": o.get("megatrend", ""), "o": o.get("opportunity", "")} for o in _k.get("opportunities", [])],
+            "check": _k.get("to_check", [])}
+
 template = open(os.path.join(HERE, "viewer_template.html"), encoding="utf-8").read()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 html = template.replace("/*TREE_DATA*/null", blob)
