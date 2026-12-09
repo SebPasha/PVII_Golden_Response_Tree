@@ -75,6 +75,11 @@ def live(r):
     r["reason"] = (r.get("reason", "") + " [" + why + "]").strip()
 
 
+# countries kept off the platform by decision: slug -> why (keys starting with _ are notes)
+_xc = os.path.join(os.path.dirname(os.path.abspath(__file__)), "excluded_countries.json")
+XC = {k for k in json.load(open(_xc, encoding="utf-8")) if not k.startswith("_")} if os.path.exists(_xc) else set()
+
+
 def plan_folders(paths):
     for p in paths:
         for d, _, files in os.walk(p):
@@ -100,6 +105,9 @@ def main():
         rows = {r["row_id"]: r for r in read(os.path.join(d, "strategy_rows.csv"))}
         s0 = st[0]
         slug, typ = s0["slug"], s0["doc_type"]
+        if slug in XC:   # kept off the platform by decision (excluded_countries.json); the source files stay
+            print("left out (excluded_countries.json): %s" % d)
+            continue
         rf = next((p for p in (os.path.join(d, "region.txt"), os.path.join(d, "..", "region.txt")) if os.path.exists(p)), "")
         reg = REGION.get(slug) or region or (open(rf, encoding="utf-8").read().strip() if rf else "")
         if reg not in REGIONS:

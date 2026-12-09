@@ -1,0 +1,3969 @@
+{
+ "plan": "brazil_ndp_2024-2027",
+ "country": "Brazil",
+ "slug": "brazil",
+ "title": "Plano Plurianual 2024-2027",
+ "region": "Latin America and the Caribbean",
+ "period": "2024-2027",
+ "doc_type": "ndp",
+ "strategies": 121,
+ "mentions": 720,
+ "on_a_lever": 69,
+ "objectives": {
+  "Governance": 15,
+  "Not placed": 29,
+  "Wellbeing": 46,
+  "Growth": 31
+ },
+ "budget_years": [
+  "2017",
+  "2021",
+  "2024"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 85,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s4",
+     "name": "Cultural diversity, heritage and creative economy promotion",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s15",
+     "name": "Sports and physical activity promotion",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Sports programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s107",
+     "name": "Promotion and Protection of Human Rights, Memory, and Access to Documentation",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Human rights programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s42",
+     "name": "Postal service universalization and logistics modernization",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Public service provision (Organisation)",
+     "target": "Telecommunications and postal sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s88",
+     "name": "Social Assistance Services, Benefits, and SUAS Management",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Social assistance services (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s26",
+     "name": "International cooperation and consular protection",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Consular services provision (Organisation)",
+     "target": "Diaspora and citizens abroad",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s120",
+     "name": "Management of Coastal, Marine, and Antarctic Spaces and Research",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s28",
+     "name": "Social inclusion and equal access to rights",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Social inclusion programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s41",
+     "name": "National sovereignty, defence and secure strategic communications",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s44",
+     "name": "Space sector autonomy and application development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Space infrastructure programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s92",
+     "name": "Youth Rights, Participation, and Empowerment",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Youth services and facilities (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s100",
+     "name": "Black Youth Rights, Protection, and Inclusion",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Rights access programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s118",
+     "name": "Development of Armed Forces Capabilities",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Military capability development (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [
+      "Democratic Backsliding",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s32",
+     "name": "Sustainable mining development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Mining regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s73",
+     "name": "Justice Asset Management and International Legal Cooperation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Asset management system (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     17
+    ],
+    [
+     "Increased Polarisation",
+     14
+    ],
+    [
+     "Technological Change",
+     8
+    ],
+    [
+     "Shifts in Globalisation",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Resource and Energy Pressures",
+     4
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Sports programme (Organisation)",
+     11
+    ],
+    [
+     "Information campaign (Information)",
+     10
+    ],
+    [
+     "Human rights programme (Organisation)",
+     10
+    ],
+    [
+     "Public service provision (Organisation)",
+     5
+    ],
+    [
+     "Social assistance services (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     64
+    ],
+    [
+     "Information",
+     16
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     12
+    ],
+    [
+     "Local communities",
+     10
+    ],
+    [
+     "Youth",
+     6
+    ],
+    [
+     "Telecommunications and postal sector",
+     5
+    ],
+    [
+     "Armed forces and security sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.118
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s6",
+     "name": "Basic education access and quality improvement",
+     "mentions": 25,
+     "lever": "",
+     "instrument": "Education service expansion (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s69",
+     "name": "Higher Education Access, Quality, and Regulation",
+     "mentions": 6,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s70",
+     "name": "Advanced Training, Internationalization, and Innovation in Higher Education",
+     "mentions": 6,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility expansion (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s7",
+     "name": "Secondary, technical and higher education quality improvement",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Education services (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s67",
+     "name": "Digital Inclusion and Connectivity in Basic Education",
+     "mentions": 2,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Training programme (Organisation)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     12
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Education service expansion (Organisation)",
+     25
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Facility expansion (Organisation)",
+     6
+    ],
+    [
+     "Education services (Organisation)",
+     4
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     37
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     35
+    ],
+    [
+     "Universities and higher education institutions",
+     6
+    ],
+    [
+     "Education sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 47.33,
+    "2021": 22.94,
+    "2024": 82.88
+   },
+   "share": 0.06
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 39,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s5",
+     "name": "Primary health care and strengthening of the Unified Health System",
+     "mentions": 17,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Primary health care services (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s80",
+     "name": "Health System Governance, Digital Health, and Equity Management",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s78",
+     "name": "Specialized Health Care Expansion",
+     "mentions": 6,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Specialised health services (Organisation)",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s77",
+     "name": "Pharmaceutical Assistance and Access to Medicines",
+     "mentions": 5,
+     "lever": "Procurement, pricing, regulation and supply of medicines",
+     "instrument": "Pharmaceutical services (Organisation)",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s72",
+     "name": "Care, Reception, and Prevention for Alcohol and Drug Use",
+     "mentions": 3,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s81",
+     "name": "Indigenous Health and Environmental Sanitation",
+     "mentions": 1,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Health services provision (Organisation)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     24
+    ],
+    [
+     "LV-045 Procurement, pricing, regulation and supply of medicines",
+     5
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Primary health care services (Organisation)",
+     17
+    ],
+    [
+     "Information system or platform",
+     7
+    ],
+    [
+     "Specialised health services (Organisation)",
+     6
+    ],
+    [
+     "Pharmaceutical services (Organisation)",
+     5
+    ],
+    [
+     "Information campaign (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     29
+    ],
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     20
+    ],
+    [
+     "Patients",
+     11
+    ],
+    [
+     "Health sector",
+     7
+    ],
+    [
+     "Indigenous peoples",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 125391786.06,
+    "2021": 144870072.7,
+    "2024": 232058534.45
+   },
+   "share": 0.054
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 37,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s21",
+     "name": "Equality and rights policies for women, racial groups, persons with disabilities, LGBTQIA+ people, children, youth and older persons",
+     "mentions": 20,
+     "lever": "",
+     "instrument": "Protection services programme (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s71",
+     "name": "Racial Equality and Anti-Racism Promotion",
+     "mentions": 8,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Anti-discrimination policy (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s96",
+     "name": "Women's Political Participation and Institutional Strengthening",
+     "mentions": 3,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "Women's policy agency (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s101",
+     "name": "Racial Equality in Health, Heritage, and International Cooperation",
+     "mentions": 3,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Health policy implementation (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s110",
+     "name": "Promotion of Racial Equality and Rights of Traditional Peoples",
+     "mentions": 3,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Anti-discrimination policy (Authority)",
+     "target": "Indigenous peoples",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-012 Policies that close gaps between identity groups",
+     14
+    ],
+    [
+     "LV-011 Quotas, reserved seats and leadership programmes",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     23
+    ],
+    [
+     "Democratic Backsliding",
+     20
+    ]
+   ],
+   "instruments": [
+    [
+     "Protection services programme (Organisation)",
+     20
+    ],
+    [
+     "Anti-discrimination policy (Authority)",
+     11
+    ],
+    [
+     "Women's policy agency (Organisation)",
+     3
+    ],
+    [
+     "Health policy implementation (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     26
+    ],
+    [
+     "Authority",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     20
+    ],
+    [
+     "Women and girls",
+     3
+    ],
+    [
+     "Indigenous peoples",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2017": 548661.55,
+    "2021": 642958.85,
+    "2024": 1510831.43
+   },
+   "share": 0.051
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 36,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s18",
+     "name": "Family farming, fisheries, aquaculture and agroecology strengthening",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "Smallholder farmers",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s39",
+     "name": "Agricultural health, inspection and biosecurity",
+     "mentions": 6,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s34",
+     "name": "Sustainable agricultural production and agribusiness modernization",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agricultural support programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s99",
+     "name": "Sustainable Fisheries and Aquaculture Development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Productive chain support programme (Organisation)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s36",
+     "name": "Rural credit, insurance and producer finance",
+     "mentions": 2,
+     "lever": "Input subsidies, credit and supply of seed and fertiliser",
+     "instrument": "Loan or guarantee",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     6
+    ],
+    [
+     "LV-149 Input subsidies, credit and supply of seed and fertiliser",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     33
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     28
+    ],
+    [
+     "Biodiversity Loss",
+     22
+    ],
+    [
+     "Pandemics",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     22
+    ],
+    [
+     "Agricultural support programme (Organisation)",
+     3
+    ],
+    [
+     "Productive chain support programme (Organisation)",
+     3
+    ],
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     22
+    ],
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Smallholder farmers",
+     22
+    ],
+    [
+     "Agriculture sector",
+     11
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2017": 31.39,
+    "2021": 17.31,
+    "2024": 350754.48
+   },
+   "share": 0.05
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 34,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s3",
+     "name": "State capacity, administrative modernization and service management",
+     "mentions": 34,
+     "lever": "",
+     "instrument": "Administrative reform programme (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Administrative reform programme (Organisation)",
+     34
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     34
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     34
+    ]
+   ],
+   "budget_bn": {
+    "2017": 243.08,
+    "2021": 307.56,
+    "2024": 559.25
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s9",
+     "name": "Science, technology and innovation system strengthening",
+     "mentions": 17,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s43",
+     "name": "Nuclear technology, fuel cycle and radiological security",
+     "mentions": 6,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s79",
+     "name": "Health Research, Innovation, and the Health Economic-Industrial Complex",
+     "mentions": 6,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s54",
+     "name": "Quality infrastructure and standards for competitiveness",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-114 R&D funding, public and private",
+     23
+    ],
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     23
+    ],
+    [
+     "Resource and Energy Pressures",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     29
+    ],
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     29
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2017": 4.07,
+    "2021": 3.11,
+    "2024": 10.89
+   },
+   "share": 0.042
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s30",
+     "name": "Digital connectivity and digital economy expansion",
+     "mentions": 15,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s11",
+     "name": "Multimodal logistics and transport efficiency",
+     "mentions": 7,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Logistics and freight",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s58",
+     "name": "Road transport infrastructure maintenance, expansion and concessions",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s59",
+     "name": "Road Network Expansion and Road Safety Improvement",
+     "mentions": 2,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s60",
+     "name": "Rail Transport Modernization and Land Regularization",
+     "mentions": 2,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Rail infrastructure and services (Organisation)",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     15
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     15
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     22
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Rail infrastructure and services (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     24
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Logistics and freight",
+     7
+    ],
+    [
+     "Road sector",
+     6
+    ],
+    [
+     "Rail sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 27350402.88,
+    "2021": 16724479.11,
+    "2024": 59803106.13
+   },
+   "share": 0.042
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s1",
+     "name": "Participatory Democracy, Transparency, and Social Oversight",
+     "mentions": 20,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Information disclosure (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s25",
+     "name": "Participatory planning, budgeting and policy evaluation",
+     "mentions": 7,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Participatory planning process (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s95",
+     "name": "Urban Periphery Inclusion and Participation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Integrated service programme (Organisation)",
+     "target": "Informal settlements",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     27
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     20
+    ],
+    [
+     "Increased Polarisation",
+     20
+    ]
+   ],
+   "instruments": [
+    [
+     "Information disclosure (Information)",
+     20
+    ],
+    [
+     "Participatory planning process (Information)",
+     7
+    ],
+    [
+     "Integrated service programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     27
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Informal settlements",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.07
+   },
+   "share": 0.04
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s35",
+     "name": "Neo-industrialization, enterprise innovation and decarbonization",
+     "mentions": 17,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy (Money)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Climate Change",
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s12",
+     "name": "Export diversification and trade integration",
+     "mentions": 12,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Trade promotion programme (Organisation)",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     17
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     29
+    ],
+    [
+     "Climate Change",
+     17
+    ],
+    [
+     "Technological Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     17
+    ],
+    [
+     "Trade promotion programme (Organisation)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     17
+    ],
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     17
+    ],
+    [
+     "Exporters",
+     12
+    ]
+   ],
+   "budget_bn": {
+    "2017": 2885784.67,
+    "2021": 2506025.44,
+    "2024": 2944511.56
+   },
+   "share": 0.04
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s22",
+     "name": "Indigenous, Quilombola and traditional peoples' rights and territorial protection",
+     "mentions": 24,
+     "lever": "",
+     "instrument": "Land rights protection (Authority)",
+     "target": "Indigenous peoples",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s93",
+     "name": "Land Governance, Agrarian Reform, and Rural Settlements",
+     "mentions": 2,
+     "lever": "Land redistribution, agrarian reform and land taxation for equity",
+     "instrument": "Land titling programme (Authority)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-169 Land redistribution, agrarian reform and land taxation for equity",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ],
+    [
+     "Biodiversity Loss",
+     24
+    ],
+    [
+     "Climate Change",
+     24
+    ]
+   ],
+   "instruments": [
+    [
+     "Land rights protection (Authority)",
+     24
+    ],
+    [
+     "Land titling programme (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     26
+    ]
+   ],
+   "targets": [
+    [
+     "Indigenous peoples",
+     24
+    ],
+    [
+     "Rural areas",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 7727682.93,
+    "2021": 6852213.48,
+    "2024": 6135705.58
+   },
+   "share": 0.036
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s10",
+     "name": "Renewable energy expansion and energy efficiency",
+     "mentions": 16,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Energy infrastructure investment (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s24",
+     "name": "Climate policy mainstreaming and ecological transformation planning",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     24
+    ],
+    [
+     "Resource and Energy Pressures",
+     16
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Energy infrastructure investment (Organisation)",
+     16
+    ],
+    [
+     "Plan or strategy (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2017": 0.13,
+    "2021": 0.34
+   },
+   "share": 0.033
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s13",
+     "name": "Business environment improvement and productive linkages",
+     "mentions": 18,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Business environment reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s37",
+     "name": "Sustainable forest management and forest-based value chains",
+     "mentions": 5,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Technical assistance programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     23
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Business environment reform (Authority)",
+     18
+    ],
+    [
+     "Technical assistance programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     18
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s16",
+     "name": "Citizen-centered public security",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Policing programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Increased Polarisation",
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s20",
+     "name": "Access to justice and justice system modernization",
+     "mentions": 8,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Justice system reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s75",
+     "name": "Penal Policy, Alternatives, and Social Reintegration",
+     "mentions": 2,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Reintegration programme (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s108",
+     "name": "Protection of Victims, Witnesses, and Human Rights Defenders",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Protection programme (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s109",
+     "name": "Improving Access to Justice and Rights Protection",
+     "mentions": 1,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Justice services provision (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     9
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     12
+    ],
+    [
+     "Increased Polarisation",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Policing programme (Organisation)",
+     10
+    ],
+    [
+     "Justice system reform (Organisation)",
+     8
+    ],
+    [
+     "Reintegration programme (Organisation)",
+     2
+    ],
+    [
+     "Protection programme (Organisation)",
+     2
+    ],
+    [
+     "Justice services provision (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     23
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     2
+    ],
+    [
+     "Victims and survivors",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2021": 3.1,
+    "2024": 5.69
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s17",
+     "name": "Productive inclusion and income generation for poor and vulnerable populations",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Employment support programme (Organisation)",
+     "target": "Vulnerable households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s40",
+     "name": "Employment promotion, labor market inclusion and labor information",
+     "mentions": 2,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Employment programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Employment support programme (Organisation)",
+     21
+    ],
+    [
+     "Employment programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     23
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable households",
+     21
+    ]
+   ],
+   "budget_bn": {
+    "2021": 0.03,
+    "2024": 78.58
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s8",
+     "name": "Social security inclusion and pension system strengthening",
+     "mentions": 13,
+     "lever": "Extend pensions and health insurance to informal workers",
+     "instrument": "Social insurance (Money)",
+     "target": "Informal workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s94",
+     "name": "National Care Policy and Shared Care Provision",
+     "mentions": 4,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Care services provision (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s45",
+     "name": "Labor rights enforcement and collective bargaining",
+     "mentions": 2,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Workers",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s98",
+     "name": "Women's Economic Autonomy and Labor Rights",
+     "mentions": 2,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Labour rights regulation (Authority)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-007 Extend pensions and health insurance to informal workers",
+     13
+    ],
+    [
+     "LV-005 Collective bargaining rights, labour standards and their enforcement",
+     4
+    ],
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     13
+    ],
+    [
+     "Increased Polarisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Social insurance (Money)",
+     13
+    ],
+    [
+     "Care services provision (Organisation)",
+     4
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ],
+    [
+     "Labour rights regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     13
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Informal workers",
+     13
+    ],
+    [
+     "Workers",
+     2
+    ],
+    [
+     "Women and girls",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 83375267.31,
+    "2021": 83349242.27,
+    "2024": 110264194.36
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s23",
+     "name": "Women's Protection, Care, and Equality",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Women's protection programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s97",
+     "name": "Prevention of Violence Against Women and Protection Services",
+     "mentions": 4,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Coordinating body (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s106",
+     "name": "Child and Adolescent Rights, Protection, and Violence Prevention",
+     "mentions": 4,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Child protection programme (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s74",
+     "name": "Child Protection in Digital and Media Environments",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Content classification regulation (Authority)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     4
+    ],
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Women's protection programme (Organisation)",
+     11
+    ],
+    [
+     "Coordinating body (Organisation)",
+     4
+    ],
+    [
+     "Child protection programme (Organisation)",
+     4
+    ],
+    [
+     "Content classification regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     15
+    ],
+    [
+     "Children",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2017": 0.17,
+    "2024": 0.32
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s14",
+     "name": "Disaster risk reduction and climate adaptation preparedness",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "Emergency preparedness programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     19
+    ]
+   ],
+   "instruments": [
+    [
+     "Emergency preparedness programme (Organisation)",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 10.5
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s51",
+     "name": "Affordable housing and housing system strengthening",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Affordable housing programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s52",
+     "name": "Basic sanitation expansion and urban environmental services",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s104",
+     "name": "Policies and Housing Support for People Experiencing Homelessness",
+     "mentions": 4,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Intersectoral support programme (Organisation)",
+     "target": "Homeless and landless households",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s89",
+     "name": "Water Security and Rural Water Access",
+     "mentions": 2,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Rural water infrastructure (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     11
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Affordable housing programme (Organisation)",
+     7
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Intersectoral support programme (Organisation)",
+     4
+    ],
+    [
+     "Rural water infrastructure (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     6
+    ],
+    [
+     "Homeless and landless households",
+     4
+    ],
+    [
+     "Rural areas",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 9.1,
+    "2021": 1.51,
+    "2024": 15.83
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s38",
+     "name": "Environmental conservation, restoration and pollution control",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Protected areas management (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s121",
+     "name": "Conservation, Restoration, and Expansion of Protected Areas and Native Vegetation",
+     "mentions": 3,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Protected areas management (Organisation)",
+     "target": "Protected areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s76",
+     "name": "Environmental Enforcement and Cybercrime Response in Public Security",
+     "mentions": 2,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s116",
+     "name": "Integrated Information Support for Amazon Protection",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     15
+    ],
+    [
+     "Climate Change",
+     15
+    ],
+    [
+     "Biodiversity Loss",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Protected areas management (Organisation)",
+     14
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Authority",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Protected areas",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2017": 3528293.04,
+    "2021": 3063064.86,
+    "2024": 14106424.91
+   },
+   "share": 0.024
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s2",
+     "name": "Public sector digital transformation and data-driven government",
+     "mentions": 15,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Digital government programme (Organisation)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     15
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Digital government programme (Organisation)",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s19",
+     "name": "Integrated urban development for sustainable and creative cities",
+     "mentions": 10,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Cities",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s50",
+     "name": "Sustainable urban mobility and municipal transport planning",
+     "mentions": 4,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Transport planning (Information)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s112",
+     "name": "Integrated Urban Investment in Mobility, Housing, Sanitation, and Social Infrastructure",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     10
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     15
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     10
+    ],
+    [
+     "Transport planning (Information)",
+     4
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Cities",
+     10
+    ],
+    [
+     "Urban areas",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2017": 15151139.02,
+    "2021": 1682843.16,
+    "2024": 22049059.93
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s68",
+     "name": "Vocational and Technological Education Expansion and Quality",
+     "mentions": 9,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Vocational education services (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Vocational education services (Organisation)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2021": 2.37,
+    "2024": 4.09
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s27",
+     "name": "Federative cooperation and intergovernmental coordination",
+     "mentions": 5,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s113",
+     "name": "Cooperation for National Development",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s91",
+     "name": "Food Security Governance and Monitoring",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     7
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s57",
+     "name": "Ports, waterways and maritime infrastructure development",
+     "mentions": 6,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s56",
+     "name": "Civil aviation integration and regional airport expansion",
+     "mentions": 2,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Regional airport expansion (Organisation)",
+     "target": "Aviation sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     6
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Regional airport expansion (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Maritime and ports sector",
+     6
+    ],
+    [
+     "Aviation sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 10964454.66,
+    "2021": 10833062.68,
+    "2024": 13197203.46
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s31",
+     "name": "Water security and integrated water resources management",
+     "mentions": 7,
+     "lever": "Reservoirs, irrigation storage, small water sources and distribution",
+     "instrument": "Water infrastructure programme (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-083 Reservoirs, irrigation storage, small water sources and distribution",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Water infrastructure programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2017": 3.03,
+    "2021": 1.74,
+    "2024": 2.18
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s86",
+     "name": "Food and Nutrition Security and Hunger Reduction",
+     "mentions": 7,
+     "lever": "Food access and food price measures",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-028 Food access and food price measures",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2017": 0.78,
+    "2021": 0.51,
+    "2024": 5.19
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s102",
+     "name": "Disability Rights, Accessibility, and Inclusion Management",
+     "mentions": 5,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s48",
+     "name": "Citizen identification and public records modernization",
+     "mentions": 1,
+     "lever": "Civil registration, identity documents and one-stop registration",
+     "instrument": "Register",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     5
+    ],
+    [
+     "LV-009 Civil registration, identity documents and one-stop registration",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Register",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     5
+    ],
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 0.03,
+    "2021": 0.04,
+    "2024": 0.14
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s82",
+     "name": "Health Surveillance, Diagnostics, Immunization, and Emergency Preparedness",
+     "mentions": 6,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Information system or platform (Information)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2021": 8.64,
+    "2024": 13.47
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s33",
+     "name": "Fiscal and tax reform and compliance",
+     "mentions": 5,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Taxpayers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Taxpayers",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s46",
+     "name": "Regional development, territorial planning and reduction of regional inequalities",
+     "mentions": 5,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Regional development plan (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Regional development plan (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2017": 23607007.41,
+    "2021": 29270726.8,
+    "2024": 38388659.21
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s61",
+     "name": "Popular and Solidarity Economy Development",
+     "mentions": 4,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "Support programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Support programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s64",
+     "name": "Digital Financial Inclusion and Financial System Modernization",
+     "mentions": 4,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Information campaign (Information)",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.16
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s90",
+     "name": "Food Procurement, Stocks, and Commercialization from Family Farming",
+     "mentions": 4,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Public procurement programme (Organisation)",
+     "target": "Smallholder farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public procurement programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Smallholder farmers",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2017": 3132548.01,
+    "2021": 3851060.42,
+    "2024": 4140469.72
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s84",
+     "name": "Bolsa Família Income Support and Conditional Access to Services",
+     "mentions": 3,
+     "lever": "Cash transfers conditioned on school attendance or health visits",
+     "instrument": "Cash transfer",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-027 Cash transfers conditioned on school attendance or health visits",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2017": 661642450.29,
+    "2021": 819913554.92,
+    "2024": 1211670360.02
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s53",
+     "name": "Tourism destination development and inclusive tourism promotion",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Destination development programme (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Destination development programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2017": 0.73,
+    "2021": 0.28
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s62",
+     "name": "Media Literacy and Public Communication Inclusion",
+     "mentions": 2,
+     "lever": "Countering disinformation and media literacy",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-213 Countering disinformation and media literacy",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s85",
+     "name": "Cadastro Único Inclusion and Vulnerability Registration",
+     "mentions": 1,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Register",
+     "target": "Low-income households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "brazil_ndp_2024-2027#s87",
+     "name": "Social Development Data, Studies, and Information Systems",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-181 Build, digitise and maintain the registries",
+     1
+    ],
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Register",
+     1
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Low-income households",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 0.0,
+    "2021": 0.0
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "brazil_ndp_2024-2027#s65",
+     "name": "Integrity, Anti-Corruption, and ESG Transparency",
+     "mentions": 1,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2017": 985127.15,
+    "2021": 1142238.11,
+    "2024": 1379087.52
+   },
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 21,
+   "mentions": 176,
+   "families": [
+    [
+     "Smallholder productivity",
+     4
+    ],
+    [
+     "Urban systems",
+     3
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 2,
+   "mentions": 23,
+   "families": [
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 7,
+   "mentions": 70,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Land rights and land markets",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 16,
+   "mentions": 117,
+   "families": [
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Smallholder productivity",
+     2
+    ],
+    [
+     "Urban systems",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 14,
+   "mentions": 69,
+   "families": [
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Internal connectivity",
+     2
+    ],
+    [
+     "Urban systems",
+     2
+    ],
+    [
+     "Smallholder productivity",
+     2
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 36,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 9,
+   "mentions": 84,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 1,
+   "mentions": 13,
+   "families": [
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 8,
+   "mentions": 69,
+   "families": [
+    [
+     "Not on a lever family",
+     4
+    ],
+    [
+     "Personal security",
+     2
+    ],
+    [
+     "Participatory decision-making",
+     1
+    ],
+    [
+     "Exclusion from social and political spaces",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 8,
+   "mentions": 69,
+   "families": [
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Exclusion from social and political spaces",
+     2
+    ],
+    [
+     "Participatory decision-making",
+     1
+    ],
+    [
+     "Personal security",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Unified Health System platform",
+    "evidence": [
+     "Primary health care and strengthening of the Unified Health System [brazil_ndp_2024-2027#s5]",
+     "Health System Governance, Digital Health, and Equity Management [brazil_ndp_2024-2027#s80]"
+    ]
+   },
+   {
+    "advantage": "Large higher education and research base",
+    "evidence": [
+     "Higher Education Access, Quality, and Regulation [brazil_ndp_2024-2027#s69]",
+     "Advanced Training, Internationalization, and Innovation in Higher Education [brazil_ndp_2024-2027#s70]",
+     "Science, technology and innovation system strengthening [brazil_ndp_2024-2027#s9]"
+    ]
+   },
+   {
+    "advantage": "Family farming, fisheries and aquaculture base",
+    "evidence": [
+     "Family farming, fisheries, aquaculture and agroecology strengthening [brazil_ndp_2024-2027#s18]",
+     "Sustainable Fisheries and Aquaculture Development [brazil_ndp_2024-2027#s99]"
+    ]
+   },
+   {
+    "advantage": "Renewable energy potential",
+    "evidence": [
+     "Renewable energy expansion and energy efficiency [brazil_ndp_2024-2027#s10]"
+    ]
+   },
+   {
+    "advantage": "Industrial and export base that can be upgraded",
+    "evidence": [
+     "Neo-industrialization, enterprise innovation and decarbonization [brazil_ndp_2024-2027#s35]",
+     "Export diversification and trade integration [brazil_ndp_2024-2027#s12]",
+     "Business environment improvement and productive linkages [brazil_ndp_2024-2027#s13]"
+    ]
+   },
+   {
+    "advantage": "Indigenous, Quilombola and traditional territories and forest assets",
+    "evidence": [
+     "Indigenous, Quilombola and traditional peoples' rights and territorial protection [brazil_ndp_2024-2027#s22]",
+     "Sustainable forest management and forest-based value chains [brazil_ndp_2024-2027#s37]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate transition to expand renewable energy, improve efficiency, decarbonize industry, strengthen agroecology and build forest-based value chains.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s10",
+     "brazil_ndp_2024-2027#s35",
+     "brazil_ndp_2024-2027#s18",
+     "brazil_ndp_2024-2027#s37"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Turn biodiversity protection into territorial protection and sustainable forest and aquatic production opportunities.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s22",
+     "brazil_ndp_2024-2027#s37",
+     "brazil_ndp_2024-2027#s18",
+     "brazil_ndp_2024-2027#s99"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Reduce energy and resource pressure through renewable energy, efficiency, industrial upgrading and more efficient logistics.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s10",
+     "brazil_ndp_2024-2027#s35",
+     "brazil_ndp_2024-2027#s11",
+     "brazil_ndp_2024-2027#s34"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use trade shifts to diversify exports, deepen trade integration and back neo-industrialization.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s12",
+     "brazil_ndp_2024-2027#s35"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digitalisation and research to expand connectivity, modernize industry and strengthen science and higher education.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s30",
+     "brazil_ndp_2024-2027#s9",
+     "brazil_ndp_2024-2027#s35",
+     "brazil_ndp_2024-2027#s70"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Schools, universities and skills",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and education quality pressures, and building on a large higher education and research base, Brazil works through schooling and higher education to Wellbeing, using education service expansion, regulation, facilities and training for students, universities and the education sector.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "education access and quality",
+    "advantage": "Large higher education and research base",
+    "families": [
+     "F-11"
+    ],
+    "levers": [
+     "LV-058",
+     "LV-053"
+    ],
+    "instruments": [
+     "education service expansion (Organisation)",
+     "law or regulation (Authority)",
+     "facility expansion (Organisation)",
+     "education services (Organisation)",
+     "training programme (Organisation)"
+    ],
+    "targets": [
+     "Students",
+     "Universities and higher education institutions",
+     "Education sector"
+    ],
+    "gap": "The family has a large 2024 budget, but its technological change response is concentrated in a few strategies and digital inclusion appears only lightly.",
+    "card": "Brazil bets on better learning and stronger universities to raise capabilities and prepare people for a changing economy.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s6",
+     "brazil_ndp_2024-2027#s69",
+     "brazil_ndp_2024-2027#s70",
+     "brazil_ndp_2024-2027#s7",
+     "brazil_ndp_2024-2027#s67"
+    ],
+    "mentions": 43,
+    "share": 0.06
+   },
+   {
+    "title": "Health through SUS expansion",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics and health access pressures, and building on the Unified Health System platform, Brazil works through health security to Wellbeing, using primary care, specialised services, medicines, digital health systems and prevention campaigns for the general population, patients, the health sector and Indigenous peoples.",
+    "risks": [
+     "Pandemics"
+    ],
+    "pressures": "unequal access to health care and medicines",
+    "advantage": "Unified Health System platform",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-045",
+     "LV-049"
+    ],
+    "instruments": [
+     "primary health care services (Organisation)",
+     "specialised health services (Organisation)",
+     "pharmaceutical services (Organisation)",
+     "information system or platform",
+     "information campaign (Information)"
+    ],
+    "targets": [
+     "General population",
+     "Patients",
+     "Health sector",
+     "Indigenous peoples"
+    ],
+    "gap": "Pandemics are addressed strongly, but climate-linked health risks are not named in this family despite climate-heavy coverage elsewhere in the plan.",
+    "card": "Brazil bets on stronger SUS services and medicines access to protect health security and widen equitable care.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s5",
+     "brazil_ndp_2024-2027#s80",
+     "brazil_ndp_2024-2027#s78",
+     "brazil_ndp_2024-2027#s77",
+     "brazil_ndp_2024-2027#s81"
+    ],
+    "mentions": 39,
+    "share": 0.054
+   },
+   {
+    "title": "Rights and inclusion restored",
+    "objective": "Wellbeing",
+    "sentence": "Facing democratic backsliding and increased polarisation, and building on Brazil's rights institutions, Brazil works through gap-closing equality policies to Wellbeing, using protection services, anti-discrimination rules, women's institutions and targeted health implementation for women, racial groups, Indigenous peoples and other marginalised groups.",
+    "risks": [
+     "Democratic Backsliding",
+     "Increased Polarisation"
+    ],
+    "pressures": "exclusion from social and political spaces",
+    "advantage": "Brazil's rights institutions",
+    "families": [
+     "F-03"
+    ],
+    "levers": [
+     "LV-012",
+     "LV-011"
+    ],
+    "instruments": [
+     "protection services programme (Organisation)",
+     "anti-discrimination policy (Authority)",
+     "women's policy agency (Organisation)",
+     "health policy implementation (Organisation)"
+    ],
+    "targets": [
+     "Vulnerable and marginalised groups",
+     "Women and girls",
+     "Indigenous peoples"
+    ],
+    "gap": "The family names vulnerable groups clearly, but the budget shown is small relative to the breadth of groups and ambitions covered.",
+    "card": "Brazil bets on equality and anti-discrimination policies to widen voice, protection and access to rights.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s21",
+     "brazil_ndp_2024-2027#s71",
+     "brazil_ndp_2024-2027#s96",
+     "brazil_ndp_2024-2027#s110"
+    ],
+    "mentions": 37,
+    "share": 0.051
+   },
+   {
+    "title": "Climate-smart family farming",
+    "objective": "Growth",
+    "sentence": "Facing climate change, environmental degradation, biodiversity loss and resource pressures, and building on a strong family farming, fisheries and aquaculture base, Brazil works through smallholder productivity to Growth, using subsidies, agricultural support, value-chain support and rural finance for smallholders, agriculture, fisheries and aquaculture.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Pandemics",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "low productivity and vulnerability in rural livelihoods",
+    "advantage": "Family farming, fisheries and aquaculture base",
+    "families": [
+     "F-32"
+    ],
+    "levers": [
+     "LV-153",
+     "LV-149"
+    ],
+    "instruments": [
+     "subsidy (Money)",
+     "agricultural support programme (Organisation)",
+     "productive chain support programme (Organisation)",
+     "loan or guarantee"
+    ],
+    "targets": [
+     "Smallholder farmers",
+     "Agriculture sector",
+     "Fisheries and aquaculture sector"
+    ],
+    "gap": "The family responds to multiple environmental risks, but adaptation is carried mainly through support programmes rather than clearer rule changes on land, water or resource use.",
+    "card": "Brazil bets on family farming and agroecology to protect rural incomes while adapting production to environmental stress.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s18",
+     "brazil_ndp_2024-2027#s39",
+     "brazil_ndp_2024-2027#s34",
+     "brazil_ndp_2024-2027#s36",
+     "brazil_ndp_2024-2027#s99"
+    ],
+    "mentions": 36,
+    "share": 0.05
+   },
+   {
+    "title": "State capacity and participation",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding, increased polarisation and weak public management pressures, Brazil works through administrative modernization and participatory governance to Governance, using administrative reform, transparency, participatory planning and integrated services for government agencies and informal settlements.",
+    "risks": [
+     "Democratic Backsliding",
+     "Increased Polarisation"
+    ],
+    "pressures": "weak state capacity and distance between government and citizens",
+    "advantage": "",
+    "families": [
+     "F-50",
+     "F-47"
+    ],
+    "levers": [
+     "LV-189"
+    ],
+    "instruments": [
+     "administrative reform programme (Organisation)",
+     "information disclosure (Information)",
+     "participatory planning process (Information)",
+     "integrated service programme (Organisation)"
+    ],
+    "targets": [
+     "Government agencies",
+     "Informal settlements"
+    ],
+    "gap": "Participatory governance carries very little 2024 budget, and several instruments are informational where implementation power may also need money and rules.",
+    "card": "Brazil bets on a more capable state and more participation to rebuild trust and improve delivery.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s3",
+     "brazil_ndp_2024-2027#s1",
+     "brazil_ndp_2024-2027#s25",
+     "brazil_ndp_2024-2027#s95"
+    ],
+    "mentions": 63,
+    "share": 0.087
+   },
+   {
+    "title": "Industry, exports and digital links",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, technological change, climate change and resource pressures, and building on an industrial and export base that can be upgraded, Brazil works through industrial upgrading, export diversification and connectivity to Growth, using subsidies, trade promotion, digital networks and transport infrastructure for manufacturers, exporters and logistics sectors.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change",
+     "Climate Change",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "low competitiveness and logistics bottlenecks",
+    "advantage": "Industrial and export base that can be upgraded",
+    "families": [
+     "F-22",
+     "F-25",
+     "F-27",
+     "F-23"
+    ],
+    "levers": [
+     "LV-112",
+     "LV-111",
+     "LV-124",
+     "LV-133",
+     "LV-114",
+     "LV-118"
+    ],
+    "instruments": [
+     "subsidy (Money)",
+     "trade promotion programme (Organisation)",
+     "facility or network built (Organisation)",
+     "rail infrastructure and services (Organisation)",
+     "business environment reform (Authority)",
+     "technical assistance programme (Organisation)",
+     "research funding (Information)",
+     "standards"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Exporters",
+     "Logistics and freight",
+     "Road sector",
+     "Rail sector",
+     "Health sector"
+    ],
+    "gap": "Research funding is coded as Information, and the package says little about workers or places that may lose from industrial and trade restructuring.",
+    "card": "Brazil bets on reindustrialisation, export diversification and better connectivity to raise competitiveness in a changing world economy.",
+    "evidence": [
+     "brazil_ndp_2024-2027#s35",
+     "brazil_ndp_2024-2027#s12",
+     "brazil_ndp_2024-2027#s30",
+     "brazil_ndp_2024-2027#s11",
+     "brazil_ndp_2024-2027#s13"
+    ],
+    "mentions": 112,
+    "share": 0.156
+   }
+  ],
+  "summary": "Brazil's plan bets on rebuilding human capabilities and state legitimacy while using climate, technology and trade transitions to upgrade production. Across the plan, the strongest commitments combine expanded public services and rights protection with support for family farming, reindustrialisation, connectivity and participatory governance.",
+  "to_check": [
+   "Does the plan document explicitly describe the Unified Health System as a national strength or platform for resilience?",
+   "Does the plan document identify specific domestic education deficits, such as learning loss or dropout, that explain the weight on basic education?",
+   "Are there named flagship programmes or laws behind neo-industrialization and export diversification that should be linked to these strategies?",
+   "Does the plan specify how climate policy mainstreaming will be enforced across ministries and budgets?",
+   "Are there quantified targets for renewable energy expansion, energy efficiency or decarbonization in the plan text?",
+   "Does the plan explain why participatory governance has such a small 2024 budget despite high strategic weight?",
+   "Are there territorial priorities or regions singled out for logistics, digital connectivity or productive inclusion interventions?",
+   "Does the plan mention any response to Growing Populism, which is one of the eleven RHDR megatrends but has no strategy coverage here?"
+  ]
+ }
+}

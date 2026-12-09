@@ -129,7 +129,7 @@ header p { margin: 6px 0 0; color: var(--muted); max-width: 64ch }
 .storm:hover ellipse:not(.ring), .storm:focus-visible ellipse:not(.ring) { stroke: var(--gold); stroke-width: 1.2 }
 /* the oak: wood, crown, lobed leaves; families are the words, levers open on demand */
 .limb { stroke: none }
-.crown circle { pointer-events: none }
+.crown path { pointer-events: none }
 .leaf .lf { stroke-width: 1; stroke-linejoin: round }
 .leaf text { font-size: 12.5px; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round }
 .sel .lf { stroke: var(--gold) !important; stroke-width: 2.5 }
@@ -1130,8 +1130,7 @@ const gSky = el("g", { class: "sky" });
 // ground, crown and trunk: a broad oak
 el("ellipse", { cx: CX, cy: 966, rx: 430, ry: 20, fill: "var(--bark)", opacity: 0.1 });
 el("path", { d: `M${CX - 420},966 Q${CX},950 ${CX + 420},966`, fill: "none", stroke: "var(--line)", "stroke-width": 2 });
-el("defs", {}).innerHTML = '<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>';
-const gCrown = el("g", { class: "crown", filter: "url(#soft)" });
+const gCrown = el("g", { class: "crown" });
 el("path", { d: `M${CX - 96},966 C${CX - 60},952 ${CX - 44},925 ${CX - 46},880 C${CX - 50},830 ${CX - 34},790 ${CX - 38},750 C${CX - 40},${CY + 10} ${CX - 30},${CY - 12} ${CX - 14},${CY - 22} L${CX + 14},${CY - 22} C${CX + 30},${CY - 12} ${CX + 42},${CY + 10} ${CX + 40},750 C${CX + 36},790 ${CX + 52},830 ${CX + 48},880 C${CX + 46},925 ${CX + 62},952 ${CX + 96},966 Z`, fill: "var(--bark)" });
 [[-1, 150, 978], [1, 150, 978], [-1, 210, 970], [1, 205, 972], [-1, 100, 986], [1, 95, 988]].forEach(([sd, d, y]) => {
   const x0 = CX + sd * 40, x1 = CX + sd * d;
@@ -1193,22 +1192,19 @@ ORDER.forEach(([pc, sps]) => {
   pg.addEventListener("keydown", e => { if (e.key === "Enter") show({ p: pc }); });
 });
 
-// the crown: soft foliage masses behind the leaves, tinted by pillar
-{ let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
-  for (let a = A0 + 2; a >= A1 - 2; a -= 2.5) for (let j = 0; j < 2; j++) {
-    const [x, y] = pol(R_S + rnd() * (R_L - R_S + 10), a + (rnd() - 0.5) * 3);
-    el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (38 + rnd() * 30).toFixed(1), fill: "#7f9a52", "fill-opacity": 0.07 }, gCrown);
-  }
-  slots.forEach(sl => {
-    const pc = HPC0[sl.fid] || SP[F[sl.fid].subpillar_code].pillar, a = ang[sl.fid];
-    for (let j = 0; j < 4; j++) {
-      const [x, y] = pol(R_G + rnd() * (R_L - R_G + 10), a + (rnd() - 0.5) * 4);
-      el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (34 + rnd() * 30).toFixed(1), fill: PCOL[pc], "fill-opacity": 0.09 }, gCrown);
-    }
-    for (let j = 0; j < 2; j++) {
-      const [x, y] = pol(R_S + rnd() * (R_G - R_S), a + (rnd() - 0.5) * 5);
-      el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (40 + rnd() * 36).toFixed(1), fill: PCOL[pc], "fill-opacity": 0.06 }, gCrown);
-    }
+// the crown: one crisp canopy behind the leaves, a tint a pillar, scalloped at the rim and with no outline or blur
+// (9 Dec 2026, Sebastian: the blurred masses read as spray paint)
+{ const byP = {}; slots.forEach(sl => { const pc = HPC0[sl.fid] || SP[F[sl.fid].subpillar_code].pillar; (byP[pc] = byP[pc] || []).push(ang[sl.fid]); });
+  const pt = (r, a) => pol(r, a).map(v => (+v).toFixed(1)).join(",");
+  const rs = Object.entries(byP).map(([pc, as]) => ({ pc, hi: Math.max(...as), lo: Math.min(...as) })).sort((a, b) => b.hi - a.hi);
+  rs.forEach((x, i) => {   // neighbours meet halfway, so the three tints read as one crown
+    x.a0 = i ? (rs[i - 1].lo + x.hi) / 2 : x.hi + 3; x.a1 = i < rs.length - 1 ? (x.lo + rs[i + 1].hi) / 2 : x.lo - 3; });
+  rs.forEach(({ pc, a0: hi, a1: lo }) => {
+    const n = Math.max(3, Math.round((hi - lo) / 6.5)), st = (hi - lo) / n, Ro = R_L + 4, Ri = R_S + 6;
+    let d = `M${pt(Ro, hi)}`;
+    for (let i = 0; i < n; i++) { const b0 = hi - i * st, b1 = b0 - st; d += ` Q${pt(Ro + 18, (b0 + b1) / 2)} ${pt(Ro, b1)}`; }
+    for (let k = 0; k <= 24; k++) d += ` L${pt(Ri, lo + (hi - lo) * k / 24)}`;
+    el("path", { d: d + "Z", fill: PCOL[pc], "fill-opacity": 0.075 }, gCrown);
   });
 }
 
@@ -2597,7 +2593,7 @@ function kCards(K) {
   } }));
 }
 const kExtra = K => `<details class="more-txt top-more"><summary>Comparative advantages, megatrends as opportunities, and what to check</summary><div class="cols">
-    <div><b>Comparative advantages the plan builds on</b><ul>${K.adv.map(a => `<li>${esc(a.a)}</li>`).join("")}</ul></div>
+    <div><b>Comparative advantages the plan builds on</b><span class="muted"> (read from the plan's responses, not the document's own words)</span><ul>${K.adv.map(a => `<li>${esc(a.a)}</li>`).join("")}</ul></div>
     <div><b>Megatrends it treats as opportunities</b><ul>${K.opp.map(o => `<li><b>${esc(o.m)}:</b> ${esc(o.o)}</li>`).join("")}</ul></div>
     <div><b>To check in the plan</b><ul>${K.check.map(q => `<li>${esc(q)}</li>`).join("")}</ul></div></div></details>`;
 // the top of the mother tree and of the country explorer. A country opens on its latest national plan, the basis the
@@ -2607,6 +2603,13 @@ function drawTopMain() {
   if (mode === "country") {
     const c = CTY[ci], x = RGN.countries[c.name], K = (D.kmsg || {})[c.slug];
     const pi = x ? PLN.findIndex(p => p.id === x.plan_id) : -1, pre = !!x && (sel.size === C.plans.length || (sel.size === 1 && sel.has(pi)));
+    // step K was run on another plan than the latest: its messages show when that plan is the one picked
+    const ki = K ? PLN.findIndex(p => p.id === K.plan) : -1;
+    if (K && ki >= 0 && ki !== pi && sel.size === 1 && sel.has(ki)) {
+      const P = PLN[ki], A = allStats();
+      drawTop("top-main", `Key messages · ${c.name} · ${short(P.title || planLabel(P), 54)}, ${P.start === P.end ? P.start : P.start + "–" + P.end} · written by the model from the plan's responses (step K)`, kCards(K), kpiSet(viewStats(C.rows), A.st, "all countries"), K.summary, kExtra(K));
+      return;
+    }
     if (pre) {
       const reg = x.region, sc = RGN.scal;
       const top = x.mega.slice().sort((a, b) => b[1] - a[1])[0] || ["", 0];
@@ -2726,7 +2729,7 @@ function indHtml(id, o) {
 function drawIndices() {
   const I = RGN.indices; if (!I) { $("#regional .rg-ind").hidden = true; return; }
   const r = RGS.r, x = I.reg[r] || {}, w = I.world, cn = RGS.c;
-  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · <span class="me">blue: ${esc(cn || "")}</span> · tick: average of all ${w.n}`;
+  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · ${cn ? `<span class="me">blue: ${esc(cn)}</span>` : "select a country on the map to mark it in blue"} · tick: average of all ${w.n}`;
   $("#rg-ind").innerHTML = indHtml("rg-ind", { name: r, x, w, wLab: "average", cn, cI: (I.countries || {})[cn] || null,
     subV: k => (RGN.sub.reg[r] || {})[k] || 0, subW: k => RGN.sub.world[k] || 0, grpV: k => (RGN.grp.reg[r] || {})[k] || 0, grpW: k => RGN.grp.world[k] || 0 });
   IND["rg-ind"].redraw = drawIndices;
@@ -2811,7 +2814,8 @@ function drawMap() {
 }
 function drawCountry() {
   const CS = RGN.countries, inV = Object.keys(CS).filter(c => rgIn(c, RGS.r)).sort();
-  if (!RGS.c || !inV.includes(RGS.c)) RGS.c = inV.slice().sort((a, b) => CS[b].n - CS[a].n)[0];
+  // no country is picked until one is selected on the map (9 Dec 2026, Sebastian: "don't default to China")
+  if (RGS.c && !inV.includes(RGS.c)) RGS.c = null;
 }
 // under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk", and "dynamic
 // depending on country"): for the country chosen on the map, each storm's title names the country in the region whose

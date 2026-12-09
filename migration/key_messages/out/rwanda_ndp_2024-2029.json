@@ -1,0 +1,3008 @@
+{
+ "plan": "rwanda_ndp_2024-2029",
+ "country": "Rwanda",
+ "slug": "rwanda",
+ "title": "National Strategy for Transformation 2",
+ "region": "Africa",
+ "period": "2024-2029",
+ "doc_type": "ndp",
+ "strategies": 68,
+ "mentions": 382,
+ "on_a_lever": 49,
+ "objectives": {
+  "Wellbeing": 26,
+  "Governance": 16,
+  "Growth": 21,
+  "Not placed": 5
+ },
+ "budget_years": [
+  "2017",
+  "2020",
+  "2025"
+ ],
+ "chains": [
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s31",
+     "name": "Sanitation infrastructure and hygiene promotion",
+     "mentions": 7,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Pandemics",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s12",
+     "name": "Water supply infrastructure expansion for universal and productive access",
+     "mentions": 6,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s23",
+     "name": "Urban planning, settlement upgrading and affordable housing",
+     "mentions": 6,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s11",
+     "name": "Electricity access expansion for households and productive use",
+     "mentions": 4,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s20",
+     "name": "Clean cooking and cleaner fuel transition",
+     "mentions": 3,
+     "lever": "Clean cooking fuels and stoves",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     13
+    ],
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     6
+    ],
+    [
+     "LV-038 Household electrification and affordable connections",
+     4
+    ],
+    [
+     "LV-040 Clean cooking fuels and stoves",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     16
+    ],
+    [
+     "Pandemics",
+     7
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     13
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built (Organisation)",
+     4
+    ],
+    [
+     "Subsidy (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ],
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     13
+    ],
+    [
+     "Urban areas",
+     6
+    ],
+    [
+     "Households",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2017": 30892677007.0,
+    "2020": 72.45,
+    "2025": 107.95
+   },
+   "share": 0.068
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s37",
+     "name": "Public financial management compliance, digitalization and climate responsiveness",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s56",
+     "name": "Cross-cutting mainstreaming and environmental screening of investments",
+     "mentions": 3,
+     "lever": "Public investment management",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s10",
+     "name": "Fiscal policy, revenue mobilization and expenditure management",
+     "mentions": 1,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-204 Public investment management",
+     3
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     24
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     21
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     21
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.065
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s32",
+     "name": "Basic education access, retention and quality improvement",
+     "mentions": 20,
+     "lever": "",
+     "instrument": "Public investment programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s63",
+     "name": "Education Digitalization and Data Systems Strengthening",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s54",
+     "name": "Adult literacy and pre-primary education expansion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Education programme (Organisation)",
+     "target": "TVET learners and apprentices",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Public investment programme (Organisation)",
+     20
+    ],
+    [
+     "Information system or platform",
+     4
+    ],
+    [
+     "Education programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     20
+    ],
+    [
+     "Education sector",
+     4
+    ],
+    [
+     "TVET learners and apprentices",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 217304582550.0,
+    "2020": 310.82,
+    "2025": 775.87
+   },
+   "share": 0.065
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s30",
+     "name": "Jobs and skills development for strategic sectors",
+     "mentions": 11,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s24",
+     "name": "Digital skills and connectivity expansion",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     11
+    ],
+    [
+     "Technological Change",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     21
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.055
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s42",
+     "name": "Specialized healthcare infrastructure and medical industry development",
+     "mentions": 12,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s8",
+     "name": "Manufacturing productivity and domestic industrial development",
+     "mentions": 6,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s49",
+     "name": "Export manufacturing and industrial investment promotion",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Investment promotion (Information)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     12
+    ],
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Investment promotion (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     12
+    ],
+    [
+     "Manufacturing sector",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.052
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s66",
+     "name": "Decentralization, Local Government Reform and Service Delivery Improvement",
+     "mentions": 9,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s4",
+     "name": "Public sector skills, innovation and implementation capacity development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s35",
+     "name": "Justice case management and service modernization",
+     "mentions": 5,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Case management system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     9
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Training programme (Organisation)",
+     5
+    ],
+    [
+     "Case management system (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     14
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     9
+    ],
+    [
+     "Public sector",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2017": 63784127803.0
+   },
+   "share": 0.05
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s34",
+     "name": "Poverty graduation and social transfer support",
+     "mentions": 12,
+     "lever": "Graduation programmes",
+     "instrument": "Cash transfer",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s48",
+     "name": "Agricultural finance, insurance and de-risking",
+     "mentions": 4,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Loan or guarantee",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s64",
+     "name": "Shock-Responsive and Climate-Smart Social Assistance",
+     "mentions": 2,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s53",
+     "name": "Pension and long-term savings scheme enhancement",
+     "mentions": 1,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-026 Graduation programmes",
+     12
+    ],
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     6
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer",
+     12
+    ],
+    [
+     "Loan or guarantee",
+     4
+    ],
+    [
+     "Cash transfer (Money)",
+     2
+    ],
+    [
+     "Tax incentive (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     12
+    ],
+    [
+     "Agriculture sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2017": 78680746558.0,
+    "2020": 112.31,
+    "2025": 134.71
+   },
+   "share": 0.05
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s58",
+     "name": "Creative and Cultural Industries Development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s18",
+     "name": "Sports infrastructure development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s22",
+     "name": "Air transport expansion and airport development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s39",
+     "name": "Security sector professionalization and community safety",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s67",
+     "name": "Archives and Records Legal Framework Development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     7
+    ],
+    [
+     "Armed forces and security sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.047
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s25",
+     "name": "Financial inclusion and digital financial services",
+     "mentions": 12,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s60",
+     "name": "Digital Financial Infrastructure and Fintech Innovation",
+     "mentions": 5,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     12
+    ],
+    [
+     "LV-148 Mobile money and digital payments",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     12
+    ],
+    [
+     "Information system or platform",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     12
+    ],
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2020": 6.31,
+    "2025": 8.67
+   },
+   "share": 0.045
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s2",
+     "name": "Governance and institutional coordination for strategy delivery",
+     "mentions": 15,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2020": 165.18,
+    "2025": 209.77
+   },
+   "share": 0.039
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s3",
+     "name": "Digital government and public service digitalization",
+     "mentions": 14,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Register (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Register (Information)",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     14
+    ]
+   ],
+   "budget_bn": {
+    "2017": 9246515875.0,
+    "2020": 32.3,
+    "2025": 80.77
+   },
+   "share": 0.037
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s36",
+     "name": "Citizen participation and accountability in public service delivery",
+     "mentions": 13,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Information system or platform (Information)",
+     "target": "General population",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s1",
+     "name": "Climate resilience and disaster risk management",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s27",
+     "name": "Land use planning and compliance monitoring",
+     "mentions": 4,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s46",
+     "name": "Climate-resilient land husbandry and irrigation",
+     "mentions": 3,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "Information campaign (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     4
+    ],
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     8
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Information campaign (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s33",
+     "name": "Primary healthcare workforce and community health systems strengthening",
+     "mentions": 11,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Training programme (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s6",
+     "name": "Health infrastructure and service expansion",
+     "mentions": 1,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     11
+    ],
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     11
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health workers",
+     11
+    ],
+    [
+     "Health facilities and providers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 191500547693.0,
+    "2020": 233.57,
+    "2025": 374.32
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s29",
+     "name": "Employment creation and enterprise support for youth and women",
+     "mentions": 6,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Women and youth",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s9",
+     "name": "Business environment and private sector financing",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Investment promotion (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     6
+    ],
+    [
+     "Investment promotion (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     6
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Women and youth",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2017": 75785286944.0,
+    "2020": 137.5,
+    "2025": 221.68
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s14",
+     "name": "Livestock and aquaculture productivity development",
+     "mentions": 5,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Agricultural development programme (Organisation)",
+     "target": "Livestock and dairy sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s45",
+     "name": "Climate-smart crop production and agricultural extension",
+     "mentions": 5,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Agricultural extension programme (Organisation)",
+     "target": "Producers and suppliers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s68",
+     "name": "Agriculture and Livestock Modernization and Climate-Resilient Value Chains",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Public investment programme (Organisation)",
+     "target": "Livestock and dairy sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     5
+    ],
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Agricultural development programme (Organisation)",
+     5
+    ],
+    [
+     "Agricultural extension programme (Organisation)",
+     5
+    ],
+    [
+     "Public investment programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Livestock and dairy sector",
+     6
+    ],
+    [
+     "Producers and suppliers",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2017": 107024377238.0,
+    "2020": 127.86,
+    "2025": 210.67
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s21",
+     "name": "Road network expansion and rural connectivity",
+     "mentions": 11,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-125 Rural roads and last-mile access",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     11
+    ]
+   ],
+   "budget_bn": {
+    "2017": 200580529187.0,
+    "2020": 264.34,
+    "2025": 268.39
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s16",
+     "name": "Trade logistics and cold chain infrastructure",
+     "mentions": 6,
+     "lever": "Storage, cold chains and post-harvest handling",
+     "instrument": "Facility or network built",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s7",
+     "name": "Nutrition and early childhood development services",
+     "mentions": 4,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "Public health programme (Organisation)",
+     "target": "Children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-031 Storage, cold chains and post-harvest handling",
+     6
+    ],
+    [
+     "LV-029 Maternal and infant nutrition programmes, breastfeeding",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Public health programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Trade and commerce sector",
+     6
+    ],
+    [
+     "Children",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s15",
+     "name": "Export market development and quality infrastructure",
+     "mentions": 9,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s55",
+     "name": "Economic diplomacy, trade agreements and diaspora engagement",
+     "mentions": 1,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "Trade agreement",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     9
+    ],
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Trade agreement",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s41",
+     "name": "Research, development and innovation ecosystem strengthening",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s44",
+     "name": "Productivity, technology and data use for implementation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s59",
+     "name": "Environmental Monitoring, Assessment and Mining Rehabilitation",
+     "mentions": 4,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     4
+    ],
+    [
+     "Information system or platform",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s5",
+     "name": "Pandemic response and health emergency preparedness",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Pandemics",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s26",
+     "name": "Forest restoration and decentralized tree planting",
+     "mentions": 6,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s43",
+     "name": "National statistics, data generation and planning M&E strengthening",
+     "mentions": 6,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s47",
+     "name": "Post-harvest management and agro-processing",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s51",
+     "name": "Mining sector modernization and value addition",
+     "mentions": 2,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Training programme (Organisation)",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     4
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     4
+    ],
+    [
+     "Mining and extractives sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s62",
+     "name": "Urban and Rural Settlement Planning and Secondary City Development",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural and urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s52",
+     "name": "Public transport and green urban mobility improvement",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     5
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Rural and urban areas",
+     5
+    ],
+    [
+     "Urban areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2017": 14049662687.0,
+    "2020": 56.5,
+    "2025": 112.32
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s19",
+     "name": "Power generation diversification and energy security planning",
+     "mentions": 5,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     5
+    ],
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s61",
+     "name": "Climate-Resilient and Low-Emission Transport Transition",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "rwanda_ndp_2024-2029#s28",
+     "name": "Climate and nature finance mobilization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Fund",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s40",
+     "name": "Anti-corruption and transparency strengthening",
+     "mentions": 4,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s38",
+     "name": "Civic values, anti-discrimination and genocide ideology prevention",
+     "mentions": 3,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Civic education programme (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     3
+    ],
+    [
+     "Increased Polarisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Civic education programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2020": 268.33,
+    "2025": 582.76
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s65",
+     "name": "Local Economic Development and Territorial Investment Promotion",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Regions",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s13",
+     "name": "Agricultural commercialization hubs and market infrastructure",
+     "mentions": 2,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s17",
+     "name": "Tourism destination development and conservation financing",
+     "mentions": 1,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s50",
+     "name": "Green industrial technology adoption and sustainable production",
+     "mentions": 1,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Information campaign (Information)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "rwanda_ndp_2024-2029#s57",
+     "name": "Family welfare, parenting and violence prevention",
+     "mentions": 1,
+     "lever": "Family support, parenting and household programmes",
+     "instrument": "Parenting programme (Organisation)",
+     "target": "Families",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-010 Family support, parenting and household programmes",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Parenting programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Families",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 12,
+   "mentions": 63,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Revenue and spending systems",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 2,
+   "mentions": 14,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 3,
+   "mentions": 14,
+   "families": [
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 10,
+   "mentions": 57,
+   "families": [
+    [
+     "Living environment and basic services",
+     3
+    ],
+    [
+     "Revenue and spending systems",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 3,
+   "mentions": 9,
+   "families": [
+    [
+     "Development planning",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 18,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Cost of reaching foreign markets",
+     2
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 6,
+   "mentions": 47,
+   "families": [
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Development planning",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 4,
+   "mentions": 22,
+   "families": [
+    [
+     "Food security",
+     1
+    ],
+    [
+     "Small-firm capability and business formalisation",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 7,
+   "families": [
+    [
+     "Social cohesion and trust",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 2,
+   "mentions": 16,
+   "families": [
+    [
+     "Participatory decision-making",
+     1
+    ],
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "A strong public coordination and delivery apparatus",
+    "evidence": [
+     "Governance and institutional coordination for strategy delivery [rwanda_ndp_2024-2029#s2]",
+     "Digital government and public service digitalization [rwanda_ndp_2024-2029#s3]",
+     "Decentralization, Local Government Reform and Service Delivery Improvement [rwanda_ndp_2024-2029#s66]"
+    ]
+   },
+   {
+    "advantage": "An expanding education and skills base",
+    "evidence": [
+     "Basic education access, retention and quality improvement [rwanda_ndp_2024-2029#s32]",
+     "Jobs and skills development for strategic sectors [rwanda_ndp_2024-2029#s30]",
+     "Digital skills and connectivity expansion [rwanda_ndp_2024-2029#s24]"
+    ]
+   },
+   {
+    "advantage": "A health system platform that can be upgraded into specialised care and industry",
+    "evidence": [
+     "Primary healthcare workforce and community health systems strengthening [rwanda_ndp_2024-2029#s33]",
+     "Specialized healthcare infrastructure and medical industry development [rwanda_ndp_2024-2029#s42]"
+    ]
+   },
+   {
+    "advantage": "A base in agriculture and rural production",
+    "evidence": [
+     "Climate-smart crop production and agricultural extension [rwanda_ndp_2024-2029#s45]",
+     "Livestock and aquaculture productivity development [rwanda_ndp_2024-2029#s14]",
+     "Agriculture and Livestock Modernization and Climate-Resilient Value Chains [rwanda_ndp_2024-2029#s68]"
+    ]
+   },
+   {
+    "advantage": "A digital public and financial infrastructure base",
+    "evidence": [
+     "Digital government and public service digitalization [rwanda_ndp_2024-2029#s3]",
+     "Financial inclusion and digital financial services [rwanda_ndp_2024-2029#s25]",
+     "Digital Financial Infrastructure and Fintech Innovation [rwanda_ndp_2024-2029#s60]"
+    ]
+   },
+   {
+    "advantage": "An industrialisation platform in manufacturing",
+    "evidence": [
+     "Manufacturing productivity and domestic industrial development [rwanda_ndp_2024-2029#s8]",
+     "Export manufacturing and industrial investment promotion [rwanda_ndp_2024-2029#s49]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate-responsive budgeting, resilient farming and disaster management to steer investment and production onto a more resilient path.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s37",
+     "rwanda_ndp_2024-2029#s1",
+     "rwanda_ndp_2024-2029#s46",
+     "rwanda_ndp_2024-2029#s45"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital government, digital finance, education digitalization and digital skills to raise service efficiency and new-economy capability.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s3",
+     "rwanda_ndp_2024-2029#s60",
+     "rwanda_ndp_2024-2029#s63",
+     "rwanda_ndp_2024-2029#s24"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Turn a growing population into workers and entrepreneurs through schooling, TVET, jobs support and literacy.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s30",
+     "rwanda_ndp_2024-2029#s29",
+     "rwanda_ndp_2024-2029#s54",
+     "rwanda_ndp_2024-2029#s32"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use industrial policy and export promotion to move into domestic and export manufacturing and medical industry niches.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s8",
+     "rwanda_ndp_2024-2029#s49",
+     "rwanda_ndp_2024-2029#s42"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Build skills for jobs",
+    "card": "Rwanda bets on education and skills to turn demographic and technology pressures into jobs and productivity.",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and technological change, and building on an expanding education and skills base, Rwanda works through schooling and vocational training to Wellbeing, using education programmes, digital systems and training facilities for students, TVET learners, apprentices and workers.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "An expanding education and skills base",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-059"
+    ],
+    "instruments": [
+     "education programmes (Organisation)",
+     "public investment programmes (Organisation)",
+     "information systems or platforms",
+     "facility or network built (Organisation)"
+    ],
+    "targets": [
+     "Students",
+     "Education sector",
+     "TVET learners and apprentices",
+     "Workers"
+    ],
+    "gap": "The skills push is substantial, but no budget is shown for the skills-for-work family despite its weight.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s32",
+     "rwanda_ndp_2024-2029#s30",
+     "rwanda_ndp_2024-2029#s24",
+     "rwanda_ndp_2024-2029#s63"
+    ],
+    "mentions": 46,
+    "share": 0.12
+   },
+   {
+    "title": "Green budgeting and delivery",
+    "card": "Rwanda bets on tighter public finance and coordination to make delivery climate- and environment-responsive.",
+    "objective": "Governance",
+    "sentence": "Facing climate change and environmental degradation and pollution, and building on a strong public coordination and delivery apparatus, Rwanda works through public investment management and cross-government coordination to Governance, using enforcement, training and coordinating bodies for public institutions and local governments.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "A strong public coordination and delivery apparatus",
+    "families": [
+     "F-52",
+     "F-48",
+     "F-50"
+    ],
+    "levers": [
+     "LV-204",
+     "LV-205",
+     "LV-190",
+     "LV-193",
+     "LV-196"
+    ],
+    "instruments": [
+     "inspection and enforcement (Authority)",
+     "training programmes (Organisation)",
+     "agency or coordinating body (Organisation)",
+     "plans or strategies (Information)",
+     "case management systems (Information)"
+    ],
+    "targets": [
+     "Public sector",
+     "Local and subnational governments"
+    ],
+    "gap": "This governance bet is heavily weighted, but much of it relies on administrative and information tools rather than direct spending instruments for adaptation or pollution control.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s37",
+     "rwanda_ndp_2024-2029#s56",
+     "rwanda_ndp_2024-2029#s2",
+     "rwanda_ndp_2024-2029#s66"
+    ],
+    "mentions": 59,
+    "share": 0.154
+   },
+   {
+    "title": "Basic services and settlements",
+    "card": "Rwanda bets on water, sanitation, housing and electricity to raise living standards and reduce health and environmental risks.",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics, climate change, biodiversity loss, environmental degradation and pollution, and resource and energy pressures, Rwanda works through household services and settlement upgrading to Wellbeing, using network expansion, housing upgrades, PPPs and subsidies for households, urban areas and the water sector.",
+    "risks": [
+     "Pandemics",
+     "Climate Change",
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-09"
+    ],
+    "levers": [
+     "LV-039",
+     "LV-041",
+     "LV-038",
+     "LV-040"
+    ],
+    "instruments": [
+     "facility or network built",
+     "public-private partnership (Organisation)",
+     "subsidy (Money)"
+    ],
+    "targets": [
+     "Households",
+     "Urban areas",
+     "Water sector"
+    ],
+    "gap": "The family has a 2025 budget, but clean cooking appears only lightly compared with the resource and energy pressure it is meant to answer.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s31",
+     "rwanda_ndp_2024-2029#s12",
+     "rwanda_ndp_2024-2029#s23",
+     "rwanda_ndp_2024-2029#s11",
+     "rwanda_ndp_2024-2029#s20"
+    ],
+    "mentions": 26,
+    "share": 0.068
+   },
+   {
+    "title": "Protect poor households",
+    "card": "Rwanda bets on social protection and agricultural risk tools to reduce poverty and cushion shocks.",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change and pressure from poverty and vulnerability, Rwanda works through graduation support, transfers, insurance and agricultural de-risking to Wellbeing, using cash transfers, loans, guarantees and tax incentives for poor households and the agriculture sector.",
+    "risks": [
+     "Climate Change"
+    ],
+    "pressures": "poverty and vulnerability to shocks",
+    "advantage": "",
+    "families": [
+     "F-06"
+    ],
+    "levers": [
+     "LV-026",
+     "LV-020",
+     "LV-022"
+    ],
+    "instruments": [
+     "cash transfers",
+     "loans or guarantees (Money)",
+     "cash transfers (Money)",
+     "tax incentives (Money)"
+    ],
+    "targets": [
+     "Poor households",
+     "Agriculture sector"
+    ],
+    "gap": "The family names poor households and agriculture, but it says little about other vulnerable groups beyond these broad categories.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s34",
+     "rwanda_ndp_2024-2029#s48",
+     "rwanda_ndp_2024-2029#s64",
+     "rwanda_ndp_2024-2029#s53"
+    ],
+    "mentions": 19,
+    "share": 0.05
+   },
+   {
+    "title": "Digital state and finance",
+    "card": "Rwanda bets on digital public services and digital finance to improve delivery and widen inclusion.",
+    "objective": "Governance",
+    "sentence": "Facing technological change, and building on a digital public and financial infrastructure base, Rwanda works through digital identity, online services and digital payments to Governance, using registers, platforms and digital financial infrastructure for the public sector and financial service users.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "A digital public and financial infrastructure base",
+    "families": [
+     "F-53",
+     "F-31"
+    ],
+    "levers": [
+     "LV-208",
+     "LV-145",
+     "LV-148"
+    ],
+    "instruments": [
+     "registers (Information)",
+     "information systems or platforms",
+     "plans or strategies (Information)"
+    ],
+    "targets": [
+     "Public sector"
+    ],
+    "gap": "The finance family has no named target groups, and its instruments are mostly informational despite ambitions on inclusion and fintech.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s3",
+     "rwanda_ndp_2024-2029#s25",
+     "rwanda_ndp_2024-2029#s60"
+    ],
+    "mentions": 31,
+    "share": 0.081
+   },
+   {
+    "title": "Upgrade industry and health",
+    "card": "Rwanda bets on manufacturing and specialised health industries to diversify growth under global shifts.",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, and building on an industrialisation platform in manufacturing and a health system platform that can be upgraded, Rwanda works through targeted industry support and investment promotion to Growth, using infrastructure and investment promotion for manufacturing and the health sector.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "An industrialisation platform in manufacturing",
+    "families": [
+     "F-22"
+    ],
+    "levers": [
+     "LV-112"
+    ],
+    "instruments": [
+     "facility or network built",
+     "facility or network built (Organisation)",
+     "investment promotion (Information)"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Health sector"
+    ],
+    "gap": "This diversification push is prominent, but no budget is shown for the family.",
+    "evidence": [
+     "rwanda_ndp_2024-2029#s42",
+     "rwanda_ndp_2024-2029#s8",
+     "rwanda_ndp_2024-2029#s49"
+    ],
+    "mentions": 20,
+    "share": 0.052
+   }
+  ],
+  "summary": "The plan bets on human capital, basic services and social protection to raise wellbeing, while using stronger state coordination, climate-responsive budgeting and digital delivery to improve execution. For growth, it leans on skills, finance and targeted industrial upgrading, especially in manufacturing and specialised health-related industries, while trying to adapt to climate and technology pressures.",
+  "to_check": [
+   "Does the plan document explicitly describe any national strengths or opportunities that should be quoted directly here?",
+   "Are there specific domestic pressures on jobs, poverty, housing or service access named in the plan narrative that would sharpen the messages?",
+   "How does the plan address Democratic Backsliding, given the megatrend is listed but no clear family-level response is shown here?",
+   "Is there any concrete response in the plan to Growing Populism, which appears uncovered in the megatrend summary?",
+   "Are there budget allocations for skills for work, industrial upgrading or other families where no budget is shown in this input?"
+  ]
+ }
+}

@@ -1,0 +1,2235 @@
+{
+ "plan": "uruguay_vision_2019-2050",
+ "country": "Uruguay",
+ "slug": "uruguay",
+ "title": "Aportes para una Estrategia de Desarrollo 2050 (OPP)",
+ "region": "Latin America and the Caribbean",
+ "period": "2019-2050",
+ "doc_type": "vision",
+ "strategies": 53,
+ "mentions": 759,
+ "on_a_lever": 40,
+ "objectives": {
+  "Governance": 9,
+  "Wellbeing": 27,
+  "Growth": 17
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 62,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s3",
+     "name": "Gender Equality and Care System Reform",
+     "mentions": 45,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s46",
+     "name": "Women's Economic Empowerment and Equal Employment",
+     "mentions": 17,
+     "lever": "Non-discrimination rules and their enforcement in hiring",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     45
+    ],
+    [
+     "LV-001 Non-discrimination rules and their enforcement in hiring",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     45
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Women and girls",
+     62
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.082
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 60,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s27",
+     "name": "Science, Technology and Innovation Research Capacity",
+     "mentions": 30,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund",
+     "target": "Research and innovation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s28",
+     "name": "Innovation Ecosystem and Business Technology Upgrading",
+     "mentions": 30,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Law or regulation",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-114 R&D funding, public and private",
+     30
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     30
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     30
+    ],
+    [
+     "Law or regulation",
+     30
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     60
+    ]
+   ],
+   "targets": [
+    [
+     "Research and innovation sector",
+     30
+    ],
+    [
+     "MSMEs",
+     30
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.079
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 48,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s2",
+     "name": "Universal Social Protection and Labour Reform",
+     "mentions": 38,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s40",
+     "name": "Inclusive Social Protection and Income Support",
+     "mentions": 10,
+     "lever": "Unconditional cash transfers and allowances",
+     "instrument": "Cash transfer",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-025 Unconditional cash transfers and allowances",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     38
+    ],
+    [
+     "Demographic Shifts",
+     38
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.063
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 45,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s37",
+     "name": "Integrated Health Service Delivery and Workforce Reform",
+     "mentions": 24,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s36",
+     "name": "Health Promotion and Prevention",
+     "mentions": 15,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Law or regulation",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s41",
+     "name": "Universal Health Service Access and Quality",
+     "mentions": 6,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     30
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     24
+    ],
+    [
+     "General population",
+     15
+    ],
+    [
+     "Patients",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.059
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s21",
+     "name": "Agri-Food Innovation, Certification and Value Addition",
+     "mentions": 30,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Standards",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Shifts in Globalisation",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s10",
+     "name": "Export Market Diversification and Trade Access",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s15",
+     "name": "Export Logistics and Port Connectivity",
+     "mentions": 3,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Logistics and freight",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     30
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     40
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     30
+    ],
+    [
+     "Technological Change",
+     30
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     30
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     33
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     30
+    ],
+    [
+     "Exporters",
+     10
+    ],
+    [
+     "Logistics and freight",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s16",
+     "name": "Forestry Value Chain Development and Bioeconomy",
+     "mentions": 40,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "Forestry sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     40
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     40
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     40
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Forestry sector",
+     40
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.053
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 39,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s6",
+     "name": "Circular Economy, Cleaner Production and Waste Valorization",
+     "mentions": 25,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s12",
+     "name": "Environmental Regulation, Information and Economic Instruments",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     25
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     39
+    ],
+    [
+     "Resource and Energy Pressures",
+     25
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 39,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s7",
+     "name": "Secondary and Higher Education Access and Completion",
+     "mentions": 35,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s48",
+     "name": "Gender Equality and Human Rights Education",
+     "mentions": 4,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     35
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Youth",
+     35
+    ],
+    [
+     "Education sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s19",
+     "name": "Sustainable Tourism Destination Development",
+     "mentions": 38,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     38
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     38
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     38
+    ],
+    [
+     "Biodiversity Loss",
+     38
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Tourism sector",
+     38
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.05
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s20",
+     "name": "Creative Industries Development and Internationalisation",
+     "mentions": 29,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s53",
+     "name": "Productive Transformation and Entrepreneurship Development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "Whole economy",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     29
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     29
+    ],
+    [
+     "Whole economy",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s17",
+     "name": "Renewable Energy Innovation and Smart Energy Systems",
+     "mentions": 31,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     31
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     31
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     31
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Energy sector",
+     31
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.041
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s34",
+     "name": "Integrated Care Services for Children, Older Persons and Persons with Disabilities",
+     "mentions": 15,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Facility or network built",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s35",
+     "name": "Population Ageing, Migration and Labour Market Adaptation",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s50",
+     "name": "Sexual and Reproductive Health and Rights",
+     "mentions": 3,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     15
+    ],
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     15
+    ],
+    [
+     "General population",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.037
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s29",
+     "name": "Science, Technology and Innovation Governance and Evaluation",
+     "mentions": 26,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     26
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Government agencies",
+     26
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s13",
+     "name": "Digital Infrastructure, Data Governance and Cybersecurity",
+     "mentions": 25,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     25
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     25
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     25
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     25
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     25
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s9",
+     "name": "Sustainable and Climate-Resilient Agriculture",
+     "mentions": 13,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s4",
+     "name": "Climate Change Mitigation and Adaptation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Agriculture sector",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s45",
+     "name": "Gender Equality Governance and Public-Sector Mainstreaming",
+     "mentions": 11,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Law or regulation",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s26",
+     "name": "Cooperative Enterprise and Productive Transformation Coordination",
+     "mentions": 8,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     19
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-41",
+   "family": "Scenario and futures work",
+   "group": "Foresight and futures",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s1",
+     "name": "Participatory Strategic Planning and Foresight System",
+     "mentions": 16,
+     "lever": "Foresight, scenarios and long-term strategy units",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-177 Foresight, scenarios and long-term strategy units",
+     16
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s43",
+     "name": "Racial Equality and Afro-Descendant Inclusion",
+     "mentions": 8,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "",
+     "target": "Ethnic minorities",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s49",
+     "name": "Cultural Transformation for Gender Equality",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-012 Policies that close gaps between identity groups",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Ethnic minorities",
+     8
+    ],
+    [
+     "General population",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s33",
+     "name": "Territorial Planning, Decentralization and Urban Connectivity",
+     "mentions": 15,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Law or regulation",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s38",
+     "name": "Digital Health, Health Technology and Epidemiological Intelligence",
+     "mentions": 14,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-181 Build, digitise and maintain the registries",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-35",
+   "family": "Displaced workers and local adjustment",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s31",
+     "name": "Lifelong Skills Development and Future of Work Transition",
+     "mentions": 13,
+     "lever": "Reskilling and support for workers displaced by automation",
+     "instrument": "",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-160 Reskilling and support for workers displaced by automation",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Workers",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s32",
+     "name": "Entrepreneurship, Creative Industries and Venture Finance",
+     "mentions": 13,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Fund",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Startups and innovators",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s25",
+     "name": "Sustainable Agriculture, Bioeconomy and Circular Resource Use",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s22",
+     "name": "Smart Irrigation for Renewable Energy Integration",
+     "mentions": 2,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "",
+     "target": "Farmers",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Agriculture sector",
+     10
+    ],
+    [
+     "Farmers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s44",
+     "name": "Inclusive Housing Access and Support",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s18",
+     "name": "Inclusive Energy-Resilient Housing",
+     "mentions": 3,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "Vulnerable households",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s52",
+     "name": "Gender-Responsive Housing and Public Spaces",
+     "mentions": 3,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable households",
+     3
+    ],
+    [
+     "Women and girls",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s8",
+     "name": "SDG Mainstreaming, Coordination and Monitoring",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s5",
+     "name": "Biodiversity and Native Forest Conservation",
+     "mentions": 9,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Ecosystems and natural resources",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s30",
+     "name": "Digital Inclusion and Technology-Enabled Learning",
+     "mentions": 5,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "Information system or platform",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s47",
+     "name": "Women in Science, Technology and Skills Development",
+     "mentions": 3,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     5
+    ],
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     5
+    ],
+    [
+     "Women and girls",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s39",
+     "name": "Inclusive Culture and Civic Participation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s11",
+     "name": "Integrated Water Resources Protection and Monitoring",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Resource and Energy Pressures",
+     7
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Water sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s51",
+     "name": "Gender-Based Violence Prevention and Access to Justice",
+     "mentions": 5,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Law or regulation",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Victims and survivors",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s14",
+     "name": "Smart Public Health and Education Services",
+     "mentions": 3,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s23",
+     "name": "Electric Public Transport Transition",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "Public transport",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uruguay_vision_2019-2050#s42",
+     "name": "Accessible Public Transport",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "Public transport",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Public transport",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uruguay_vision_2019-2050#s24",
+     "name": "State Enterprise and Market Regulation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 3,
+   "mentions": 59,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Tourism export destinations",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 47,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Tourism export destinations",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 9,
+   "mentions": 207,
+   "families": [
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 6,
+   "mentions": 108,
+   "families": [
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 2,
+   "mentions": 40,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     2
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 3,
+   "mentions": 93,
+   "families": [
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Internal connectivity",
+     1
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 2,
+   "mentions": 83,
+   "families": [
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Forestry base for value-added bioeconomy",
+    "evidence": [
+     "Forestry Value Chain Development and Bioeconomy [uruguay_vision_2019-2050#s16]"
+    ]
+   },
+   {
+    "advantage": "Agri-food export capacity that can move up through certification and value addition",
+    "evidence": [
+     "Agri-Food Innovation, Certification and Value Addition [uruguay_vision_2019-2050#s21]",
+     "Export Market Diversification and Trade Access [uruguay_vision_2019-2050#s10]"
+    ]
+   },
+   {
+    "advantage": "Renewable energy platform for smart energy innovation",
+    "evidence": [
+     "Renewable Energy Innovation and Smart Energy Systems [uruguay_vision_2019-2050#s17]"
+    ]
+   },
+   {
+    "advantage": "Tourism assets that support sustainable destination development",
+    "evidence": [
+     "Sustainable Tourism Destination Development [uruguay_vision_2019-2050#s19]"
+    ]
+   },
+   {
+    "advantage": "Research and innovation institutions and firms that can absorb technology",
+    "evidence": [
+     "Science, Technology and Innovation Research Capacity [uruguay_vision_2019-2050#s27]",
+     "Innovation Ecosystem and Business Technology Upgrading [uruguay_vision_2019-2050#s28]"
+    ]
+   },
+   {
+    "advantage": "Creative and cultural industries with export potential",
+    "evidence": [
+     "Creative Industries Development and Internationalisation [uruguay_vision_2019-2050#s20]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate action to build sustainable tourism, climate-resilient agriculture and broader mitigation and adaptation capacity.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s19",
+     "uruguay_vision_2019-2050#s9",
+     "uruguay_vision_2019-2050#s4"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Turn biodiversity protection into an asset for sustainable tourism destinations.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s19"
+    ]
+   },
+   {
+    "megatrend": "Environmental Degradation and Pollution",
+    "opportunity": "Use cleaner production, circular economy, renewable energy, greener agriculture and certified agri-food exports to upgrade competitiveness.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s6",
+     "uruguay_vision_2019-2050#s12",
+     "uruguay_vision_2019-2050#s17",
+     "uruguay_vision_2019-2050#s9",
+     "uruguay_vision_2019-2050#s21"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Build a bioeconomy, circular economy and smart energy systems that use resources more productively.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s16",
+     "uruguay_vision_2019-2050#s6",
+     "uruguay_vision_2019-2050#s17"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Diversify export markets and raise standards and value addition in agri-food exports.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s10",
+     "uruguay_vision_2019-2050#s21"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use R&D, firm technology adoption, digital infrastructure and creative industries to upgrade production and exports.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s27",
+     "uruguay_vision_2019-2050#s28",
+     "uruguay_vision_2019-2050#s13",
+     "uruguay_vision_2019-2050#s20"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Expand care systems, women's employment and labour-market adaptation to turn ageing and care demand into higher inclusion.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s3",
+     "uruguay_vision_2019-2050#s46",
+     "uruguay_vision_2019-2050#s35",
+     "uruguay_vision_2019-2050#s34"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Care frees women to work",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and care burdens, Uruguay works through care services and equal-employment rules to wellbeing, using care-system reform and hiring protections for women and girls.",
+    "risks": [
+     "Demographic Shifts"
+    ],
+    "pressures": "Women's unequal care burden and exclusion from labour markets.",
+    "advantage": "",
+    "families": [
+     "F-01"
+    ],
+    "levers": [
+     "LV-002",
+     "LV-001"
+    ],
+    "instruments": [
+     "care-system reform",
+     "equal employment rules [Law or regulation]"
+    ],
+    "targets": [
+     "Women and girls"
+    ],
+    "gap": "",
+    "card": "Expand care and equal employment so women can work more and earn more.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s3",
+     "uruguay_vision_2019-2050#s46"
+    ],
+    "mentions": 62,
+    "share": 0.082
+   },
+   {
+    "title": "Innovation-led productive upgrading",
+    "objective": "Growth",
+    "sentence": "Facing technological change, and building on research and innovation capacity, Uruguay works through R&D support and firm technology adoption to growth, using funds and regulations for the research and innovation sector and MSMEs.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Research and innovation institutions and firms that can absorb technology",
+    "families": [
+     "F-23",
+     "F-44"
+    ],
+    "levers": [
+     "LV-114",
+     "LV-115",
+     "LV-182"
+    ],
+    "instruments": [
+     "R&D funding [Fund]",
+     "technology-upgrading rules [Law or regulation]",
+     "monitoring and evaluation systems"
+    ],
+    "targets": [
+     "Research and innovation sector",
+     "MSMEs",
+     "Government agencies"
+    ],
+    "gap": "The plan names technological change widely, but this innovation push names firms and institutions more than workers who may be displaced.",
+    "card": "Back R&D and firm upgrading to raise productivity and future competitiveness.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s27",
+     "uruguay_vision_2019-2050#s28",
+     "uruguay_vision_2019-2050#s29"
+    ],
+    "mentions": 86,
+    "share": 0.113
+   },
+   {
+    "title": "Protect incomes through transition",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and demographic shifts, Uruguay works through social protection and labour reform to wellbeing, using cash transfers and income support for poor households.",
+    "risks": [
+     "Technological Change",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-06"
+    ],
+    "levers": [
+     "LV-025"
+    ],
+    "instruments": [
+     "cash transfers [Cash transfer]",
+     "income support",
+     "labour reform"
+    ],
+    "targets": [
+     "Poor households"
+    ],
+    "gap": "This family relies mainly on cash transfers; the plan excerpt does not show matching reskilling or employment instruments for affected workers here.",
+    "card": "Use social protection and labour reform to cushion households through ageing and automation.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s2",
+     "uruguay_vision_2019-2050#s40"
+    ],
+    "mentions": 48,
+    "share": 0.063
+   },
+   {
+    "title": "Health and prevention for all",
+    "objective": "Wellbeing",
+    "sentence": "Facing health-system pressures, Uruguay works through service expansion and prevention to wellbeing, using health-service reform, access rules and health-promotion programmes for patients and the general population.",
+    "risks": [],
+    "pressures": "Need for wider access, quality and workforce reform in health services.",
+    "advantage": "",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-047"
+    ],
+    "instruments": [
+     "health-service reform",
+     "access and quality rules [Law or regulation]",
+     "health-promotion programmes"
+    ],
+    "targets": [
+     "Health sector",
+     "General population",
+     "Patients"
+    ],
+    "gap": "Pandemics are absent from the plan's megatrend coverage, despite the weight placed on health security.",
+    "card": "Strengthen health services and prevention to improve access, quality and healthy lives.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s37",
+     "uruguay_vision_2019-2050#s36",
+     "uruguay_vision_2019-2050#s41"
+    ],
+    "mentions": 45,
+    "share": 0.059
+   },
+   {
+    "title": "Greener exports from land",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, environmental degradation and resource pressures, and building on agri-food and forestry strengths, Uruguay works through export upgrading and value-chain linkages to growth, using certification, market access, logistics and local processing for exporters, agro-processing and forestry.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Agri-food export capacity that can move up through certification and value addition",
+    "families": [
+     "F-20",
+     "F-27"
+    ],
+    "levers": [
+     "LV-101",
+     "LV-102",
+     "LV-133"
+    ],
+    "instruments": [
+     "export certification and standards [Standards]",
+     "market information",
+     "port and logistics investments [Facility or network built]",
+     "local processing and supply-chain linkages"
+    ],
+    "targets": [
+     "Food and agro-processing sector",
+     "Exporters",
+     "Logistics and freight",
+     "Forestry sector"
+    ],
+    "gap": "Logistics appears, but with much less weight than certification and value addition, which may limit export-cost reduction.",
+    "card": "Upgrade agri-food and forestry exports with standards, processing and better market access.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s21",
+     "uruguay_vision_2019-2050#s10",
+     "uruguay_vision_2019-2050#s15",
+     "uruguay_vision_2019-2050#s16"
+    ],
+    "mentions": 83,
+    "share": 0.109
+   },
+   {
+    "title": "Green transition as industry",
+    "objective": "Wellbeing",
+    "sentence": "Facing environmental degradation and resource pressures, and building on renewable energy capacity, Uruguay works through circular economy and clean-energy deployment to wellbeing, using waste valorization, environmental regulation and smart energy systems for the energy sector and wider economy.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Renewable energy platform for smart energy innovation",
+    "families": [
+     "F-17",
+     "F-13"
+    ],
+    "levers": [
+     "LV-088",
+     "LV-065"
+    ],
+    "instruments": [
+     "waste collection and recycling",
+     "cleaner production",
+     "environmental rules and economic instruments",
+     "clean technology deployment"
+    ],
+    "targets": [
+     "Energy sector"
+    ],
+    "gap": "The circular-economy family does not name target groups, making beneficiaries and implementation responsibilities less clear.",
+    "card": "Use circular economy and smart energy to cut pollution and support a cleaner production model.",
+    "evidence": [
+     "uruguay_vision_2019-2050#s6",
+     "uruguay_vision_2019-2050#s12",
+     "uruguay_vision_2019-2050#s17"
+    ],
+    "mentions": 70,
+    "share": 0.092
+   }
+  ],
+  "summary": "Uruguay's plan bets on a dual transition: a care-centred social model that protects people through ageing and labour-market change, and a green, innovation-led productive transformation. Across the plan, the strongest commitments combine social protection, health and education with cleaner exports, renewable energy, circular economy and technology upgrading.",
+  "to_check": [
+   "Does the full plan assign budgets by family or strategy that are not shown in this input?",
+   "Does the plan specify how universal social protection and labour reform will interact with retraining or active labour-market programmes?",
+   "Are there concrete institutions or laws behind the proposed care-system reform and women's economic empowerment measures?",
+   "Does the plan define priority export markets or trade agreements for diversification and trade access?",
+   "Are there quantified targets or timelines for renewable energy innovation, smart grids or clean technology deployment?",
+   "Does the plan include pandemic preparedness measures elsewhere, even though Pandemics show zero coverage here?",
+   "Are there implementation arrangements for environmental economic instruments, such as taxes, fees or producer-responsibility schemes?",
+   "Does the plan specify territorial priorities for tourism destination development, logistics connectivity or digital infrastructure?"
+  ]
+ }
+}

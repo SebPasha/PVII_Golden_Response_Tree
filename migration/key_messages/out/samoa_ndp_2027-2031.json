@@ -1,0 +1,1656 @@
+{
+ "plan": "samoa_ndp_2027-2031",
+ "country": "Samoa",
+ "slug": "samoa",
+ "title": "Pathway for the Development of Samoa (file says 2026-2030)",
+ "region": "Pacific",
+ "period": "2027-2031",
+ "doc_type": "ndp",
+ "strategies": 32,
+ "mentions": 145,
+ "on_a_lever": 21,
+ "objectives": {
+  "Growth": 8,
+  "Governance": 8,
+  "Wellbeing": 13,
+  "Not placed": 3
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2025"
+ ],
+ "chains": [
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s23",
+     "name": "Climate-resilient landscape and environmental management",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s13",
+     "name": "Climate-resilient public infrastructure and investment management",
+     "mentions": 7,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s9",
+     "name": "Climate-smart agriculture and farm resilience innovation",
+     "mentions": 1,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     7
+    ],
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     21
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     21
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.152
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s29",
+     "name": "Diplomacy, foreign relations and international partnership coordination",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s17",
+     "name": "Culture, language and heritage preservation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Ethnic minorities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s30",
+     "name": "Sports development and community participation support",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     7
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Fund",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Ethnic minorities",
+     4
+    ],
+    [
+     "Local communities",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.103
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s25",
+     "name": "Justice sector legal reform, courts and access to justice",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s24",
+     "name": "Community safety, crime prevention and policing support",
+     "mentions": 4,
+     "lever": "Prevention programmes for at-risk people",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-034 Prevention programmes for at-risk people",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.076
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s22",
+     "name": "Road and transport infrastructure upgrading",
+     "mentions": 6,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s4",
+     "name": "Digital connectivity and telecommunications infrastructure expansion",
+     "mentions": 4,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     6
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Road sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2025": 0.0
+   },
+   "share": 0.069
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s12",
+     "name": "Health service delivery and system strengthening",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Pandemics",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Building and running facilities (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     8
+    ]
+   ],
+   "budget_bn": {
+    "2022": 9046.54,
+    "2023": 0.02,
+    "2025": 0.01
+   },
+   "share": 0.055
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s32",
+     "name": "Digital economy adoption, e-commerce, and digital skills development",
+     "mentions": 5,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Information system or platform (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s16",
+     "name": "Post-school education, training and qualifications alignment",
+     "mentions": 3,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Standards (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     5
+    ],
+    [
+     "LV-061 Qualification frameworks, skills certification, occupational standards",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     5
+    ],
+    [
+     "Standards (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     5
+    ],
+    [
+     "Students",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 5676.73,
+    "2023": 0.01,
+    "2025": 0.0
+   },
+   "share": 0.055
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s21",
+     "name": "Energy supply expansion and renewable generation development",
+     "mentions": 8,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.0,
+    "2025": 0.01
+   },
+   "share": 0.055
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s26",
+     "name": "Public sector accountability, integrity and citizen oversight",
+     "mentions": 7,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Public sector",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2022": 11441.5,
+    "2023": 12720.2,
+    "2025": 0.01
+   },
+   "share": 0.048
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s18",
+     "name": "District development governance and community-led local development",
+     "mentions": 6,
+     "lever": "Community-driven development and community enterprise funds",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Provinces and districts",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-222 Community-driven development and community enterprise funds",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Provinces and districts",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.041
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s20",
+     "name": "Fiscal management, revenue mobilisation and debt oversight",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Tax or levy (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.041
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s27",
+     "name": "Public administration and national workforce development",
+     "mentions": 6,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 10890.92,
+    "2023": 10530.22,
+    "2025": 0.02
+   },
+   "share": 0.041
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s7",
+     "name": "Economy-wide growth and reform roadmap",
+     "mentions": 4,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s6",
+     "name": "National development planning, implementation and monitoring framework",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s31",
+     "name": "National cybersecurity and secure digital systems",
+     "mentions": 4,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "samoa_ndp_2027-2031#s11",
+     "name": "Digital economy regulation, competition and governance reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s19",
+     "name": "Social protection and vulnerable household support",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "Vulnerable households",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     5
+    ],
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Vulnerable households",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.03,
+    "2025": 0.0
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s3",
+     "name": "Agricultural commercialization, finance and rural infrastructure support",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Loan or guarantee",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Loan or guarantee",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s5",
+     "name": "Government digital service delivery and digital identity systems",
+     "mentions": 4,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s15",
+     "name": "Education quality, inclusion and system improvement",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running facilities (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2022": 28585.13,
+    "2023": 0.03,
+    "2025": 0.01
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s14",
+     "name": "Private sector investment climate and business regulatory support",
+     "mentions": 3,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2025": 0.04
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s2",
+     "name": "Tourism market development and product diversification",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s10",
+     "name": "Fisheries planning, community management and ocean governance",
+     "mentions": 2,
+     "lever": "Community or co-management rules for shared resources",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-074 Community or co-management rules for shared resources",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s28",
+     "name": "Gender-based violence prevention and victim support services",
+     "mentions": 2,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Victim support service (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Victim support service (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Victims and survivors",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s1",
+     "name": "Labour mobility scheme expansion and worker support services",
+     "mentions": 1,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Training programme (Organisation)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "samoa_ndp_2027-2031#s8",
+     "name": "Agricultural extension, standards and producer capability development",
+     "mentions": 1,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Standards",
+     "target": "Producers and suppliers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Producers and suppliers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 2,
+   "mentions": 9,
+   "families": [
+    [
+     "Development planning",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 1,
+   "mentions": 8,
+   "families": [
+    [
+     "Health security",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 1,
+   "mentions": 2,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 2,
+   "mentions": 3,
+   "families": [
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Shifts in Globalisation": {
+   "strategies": 1,
+   "mentions": 6,
+   "families": [
+    [
+     "Public wealth: resource rents and the balance sheet",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 1,
+   "mentions": 1,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 1,
+   "mentions": 5,
+   "families": [
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 1,
+   "mentions": 7,
+   "families": [
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Community-based local governance platforms",
+    "evidence": [
+     "District development governance and community-led local development [samoa_ndp_2027-2031#s18]",
+     "Community safety, crime prevention and policing support [samoa_ndp_2027-2031#s24]"
+    ]
+   },
+   {
+    "advantage": "Agricultural base and farming communities",
+    "evidence": [
+     "Agricultural commercialization, finance and rural infrastructure support [samoa_ndp_2027-2031#s3]",
+     "Climate-smart agriculture and farm resilience innovation [samoa_ndp_2027-2031#s9]"
+    ]
+   },
+   {
+    "advantage": "Renewable energy development potential",
+    "evidence": [
+     "Energy supply expansion and renewable generation development [samoa_ndp_2027-2031#s21]"
+    ]
+   },
+   {
+    "advantage": "Existing public administration and accountability institutions",
+    "evidence": [
+     "Public sector accountability, integrity and citizen oversight [samoa_ndp_2027-2031#s26]",
+     "Public administration and national workforce development [samoa_ndp_2027-2031#s27]"
+    ]
+   },
+   {
+    "advantage": "Digital systems as a delivery platform",
+    "evidence": [
+     "Government digital service delivery and digital identity systems [samoa_ndp_2027-2031#s5]",
+     "Digital connectivity and telecommunications infrastructure expansion [samoa_ndp_2027-2031#s4]",
+     "Digital economy adoption, e-commerce, and digital skills development [samoa_ndp_2027-2031#s32]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate resilience and adaptation investment to protect assets and livelihoods while upgrading infrastructure, landscapes and farming systems.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s23",
+     "samoa_ndp_2027-2031#s13",
+     "samoa_ndp_2027-2031#s9",
+     "samoa_ndp_2027-2031#s7"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digitalisation to expand connectivity, e-commerce, skills, digital public services and cybersecurity.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s4",
+     "samoa_ndp_2027-2031#s32",
+     "samoa_ndp_2027-2031#s5",
+     "samoa_ndp_2027-2031#s31",
+     "samoa_ndp_2027-2031#s11"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use stronger fiscal management and revenue mobilisation to navigate external shifts and protect public finances.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s20"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use social protection to cushion vulnerable households as population pressures change.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s19"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Protect assets and livelihoods",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change, Biodiversity Loss, and Environmental Degradation and Pollution, and building on agricultural communities, Samoa works through resilient infrastructure and landscape management to Wellbeing, using resilience plans and protective works for farmers.",
+    "risks": [
+     "Climate Change",
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Agricultural base and farming communities",
+    "families": [
+     "F-14"
+    ],
+    "levers": [
+     "LV-070",
+     "LV-072"
+    ],
+    "instruments": [
+     "resilience plans and strategies [Information]",
+     "protective works and hardened infrastructure [Organisation]"
+    ],
+    "targets": [
+     "Farmers"
+    ],
+    "gap": "This is one of the heaviest families but the listed family budget is 0.0 in 2023.",
+    "card": "Samoa bets on climate-proofing land, farms and infrastructure to protect lives, assets and rural livelihoods.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s23",
+     "samoa_ndp_2027-2031#s13",
+     "samoa_ndp_2027-2031#s9"
+    ],
+    "mentions": 22,
+    "share": 0.152
+   },
+   {
+    "title": "Health system for shocks",
+    "objective": "Wellbeing",
+    "sentence": "Facing Pandemics, Samoa works through health service delivery and system strengthening to Wellbeing, using health facilities and service provision for the health sector.",
+    "risks": [
+     "Pandemics"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-10"
+    ],
+    "levers": [],
+    "instruments": [
+     "health facilities and service delivery [Organisation]"
+    ],
+    "targets": [
+     "Health sector"
+    ],
+    "gap": "",
+    "card": "Samoa bets on stronger health services to protect people during future disease shocks.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s12"
+    ],
+    "mentions": 8,
+    "share": 0.055
+   },
+   {
+    "title": "Safer communities and justice",
+    "objective": "Wellbeing",
+    "sentence": "Facing domestic pressures of crime and weak access to justice, and building on community-based local governance platforms, Samoa works through prevention and justice reform to Wellbeing, using legal reform, policing support and public-private partnerships for local communities.",
+    "risks": [],
+    "pressures": "crime and weak access to justice",
+    "advantage": "Community-based local governance platforms",
+    "families": [
+     "F-08"
+    ],
+    "levers": [
+     "LV-034"
+    ],
+    "instruments": [
+     "legal reform [Authority]",
+     "policing support [Organisation]",
+     "public-private partnerships [Organisation]"
+    ],
+    "targets": [
+     "Local communities"
+    ],
+    "gap": "",
+    "card": "Samoa bets on justice reform and community safety to make daily life safer.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s25",
+     "samoa_ndp_2027-2031#s24"
+    ],
+    "mentions": 11,
+    "share": 0.076
+   },
+   {
+    "title": "Connect islands and economy",
+    "objective": "Growth",
+    "sentence": "Facing domestic pressures of weak internal connectivity, and building on digital systems as a delivery platform, Samoa works through transport and broadband networks to Growth, using road upgrades and telecommunications expansion for the road sector and connected places.",
+    "risks": [],
+    "pressures": "weak internal connectivity",
+    "advantage": "Digital systems as a delivery platform",
+    "families": [
+     "F-25"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127"
+    ],
+    "instruments": [
+     "road and transport networks [Organisation]",
+     "digital connectivity and telecommunications infrastructure [Organisation]"
+    ],
+    "targets": [
+     "Road sector"
+    ],
+    "gap": "The family has no named people groups beyond the road sector, and the listed budgets are 0.0 in 2023 and 2025.",
+    "card": "Samoa bets on roads and broadband to connect places and support economic activity.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s22",
+     "samoa_ndp_2027-2031#s4"
+    ],
+    "mentions": 10,
+    "share": 0.069
+   },
+   {
+    "title": "Skills and digital uptake",
+    "objective": "Wellbeing",
+    "sentence": "Facing Technological Change, and building on digital systems as a delivery platform, Samoa works through digital skills and qualifications alignment to Wellbeing, using digital platforms and standards for the general population and students.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Digital systems as a delivery platform",
+    "families": [
+     "F-12"
+    ],
+    "levers": [
+     "LV-062",
+     "LV-061"
+    ],
+    "instruments": [
+     "digital skills and e-commerce platforms [Information]",
+     "qualification and occupational standards [Authority]"
+    ],
+    "targets": [
+     "General population",
+     "Students"
+    ],
+    "gap": "This priority relies mainly on information systems and standards, with little listed budget in 2023 and 2025.",
+    "card": "Samoa bets on digital skills and qualifications to help people work in a changing economy.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s32",
+     "samoa_ndp_2027-2031#s16"
+    ],
+    "mentions": 8,
+    "share": 0.055
+   },
+   {
+    "title": "Clean power for growth",
+    "objective": "Growth",
+    "sentence": "Facing Resource and Energy Pressures and domestic supply constraints, and building on renewable energy development potential, Samoa works through electricity and renewable generation expansion to Growth, using energy network investment for producers and users.",
+    "risks": [
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "energy supply constraints",
+    "advantage": "Renewable energy development potential",
+    "families": [
+     "F-26"
+    ],
+    "levers": [
+     "LV-129"
+    ],
+    "instruments": [
+     "energy supply and renewable generation facilities [Organisation]"
+    ],
+    "targets": [],
+    "gap": "Resource and Energy Pressures is not named in the plan's megatrend coverage, and no target group is named for this family.",
+    "card": "Samoa bets on expanding energy supply and renewables to support production and resilience.",
+    "evidence": [
+     "samoa_ndp_2027-2031#s21"
+    ],
+    "mentions": 8,
+    "share": 0.055
+   }
+  ],
+  "summary": "The plan bets heavily on protecting people, assets and services from climate and health shocks while improving everyday wellbeing through safety, skills and social support. It also commits to the basics of growth and state capability: roads, broadband, energy, digital government, local development, fiscal management and public accountability.",
+  "to_check": [
+   "Does the plan identify tourism, remittances or fisheries as national strengths or priority growth sectors elsewhere in the document?",
+   "Are there plan-stated domestic pressures behind crime, justice access or connectivity that should be named more precisely?",
+   "Is there a medium-term expenditure framework or project pipeline that explains the many 0.0 family budget entries?",
+   "Does the plan specify which vulnerable households are prioritised under social protection and vulnerable household support?",
+   "Are there explicit targets or reforms for private sector firms, MSMEs or exporters beyond agriculture and digital adoption?",
+   "Does the plan describe any institutional strength or geographic advantage in foreign relations and international partnerships that should count as a comparative advantage?"
+  ]
+ }
+}

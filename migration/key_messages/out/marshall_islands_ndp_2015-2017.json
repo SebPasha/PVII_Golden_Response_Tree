@@ -1,0 +1,2396 @@
+{
+ "plan": "marshall_islands_ndp_2015-2017",
+ "country": "Marshall Islands",
+ "slug": "marshall_islands",
+ "title": "National Strategic Plan 2015-2017",
+ "region": "Pacific",
+ "period": "2015-2017",
+ "doc_type": "ndp",
+ "strategies": 57,
+ "mentions": 471,
+ "on_a_lever": 31,
+ "objectives": {
+  "Governance": 15,
+  "Not placed": 9,
+  "Wellbeing": 22,
+  "Growth": 11
+ },
+ "budget_years": [
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "chains": [
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 58,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s3",
+     "name": "Strengthen national planning, budgeting, and monitoring systems",
+     "mentions": 52,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s51",
+     "name": "Sustainable energy data, planning and infrastructure financing support",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s53",
+     "name": "Regional education cooperation framework",
+     "mentions": 1,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s57",
+     "name": "Accelerated national development goal implementation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Call to action (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     53
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     52
+    ],
+    [
+     "Information system or platform (Information)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ],
+    [
+     "Call to action (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     52
+    ],
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     52
+    ],
+    [
+     "Regions",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 432.77,
+    "2024": 432.77,
+    "2025": 6700.0
+   },
+   "share": 0.123
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 47,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s2",
+     "name": "Reform legislation, justice administration, and regulatory enforcement",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s40",
+     "name": "Regional cooperation and external policy coordination",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s9",
+     "name": "Develop deep sea minerals governance and participation frameworks",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s54",
+     "name": "Regional security, arms control and unexploded ordnance coordination",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Regional coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s10",
+     "name": "Strengthen policing, border security, maritime patrol, and cyber security",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s31",
+     "name": "Strengthen youth development, sports, and recreation services",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s37",
+     "name": "Tourism promotion and workforce development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s4",
+     "name": "Preserve cultural heritage and promote cultural industries",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Cultural services programme (Organisation)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s39",
+     "name": "Urban cleanliness and community development outreach",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Community outreach programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     17
+    ],
+    [
+     "Law or regulation",
+     12
+    ],
+    [
+     "Regional coordinating body (Organisation)",
+     5
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     20
+    ],
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Development partners and diplomatic missions",
+     9
+    ],
+    [
+     "Armed forces and security sector",
+     3
+    ],
+    [
+     "Youth",
+     3
+    ],
+    [
+     "Tourism sector",
+     3
+    ],
+    [
+     "Creative and cultural sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.1
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s5",
+     "name": "Mainstream climate change and resilience across policy, planning, and finance",
+     "mentions": 29,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s55",
+     "name": "Renewable energy transition and energy sector reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s19",
+     "name": "Transition to low-carbon energy and resource-efficient development",
+     "mentions": 6,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     35
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     29
+    ],
+    [
+     "Biodiversity Loss",
+     29
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     29
+    ],
+    [
+     "Law or regulation (Authority)",
+     9
+    ],
+    [
+     "Plan or strategy (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     35
+    ],
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 15307.64,
+    "2024": 18509.5
+   },
+   "share": 0.093
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s41",
+     "name": "Public service human resource management modernization",
+     "mentions": 15,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s33",
+     "name": "Improve maritime and aviation safety, regulation, and operations",
+     "mentions": 9,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s50",
+     "name": "Natural resources regulation and environmental compliance",
+     "mentions": 5,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s29",
+     "name": "Modernize public administration, oversight, and integrity systems",
+     "mentions": 3,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Agency restructuring (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s43",
+     "name": "Sector-wide institutional capacity development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     18
+    ],
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     14
+    ],
+    [
+     "Agency restructuring (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     15
+    ],
+    [
+     "Maritime and ports sector",
+     9
+    ],
+    [
+     "Government agencies",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2021": 277.52,
+    "2023": 3670.21,
+    "2024": 3176.61,
+    "2025": 1823.52
+   },
+   "share": 0.07
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s14",
+     "name": "Improve school quality, curriculum, inclusion, and governance",
+     "mentions": 25,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Interagency coordination (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s46",
+     "name": "School network rationalization and secondary access planning",
+     "mentions": 3,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "School consolidation programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s45",
+     "name": "School participation and feeding support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     25
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Interagency coordination (Organisation)",
+     25
+    ],
+    [
+     "School consolidation programme (Organisation)",
+     3
+    ],
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     28
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     25
+    ],
+    [
+     "Students",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2021": 50.0,
+    "2023": 45632.41,
+    "2024": 52921.18
+   },
+   "share": 0.062
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s35",
+     "name": "Reform petroleum supply, pricing, and energy utility recovery",
+     "mentions": 16,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s23",
+     "name": "Reform ICT regulation and telecommunications markets",
+     "mentions": 7,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "Telecommunications and postal sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     16
+    ],
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     16
+    ],
+    [
+     "Law or regulation",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Telecommunications and postal sector",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2023": 3447.86,
+    "2024": 2263.93
+   },
+   "share": 0.049
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s1",
+     "name": "Strengthen fiscal policy, debt management, and public financial management",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s42",
+     "name": "Tax system reform and public consultation",
+     "mentions": 6,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Tax or levy (Authority)",
+     "target": "Taxpayers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     16
+    ],
+    [
+     "Tax or levy (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     16
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     16
+    ],
+    [
+     "Taxpayers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2021": 253.0,
+    "2023": 7808.07,
+    "2024": 5858.47
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s13",
+     "name": "Expand preventive and quality health services",
+     "mentions": 11,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Health promotion programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s16",
+     "name": "Upgrade health infrastructure, workforce, regulation, and information systems",
+     "mentions": 11,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     11
+    ],
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Health promotion programme (Organisation)",
+     11
+    ],
+    [
+     "Facility or network built",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     11
+    ],
+    [
+     "Health facilities and providers",
+     11
+    ]
+   ],
+   "budget_bn": {
+    "2021": 280.0,
+    "2022": 34658.51,
+    "2023": 19685.89,
+    "2024": 22767.3,
+    "2025": 647.8
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s17",
+     "name": "Strengthen disaster risk assessment, early warning, and emergency preparedness",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     21
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 1869.86,
+    "2024": 1193.62
+   },
+   "share": 0.045
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s7",
+     "name": "Promote private sector development, business support, and employment creation",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     19
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.04
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s15",
+     "name": "Expand post-secondary education, TVET, and labor market pathways",
+     "mentions": 14,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Standards (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s47",
+     "name": "School digital learning access and instructional technology",
+     "mentions": 3,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "Information system or platform (Information)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     14
+    ],
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     14
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     14
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     14
+    ],
+    [
+     "Schools",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2021": 33.0,
+    "2023": 10485.88,
+    "2024": 3359.31,
+    "2025": 560.0
+   },
+   "share": 0.036
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s6",
+     "name": "Promote trade, manufacturing, and export diversification",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s20",
+     "name": "Improve water and sanitation planning, investment, and utility reform",
+     "mentions": 12,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     12
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     12
+    ]
+   ],
+   "budget_bn": {
+    "2021": 100.0,
+    "2023": 52646.84,
+    "2024": 82109.68
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s24",
+     "name": "Strengthen community-based natural resource management and conservation",
+     "mentions": 10,
+     "lever": "Community or co-management rules for shared resources",
+     "instrument": "Community management programme (Organisation)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s52",
+     "name": "Marine biodiversity protection and oceans planning",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Implementation plan (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-074 Community or co-management rules for shared resources",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Biodiversity Loss",
+     10
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Community management programme (Organisation)",
+     10
+    ],
+    [
+     "Implementation plan (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2023": 195.86,
+    "2024": 303.96
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s34",
+     "name": "Reform state-owned transport enterprises and service operations",
+     "mentions": 9,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "State-owned enterprise reform (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s44",
+     "name": "State-owned enterprise governance reform",
+     "mentions": 3,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "State-owned enterprise reform (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     12
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "State-owned enterprise reform (Organisation)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     12
+    ]
+   ],
+   "budget_bn": {
+    "2021": 120.0,
+    "2023": 6338.82,
+    "2024": 7559.22,
+    "2025": 14215.31
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s8",
+     "name": "Strengthen multi-stakeholder governance and local-national coordination",
+     "mentions": 10,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Planning process (Information)",
+     "target": "Stakeholders",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Planning process (Information)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Stakeholders",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s21",
+     "name": "Strengthen solid and hazardous waste management systems",
+     "mentions": 10,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2021": 356.0,
+    "2023": 1951.54,
+    "2024": 2229.44,
+    "2025": 896.15
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s22",
+     "name": "Expand outer island transport and communications connectivity",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Transport service provision (Organisation)",
+     "target": "Island areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Transport service provision (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Island areas",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2021": 821.0,
+    "2023": 9080.24,
+    "2024": 43069.38
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s12",
+     "name": "Promote food security, nutrition, and local food production",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2021": 683.0,
+    "2023": 3412.8,
+    "2024": 4406.15
+   },
+   "share": 0.019
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s18",
+     "name": "Build climate-resilient and code-compliant infrastructure",
+     "mentions": 6,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s49",
+     "name": "Managed coastal retreat and climate-proofing of development",
+     "mentions": 2,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Legal handbook (Information)",
+     "target": "Coastal areas",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     6
+    ],
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Legal handbook (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Coastal areas",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 3873.65,
+    "2024": 46240.81,
+    "2025": 4287.73
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-58",
+   "family": "Reform commitment and coalitions",
+   "group": "Coalitions and commitment",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s38",
+     "name": "Public-private dialogue and investment coordination",
+     "mentions": 8,
+     "lever": "Public-private dialogue and joint committees",
+     "instrument": "Public-private dialogue body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-219 Public-private dialogue and joint committees",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private dialogue body (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s11",
+     "name": "Advance disability-inclusive development and rights protection",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2023": 1993.27,
+    "2024": 1996.22
+   },
+   "share": 0.015
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s30",
+     "name": "Advance gender mainstreaming, women's empowerment, and gender-responsive governance",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s27",
+     "name": "Strengthen fisheries governance and private-sector fisheries development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s32",
+     "name": "Implement child rights action, awareness, and reporting systems",
+     "mentions": 3,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "marshall_islands_ndp_2015-2017#s36",
+     "name": "Prevent sexual and gender-based violence and support victims",
+     "mentions": 1,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     3
+    ],
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     3
+    ],
+    [
+     "Victims and survivors",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 62.03,
+    "2024": 75.38
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s48",
+     "name": "Electoral administration and democratic oversight",
+     "mentions": 4,
+     "lever": "Electoral competition and integrity",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-210 Electoral competition and integrity",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {
+    "2021": 490.0,
+    "2023": 584.32,
+    "2024": 588.03
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s28",
+     "name": "Develop inclusive ecotourism and tourism support infrastructure",
+     "mentions": 3,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s25",
+     "name": "Strengthen land rights, registration, and reform consultation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Court service (Organisation)",
+     "target": "Landowners and land users",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Court service (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Landowners and land users",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 1919.73,
+    "2024": 2457.5
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s56",
+     "name": "Trust fund and debt sustainability measures",
+     "mentions": 2,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2021": 5000.0,
+    "2023": 20282.8,
+    "2024": 5000.0
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "marshall_islands_ndp_2015-2017#s26",
+     "name": "Promote copra, coconut rehabilitation, and outer island agriculture",
+     "mentions": 1,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Plantation and industrial crops",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Plantation and industrial crops",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 6,
+   "mentions": 77,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 39,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 3,
+   "mentions": 49,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 1,
+   "mentions": 16,
+   "families": [
+    [
+     "Infrastructure services",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 1,
+   "mentions": 12,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "National planning and coordination platform",
+    "evidence": [
+     "Strengthen national planning, budgeting, and monitoring systems",
+     "Accelerated national development goal implementation"
+    ]
+   },
+   {
+    "advantage": "Marine and ocean resources",
+    "evidence": [
+     "Develop deep sea minerals governance and participation frameworks",
+     "Marine biodiversity protection and oceans planning"
+    ]
+   },
+   {
+    "advantage": "Regional cooperation links",
+    "evidence": [
+     "Regional cooperation and external policy coordination",
+     "Regional education cooperation framework"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage",
+    "evidence": [
+     "Preserve cultural heritage and promote cultural industries"
+    ]
+   },
+   {
+    "advantage": "State presence in transport and utilities",
+    "evidence": [
+     "Reform state-owned transport enterprises and service operations",
+     "State-owned enterprise governance reform",
+     "Reform petroleum supply, pricing, and energy utility recovery"
+    ]
+   },
+   {
+    "advantage": "Community-based resource management",
+    "evidence": [
+     "Strengthen community-based natural resource management and conservation"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate agenda to drive resilience planning, renewable energy transition, low-carbon development, disaster preparedness, and community resource management.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s5",
+     "marshall_islands_ndp_2015-2017#s55",
+     "marshall_islands_ndp_2015-2017#s19",
+     "marshall_islands_ndp_2015-2017#s17",
+     "marshall_islands_ndp_2015-2017#s24"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Protect marine and natural resources through community management and oceans planning.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s24",
+     "marshall_islands_ndp_2015-2017#s52"
+    ]
+   },
+   {
+    "megatrend": "Environmental Degradation and Pollution",
+    "opportunity": "Use environmental management to strengthen resilience, conservation, and compliance systems.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s5",
+     "marshall_islands_ndp_2015-2017#s24",
+     "marshall_islands_ndp_2015-2017#s50"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use regional diplomacy, tourism, culture, and deep-sea minerals governance to widen external opportunities.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s40",
+     "marshall_islands_ndp_2015-2017#s37",
+     "marshall_islands_ndp_2015-2017#s4",
+     "marshall_islands_ndp_2015-2017#s9"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Plan and finance delivery",
+    "card": "The plan bets on stronger planning and public finance to make government delivery work across sectors and islands.",
+    "objective": "Governance",
+    "sentence": "Facing fragmented implementation and coordination pressures, and building on a national planning platform, Marshall Islands works through coordinated planning and fiscal management to Governance, using plans, monitoring systems, budgeting reforms, tax reform, and implementation drives for government agencies, taxpayers, and regions.",
+    "risks": [],
+    "pressures": "fragmented implementation, weak coordination, weak budgeting and monitoring",
+    "advantage": "National planning and coordination platform",
+    "families": [
+     "F-42",
+     "F-52",
+     "F-48"
+    ],
+    "levers": [
+     "LV-178",
+     "LV-202",
+     "LV-190"
+    ],
+    "instruments": [
+     "planning and monitoring systems [Information system or platform]",
+     "national plans and strategies [Plan or strategy]",
+     "implementation drive [Call to action]",
+     "fiscal and debt management plans [Plan or strategy]",
+     "tax reform and levies [Tax or levy]",
+     "multi-stakeholder planning processes [Planning process]"
+    ],
+    "targets": [
+     "government agencies",
+     "regions",
+     "taxpayers",
+     "stakeholders"
+    ],
+    "gap": "The plan gives heavy weight to planning and coordination, but no strategy addresses Democratic Backsliding, Growing Populism, or Increased Polarisation.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s3",
+     "marshall_islands_ndp_2015-2017#s1",
+     "marshall_islands_ndp_2015-2017#s42",
+     "marshall_islands_ndp_2015-2017#s8",
+     "marshall_islands_ndp_2015-2017#s57"
+    ],
+    "mentions": 90,
+    "share": 0.191
+   },
+   {
+    "title": "Climate-proof islands and energy",
+    "card": "The plan bets on climate resilience and cleaner energy to protect lives, services, and future development.",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change, Environmental Degradation and Pollution, Biodiversity Loss, and Resource and Energy Pressures, Marshall Islands works through climate mainstreaming, disaster preparedness, renewable energy, and utility reform to Wellbeing, using resilience plans, early warning bodies, energy reform, and public works for communities and service systems.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-13",
+     "F-51",
+     "F-26",
+     "F-15"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-130",
+     "LV-074"
+    ],
+    "instruments": [
+     "climate and resilience plans [Plan or strategy]",
+     "energy reform laws [Law or regulation]",
+     "information campaigns [Information campaign]",
+     "emergency coordinating bodies [Agency or coordinating body]",
+     "public works [Public works programme]",
+     "community resource management programmes [Community management programme]"
+    ],
+    "targets": [
+     "local communities",
+     "telecommunications and postal sector",
+     "water sector"
+    ],
+    "gap": "Resource and Energy Pressures are answered mainly through petroleum pricing and utility recovery; the plan names no household group for energy affordability.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s5",
+     "marshall_islands_ndp_2015-2017#s17",
+     "marshall_islands_ndp_2015-2017#s55",
+     "marshall_islands_ndp_2015-2017#s35",
+     "marshall_islands_ndp_2015-2017#s24"
+    ],
+    "mentions": 100,
+    "share": 0.212
+   },
+   {
+    "title": "Build capable public institutions",
+    "card": "The plan bets on a stronger civil service and regulation to run services, transport, and resource oversight better.",
+    "objective": "Governance",
+    "sentence": "Facing weak administrative capacity and enforcement pressures, Marshall Islands works through civil service modernization and stronger regulation to Governance, using HR reform, agency restructuring, training, integrity systems, safety regulation, and environmental compliance for the public sector, government agencies, and maritime and ports sector.",
+    "risks": [],
+    "pressures": "weak administrative capacity, weak oversight, weak enforcement, safety and compliance gaps",
+    "advantage": "",
+    "families": [
+     "F-50",
+     "off-tree"
+    ],
+    "levers": [
+     "LV-192",
+     "LV-195"
+    ],
+    "instruments": [
+     "HR reform laws [Law or regulation]",
+     "agency restructuring [Agency restructuring]",
+     "training programmes [Training programme]",
+     "regulatory enforcement [Inspection and enforcement]",
+     "justice and regulatory reform laws [Law or regulation]"
+    ],
+    "targets": [
+     "public sector",
+     "government agencies",
+     "maritime and ports sector",
+     "armed forces and security sector"
+    ],
+    "gap": "This governance push is broad, but the plan names no strategy for Democratic Backsliding despite its emphasis on integrity and enforcement.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s41",
+     "marshall_islands_ndp_2015-2017#s33",
+     "marshall_islands_ndp_2015-2017#s29",
+     "marshall_islands_ndp_2015-2017#s50",
+     "marshall_islands_ndp_2015-2017#s2"
+    ],
+    "mentions": 80,
+    "share": 0.17
+   },
+   {
+    "title": "Raise education and skills",
+    "card": "The plan bets on better schools and post-secondary pathways to prepare young people for work and inclusion.",
+    "objective": "Wellbeing",
+    "sentence": "Facing education quality, access, and school-to-work pressures, Marshall Islands works through school improvement and TVET pathways to Wellbeing, using curriculum reform, school planning, feeding support, standards, and digital learning platforms for students, schools, and post-secondary learners.",
+    "risks": [],
+    "pressures": "low school quality, uneven access, weak school-to-work pathways",
+    "advantage": "",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-053",
+     "LV-052",
+     "LV-059",
+     "LV-063"
+    ],
+    "instruments": [
+     "curriculum and governance coordination [Interagency coordination]",
+     "school consolidation [School consolidation programme]",
+     "school participation support [Information campaign]",
+     "TVET standards [Standards]",
+     "digital learning platforms [Information system or platform]"
+    ],
+    "targets": [
+     "students",
+     "schools"
+    ],
+    "gap": "The plan invests in education and skills, but it does not address Demographic Shifts or Technological Change as explicit megatrends.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s14",
+     "marshall_islands_ndp_2015-2017#s15",
+     "marshall_islands_ndp_2015-2017#s46",
+     "marshall_islands_ndp_2015-2017#s47",
+     "marshall_islands_ndp_2015-2017#s45"
+    ],
+    "mentions": 46,
+    "share": 0.098
+   },
+   {
+    "title": "Protect health and basic services",
+    "card": "The plan bets on health, water, and sanitation systems to improve daily wellbeing and service coverage.",
+    "objective": "Wellbeing",
+    "sentence": "Facing gaps in health coverage, infrastructure, and basic services, Marshall Islands works through preventive care, facility upgrading, and water and sanitation planning to Wellbeing, using health promotion, facility building, workforce and information upgrades, and utility reform plans for the general population, providers, and the water sector.",
+    "risks": [],
+    "pressures": "gaps in health coverage, weak health infrastructure, weak water and sanitation services",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-09"
+    ],
+    "levers": [
+     "LV-047",
+     "LV-042",
+     "LV-039"
+    ],
+    "instruments": [
+     "health promotion programmes [Health promotion programme]",
+     "health facilities [Facility or network built]",
+     "health information systems [Information system or platform]",
+     "water and sanitation plans [Plan or strategy]"
+    ],
+    "targets": [
+     "general population",
+     "health facilities and providers",
+     "water sector"
+    ],
+    "gap": "Pandemics are not covered anywhere in the plan's megatrend mapping despite major attention to health systems.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s13",
+     "marshall_islands_ndp_2015-2017#s16",
+     "marshall_islands_ndp_2015-2017#s20"
+    ],
+    "mentions": 34,
+    "share": 0.072
+   },
+   {
+    "title": "Open markets and livelihoods",
+    "card": "The plan bets on private sector growth, trade, tourism, and enterprise reform to create jobs and diversify activity.",
+    "objective": "Growth",
+    "sentence": "Facing Shifts in Globalisation and a narrow economic base, and building on regional links, culture, and state platforms, Marshall Islands works through business support, export diversification, tourism promotion, telecom reform, and SOE reform to Growth, using coordinating bodies, market rules, enterprise reform, and workforce development for firms, tourism workers, and state-owned enterprises.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "narrow economic base, weak private sector capability, limited competition",
+    "advantage": "Regional cooperation links",
+    "families": [
+     "F-30",
+     "F-22",
+     "F-37",
+     "F-26",
+     "off-tree"
+    ],
+    "levers": [
+     "LV-165",
+     "LV-131"
+    ],
+    "instruments": [
+     "business support bodies [Agency or coordinating body]",
+     "trade and export plans [Plan or strategy]",
+     "telecommunications reform laws [Law or regulation]",
+     "state-owned enterprise reform [State-owned enterprise reform]",
+     "tourism promotion and workforce development [Plan or strategy]"
+    ],
+    "targets": [
+     "firms and enterprises",
+     "tourism sector",
+     "state-owned enterprises",
+     "creative and cultural sector"
+    ],
+    "gap": "Growth strategies are spread across many areas, but no budget is shown for private sector development, trade diversification, tourism, or culture despite their prominence.",
+    "evidence": [
+     "marshall_islands_ndp_2015-2017#s7",
+     "marshall_islands_ndp_2015-2017#s6",
+     "marshall_islands_ndp_2015-2017#s37",
+     "marshall_islands_ndp_2015-2017#s23",
+     "marshall_islands_ndp_2015-2017#s34"
+    ],
+    "mentions": 114,
+    "share": 0.242
+   }
+  ],
+  "summary": "The plan bets first on making the state work better: stronger planning, budgeting, coordination, civil service systems, and regulation are used to carry delivery across sectors. Around that, it commits to climate resilience, human development services, and a gradual opening of markets and livelihoods through energy, transport, telecom, tourism, trade, and enterprise reform.",
+  "to_check": [
+   "What domestic problems does the plan itself identify as the reason for strengthening planning, budgeting, and monitoring systems?",
+   "Does the plan document explicitly describe any national strengths or opportunities, such as marine resources, regional position, or cultural assets?",
+   "Which ministries or agencies lead climate mainstreaming, disaster preparedness, and renewable energy reform under the plan?",
+   "Are there named programmes or laws behind tax reform, SOE reform, telecom reform, or justice and regulatory reform?",
+   "Does the plan specify which islands, atolls, or vulnerable communities are priority targets for water, health, education, and climate investments?",
+   "Is there any explanation in the plan for why Pandemics, Technological Change, Demographic Shifts, Democratic Backsliding, Growing Populism, and Increased Polarisation are not addressed?"
+  ]
+ }
+}
