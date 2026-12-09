@@ -320,6 +320,8 @@ def main():
         return 0
     allp = os.path.join(a.out_dir, "strengths.json")
     allout = json.load(open(allp, encoding="utf-8")) if os.path.exists(allp) else {}
+    # a country no longer compared (taken off the platform, excluded_countries.json) leaves the page's cards too
+    allout = {c: v for c, v in allout.items() if c in sin}
     for c, ans in zip(items, results):
         if not isinstance(ans, dict):
             continue

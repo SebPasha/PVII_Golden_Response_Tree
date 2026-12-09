@@ -222,11 +222,18 @@ def clusters(names, sim, k):
 def main():
     src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "data", "migration_out")
     excl = json.load(open(os.path.join(HERE, "excluded_plans.json"), encoding="utf-8"))
-    plans = [p for p in load(os.path.join(src, "plans.csv")) if p["plan_id"] not in excl]
-    rows = [r for r in load(os.path.join(src, "strategies.csv")) if r["plan_id"] not in excl]
-    srows = [r for r in load(os.path.join(src, "sector", "strategies.csv")) if r["plan_id"] not in excl]
+    # countries taken off the platform (excluded_countries.json, slug -> why; 9 Dec 2026: Taiwan): not scored, and
+    # never a peer, teacher or learner
+    _xc = os.path.join(HERE, "excluded_countries.json")
+    xc = {k for k in (json.load(open(_xc, encoding="utf-8")) if os.path.exists(_xc) else {}) if not k.startswith("_")}
+
+    def keep(r):
+        return r["plan_id"] not in excl and r["slug"] not in xc
+    plans = [p for p in load(os.path.join(src, "plans.csv")) if keep(p)]
+    rows = [r for r in load(os.path.join(src, "strategies.csv")) if keep(r)]
+    srows = [r for r in load(os.path.join(src, "sector", "strategies.csv")) if keep(r)]
     # UNGA statements and budget lines are not scored, but the page shows them on a theme: tag them the same way
-    orows = [r for d in ("unga", "budget") for r in load(os.path.join(src, d, "strategies.csv")) if r["plan_id"] not in excl]
+    orows = [r for d in ("unga", "budget") for r in load(os.path.join(src, d, "strategies.csv")) if keep(r)]
     groups = json.load(open(os.path.join(HERE, "country_groups.json"), encoding="utf-8"))
     ctx = defaultdict(dict)
     for r in load(os.path.join(HERE, "country_context.csv")):
