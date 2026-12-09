@@ -366,6 +366,13 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 .rg-card h3 { font-size: 16px; margin-bottom: 4px }
 .rg-card p { margin: 0; color: var(--muted); font-size: 13px }
 .rg-one { border-top: 1px solid var(--line); padding-top: 12px; display: grid; gap: 12px }
+.rg-depth { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px }
+.rg-scales { display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 12px }
+.rg-scales h3 { font-size: 20px }
+/* one-liners as speech bubbles, under the figure they speak to */
+.bubble { position: relative; margin: 14px 0 2px; padding: 9px 13px; background: var(--gold-soft); color: var(--ink); border-radius: 12px; font-size: 13.5px; line-height: 1.45; max-width: 80ch }
+.bubble::before { content: ""; position: absolute; top: -8px; left: 22px; border: 8px solid transparent; border-top: 0; border-bottom-color: var(--gold-soft) }
+.bubble + .bubble { margin-top: 10px }
 .rg-head { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: end }
 .rg-head h3 { font-size: 20px; font-weight: 650 }
 .rg-conf { font: 500 11.5px var(--mono); padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted) }
@@ -394,10 +401,20 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 80ch }
 #rg-heat th:first-child, #rg-heat td:first-child, #rg-cov th:first-child, #rg-cov td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface) }
 #rg-heat thead th, #rg-cov thead th { font: 500 11px var(--mono); color: var(--muted); vertical-align: bottom; white-space: normal; max-width: 8em }
 #rg-heat thead th[data-rg] { cursor: pointer } #rg-heat thead th.on { color: var(--ink); text-decoration: underline }
+#rg-heat tr.hp td { font-weight: 600 } #rg-heat tr.hs td:first-child { padding-left: 22px } #rg-heat tr.hg td:first-child { padding-left: 40px; color: var(--muted) }
+#rg-heat td[data-ho] { cursor: pointer } #rg-heat td[data-ho]:hover { color: var(--gold) }
+#rg-heat .car { display: inline-block; width: 14px; color: var(--muted) }
 #rg-heat td i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px }
 #rg-cov td:nth-child(2), #rg-cov td:nth-child(3) { text-align: left } #rg-cov tr.thin td { color: var(--muted) }
 .rg-pick select { font: 500 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; max-width: 100% }
-.rg-map { margin: 4px 0 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px; overflow: hidden }
+.rg-map { margin: 4px 0 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px; overflow: hidden; position: relative }
+.rg-map .mzc { position: absolute; top: 12px; right: 12px; z-index: 2; display: flex; flex-direction: column; gap: 4px }
+.rg-map .mzc button { min-width: 34px; height: 30px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); font: 600 14px var(--body); color: var(--ink); cursor: pointer }
+.rg-map .mzc button[data-mz="0"] { font-size: 11px }
+.rg-map .mzc button:hover { border-color: var(--gold) }
+.rg-map .mrank a { color: var(--ink); cursor: pointer; text-decoration: underline; text-underline-offset: 2px }
+.rg-map svg { touch-action: pinch-zoom }
+.rg-map .ct, .rg-map .pt, .rg-map .land, .rg-map text { vector-effect: non-scaling-stroke }
 .rg-map svg { display: block; width: 100%; height: auto }
 .rg-map .sph { fill: color-mix(in srgb, var(--storm-soft) 55%, var(--surface)); stroke: none }
 .rg-map .land { fill: color-mix(in srgb, var(--line) 70%, var(--surface)); stroke: var(--surface); stroke-width: .4 }
@@ -545,7 +562,7 @@ header details.how[open] > p { position: absolute; right: 0; top: 100%; z-index:
 .fbar .tools #q { width: 13rem; min-width: 0 }
 .fbar .tools .xp-lab { white-space: nowrap; font-size: 12.5px }
 .fbar .ftag { font-size: 12px; color: var(--muted) }
-#cp-time select { font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px }
+#cp-time select, #cp-pair select, #dt-pager select { font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px }
 .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px }
 .cases > .eyebrow { grid-column: 1 / -1 }
 header .sub { margin: 2px 0 0; color: var(--muted); max-width: 90ch }
@@ -580,6 +597,17 @@ header details.how summary { cursor: pointer; color: var(--ink); font-weight: 50
 .ind .big { font: 650 28px/1 var(--display); color: var(--gold) }
 .ind .scale { position: relative; height: 10px; border-radius: 5px; background: var(--line); margin: 10px 0 18px }
 .ind .scale i { position: absolute; top: -4px; width: 3px; height: 18px; border-radius: 2px; background: var(--gold) }
+.ind .scale i.me { background: var(--storm); width: 9px; height: 9px; top: 0.5px; border-radius: 50%; margin-left: -3px; border: 1.5px solid var(--surface) }
+.rg-ind .me, .ind .mev { color: var(--storm); font-weight: 600 }
+.ind .mev { font-size: 13px; margin-left: 4px }
+.ind .num small { display: block; font-size: 10.5px }
+.ind .row.drill { cursor: pointer; border-radius: 6px }
+.ind .row.thin { opacity: .45 }
+.ind .row > span:first-child small { display: block; font: 10.5px var(--mono); color: var(--muted) }
+.ind .row.drill:hover { background: var(--gold-soft) }
+.ind .row.drill em { font-style: normal; color: var(--muted) }
+.pd-crumb { font-size: 12px; color: var(--muted); margin: -2px 0 4px }
+.pd-crumb a { color: var(--gold); cursor: pointer; text-decoration: underline; text-underline-offset: 2px }
 .ind .scale b { position: absolute; top: -2px; width: 2px; height: 14px; background: var(--ink); opacity: .55 }
 .ind .scale span { position: absolute; top: 14px; font: 10.5px var(--mono); color: var(--muted); transform: translateX(-50%); white-space: nowrap }
 .ind .scale span:nth-of-type(1) { transform: none }
@@ -590,12 +618,6 @@ header details.how summary { cursor: pointer; color: var(--ink); font-weight: 50
 .ind .row .trk b { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--ink); opacity: .55 }
 .ind .row .num { text-align: right; font: 11.5px var(--mono) }
 .rg-left { display: grid; gap: 10px; min-width: 0 }
-.rg-lead .ls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px }
-.rg-lead button { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--storm); border-radius: 7px; padding: 5px 10px; font: 600 13px var(--body); color: inherit; cursor: pointer; text-align: left }
-.rg-lead button:hover, .rg-lead button[aria-pressed="true"] { border-color: var(--storm); background: var(--storm-soft) }
-.rg-lead button span { font-weight: 400; color: var(--muted) }
-.rg-lead .ld { margin: 8px 0 0; font-size: 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px }
-.rg-lead .ld ul { margin: 4px 0 0; padding-left: 18px }
 .rg-card { cursor: pointer; display: grid; gap: 2px; text-align: left; font: inherit; color: inherit; width: 100% }
 .rg-card:hover, .rg-card[aria-expanded="true"] { border-color: var(--gold) }
 .rg-card .big { font: 650 24px/1.1 var(--display); color: var(--gold) }
@@ -916,19 +938,21 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <label class="fsel"><span class="ms-l">Map colour</span><select id="rg-metric" aria-label="Map colour"></select></label></div>
     <div class="rg-heads"><span class="eyebrow">Key messages · Asia-Pacific · select one for the detail</span><div class="rg-big" id="rg-cross"></div><div id="rg-xdet"></div></div>
     <div class="kpis" id="kpis"></div>
-    <div class="rg-left"><figure class="rg-map"><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
-      <p class="muted rg-foot" id="rg-foot"></p>
-      <div class="rg-lead" id="rg-lead"></div></div>
+    <div class="rg-depth" id="rg-depth"></div>
+    <div class="rg-left"><figure class="rg-map"><div class="mzc"><button type="button" data-mz="1" aria-label="Zoom in">+</button><button type="button" data-mz="-1" aria-label="Zoom out">−</button><button type="button" data-mz="0" aria-label="Fit the region">Fit</button></div><svg id="rg-map" role="img" aria-label="Map of the countries read"></svg><figcaption id="rg-mapkey"></figcaption></figure>
+      <p class="muted rg-foot" id="rg-foot"></p></div>
     <div class="rg-ind"><span class="eyebrow" id="rg-ind-h"></span><div class="rg-ind4" id="rg-ind"></div></div>
+    <div class="rg-scales"><h3 id="rg-sh">How the plans act</h3><p class="muted rg-note">The four scales and the instrument, for the region against the average of all countries.</p><div id="rg-scales"></div></div>
     <h3 id="rg-kh">Key messages</h3>
     <div class="km-wrap" id="rg-chains"></div>
     <details class="more-txt"><summary>How a key message is built</summary><p class="muted rg-note" id="rg-kn"></p></details>
     <div class="rg-one" id="rg-one"></div>
     <h3>Key messages by country</h3>
-    <div class="aud-bar"><span class="eyebrow">Country</span><select id="rg-ctry" aria-label="Country"></select></div>
+    <div class="fbar"><label class="fsel"><span class="ms-l">Country</span><select id="rg-ctry" aria-label="Country"></select></label></div>
     <div id="rg-cty"></div>
     <h3>Every framework family, by region</h3>
-    <p class="muted rg-note">Share of each region's latest-plan responses, in %. Gold: above the average; blue: below; the stronger the colour, the larger the gap (full at 4 points). Select a region heading to read it above.</p>
+    <p class="muted rg-note">Share of each region's latest-plan responses, in %. Gold above the average, blue below. Open a row for the level beneath; select a region heading to read it above.</p>
+    <div class="ct-tools" id="rg-hlv"><span class="eyebrow">Open down to</span><button type="button" class="clear" data-hl="0">Pillars</button><button type="button" class="clear" data-hl="1">Subpillars</button><button type="button" class="clear" data-hl="2">Framework families</button></div>
     <div class="ct-scroll"><table id="rg-heat"></table></div>
   </section>
 
@@ -961,14 +985,14 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
   <section class="outline" id="details">
     <h2 id="dt-h">Response details</h2>
     <p id="dt-un" hidden></p>
-    <p id="dt-intro">The responses behind whatever is selected above: a region, year, country or plan, and a leaf, bud, storm, search or table cell. Select a column heading to sort; select a row to open the response's full record and the passages of the plan under it.</p>
+    <p id="dt-intro">The responses behind what is selected above. Select a heading to sort, a row for its full record.</p>
     <div class="chips" id="dt-chips"></div>
     <div class="dt-tools">
       <input id="dt-q" type="search" placeholder="Filter these responses" aria-label="Filter these responses">
-      <select id="dt-lvl" aria-label="Placement"></select>
-      <select id="dt-ori" aria-label="Orientation"></select>
-      <select id="dt-urg" aria-label="Urgency"></select>
-      <select id="dt-st" aria-label="Status"></select>
+      <label class="fsel"><span class="ms-l">Placement</span><select id="dt-lvl" aria-label="Placement"></select></label>
+      <label class="fsel"><span class="ms-l">Orientation</span><select id="dt-ori" aria-label="Orientation"></select></label>
+      <label class="fsel"><span class="ms-l">Urgency</span><select id="dt-urg" aria-label="Urgency"></select></label>
+      <label class="fsel"><span class="ms-l">Status</span><select id="dt-st" aria-label="Status"></select></label>
       <button type="button" class="clear" id="dt-reset">Clear table filters</button>
     </div>
     <div class="ct-scroll"><table id="dt"></table></div>
@@ -2457,40 +2481,83 @@ function drawKpis() {
 function drawIndices() {
   const I = RGN.indices; if (!I) { $(".rg-ind").hidden = true; return; }
   const r = RGS.r, x = I.reg[r] || {}, w = I.world, PN = { "Smarter Growth": "Smarter Growth", "People-first Approach": "People-first", "Making Change Happen": "Making Change Happen" };
-  $("#rg-ind-h").textContent = `The concept note's four indices · ${r} (${x.n} countries) · tick: average of all ${w.n}`;
-  const scale = (v, a, lo, hi, labs) => { const at = t => ((t - lo) / (hi - lo) * 100).toFixed(1) + "%";
-    return `<div class="scale"><b style="left:${at(a)}"></b><i style="left:${at(v)}"></i>${labs.map(([t, l]) => `<span style="left:${at(t)}">${esc(l)}</span>`).join("")}</div>`; };
-  const fot = x.fot != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot.toFixed(2)}</span>${scale(x.fot, w.fot, 1, 4, [[1, "1 inactive"], [2, "2 reactive"], [4, "4 transformative"]])}
+  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · <span class="me">blue: ${esc(RGS.c || "")}</span> · tick: average of all ${w.n}`;
+  const cn = RGS.c, cI = (I.countries || {})[cn] || null, cS = v => v == null ? "" : ` · <span class="me">${esc(cn)} ${v}</span>`;
+  const scale = (v, a, lo, hi, labs, cv) => { const at = t => ((t - lo) / (hi - lo) * 100).toFixed(1) + "%";
+    return `<div class="scale"><b style="left:${at(a)}"></b><i style="left:${at(v)}"></i>${cv != null ? `<i class="me" style="left:${at(cv)}" title="${esc(cn)}"></i>` : ""}${labs.map(([t, l]) => `<span style="left:${at(t)}">${esc(l)}</span>`).join("")}</div>`; };
+  const fot = x.fot != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot.toFixed(2)}</span><small class="mev">${cI && cI.fot != null ? cS(cI.fot.toFixed(2)) : ""}</small>${scale(x.fot, w.fot, 1, 4, [[1, "1 inactive"], [2, "2 reactive"], [4, "4 transformative"]], cI && cI.fot)}
     <p>Mean over the responses: inactive 1, reactive 2, proactive 3, transformative 4 (average ${w.fot.toFixed(2)}). Business as usual counts 1.5 until inactive and reactive are told apart.</p></div>` : "";
-  const urg = x.urg != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${x.urg >= 0 ? "+" : ""}${x.urg.toFixed(3)}</span>${scale(x.urg, w.urg, -1, 1, [[-1, "−1 low"], [0, "0 medium"], [1, "+1 high"]])}
+  const urg = x.urg != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${x.urg >= 0 ? "+" : ""}${x.urg.toFixed(3)}</span><small class="mev">${cI && cI.urg != null ? cS((cI.urg >= 0 ? "+" : "") + cI.urg.toFixed(3)) : ""}</small>${scale(x.urg, w.urg, -1, 1, [[-1, "−1 low"], [0, "0 medium"], [1, "+1 high"]], cI && cI.urg)}
     <p>Stated urgency, low −1, medium 0, high 1 (average ${w.urg >= 0 ? "+" : ""}${w.urg.toFixed(3)}). Almost every response reads as medium, so this index barely separates plans yet.</p></div>` : "";
   const mx = Math.max(...Object.values(x.pri || {}), ...Object.values(w.pri), 0.01);
-  const pri = `<div class="ind"><h4>Policy prioritisation</h4>${RGN.pillars.map(k => `<div class="row"><span>${esc(PN[k])}</span><span class="trk"><i style="left:0;width:${(x.pri[k] || 0) / mx * 100}%;background:${RG_PCOL[k]}"></i><b style="left:${w.pri[k] / mx * 100}%"></b></span><span class="num">${rgPct(x.pri[k] || 0)}%</span></div>`).join("")}
-    <p>Share of responses on each RHDR pillar.</p></div>`;
-  const amx = Math.max(1, ...Object.values(x.aln || {}).map(Math.abs), ...Object.values(w.aln).map(Math.abs));
-  const half = v => Math.abs(v) / amx * 50;
-  const aln = `<div class="ind"><h4>Alignment between plans and budgets</h4>${x.aln_n ? RGN.pillars.map(k => { const v = x.aln[k], a = w.aln[k];
-      return `<div class="row"><span>${esc(PN[k])}</span><span class="trk"><i style="${v >= 0 ? `left:50%;width:${half(v)}%` : `left:${50 - half(v)}%;width:${half(v)}%`};background:${v >= 0 ? "var(--storm)" : "var(--gold)"}"></i><b style="left:${50 + (a >= 0 ? half(a) : -half(a))}%"></b></span><span class="num">${v >= 0 ? "+" : ""}${v.toFixed(2)}</span></div>`; }).join("")
-      : `<p>No country in ${esc(r)} has a budget year inside its latest plan's period whose lines add up to the stated total.</p>`}
-    <p>log(plan share ÷ budget share): 0 aligned; above 0 the budget gives the pillar less than the plan does. ${x.aln_n} of ${x.n} countries have a comparable budget year in the plan's period; programme lines only.</p></div>`;
+  // prioritisation drills down: pillar, then its subpillars, then their framework families (which open on the mother tree)
+  const pd = RGS.pd || [], sub = RGN.sub, grp = RGN.grp;
+  const priRow = (lab, v, a, col, mxx, key) => `<div class="row${key ? " drill" : ""}"${key ? ` data-pd="${esc(key)}" role="button" tabindex="0"` : ""}><span>${esc(lab)}${key ? ' <em>›</em>' : ""}</span><span class="trk"><i style="left:0;width:${v / mxx * 100}%;background:${col}"></i><b style="left:${Math.min(100, a / mxx * 100)}%"></b></span><span class="num">${rgPct(v)}%</span></div>`;
+  let priRows, priNote, crumbs = "";
+  if (!pd.length) {
+    priRows = RGN.pillars.map(k => priRow(PN[k], x.pri[k] || 0, w.pri[k], RG_PCOL[k], mx, "p:" + k)).join("");
+    priNote = "Share of responses on each RHDR pillar. Select a pillar to drill down.";
+  } else {
+    const P = pd[0].slice(2), S = pd[1] ? pd[1].slice(2) : null, col = RG_PCOL[P];
+    const keys = S ? grp.keys.filter(k => RGN.grp_sub[k] === S) : sub.keys.filter(k => RGN.sub_pillar[k] === P);
+    const src = S ? grp : sub, vr = k => (src.reg[r] || {})[k] || 0, mxx = Math.max(0.005, ...keys.map(vr), ...keys.map(k => src.world[k] || 0));
+    priRows = keys.slice().sort((a, b) => vr(b) - vr(a)).map(k => priRow(k, vr(k), src.world[k] || 0, col, mxx, S ? (k.startsWith("Standard") ? null : "g:" + k) : (k.startsWith("Standard") ? null : "s:" + k))).join("");
+    crumbs = `<div class="pd-crumb"><a data-pd="up:0">All pillars</a> › ${S ? `<a data-pd="up:1">${esc(PN[P])}</a> › ${esc(S)}` : esc(PN[P])}</div>`;
+    priNote = S ? "Share of all responses on each framework family. Select one to open its families and levers on the mother tree." : "Share of all responses on each subpillar. Select one for its framework families.";
+  }
+  const pri = `<div class="ind"><h4>Policy prioritisation</h4>${crumbs}${priRows}<p>${priNote}</p></div>`;
+  // alignment drills down the same way; each figure says how much of the money it covers and what it rests on
+  const ad = RGS.ad || [];
+  const alnRow = (lab, v, a, amx, key, note, thinRow) => { const half = t => Math.min(50, Math.abs(t) / amx * 50);
+    return `<div class="row${key ? " drill" : ""}${thinRow ? " thin" : ""}"${key ? ` data-ad="${esc(key)}" role="button" tabindex="0"` : ""}><span>${esc(lab)}${key ? ' <em>›</em>' : ""}${note ? `<small>${note}</small>` : ""}</span><span class="trk"><i style="${v >= 0 ? `left:50%;width:${half(v)}%` : `left:${50 - half(v)}%;width:${half(v)}%`};background:${v >= 0 ? "var(--storm)" : "var(--gold)"}"></i>${a != null ? `<b style="left:${50 + (a >= 0 ? half(a) : -half(a))}%"></b>` : ""}</span><span class="num">${v >= 0 ? "+" : ""}${v.toFixed(2)}</span></div>`; };
+  let alnRows, alnCrumb = "", alnNote;
+  if (!x.aln_n) { alnRows = `<p>No country in ${esc(r)} has a budget year inside its latest plan's period whose lines add up to the stated total.</p>`; alnNote = ""; }
+  else if (!ad.length) {
+    const amx = Math.max(1, ...Object.values(x.aln).map(Math.abs), ...Object.values(w.aln).map(Math.abs));
+    alnRows = RGN.pillars.map(k => alnRow(PN[k], x.aln[k], w.aln[k], amx, "p:" + k,
+      cI && cI.aln && cI.aln[k] != null ? `<span class="me">${esc(cn)} ${cI.aln[k] >= 0 ? "+" : ""}${cI.aln[k].toFixed(2)}</span>` : "")).join("");
+    alnNote = `log(plan share ÷ budget share): 0 aligned; above 0 the budget gives it less than the plan does. ${x.aln_n} of ${x.n} countries have a comparable budget year in the plan's period; programme lines only, each on its main placement. Select a pillar to drill down.`;
+  } else {
+    const P = ad[0].slice(2), S = ad[1] ? ad[1].slice(2) : null, lv = S ? "aln_grp" : "aln_sub", X = x[lv] || {}, W = w[lv] || {};
+    const keys = Object.keys(X).filter(k => S ? RGN.grp_sub[k] === S : RGN.sub_pillar[k] === P).sort((a, b) => X[b].m - X[a].m);
+    const amx = Math.max(1, ...keys.map(k => Math.abs(X[k].v)));
+    alnRows = keys.length ? keys.map(k => { const o = X[k], thinRow = o.n < 3 || o.lines < 10;
+      return alnRow(k, o.v, W[k] ? W[k].v : null, amx, !S && !k.startsWith("Standard") ? "s:" + k : null,
+        `${rgPct(o.m, o.m < 0.01 ? 1 : 0)}% of the money · ${o.n} ${o.n === 1 ? "country" : "countries"}, ${o.lines} lines`, thinRow); }).join("")
+      : `<p>No budget line in ${esc(r)} sits here.</p>`;
+    alnCrumb = `<div class="pd-crumb"><a data-ad="up:0">All pillars</a> › ${S ? `<a data-ad="up:1">${esc(PN[P])}</a> › ${esc(S)}` : esc(PN[P])}</div>`;
+    alnNote = `Each row: the mean log ratio over the countries where both the plan and the budget have it. "Of the money" is its share of the comparable budget; much of the money sits on the standard branches, so a small share does not mean it is out of line. Grey: fewer than 3 countries or 10 budget lines.`;
+  }
+  const aln = `<div class="ind"><h4>Alignment between plans and budgets</h4>${alnCrumb}${alnRows}<p>${alnNote}</p></div>`;
   $("#rg-ind").innerHTML = fot + urg + pri + aln;
+}
+// map zoom and pan: buttons zoom about the centre, dragging pans; the region fit is the base view
+function mapView() {
+  const vb = RGS.vb0; if (!vb) return; const z = RGS.mz || 1, [px, py] = RGS.mp || [0, 0];
+  const w = vb[2] / z, h = vb[3] / z, x = vb[0] + (vb[2] - w) / 2 + px, y = vb[1] + (vb[3] - h) / 2 + py;
+  const sv = $("#rg-map"); sv.setAttribute("viewBox", [x, y, w, h].map(v => Math.round(v * 10) / 10).join(" "));
+  // dots and the name keep their size on screen as the map zooms
+  sv.querySelectorAll("circle.pt").forEach(c => c.setAttribute("r", (+c.dataset.r / z).toFixed(2)));
+  const t = sv.querySelector("text"); if (t) { t.style.fontSize = (10 / z).toFixed(2) + "px"; t.setAttribute("x", +t.dataset.x + 9 / z); t.setAttribute("y", +t.dataset.y + 4 / z); }
 }
 function drawMap() {
   if (!WMAP) { $("#rg-map").closest("figure").hidden = true; return; }
   const m = RGS.m, CS = RGN.countries, bySlug = {};
   Object.entries(CS).forEach(([c, x]) => bySlug[x.slug] = c);
   const vals = Object.values(CS).filter(x => !x.thin).map(x => x.m[m]).filter(v => v != null);
-  const lo = Math.min(...vals), hi = Math.max(...vals);
+  const lo = Math.min(...vals), hi = Math.max(...vals), avg = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : 0;
+  const dev = Math.max(1e-9, ...vals.map(v => Math.abs(v - avg)));
+  // diverging around the average of all countries: gold above, blue below, pale near it
   const col = c => { const x = CS[c]; if (!x) return "var(--line)"; if (m === "region") return RG_RCOL[x.region] || "var(--muted)";
     if (x.thin) return "color-mix(in srgb, var(--muted) 30%, var(--surface))";
-    const t = hi > lo ? (x.m[m] - lo) / (hi - lo) : 0.5; return `color-mix(in srgb, var(--gold) ${Math.round(12 + t * 88)}%, var(--surface))`; };
+    const d = (x.m[m] - avg) / dev; return `color-mix(in srgb, ${d >= 0 ? "var(--gold)" : "var(--storm)"} ${Math.round(10 + Math.sqrt(Math.abs(d)) * 85)}%, var(--surface))`; };
   const tip = c => { const x = CS[c]; return `${c} · ${x.region}${m === "region" ? "" : ` · ${RG_METRICS.find(a => a[0] === m)[1]}: ${rgPct(x.m[m])}%`}${x.thin ? " (too few responses to count)" : ""}`; };
   const cls = c => `${rgIn(c, RGS.r) ? "" : " out"}${c === RGS.c ? " sel" : ""}`;
   const shapes = Object.entries(WMAP.countries).filter(([s]) => bySlug[s]).map(([s, d]) => { const c = bySlug[s];
     return `<path class="ct${cls(c)}" d="${d}" fill="${col(c)}" data-mc="${esc(c)}"><title>${esc(tip(c))}</title></path>`; }).join("");
   const pts = Object.entries(WMAP.pts).filter(([s]) => bySlug[s]).map(([s, [x, y]]) => { const c = bySlug[s];
-    return `<circle class="pt${cls(c)}" cx="${x}" cy="${y}" r="${c === RGS.c ? 7 : 4.6}" fill="${col(c)}" data-mc="${esc(c)}"><title>${esc(tip(c))}</title></circle>`; }).join("");
-  const sel = RGS.c && CS[RGS.c] && WMAP.pts[CS[RGS.c].slug] ? (([x, y]) => `<text x="${x + 9}" y="${y + 4}">${esc(RGS.c)}</text>`)(WMAP.pts[CS[RGS.c].slug]) : "";
+    return `<circle class="pt${cls(c)}" cx="${x}" cy="${y}" r="${c === RGS.c ? 7 : 4.6}" data-r="${c === RGS.c ? 7 : 4.6}" fill="${col(c)}" data-mc="${esc(c)}"><title>${esc(tip(c))}</title></circle>`; }).join("");
+  const sel = RGS.c && CS[RGS.c] && WMAP.pts[CS[RGS.c].slug] ? (([x, y]) => `<text x="${x + 9}" y="${y + 4}" data-x="${x}" data-y="${y}">${esc(RGS.c)}</text>`)(WMAP.pts[CS[RGS.c].slug]) : "";
   // zoom to the countries of the region selected (their dots), at the shape of the box; the whole world when they span it
   const inP = Object.entries(CS).filter(([c]) => rgIn(c, RGS.r)).map(([, x]) => WMAP.pts[x.slug]).filter(Boolean);
   const box = $("#rg-map").getBoundingClientRect(), asp = box.width > 0 && box.height > 0 ? box.width / box.height : 1.8;
@@ -2502,11 +2569,15 @@ function drawMap() {
     if (w / h < asp) { const nw = h * asp; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / asp; y0 -= (nh - h) / 2; h = nh; }
     if (w < WMAP.w * 0.9) vb = [Math.round(x0), Math.round(y0), Math.round(w), Math.round(h)];
   }
-  $("#rg-map").setAttribute("viewBox", vb.join(" "));
+  RGS.vb0 = vb; mapView();
   $("#rg-map").innerHTML = `<path class="sph" d="${WMAP.sphere}"/><path class="land" d="${WMAP.land}"/>${shapes}${pts}${sel}`;
   $("#rg-mapkey").innerHTML = m === "region"
     ? RGN.base_regions.map(r => `<span><i style="background:${RG_RCOL[r]}"></i>${esc(r)}</span>`).join("") + `<span>Dots mark every country, so the small islands show. Select one to read its key messages below.</span>`
-    : `<span>${esc(RG_METRICS.find(a => a[0] === m)[1])}, share of each country's latest-plan responses: ${rgPct(lo)}%<i class="ramp" style="background:linear-gradient(90deg, color-mix(in srgb, var(--gold) 12%, var(--surface)), var(--gold))"></i>${rgPct(hi)}%</span><span>Grey: too few responses to count. Faded: outside the region selected.</span>`;
+    : (() => { const inR = Object.entries(CS).filter(([c, x]) => rgIn(c, RGS.r) && !x.thin && x.m[m] != null).sort((a, b) => b[1].m[m] - a[1].m[m]);
+        const nm = ([c, x]) => `<a data-mc="${esc(c)}">${esc(c)}</a> ${rgPct(x.m[m])}%`;
+        return `<span>${esc(RG_METRICS.find(a => a[0] === m)[1])}: ${rgPct(lo)}%<i class="ramp" style="background:linear-gradient(90deg, var(--storm), color-mix(in srgb, var(--storm) 10%, var(--surface)), color-mix(in srgb, var(--gold) 10%, var(--surface)), var(--gold))"></i>${rgPct(hi)}% · average ${rgPct(avg)}%</span>`
+          + (inR.length > 3 ? `<span class="mrank">Highest in ${esc(RGS.r)}: ${inR.slice(0, 3).map(nm).join(", ")} · lowest: ${inR.slice(-3).reverse().map(nm).join(", ")}</span>` : "")
+          + `<span>Grey: too few responses to count. Faded: outside the region selected.</span>`; })();
 }
 function drawCountry() {
   const CS = RGN.countries, inV = Object.keys(CS).filter(c => rgIn(c, RGS.r)).sort();
@@ -2526,35 +2597,8 @@ function drawCountry() {
 // depending on country"): for the country chosen on the map, each storm's title names the country in the region whose
 // latest plan is strongest on it (compare.py score, at least 3 responses on the storm); one opens to the levers that
 // plan pulls on the storm, the ones the chosen country's plan lacks first
-function stormLeader(risk, r, me) {
-  if (!CP || !CP.storm_levers) return null;
-  const t = "risk:" + risk, cs = Object.entries(RGN.countries).filter(([c, x]) => rgIn(c, r) && !x.thin).map(([c, x]) => x.slug);
-  const sc = s => (CP.score[s] || {})[t] || 0, ok = cs.filter(s => s !== me && CP.raw[s] && CP.raw[s][t] && CP.raw[s][t].n >= 3).sort((a, b) => sc(b) - sc(a));
-  if (!ok.length) return null;
-  const L = ok[0], self = me && sc(me) >= sc(L) && CP.raw[me] && CP.raw[me][t] && CP.raw[me][t].n >= 3;
-  return { s: self ? me : L, self, t, n: CP.raw[self ? me : L][t].n, of: CP.raw[self ? me : L][t].of, sc: sc(self ? me : L), mine: me ? sc(me) : null };
-}
-function drawLeaders() {
-  const box = $("#rg-lead"), r = RGS.r, meName = RGS.c, me = meName && RGN.countries[meName] ? RGN.countries[meName].slug : null;
-  const ls = (D.risks || []).map(k => [k, stormLeader(k, r, me)]).filter(x => x[1]).sort((a, b) => ((RGN.risk.reg[r] || {})[b[0]] || 0) - ((RGN.risk.reg[r] || {})[a[0]] || 0));
-  if (!ls.length) { box.innerHTML = ""; return; }
-  if (RGS.ld && !ls.some(x => x[0] === RGS.ld)) RGS.ld = null;
-  const L = RGS.ld && ls.find(x => x[0] === RGS.ld)[1], nm = L && cName(L.s), meN = me ? cName(me) : "";
-  const mine = new Set(me && L ? (CP.storm_levers[me] || {})[L.t] ? CP.storm_levers[me][L.t].map(x => x[0]) : [] : []);
-  const lv = L ? (CP.storm_levers[L.s][L.t] || []).slice().sort((a, b) => mine.has(a[0]) - mine.has(b[0])) : [];
-  box.innerHTML = `<span class="eyebrow">${me ? `Lessons for ${esc(meN)} · ` : ""}the leader on each storm in ${esc(r)} · select a country on the map to change</span>
-    <div class="ls">${ls.map(([k, x]) => `<button type="button" data-ld="${esc(k)}" aria-pressed="${RGS.ld === k}">${esc(k)} <span>· ${x.self ? `${esc(meN)} leads` : esc(cName(x.s))}</span></button>`).join("")}</div>
-    ${L ? `<div class="ld">${L.self ? `<b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100, with ${L.n} of the ${L.of} responses in its latest national plan tied to it. Its plan pulls these levers on it most:`
-      : `<b>${esc(nm)}</b> leads ${esc(r)} on ${esc(RGS.ld.toLowerCase())}: ${Math.round(L.sc)} of 100${me ? `, against ${Math.round(L.mine)} for ${esc(meN)}` : ""}. ${L.n} of the ${L.of} responses in its latest national plan are tied to it. Its plan pulls these levers on it most${me ? `; those ${esc(meN)}'s latest plan does not use on it come first` : ""}:`}
-      <ul>${lv.map(([node, name, n]) => `<li>${esc(name.replace(/ \(family, no lever\)$/, ""))} <span class="muted">(${n})${me && !L.self && !mine.has(node) ? ` · not in ${esc(meN)}'s plan on this storm` : ""}</span></li>`).join("")}</ul>
-      <a class="todt" data-ld-open="${esc(L.s)}" data-ld-risk="${esc(RGS.ld)}">Open ${esc(nm)} in the country explorer with this storm lit</a></div>` : ""}`;
-}
-$("#rg-lead").addEventListener("click", e => {
-  const o = e.target.closest("[data-ld-open]");
-  if (o) { const i = CTY.findIndex(x => x.slug === o.dataset.ldOpen); if (i >= 0) { openCountry(i); setRisk(o.dataset.ldRisk); } return; }
-  const b = e.target.closest("[data-ld]"); if (!b) return;
-  RGS.ld = RGS.ld === b.dataset.ld ? null : b.dataset.ld; drawLeaders();
-});
+// the lessons strip moved off this tab (lessons sit at the top of the country explorer); the map pick now moves the index cards
+function drawLeaders() { drawIndices(); }
 function drawRegional() {
   if (!RGN) { $("#rg-foot").textContent = "Regional messages are not built for this page."; return; }
   const M = RGN.messages || {}, C = RGN.checks;
@@ -2567,7 +2611,7 @@ function drawRegional() {
   $("#rg-cross").innerHTML = (M.cross || []).map((m, i) => `<button type="button" class="rg-card" data-xc="${i}" aria-expanded="${RGS.x === i}">
     ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
     <span class="open">${RGS.x === i ? "less ▴" : "more ▾"}</span></button>`).join("");
-  drawKpis(); drawIndices();
+  drawKpis();
   const r = RGS.r, m = (M.regions || {})[r] || {}, [cf, cn] = rgConf(r), cs = rgCountries(r);
   const sub = RGN.sub, grp = RGN.grp, n = cs.filter(x => !x.thin).length;
   const subs = RGN.pillars.flatMap(p => sub.keys.filter(k => RGN.sub_pillar[k] === p));
@@ -2580,17 +2624,21 @@ function drawRegional() {
   const lean = (xs, up) => xs.map(([k, d]) => `<div class="rg-bar"><span class="lab" title="${esc(k)}">${esc(k)}</span><span class="trk"><i style="width:${Math.abs(d) / mxd * 100}%;background:${up ? "var(--gold)" : "var(--storm)"}"></i></span><span class="num">${up ? "+" : "−"}${Math.abs(d * 100).toFixed(1)}</span><span class="ab">${grp.above[r][k]}/${n}</span></div>`).join("");
   const risks = Object.entries(RGN.risk.reg[r]).sort((a, b) => b[1] - a[1]).slice(0, 5);
   const mxr = Math.max(...risks.map(a => a[1]), 0.01);
-  const sc = RGN.scal, o = RGN.ori, ins = RGN.ins;
-  const facts = [["Responses tied to a risk", sc.risk_any], ["Framed as transformative", null, o.reg[r].transformative || 0, o.world.transformative || 0],
-    ["High urgency", sc.high], ["With a quantified target", sc.qt], ["With monitoring named", sc.mon], ["Using money as the instrument", null, ins.reg[r].Money || 0, ins.world.Money || 0]]
-    .map(([l, s, v, w]) => { v = s ? s[r] : v; w = s ? s.world : w; return `<div><span class="eyebrow">${esc(l)}</span><b>${rgPct(v)}%</b><small>average ${rgPct(w)}%</small></div>`; }).join("");
-  $("#rg-one").innerHTML = `<div class="rg-head"><div><span class="eyebrow">${isG(r) ? "Group of regions" : esc(r)}</span><h3>${esc(m.h || r)}</h3></div><span class="rg-conf ${cf === "Solid" ? "ok" : ""}" title="${esc(cn)}">${esc(cf)} · ${esc(cn)}</span></div>
-    <ul class="rg-msg">${(m.b || []).map(b => `<li>${esc(b)}</li>`).join("")}</ul>
-    <div class="rg-facts">${facts}</div>
-    <div class="rg-cols"><div><h4>How the plans act: the four scales and the instrument</h4>${scalesBlock(f => RGN[f].reg[r], f => RGN[f].world, [r, "average of all countries"], (RGN.bau_split || {})[r])}</div>
-      <div><h4>RHDR subpillars: share of responses</h4><p class="muted rg-note">Bar: this region. Tick: average. Right: countries above the average.</p>${bars}</div></div>
-    <div class="rg-cols"><div><h4>Framework families it leans toward</h4><p class="muted rg-note">Points above the average share; right: countries above the average.</p>${lean(diffs.slice(0, 6), true)}<h4>…and away from</h4>${lean(diffs.slice(-4).reverse(), false)}</div>
-      <div><h4>Storms named most</h4><p class="muted rg-note">Share of responses tied to each megatrend. Tick and right: the average.</p>${risks.map(([k, v]) => { const w = RGN.risk.world[k] || 0; return `<div class="rg-bar"><span class="lab">${esc(k)}</span><span class="trk"><i style="width:${v / mxr * 100}%;background:var(--storm)"></i><b style="left:${Math.min(100, w / mxr * 100)}%"></b></span><span class="num">${rgPct(v, 1)}%</span><span class="ab" title="Average">${rgPct(w, 1)}</span></div>`; }).join("")}</div></div>
+  // above the map: the region's headline, then RHDR depth and risk framing side by side, each with its one-liners as speech bubbles
+  const RISKW = [...(D.risks || []).map(x => x.toLowerCase()), "storm", "risk", "megatrend"];
+  const PILW = [...RGN.pillars, ...sub.keys, ...grp.keys, "pillar", "families", "family"].map(x => x.toLowerCase());
+  const hits = (t, ws) => ws.filter(w => t.toLowerCase().includes(w)).length;
+  const bub = { rhdr: [], risk: [], gen: [] };
+  (m.b || []).forEach(b => { const a = hits(b, PILW), z = hits(b, RISKW); bub[!a && !z ? "gen" : z > a ? "risk" : "rhdr"].push(b); });
+  const bubbles = xs => xs.map(b => `<p class="bubble">${esc(b)}</p>`).join("");
+  const riskBars = risks.map(([k, v]) => { const w = RGN.risk.world[k] || 0; return `<div class="rg-bar"><span class="lab">${esc(k)}</span><span class="trk"><i style="width:${v / mxr * 100}%;background:var(--storm)"></i><b style="left:${Math.min(100, w / mxr * 100)}%"></b></span><span class="num">${rgPct(v)}%</span><span class="ab">avg ${rgPct(w)}%</span></div>`; }).join("");
+  $("#rg-depth").innerHTML = `<div class="rg-head"><div><span class="eyebrow">${isG(r) ? "Group of regions" : esc(r)}</span><h3>${esc(m.h || r)}</h3></div><span class="rg-conf ${cf === "Solid" ? "ok" : ""}" title="${esc(cn)}">${esc(cf)} · ${esc(cn)}</span></div>
+    ${bubbles(bub.gen)}
+    <div class="rg-cols"><div><h4>Strategy depth on the RHDR framework: share of responses by subpillar</h4><p class="muted rg-note">Bar: this region. Tick: average. Right: countries above the average.</p>${bars}${bubbles(bub.rhdr)}</div>
+      <div><h4>Risk framing: storms named most</h4><p class="muted rg-note">Share of responses tied to each storm. Tick and right: the average.</p>${riskBars}${bubbles(bub.risk)}</div></div>`;
+  $("#rg-scales").innerHTML = scalesBlock(f => RGN[f].reg[r], f => RGN[f].world, [r, "average of all countries"], (RGN.bau_split || {})[r]);
+  $("#rg-one").innerHTML = `<div class="rg-cols"><div><h4>Framework families it leans toward</h4><p class="muted rg-note">Points above the average share; right: countries above the average.</p>${lean(diffs.slice(0, 6), true)}</div>
+      <div><h4>…and away from</h4><p class="muted rg-note">Points below the average share.</p>${lean(diffs.slice(-4).reverse(), false)}</div></div>
     <details class="more-txt"><summary>Plans read (${cs.length})</summary><p class="muted rg-note">${cs.map(x => `${esc(x.c)} (${esc(x.latest)}, ${x.start}–${x.end}, ${x.n} responses${x.thin ? ", too few to count" : ""})`).join("; ")}.</p></details>`;
   // key messages, bottom up: the framework families the region's plans give most to, each as a chain
   $("#rg-kh").textContent = `Key messages for ${isG(r) ? (r === "Comparators" ? "the comparator regions" : r) : r}`;
@@ -2598,12 +2646,23 @@ function drawRegional() {
   $("#rg-chains").innerHTML = kmScale(RGN.rchains[r] || []).map((k, i) => kmRow(k, i, r, false)).join("");
   drawCountry(); drawMap(); drawLeaders();
   // heat map: framework families x regions, coloured by the distance from the average
-  const ord = RGN.pillars.flatMap(p => subs.filter(s => RGN.sub_pillar[s] === p).flatMap(s => grp.keys.filter(k => RGN.grp_sub[k] === s)));
-  $("#rg-heat").innerHTML = `<thead><tr><th>Framework family</th><th>Average</th>${RGN.regions.map(x => `<th data-rg="${esc(x)}" class="${x === r ? "on" : ""}">${esc(x)}</th>`).join("")}</tr></thead><tbody>` +
-    ord.map(k => `<tr><td><i style="background:${RG_PCOL[RGN.sub_pillar[RGN.grp_sub[k]]]}"></i>${esc(k)}</td><td>${rgPct(grp.world[k], 1)}</td>${RGN.regions.map(x => {
-      const v = grp.reg[x][k] || 0, d = v - grp.world[k], a = Math.min(1, Math.abs(d) / 0.04);
-      return `<td style="background:color-mix(in srgb, ${d > 0 ? "var(--gold)" : "var(--storm)"} ${Math.round(a * 55)}%, transparent)" title="${esc(x)}: ${rgPct(v, 1)}% (average ${rgPct(grp.world[k], 1)}%)">${rgPct(v, 1)}</td>`;
-    }).join("")}</tr>`).join("") + `</tbody>`;
+  // the heat table opens and closes like the families-by-plan table: pillar, subpillar, framework family
+  const HO = RGS.hopen || (RGS.hopen = new Set());
+  const heatCell = (src, k) => RGN.regions.map(x => {
+    const v = (src.reg[x] || {})[k] || 0, wv = src.world[k] || 0, d = v - wv, a = Math.min(1, Math.abs(d) / 0.04);
+    return `<td style="background:color-mix(in srgb, ${d > 0 ? "var(--gold)" : "var(--storm)"} ${Math.round(a * 55)}%, transparent)" title="${esc(x)}: ${rgPct(v, 1)}% (average ${rgPct(wv, 1)}%)">${rgPct(v, 1)}</td>`; }).join("");
+  let hb = "";
+  RGN.pillars.forEach(P => {
+    const pk = "P:" + P, po = HO.has(pk);
+    hb += `<tr class="hp"><td data-ho="${esc(pk)}"><span class="car">${po ? "▾" : "▸"}</span><i style="background:${RG_PCOL[P]}"></i>${esc(P)}</td><td>${rgPct(RGN.pil.world[P], 1)}</td>${heatCell(RGN.pil, P)}</tr>`;
+    if (!po) return;
+    subs.filter(S => RGN.sub_pillar[S] === P).forEach(S => {
+      const sk = "S:" + S, so = HO.has(sk), gs = grp.keys.filter(k => RGN.grp_sub[k] === S && k !== S);
+      hb += `<tr class="hs"><td${gs.length ? ` data-ho="${esc(sk)}"` : ""}><span class="car">${gs.length ? (so ? "▾" : "▸") : ""}</span>${esc(S)}</td><td>${rgPct(sub.world[S], 1)}</td>${heatCell(sub, S)}</tr>`;
+      if (so) gs.forEach(k => { hb += `<tr class="hg"><td>${esc(k)}</td><td>${rgPct(grp.world[k], 1)}</td>${heatCell(grp, k)}</tr>`; });
+    });
+  });
+  $("#rg-heat").innerHTML = `<thead><tr><th>Pillar › subpillar › framework family</th><th>Average</th>${RGN.regions.map(x => `<th data-rg="${esc(x)}" class="${x === r ? "on" : ""}">${esc(x)}</th>`).join("")}</tr></thead><tbody>${hb}</tbody>`;
 }
 $("#regional").addEventListener("click", e => {
   const xc = e.target.closest("[data-xc]"); if (xc) { const i = +xc.dataset.xc; RGS.x = RGS.x === i ? null : i; drawRegional(); return; }
@@ -2611,8 +2670,36 @@ $("#regional").addEventListener("click", e => {
   const b = e.target.closest("[data-rg]"); if (b) { RGS.r = b.dataset.rg; drawRegional(); return; }
   const c = e.target.closest("[data-mc]"); if (c) { RGS.c = c.dataset.mc; if (!rgIn(RGS.c, RGS.r)) RGS.r = RGN.countries[RGS.c].region; drawRegional(); }
 });
-$("#rg-sel").addEventListener("change", e => { RGS.r = e.target.value; drawRegional(); });
+$("#rg-sel").addEventListener("change", e => { RGS.r = e.target.value; RGS.mz = 1; RGS.mp = [0, 0]; drawRegional(); });
+$(".rg-map .mzc").addEventListener("click", e => { const b = e.target.closest("[data-mz]"); if (!b) return; const k = +b.dataset.mz;
+  if (!k) { RGS.mz = 1; RGS.mp = [0, 0]; } else RGS.mz = Math.min(8, Math.max(1, (RGS.mz || 1) * (k > 0 ? 1.6 : 1 / 1.6))); mapView(); });
+$("#rg-mapkey").addEventListener("click", e => { const c = e.target.closest("[data-mc]"); if (!c) return; RGS.c = c.dataset.mc; drawCountry(); drawMap(); drawLeaders(); });
+{ const svgm = $("#rg-map"); let drag = null;
+  svgm.addEventListener("pointerdown", e => { if ((RGS.mz || 1) <= 1) return; drag = { x: e.clientX, y: e.clientY, p: (RGS.mp || [0, 0]).slice(), moved: false }; });
+  svgm.addEventListener("pointermove", e => { if (!drag) return; const r = svgm.getBoundingClientRect(), vb = svgm.viewBox.baseVal, k = vb.width / r.width;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 4) drag.moved = true;
+    RGS.mp = [drag.p[0] - dx * k, drag.p[1] - dy * k]; mapView(); });
+  const end = () => { if (drag && drag.moved) { svgm.addEventListener("click", ev => ev.stopPropagation(), { capture: true, once: true }); } drag = null; };
+  svgm.addEventListener("pointerup", end); svgm.addEventListener("pointerleave", () => { drag = null; }); }
 $("#rg-metric").addEventListener("change", e => { RGS.m = e.target.value; drawMap(); });
+function pdClick(t) {
+  const k = t.dataset.pd;
+  if (k.startsWith("up:")) RGS.pd = (RGS.pd || []).slice(0, +k.slice(3));
+  else if (k.startsWith("g:")) { const g = D.groups.find(x => x.group === k.slice(2)); if (g) { $("#m-world").click(); show({ g: g.group_id }); scrollTo(0, 0); } return; }
+  else RGS.pd = [...(RGS.pd || []), k];
+  drawIndices();
+}
+$("#rg-heat").addEventListener("click", e => { const t = e.target.closest("[data-ho]"); if (!t) return; const k = t.dataset.ho, H = RGS.hopen;
+  if (H.has(k)) { H.delete(k); [...H].forEach(x => { if (k.startsWith("P:") && x.startsWith("S:") && RGN.sub_pillar[x.slice(2)] === k.slice(2)) H.delete(x); }); } else H.add(k); drawRegional(); });
+$("#rg-hlv").addEventListener("click", e => { const b = e.target.closest("[data-hl]"); if (!b) return; const lv = +b.dataset.hl, H = RGS.hopen || (RGS.hopen = new Set()); H.clear();
+  if (lv >= 1) RGN.pillars.forEach(P => H.add("P:" + P)); if (lv >= 2) RGN.sub.keys.forEach(S => H.add("S:" + S)); drawRegional(); });
+function adClick(t) {
+  const k = t.dataset.ad;
+  RGS.ad = k.startsWith("up:") ? (RGS.ad || []).slice(0, +k.slice(3)) : [...(RGS.ad || []), k];
+  drawIndices();
+}
+$("#rg-ind").addEventListener("click", e => { const t = e.target.closest("[data-pd]"); if (t) pdClick(t); const a = e.target.closest("[data-ad]"); if (a) adClick(a); });
+$("#rg-ind").addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const t = e.target.closest("[data-pd]"), a = e.target.closest("[data-ad]"); if (t || a) { e.preventDefault(); t ? pdClick(t) : adClick(a); } });
 $("#rg-ctry").addEventListener("change", e => { RGS.c = e.target.value; drawCountry(); drawMap(); drawLeaders(); });
 
 // ---------- comparator: a few countries side by side on one theme, and what one could learn from another ----------
