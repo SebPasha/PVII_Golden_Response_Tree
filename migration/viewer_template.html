@@ -2710,11 +2710,13 @@ $("#rg-ctry").addEventListener("change", e => { RGS.c = e.target.value; drawCoun
 
 // ---------- comparator: a few countries side by side on one theme, and what one could learn from another ----------
 const CMP = { c: [], th: "t:ageing", from: null, to: null, open: new Set(), y0: NOW - 5, y1: NOW, latest: true, off: new Set(), cs: "thailand-japan" };
-// the whole-database comparison (compare.py): demographic themes, strength scores, peers, case studies; null when not built
+// the whole-database comparison (compare.py): every theme's exposure, strength scores, peers, case studies; null when not built
 const CP = D.compare;
 if (!CP) CMP.th = "risk:Demographic Shifts", CMP.cs = null;
 const CPT = CP ? Object.fromEntries(CP.themes.map(t => [t.id, t])) : {};
-// responses on a demographic theme: "plan id#number", read by the same patterns as the scores
+// responses on a theme that a row's own fields do not show (compare.py "members", 9 Dec 2026 for every theme): "plan id#number".
+// A demographic theme lists all its responses; a storm adds those found by wording to the mapping's tags; a subpillar
+// adds those on it through an extra lever. So the page reads every theme as the scores do.
 const CPM = {};
 function cpMem(t) {
   if (!CPM[t]) { const s = new Set(); Object.entries(CP.members[t] || {}).forEach(([p, ns]) => ns.forEach(n => s.add(p + "#" + n))); CPM[t] = s; }
@@ -2744,9 +2746,10 @@ function cmpThemes() {
 }
 function cmpTest() {
   const t = CMP.th;
-  if (t.startsWith("t:") && CP) { const m = cpMem(t); return r => m.has(PLN[r[0]].id + "#" + r[17][0]); }
-  if (t.startsWith("risk:")) { const k = t.slice(5); return r => r[9].includes(k); }
-  if (t.startsWith("sp:")) { const k = t.slice(3); return r => r[4] && F[r[4]] && F[r[4]].subpillar_code === k; }
+  const m = CP ? cpMem(t) : new Set(), mem = r => m.has(PLN[r[0]].id + "#" + r[17][0]);
+  if (t.startsWith("t:") && CP) return mem;
+  if (t.startsWith("risk:")) { const k = t.slice(5); return r => r[9].includes(k) || mem(r); }
+  if (t.startsWith("sp:")) { const k = t.slice(3); return r => (r[4] && F[r[4]] && F[r[4]].subpillar_code === k) || mem(r); }
   return () => true;
 }
 // a response found in several editions of a plan counts once, in its latest edition
@@ -2764,7 +2767,8 @@ function cpCase() {
   const k = CP.cases.find(x => x.id === CMP.cs), x = k && CP.texts[k.id];
   if (!k || !x) { $("#cp-case").innerHTML = ""; return; }
   const ci = s => CP.countries[s] || {}, L = ci(k.learner), T = ci(k.teacher), st = k.at_stage;
-  const stage = st && st.measure && st.measure !== "pop65" ? `${T.name} stood where ${L.name} stands today on ${(CPT[k.theme] || {}).short || st.measure} (${fmtN(st.value, 2)}; ${L.name} ${fmtN(st.learner_value, 2)}) in ${st.year}, at ${st.gdp_ppp ? "$" + Math.round(st.gdp_ppp).toLocaleString() + " GDP per person (PPP)" : st.gdp_usd ? "$" + Math.round(st.gdp_usd).toLocaleString() + " GDP per person (constant 2015 US$)" : "an income the series does not give"}.` : st ? `${T.name} had ${L.name}'s share of people 65 and over (${fmtN(L.pop65)}%) in ${st.year}, at ${st.gdp_ppp ? "$" + Math.round(st.gdp_ppp).toLocaleString() + " GDP per person (PPP); " + L.name + " has $" + Math.round(L.gdp_ppp).toLocaleString() + " today, " + Math.round(100 * L.gdp_ppp / st.gdp_ppp) + "% of that" : "$" + Math.round(st.gdp_usd).toLocaleString() + " GDP per person (constant 2015 US$); " + L.name + " has $" + Math.round(st.learner_gdp_usd).toLocaleString() + " today"}.` : "";
+  // the same reading for every theme (9 Dec 2026): when the teacher stood where the learner stands on the theme's own series, and its income then
+  const stage = st ? `${T.name} stood where ${L.name} stands today on ${((CPT[k.theme] || {}).short || st.measure).toLowerCase()} (${T.name} ${fmtN(st.value, 2)}; ${L.name} ${fmtN(st.learner_value, 2)}) in ${st.year}, at ${st.gdp_ppp && L.gdp_ppp ? "$" + Math.round(st.gdp_ppp).toLocaleString() + " GDP per person (PPP); " + L.name + " has $" + Math.round(L.gdp_ppp).toLocaleString() + " today, " + Math.round(100 * L.gdp_ppp / st.gdp_ppp) + "% of that" : st.gdp_usd ? "$" + Math.round(st.gdp_usd).toLocaleString() + " GDP per person (constant 2015 US$)" + (st.learner_gdp_usd ? "; " + L.name + " has $" + Math.round(st.learner_gdp_usd).toLocaleString() + " today" : "") : "an income the series does not give"}.` : "";
   const li = a => (a || []).map(s => `<li>${bgText(s)}</li>`).join("");
   $("#cp-case").innerHTML = `<div class="cp-case"><h3>${esc(x.title)}</h3><p class="lead">${bgText(x.headline)}</p>
     <p class="muted">${esc(k.why)} ${esc(stage)}</p>
@@ -2797,10 +2801,10 @@ function cpStrength(cs) {
   const sel = new Set(cs.map(cpSlug));
   const show = [...new Set([...all.slice(0, 10), ...sel])].sort((a, b) => CP.score[b][th] - CP.score[a][th]);
   $("#cp-sp").textContent = `Strength on ${(T.label || th).toLowerCase()}, read from each country's latest national plan (at least 30 responses): the mean of four percentile ranks among the ${all.length} countries with any response on it, for the share of the plan's responses on the theme, the share of its levers they reach, the share with a quantified target or monitoring, and the share of the country's plans that cover it. "With sector plans" adds the sector plans in force beside it (Asia-Pacific only). It measures what plans commit to, not results. Your countries are highlighted; the strongest ten are always listed.${T.exposure ? ` The ${(T.short || "exposure").toLowerCase()} column is how much each country faces the problem: ${T.exposure_label} (${{ WB: "World Bank", NDGAIN: "ND-GAIN Country Index, University of Notre Dame", WHO: "World Health Organization", RLI: "IUCN and BirdLife Red List Index, UN SDG database", VDEM: "V-Dem Institute" }[T.src || "WB"]}, latest year). A country learns only from countries that face the problem about as much or more.` : ""}`;
-  const ex = T.exposure, exl = T.short || { pop65: "65 and over", pop014: "Under 15", tfr: "Births per woman" }[ex], hasEx = !!ex, hasM = Object.values(CP.raw).some(x => x[th] && x[th].measures != null);
-  $("#cp-str").innerHTML = `<thead><tr><th>#</th><th>Country</th><th>Income</th><th>RHDR</th>${hasEx ? `<th title="${esc(T.exposure_label || "")} (World Bank)">${esc(exl)}</th>` : ""}<th>Score</th><th></th><th>With sector plans</th><th>Responses</th>${hasM ? "<th>Measures</th>" : ""}<th>Levers</th><th>Target or monitoring</th><th>Plans covering</th></tr></thead><tbody>` +
+  const ex = T.exposure, exl = T.short || ex, hasEx = !!ex, hasM = Object.values(CP.raw).some(x => x[th] && x[th].measures != null);
+  $("#cp-str").innerHTML = `<thead><tr><th>#</th><th>Country</th><th>Income</th><th>RHDR</th>${hasEx ? `<th title="${esc(T.exposure_label || "")} (${esc({ WB: "World Bank", NDGAIN: "ND-GAIN", WHO: "WHO", RLI: "Red List Index", VDEM: "V-Dem", VPARTY: "V-Party" }[T.src] || T.src || "")})">${esc(exl)}</th>` : ""}<th>Score</th><th></th><th>With sector plans</th><th>Responses</th>${hasM ? "<th>Measures</th>" : ""}<th>Levers</th><th>Target or monitoring</th><th>Plans covering</th></tr></thead><tbody>` +
     show.map(s => { const c = CP.countries[s], r = CP.raw[s][th], sc = CP.score[s][th];
-      return `<tr class="${sel.has(s) ? "sel" : ""}"><td>${rank[s] || "–"}</td><td>${esc(c.name)}</td><td>${esc(c.inc || "–")}</td><td>${c.rhdr ? c.rhdr.toFixed(3) : "–"}</td>${hasEx ? `<td>${c[ex] == null ? "–" : fmtN(c[ex], ["tfr", "ndgain_vul", "rli", "hci", "ldi_fall", "wgi_rq", "wgi_ge", "wgi_va", "polar"].includes(ex) ? 2 : 1)}</td>` : ""}<td>${fmtN(sc)}</td><td class="bar"><i style="width:${sc * 0.8}px"></i></td><td>${fmtN(CP.score_sector[s][th])}</td><td>${r.n} of ${r.of}</td>${hasM ? `<td>${r.measures ?? "–"} · ${r.measures_of && r.measures != null ? (100 * r.measures / r.measures_of).toFixed(1) + "%" : "–"}</td>` : ""}<td>${r.nodes}</td><td>${r.spec}</td><td>${r.editions_on} of ${r.editions}</td></tr>`; }).join("") + `</tbody>`;
+      return `<tr class="${sel.has(s) ? "sel" : ""}"><td>${rank[s] || "–"}</td><td>${esc(c.name)}</td><td>${esc(c.inc || "–")}</td><td>${c.rhdr ? c.rhdr.toFixed(3) : "–"}</td>${hasEx ? `<td>${c[ex] == null ? "–" : fmtN(c[ex], ["tfr", "ndgain_vul", "rli", "hci", "ldi_fall", "wgi_rq", "wgi_ge", "wgi_va", "polar", "popul"].includes(ex) ? 2 : 1)}</td>` : ""}<td>${fmtN(sc)}</td><td class="bar"><i style="width:${sc * 0.8}px"></i></td><td>${fmtN(CP.score_sector[s][th])}</td><td>${r.n} of ${r.of}</td>${hasM ? `<td>${r.measures ?? "–"} · ${r.measures_of && r.measures != null ? (100 * r.measures / r.measures_of).toFixed(1) + "%" : "–"}</td>` : ""}<td>${r.nodes}</td><td>${r.spec}</td><td>${r.editions_on} of ${r.editions}</td></tr>`; }).join("") + `</tbody>`;
   // who the learner could learn from: faces the problem at least as much, scores higher; same or next income group first
   const L = CMP.to ?? cs[0], tc = L != null && CP.teachers[cpSlug(L)] && CP.teachers[cpSlug(L)][th];
   if (tc && (tc.peers.length || tc.others.length)) {
@@ -2858,7 +2862,7 @@ function drawCompare() {
     const hi = nat.filter(r => rUrg(r) === "high").length, qt = nat.filter(r => r[17][6] & 2).length;
     const srcN = X.sources.filter(x => active.has(x.k)).map(x => `${SRCL[x.k] || x.label} ${t.filter(r => srcOf(PLN[r[0]]) === x.k).length}`).join(" · ");
     const cx = CP && CP.countries[cpSlug(c)], tw = cx ? cx.twins.slice(0, 3).map(([s, v]) => (CP.countries[s] || {}).name || s).join(", ") : "";
-    const ctx = cx ? `<dl class="cp-ctx"><dt>65 and over</dt><dd>${fmtN(cx.pop65)}% · ${esc(cx.stage65.split(" ")[0])}</dd><dt>Under 15</dt><dd>${fmtN(cx.pop014)}%</dd><dt>Births per woman</dt><dd>${fmtN(cx.tfr, 2)}</dd><dt>GDP per person, PPP</dt><dd>${cx.gdp_ppp ? "$" + Math.round(cx.gdp_ppp).toLocaleString() : "–"}</dd>${CPT[CMP.th] && CPT[CMP.th].exposure && !CMP.th.startsWith("t:") ? `<dt title="${esc(CPT[CMP.th].exposure_label || "")}">${esc(CPT[CMP.th].short || "Exposure")}</dt><dd>${cx[CPT[CMP.th].exposure] == null ? "–" : fmtN(cx[CPT[CMP.th].exposure], 2)}</dd>` : ""}${CP.score[cpSlug(c)][CMP.th] !== undefined ? `<dt>Strength on the theme</dt><dd>${fmtN(CP.score[cpSlug(c)][CMP.th], 0)}</dd>` : ""}</dl><div class="tag">Policy twins: ${esc(tw)}</div>` : "";
+    const ctx = cx ? `<dl class="cp-ctx"><dt>65 and over</dt><dd>${fmtN(cx.pop65)}% · ${esc(cx.stage65.split(" ")[0])}</dd><dt>Under 15</dt><dd>${fmtN(cx.pop014)}%</dd><dt>Births per woman</dt><dd>${fmtN(cx.tfr, 2)}</dd><dt>GDP per person, PPP</dt><dd>${cx.gdp_ppp ? "$" + Math.round(cx.gdp_ppp).toLocaleString() : "–"}</dd>${CPT[CMP.th] && CPT[CMP.th].exposure ? `<dt title="${esc(CPT[CMP.th].exposure_label || "")}">Exposure: ${esc(CPT[CMP.th].short || "")}</dt><dd>${cx[CPT[CMP.th].exposure] == null ? "–" : fmtN(cx[CPT[CMP.th].exposure], 2) + ((cx.exposure_band || {})[CMP.th] ? " · " + esc(cx.exposure_band[CMP.th]) : "")}</dd>` : ""}${CP.score[cpSlug(c)][CMP.th] !== undefined ? `<dt>Strength on the theme</dt><dd>${fmtN(CP.score[cpSlug(c)][CMP.th], 0)}</dd>` : ""}</dl><div class="tag">Policy twins: ${esc(tw)}</div>` : "";
     return `<div class="cp-card"><h3>${esc(CTY[c].name)}</h3><div class="tag">${esc(CTY[c].region)} · ${esc(grpTag(c))}</div>${ctx}
       <div class="tag">${docs[c].on.length} documents, ${docs[c].on.length ? Math.min(...docs[c].on.map(i => PLN[i].start)) + "–" + Math.max(...docs[c].on.map(i => PLN[i].end)) : "none"}</div>
       <dl><dt>Responses on the theme</dt><dd>${t.length.toLocaleString()} · ${fmtPct(t.length / (a.length || 1))}</dd><dt class="muted">by source</dt><dd class="muted">${srcN}</dd>

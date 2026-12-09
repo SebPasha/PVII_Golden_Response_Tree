@@ -1,5 +1,5 @@
 {
- "_note": "Hand-written readings of the case studies (four demographic ones 3 December 2026; one per other area added 8 December 2026), from compare.json built on the December mapping. Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Facts that come from neither the plans nor the World Bank series are listed under 'background' with a source; the page marks them.",
+ "_note": "Hand-written readings of the case studies (four demographic ones 3 December 2026; one per other area added 8 December 2026), from compare.json built on the December mapping (subpillar numbers re-read 9 December 2026, when a response's extra levers began to count on their subpillars). Numbers here must match compare.json: re-read them when the data changes. Scores are 0-100 strength on the theme among the countries with any response on it (compare.py). Facts that come from neither the plans nor the World Bank series are listed under 'background' with a source; the page marks them.",
  "cases": {
   "thailand-japan": {
    "title": "Thailand and Japan: ageing before rich",
@@ -164,11 +164,11 @@
   },
   "indonesia-brazil": {
    "title": "Indonesia and Brazil on exclusion: reaching the people left out",
-   "headline": "Same income group, about as many very poor people (3.7% of Indonesians and 3.0% of Brazilians live on under $3.00 a day). Brazil's plan is 5th of 47 on tackling structural exclusion (score 71); Indonesia's is 36th (33), with 2 of 159 responses on it.",
+   "headline": "Same income group, about as many very poor people (3.7% of Indonesians and 3.0% of Brazilians live on under $3.00 a day). Brazil's plan is 7th of 48 on tackling structural exclusion (score 70); Indonesia's is 35th (39), with 3 of 159 responses on it.",
    "shows": [
-    "Strength on tackling structural exclusion: Brazil 71 (5th of 47), Indonesia 33 (36th); counting sector plans, 79 and 31. Brazil's 2024-2027 plan has 15 of 121 responses on it, reaching 11 levers; Indonesia's 2025-2029 plan has 2 of 159.",
-    "Indonesia's plans have narrowed: 5 of 187 responses in 2015-2019, 6 of 202 in 2020-2024, 2 of 159 now.",
-    "By measures: 84 of the 715 measures under Brazil's plan (11.7%) sit under responses on this subpillar, against 9 of 1,120 in Indonesia's (0.8%).",
+    "Strength on tackling structural exclusion: Brazil 70 (7th of 48), Indonesia 39 (35th); counting sector plans, 78 and 32. Brazil's 2024-2027 plan has 16 of 121 responses on it, reaching 11 levers; Indonesia's 2025-2029 plan has 3 of 159.",
+    "Indonesia's plans have narrowed: 6 of 187 responses in 2015-2019, 6 of 202 in 2020-2024, 3 of 159 now.",
+    "By measures: 93 of the 715 measures under Brazil's plan (13.0%) sit under responses on this subpillar, against 12 of 1,120 in Indonesia's (1.1%).",
     "Brazil's poverty rate fell to Indonesia's current level in 2020, at a GDP per person of $17,328 (PPP); Indonesia has $15,091 today.",
     "The plans are not alike in shape (policy-twin similarity -0.29), so this is a lesson on one subpillar, not on a whole plan."
    ],
@@ -201,12 +201,12 @@
   },
   "cambodia-india": {
    "title": "Cambodia and India on exports: plans for exporting and innovating",
-   "headline": "In the same income group, India's plans are the second strongest of 52 countries on export-led growth and innovation (score 80); Cambodia's are 46th (29). The gap is mostly research and innovation, which India's plans fund with targets and Cambodia's national plans leave to sector plans.",
+   "headline": "In the same income group, India's plans are the second strongest of 52 countries on export-led growth and innovation (score 80); Cambodia's are 43rd (35). The gap is mostly research and innovation, which India's plans fund with targets and Cambodia's national plans leave to sector plans.",
    "shows": [
-    "Strength on export-led growth: India 80 (2nd of 52), Cambodia 29 (46th); counting sector plans, 55 and 40. India's 2018-2022 strategy has 25 of 162 responses on it, 15 with a target or monitoring; Cambodia's 2024-2028 plan has 10 of 152, 2 with a target.",
-    "Cambodia names it in every edition (9 of 128 responses in 2009-2013, 17 of 201 in 2014-2018, 14 of 207 in 2019-2023, 10 of 152 now), but its sector plans carry far more: 288 responses on this subpillar, against India's 91.",
-    "By measures: 171 of 1,399 measures in India's strategy (12.2%), 105 of 1,290 in Cambodia's plan (8.1%).",
-    "This subpillar has no exposure measure yet, so the pair is matched on strength and income alone."
+    "Strength on export-led growth: India 80 (2nd of 52), Cambodia 35 (43rd); counting sector plans, 53 and 39. India's 2018-2022 strategy has 30 of 162 responses on it, 17 with a target or monitoring; Cambodia's 2024-2028 plan has 12 of 152, 4 with a target or monitoring.",
+    "Cambodia names it in every edition (13 of 128 responses in 2009-2013, 21 of 201 in 2014-2018, 17 of 207 in 2019-2023, 12 of 152 now), but its sector plans carry far more: 304 responses on this subpillar, against India's 94.",
+    "By measures: 202 of 1,399 measures in India's strategy (14.4%), 138 of 1,290 in Cambodia's plan (10.7%).",
+    "On a stand-in exposure measure (manufactures' share of merchandise exports; lower means commodity-dependent exports) Cambodia is at 78% and India at 70%, so India faces the problem somewhat more. India stood where Cambodia stands (79%) in 1999, at a GDP per person of $2,954 (PPP); Cambodia has $7,300 today."
    ],
    "lessons": [
     "Fund research with a target: India aims at R&D spending of at least 2% of GDP, shared equally by the public and private sectors (R&D funding lever, backed, 10 responses). Cambodia has this only in sector plans (18 responses).",
@@ -231,11 +231,11 @@
   },
   "china-indonesia": {
    "title": "China and Indonesia on delivery: how the state delivers",
-   "headline": "Both upper-middle income. Indonesia's plans score 64 on agility and delivery capability (11th of 53); China's score 27 (48th), although the World Bank rates China's government more effective (0.62 against 0.26). China's plans say what will be delivered more than how the state will deliver it.",
+   "headline": "Both upper-middle income. Indonesia's plans score 65 on agility and delivery capability (14th of 53); China's score 23 (49th), although the World Bank rates China's government more effective (0.62 against 0.26). China's plans say what will be delivered more than how the state will deliver it.",
    "shows": [
-    "Strength on delivery capability: Indonesia 64 (11th of 53), China 27 (48th); counting sector plans, 49 and 24. Indonesia's 2025-2029 plan has 19 of 159 responses on it, 10 with a target or monitoring; China's 2026-2030 plan has 12 of 265, 3 with a target.",
-    "Over time: China 7 of 114 (2011-2015), 10 of 197, 14 of 246, 12 of 265; Indonesia 13 of 187 (2015-2019), 23 of 202, 19 of 159.",
-    "By measures: 170 of 1,120 measures in Indonesia's plan (15.2%), 127 of 3,018 in China's (4.2%).",
+    "Strength on delivery capability: Indonesia 65 (14th of 53), China 23 (49th); counting sector plans, 44 and 25. Indonesia's 2025-2029 plan has 22 of 159 responses on it, 11 with a target or monitoring; China's 2026-2030 plan has 13 of 265, 4 with a target or monitoring.",
+    "Over time: China 9 of 114 (2011-2015), 11 of 197, 18 of 246, 13 of 265; Indonesia 18 of 187 (2015-2019), 27 of 202, 22 of 159.",
+    "By measures: 189 of 1,120 measures in Indonesia's plan (16.9%), 141 of 3,018 in China's (4.7%).",
     "The plans are somewhat alike in shape (policy-twin similarity 0.20)."
    ],
    "lessons": [
