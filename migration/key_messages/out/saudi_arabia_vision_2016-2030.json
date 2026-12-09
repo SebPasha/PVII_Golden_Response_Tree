@@ -1,0 +1,1250 @@
+{
+ "plan": "saudi_arabia_vision_2016-2030",
+ "country": "Saudi Arabia",
+ "slug": "saudi_arabia",
+ "title": "Saudi Vision 2030",
+ "region": "Arab States",
+ "period": "2016-2030",
+ "doc_type": "vision",
+ "strategies": 27,
+ "mentions": 316,
+ "on_a_lever": 3,
+ "objectives": {
+  "Wellbeing": 12,
+  "Growth": 9,
+  "Governance": 6
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Wellbeing",
+   "mentions": 42,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s6",
+     "name": "Entertainment, Sports and Community Participation",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "saudi_arabia_vision_2016-2030#s16",
+     "name": "Industrial Localization and Defense Manufacturing",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "",
+     "target": "Advanced manufacturing and electronics",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "saudi_arabia_vision_2016-2030#s5",
+     "name": "Culture, Heritage and National Identity Development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "saudi_arabia_vision_2016-2030#s18",
+     "name": "Mining and Mineral Resource Development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Advanced manufacturing and electronics",
+     11
+    ],
+    [
+     "Mining and extractives sector",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.133
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s19",
+     "name": "Tourism, Retail and Special Economic Zone Development",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "saudi_arabia_vision_2016-2030#s7",
+     "name": "Pilgrimage Access, Capacity and Visitor Services",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Tourism sector",
+     18
+    ],
+    [
+     "Tourists and visitors",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.095
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s1",
+     "name": "Education, Skills and Human Capital Development",
+     "mentions": 24,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.076
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s21",
+     "name": "Trade, Logistics and International Economic Partnerships",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     22
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.07
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s13",
+     "name": "Investment, Privatization and Business Environment Reform",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.06
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s15",
+     "name": "Financial Markets and Revenue Diversification",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "saudi_arabia_vision_2016-2030#s14",
+     "name": "Public Investment Fund and Strategic Asset Management",
+     "mentions": 9,
+     "lever": "Resource revenue funds and stabilisation rules",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-090 Resource revenue funds and stabilisation rules",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.06
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s25",
+     "name": "Civil Service, Shared Services and Government Restructuring",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Civil servants",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s12",
+     "name": "Small Enterprise and Productive Family Development",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     17
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "MSMEs",
+     17
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.054
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s3",
+     "name": "Health System Transformation and Preventive Care",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.041
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s27",
+     "name": "Non-Profit Sector Enablement and Volunteering",
+     "mentions": 13,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Law or regulation",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.041
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s17",
+     "name": "Energy Transition, Gas Development and Market Reform",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     12
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Energy sector",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.038
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s23",
+     "name": "Government Performance, Transparency and Accountability",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.038
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s24",
+     "name": "Public Finance, Expenditure Efficiency and Project Delivery",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "Public procurement and spending",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Public procurement and spending",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.038
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s2",
+     "name": "Employment, Inclusion and Workforce Participation",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     10
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s26",
+     "name": "Regulatory Reform and Citizen Engagement",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s10",
+     "name": "Environmental Protection, Recycling and Water Conservation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ],
+    [
+     "Resource and Energy Pressures",
+     8
+    ],
+    [
+     "Biodiversity Loss",
+     8
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s22",
+     "name": "Digital Government and Service Delivery Modernization",
+     "mentions": 8,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Service users",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s4",
+     "name": "Housing Access and Homeownership Expansion",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s20",
+     "name": "Digital Infrastructure and Digital Economy Development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s8",
+     "name": "Social Protection and Family Well-Being",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "Families",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Families",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s11",
+     "name": "Food Security and Sustainable Agriculture",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     5
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "saudi_arabia_vision_2016-2030#s9",
+     "name": "Public Safety and Urban Liveability",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.013
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 1,
+   "mentions": 8,
+   "families": [
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 1,
+   "mentions": 8,
+   "families": [
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 3,
+   "mentions": 25,
+   "families": [
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Food security",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 58,
+   "families": [
+    [
+     "Small-firm capability and business formalisation",
+     1
+    ],
+    [
+     "Public wealth: resource rents and the balance sheet",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Demographic Shifts": {
+   "strategies": 1,
+   "mentions": 10,
+   "families": [
+    [
+     "Jobs and job matching",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Religious pilgrimage platform and visitor draw",
+    "evidence": [
+     "Pilgrimage Access, Capacity and Visitor Services",
+     "Tourism, Retail and Special Economic Zone Development"
+    ]
+   },
+   {
+    "advantage": "Mineral resource endowment",
+    "evidence": [
+     "Mining and Mineral Resource Development"
+    ]
+   },
+   {
+    "advantage": "Public wealth and strategic state assets",
+    "evidence": [
+     "Public Investment Fund and Strategic Asset Management",
+     "Financial Markets and Revenue Diversification"
+    ]
+   },
+   {
+    "advantage": "Energy sector base",
+    "evidence": [
+     "Energy Transition, Gas Development and Market Reform"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and national identity assets",
+    "evidence": [
+     "Culture, Heritage and National Identity Development"
+    ]
+   },
+   {
+    "advantage": "Location and logistics connectivity for trade",
+    "evidence": [
+     "Trade, Logistics and International Economic Partnerships"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use trade, logistics, tourism, pilgrimage, MSME development, mining and industrial localisation to diversify into external markets and domestic production.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s21",
+     "saudi_arabia_vision_2016-2030#s19",
+     "saudi_arabia_vision_2016-2030#s7",
+     "saudi_arabia_vision_2016-2030#s12",
+     "saudi_arabia_vision_2016-2030#s18",
+     "saudi_arabia_vision_2016-2030#s16"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Use energy transition, gas development, market reform, recycling and water conservation to reshape the energy and resource base.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s17",
+     "saudi_arabia_vision_2016-2030#s10"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Raise workforce participation and employment inclusion by bringing more people into jobs.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s2"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Open up tourism and trade",
+    "objective": "Growth",
+    "sentence": "Facing Shifts in Globalisation, and building on religious pilgrimage, heritage and logistics connectivity, Saudi Arabia works through reaching foreign markets to growth, using tourism development, pilgrimage capacity, retail, special economic zones, trade logistics and international partnerships for tourists, visitors and the tourism sector.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Religious pilgrimage platform and visitor draw",
+    "families": [
+     "F-21",
+     "F-20"
+    ],
+    "levers": [],
+    "instruments": [
+     "tourism development",
+     "pilgrimage capacity expansion",
+     "visitor services",
+     "retail development",
+     "special economic zones",
+     "trade logistics",
+     "international economic partnerships"
+    ],
+    "targets": [
+     "Tourism sector",
+     "Tourists and visitors"
+    ],
+    "gap": "",
+    "card": "Saudi Arabia bets on tourism, pilgrimage and logistics to drive growth and diversify external demand.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s19",
+     "saudi_arabia_vision_2016-2030#s7",
+     "saudi_arabia_vision_2016-2030#s21"
+    ],
+    "mentions": 52,
+    "share": 0.165
+   },
+   {
+    "title": "Build people for jobs",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic pressure in the labour market, Saudi Arabia works through schooling, higher education and job matching to wellbeing, using education, skills, human capital and workforce participation measures for learners and workers.",
+    "risks": [
+     "Demographic Shifts"
+    ],
+    "pressures": "Need for jobs, inclusion and workforce participation.",
+    "advantage": "",
+    "families": [
+     "F-11",
+     "F-34"
+    ],
+    "levers": [],
+    "instruments": [
+     "education reform",
+     "skills development",
+     "human capital development",
+     "employment inclusion measures",
+     "workforce participation measures"
+    ],
+    "targets": [
+     "Learners",
+     "Workers"
+    ],
+    "gap": "Technological Change is not addressed, though skills and jobs reforms would usually need a response to it.",
+    "card": "Saudi Arabia bets on education and labour participation to turn population change into productive employment.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s1",
+     "saudi_arabia_vision_2016-2030#s2"
+    ],
+    "mentions": 34,
+    "share": 0.108
+   },
+   {
+    "title": "Diversify industry and enterprise",
+    "objective": "Growth",
+    "sentence": "Facing Shifts in Globalisation, and building on mineral resources, energy and existing industrial capacity, Saudi Arabia works through enterprise capability and market reform to growth, using industrial localisation, defence manufacturing, mining development, privatization, business environment reform and MSME support for manufacturers, extractives and MSMEs.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Mineral resource endowment",
+    "families": [
+     "F-37",
+     "F-30",
+     "off-tree"
+    ],
+    "levers": [],
+    "instruments": [
+     "industrial localisation",
+     "defence manufacturing",
+     "mining development",
+     "privatization",
+     "business environment reform",
+     "MSME support"
+    ],
+    "targets": [
+     "Advanced manufacturing and electronics",
+     "Mining and extractives sector",
+     "MSMEs"
+    ],
+    "gap": "",
+    "card": "Saudi Arabia bets on local industry, mining and small firms to broaden production beyond oil.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s16",
+     "saudi_arabia_vision_2016-2030#s18",
+     "saudi_arabia_vision_2016-2030#s13",
+     "saudi_arabia_vision_2016-2030#s12"
+    ],
+    "mentions": 78,
+    "share": 0.247
+   },
+   {
+    "title": "Use public wealth strategically",
+    "objective": "Wellbeing",
+    "sentence": "Facing Shifts in Globalisation, and building on public wealth and state assets, Saudi Arabia works through resource-rent management to wellbeing, using a fund, strategic asset management and revenue diversification for the wider economy.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Public wealth and strategic state assets",
+    "families": [
+     "F-18"
+    ],
+    "levers": [
+     "LV-090"
+    ],
+    "instruments": [
+     "fund [Fund]",
+     "strategic asset management",
+     "revenue diversification"
+    ],
+    "targets": [
+     "Wider economy"
+    ],
+    "gap": "No group is named for this family.",
+    "card": "Saudi Arabia bets on sovereign assets and non-oil revenues to finance diversification and resilience.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s14",
+     "saudi_arabia_vision_2016-2030#s15"
+    ],
+    "mentions": 19,
+    "share": 0.06
+   },
+   {
+    "title": "Rewire the state to deliver",
+    "objective": "Governance",
+    "sentence": "Facing delivery and coordination pressures, Saudi Arabia works through administrative capacity, monitoring and public finance systems to governance, using civil service reform, shared services, restructuring, performance tracking, transparency, accountability, expenditure efficiency and project delivery for civil servants, agencies and public spending systems.",
+    "risks": [],
+    "pressures": "Need for stronger delivery, coordination, transparency and spending efficiency.",
+    "advantage": "",
+    "families": [
+     "F-50",
+     "F-44",
+     "F-52"
+    ],
+    "levers": [],
+    "instruments": [
+     "civil service reform",
+     "shared services",
+     "government restructuring",
+     "performance tracking platform [Information system or platform]",
+     "transparency measures",
+     "accountability measures",
+     "expenditure efficiency",
+     "project delivery reform"
+    ],
+    "targets": [
+     "Civil servants",
+     "Government agencies",
+     "Public procurement and spending"
+    ],
+    "gap": "",
+    "card": "Saudi Arabia bets on a stronger delivery state to make reforms stick across government.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s25",
+     "saudi_arabia_vision_2016-2030#s23",
+     "saudi_arabia_vision_2016-2030#s24"
+    ],
+    "mentions": 42,
+    "share": 0.133
+   },
+   {
+    "title": "Broaden social and green wellbeing",
+    "objective": "Wellbeing",
+    "sentence": "Facing resource and environmental pressures, Saudi Arabia works through health, energy transition, environmental protection and social participation to wellbeing, using preventive care, gas development, market reform, recycling, water conservation, culture, entertainment, sports and non-profit enablement for the energy sector, civil society and the public.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "Energy sector base",
+    "families": [
+     "F-10",
+     "F-13",
+     "F-17",
+     "F-59",
+     "off-tree"
+    ],
+    "levers": [
+     "LV-223"
+    ],
+    "instruments": [
+     "preventive care",
+     "health system transformation",
+     "gas development",
+     "energy market reform",
+     "recycling",
+     "water conservation",
+     "culture programmes",
+     "entertainment programmes",
+     "sports programmes",
+     "non-profit enablement [Law or regulation]"
+    ],
+    "targets": [
+     "Energy sector",
+     "Civil society organisations",
+     "Public"
+    ],
+    "gap": "Climate Change and Pandemics are not addressed, despite health and energy transition commitments.",
+    "card": "Saudi Arabia bets on healthier lives, cleaner resource use and social participation to widen wellbeing.",
+    "evidence": [
+     "saudi_arabia_vision_2016-2030#s3",
+     "saudi_arabia_vision_2016-2030#s17",
+     "saudi_arabia_vision_2016-2030#s10",
+     "saudi_arabia_vision_2016-2030#s6",
+     "saudi_arabia_vision_2016-2030#s27"
+    ],
+    "mentions": 88,
+    "share": 0.278
+   }
+  ],
+  "summary": "Saudi Vision 2030 bets on diversification through tourism, trade, industry, MSMEs and strategic public wealth, while trying to build the state capacity needed to deliver that shift. It also commits to broader wellbeing through education, jobs, health, energy and environmental reforms, but leaves several RHDR megatrends largely unaddressed.",
+  "to_check": [
+   "What budget allocations by family or programme back these commitments over 2016-2030?",
+   "What specific laws or regulations implement privatization, business environment reform and non-profit sector enablement?",
+   "What targets or milestones does the plan set for tourism, jobs, education, energy transition and revenue diversification?",
+   "How does the plan define the beneficiary groups for public wealth and revenue diversification measures?",
+   "Are there implementation arrangements for climate change and pandemic preparedness outside the strategies listed here?"
+  ]
+ }
+}

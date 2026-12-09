@@ -1,0 +1,3820 @@
+{
+ "plan": "egypt_vision_2016-2030",
+ "country": "Egypt",
+ "slug": "egypt",
+ "title": "Egypt Vision 2030",
+ "region": "Arab States",
+ "period": "2016-2030",
+ "doc_type": "vision",
+ "strategies": 97,
+ "mentions": 539,
+ "on_a_lever": 66,
+ "objectives": {
+  "Governance": 22,
+  "Growth": 27,
+  "Wellbeing": 39,
+  "Not placed": 9
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s47",
+     "name": "Sports, culture and heritage access expansion",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s93",
+     "name": "Regional and Multilateral Cooperation on Shared Threats",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s94",
+     "name": "National Security, Counterterrorism, and Border Protection",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Democratic Backsliding"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s49",
+     "name": "Tourism promotion and eco-tourism development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s48",
+     "name": "Cultural industries and digital cultural transformation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s71",
+     "name": "Fintech and Digital Financial Innovation Development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s63",
+     "name": "Macroeconomic and structural reform for inclusive growth",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s67",
+     "name": "Regional economic partnership development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s85",
+     "name": "Airport Infrastructure Expansion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Pandemics",
+     7
+    ],
+    [
+     "Increased Polarisation",
+     7
+    ],
+    [
+     "Demographic Shifts",
+     6
+    ],
+    [
+     "Democratic Backsliding",
+     6
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Trade agreement (Authority)",
+     8
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     6
+    ],
+    [
+     "Subsidy (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ],
+    [
+     "Information",
+     10
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Money",
+     4
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     11
+    ],
+    [
+     "Creative and cultural sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.074
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s92",
+     "name": "Development Cooperation and Partnership Coordination",
+     "mentions": 13,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s77",
+     "name": "Fiscal Reform, Revenue Mobilization, and Public Financial Management",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Public financial management reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s19",
+     "name": "Development financing mobilization and incentives",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Fund (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s83",
+     "name": "Energy and Water Infrastructure Investment Partnerships",
+     "mentions": 2,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s79",
+     "name": "Infrastructure Financing and Public-Private Partnership Reform",
+     "mentions": 1,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-207 Aid coordination and use of country systems",
+     13
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     2
+    ],
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     13
+    ],
+    [
+     "Public financial management reform (Organisation)",
+     9
+    ],
+    [
+     "Fund (Money)",
+     8
+    ],
+    [
+     "Public-private partnership",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     22
+    ],
+    [
+     "Money",
+     8
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Development partners and diplomatic missions",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.061
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s75",
+     "name": "SME Formalization, Entrepreneurship, and Enterprise Growth Support",
+     "mentions": 13,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s7",
+     "name": "Business environment reform and informal economy formalization",
+     "mentions": 11,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Regulatory reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s70",
+     "name": "SME and Microenterprise Finance Expansion",
+     "mentions": 5,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Loan or guarantee",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s25",
+     "name": "Technology entrepreneurship and emerging company support",
+     "mentions": 1,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Subsidy (Money)",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     24
+    ],
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     5
+    ],
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Regulatory reform (Authority)",
+     11
+    ],
+    [
+     "Loan or guarantee",
+     5
+    ],
+    [
+     "Subsidy (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     11
+    ],
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     18
+    ],
+    [
+     "Startups and innovators",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.056
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s80",
+     "name": "Renewable Energy Expansion and Market Development",
+     "mentions": 8,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s88",
+     "name": "Clean Energy Access and Energy Efficiency",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s57",
+     "name": "Energy efficiency and cleaner energy use",
+     "mentions": 5,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s54",
+     "name": "Private green investment and environmental innovation support",
+     "mentions": 4,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Tax incentive (Money)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s13",
+     "name": "Green and circular economy transition",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     12
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     25
+    ],
+    [
+     "Climate Change",
+     25
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     14
+    ],
+    [
+     "Tax incentive (Money)",
+     9
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Money",
+     9
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.046
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s28",
+     "name": "Education system modernization and curriculum reform",
+     "mentions": 11,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Authority)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s22",
+     "name": "Talent development and innovation culture promotion",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s42",
+     "name": "Knowledge access and educational infrastructure expansion",
+     "mentions": 3,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s43",
+     "name": "Literacy and lifelong learning partnerships",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "TVET learners and apprentices",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     11
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Curriculum reform (Authority)",
+     11
+    ],
+    [
+     "Fund",
+     4
+    ],
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     11
+    ],
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     11
+    ],
+    [
+     "TVET learners and apprentices",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.039
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s1",
+     "name": "Governance, transparency and anti-corruption reform",
+     "mentions": 13,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Institutional reform (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s27",
+     "name": "Legislative support, oversight and parliamentary capacity",
+     "mentions": 7,
+     "lever": "Legislative oversight",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Parliament and electoral bodies",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     13
+    ],
+    [
+     "LV-216 Legislative oversight",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     20
+    ],
+    [
+     "Increased Polarisation",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Institutional reform (Organisation)",
+     13
+    ],
+    [
+     "Law or regulation (Authority)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "Authority",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Parliament and electoral bodies",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.037
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s82",
+     "name": "Water and Sanitation Network Expansion and Service Improvement",
+     "mentions": 7,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s44",
+     "name": "Housing access and urban development",
+     "mentions": 6,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Housing programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s45",
+     "name": "Informal settlement upgrading and basic housing services",
+     "mentions": 3,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Housing programme (Organisation)",
+     "target": "Informal settlements",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s81",
+     "name": "Energy Access and Fuel Distribution Expansion",
+     "mentions": 3,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     9
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     7
+    ],
+    [
+     "LV-038 Household electrification and affordable connections",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Housing programme (Organisation)",
+     9
+    ],
+    [
+     "Facility or network built",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     7
+    ],
+    [
+     "Urban areas",
+     6
+    ],
+    [
+     "Informal settlements",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.035
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s11",
+     "name": "Public Administration Reform and Institutional Capacity Building",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s46",
+     "name": "Urban regulatory enforcement and building control",
+     "mentions": 1,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     17
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     17
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     17
+    ],
+    [
+     "Cities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s18",
+     "name": "Women's empowerment and gender equality",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     18
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     18
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s61",
+     "name": "Integrated waste management system reform",
+     "mentions": 9,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Law or regulation",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s73",
+     "name": "Green Industrial Transition and Resource Efficiency",
+     "mentions": 4,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Industrial policy programme (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s62",
+     "name": "Circular waste valorization and recycling enterprise development",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Subsidy (Money)",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s40",
+     "name": "Pollution control and environmental health protection",
+     "mentions": 2,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     12
+    ],
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     4
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     18
+    ],
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     11
+    ],
+    [
+     "Industrial policy programme (Organisation)",
+     4
+    ],
+    [
+     "Subsidy (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Waste sector",
+     12
+    ],
+    [
+     "Manufacturing sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s2",
+     "name": "Citizen participation and multi-stakeholder partnership mechanisms",
+     "mentions": 16,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Partnership mechanism (Organisation)",
+     "target": "Stakeholders",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Partnership mechanism (Organisation)",
+     16
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Stakeholders",
+     16
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s3",
+     "name": "Digital government and public service transformation",
+     "mentions": 13,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s41",
+     "name": "Remote and hybrid learning continuity",
+     "mentions": 3,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Students",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     13
+    ],
+    [
+     "Pandemics",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     13
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     13
+    ],
+    [
+     "Students",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s5",
+     "name": "Labour market skills and employment readiness",
+     "mentions": 9,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s23",
+     "name": "Digital skills, inclusion and future workforce development",
+     "mentions": 7,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Workers",
+     "risks": [
+      "Technological Change",
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     9
+    ],
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     7
+    ],
+    [
+     "Pandemics",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     9
+    ],
+    [
+     "Facility or network built (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s10",
+     "name": "Climate resilience planning and adaptation",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     16
+    ],
+    [
+     "Biodiversity Loss",
+     16
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     16
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     16
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s32",
+     "name": "Social protection system expansion and targeting",
+     "mentions": 15,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s20",
+     "name": "Pandemic economic relief and enterprise support",
+     "mentions": 1,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Subsidy (Money)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     15
+    ],
+    [
+     "Subsidy (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s24",
+     "name": "Digital regulation, data governance and statistical systems",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     16
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s4",
+     "name": "Scientific research governance and innovation ecosystem",
+     "mentions": 15,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s6",
+     "name": "Digital and communications infrastructure development",
+     "mentions": 10,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s78",
+     "name": "National Transport Network Expansion and Modernization",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s15",
+     "name": "Core infrastructure and utility network expansion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     10
+    ],
+    [
+     "LV-124 National road, rail and inland transport networks",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     14
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s38",
+     "name": "Healthcare access, financing and system strengthening",
+     "mentions": 12,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health service provision (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s87",
+     "name": "Road Safety Improvement",
+     "mentions": 2,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     12
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Public health service provision (Organisation)",
+     12
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     12
+    ],
+    [
+     "Road sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s69",
+     "name": "Financial Inclusion and Inclusive Financial Services Expansion",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "National initiative (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s14",
+     "name": "Cashless payments and financial inclusion transition",
+     "mentions": 2,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-148 Mobile money and digital payments",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "National initiative (Organisation)",
+     11
+    ],
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s59",
+     "name": "Biodiversity conservation and protected area management",
+     "mentions": 9,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Protected areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s16",
+     "name": "Environmental resource management and protection",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s60",
+     "name": "Sustainable fisheries and community natural resource livelihoods",
+     "mentions": 2,
+     "lever": "Community or co-management rules for shared resources",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     9
+    ],
+    [
+     "LV-074 Community or co-management rules for shared resources",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     13
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Protected areas",
+     9
+    ],
+    [
+     "Local communities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s35",
+     "name": "Food security and nutrition improvement",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Public food security programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s36",
+     "name": "Agricultural land, soil and food safety management",
+     "mentions": 5,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Public food security programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s72",
+     "name": "Industrial Deepening, Upgrading, and Regional Industrial Development",
+     "mentions": 6,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Industrial policy programme (Organisation)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s58",
+     "name": "Oil, gas and energy supply infrastructure development",
+     "mentions": 3,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Facility or network built",
+     "target": "Oil, gas and coal sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s64",
+     "name": "Industrial development and cluster-based value chain integration",
+     "mentions": 3,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     9
+    ],
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Industrial policy programme (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     9
+    ],
+    [
+     "Oil, gas and coal sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s30",
+     "name": "Family planning and reproductive health services",
+     "mentions": 7,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Public health service provision (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s8",
+     "name": "Population Growth Management",
+     "mentions": 3,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "General population",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Public health service provision (Organisation)",
+     7
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     7
+    ],
+    [
+     "General population",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s34",
+     "name": "Agricultural modernization and food production",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Public investment programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s37",
+     "name": "Farmer extension and agricultural practice improvement",
+     "mentions": 1,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Training programme (Organisation)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public investment programme (Organisation)",
+     9
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     9
+    ],
+    [
+     "Farmers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s52",
+     "name": "Disability inclusion and accessibility services",
+     "mentions": 5,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Care services programme (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s17",
+     "name": "Equitable social service delivery and inclusion",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Public service delivery (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Care services programme (Organisation)",
+     5
+    ],
+    [
+     "Public service delivery (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s86",
+     "name": "Sustainable and Smart Urban Mobility",
+     "mentions": 9,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Urban areas",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s53",
+     "name": "Spatial justice and underserved area development",
+     "mentions": 7,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Lagging regions",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s31",
+     "name": "Integrated rural development and decent life initiative",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Integrated development programme (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Integrated development programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Lagging regions",
+     7
+    ],
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s90",
+     "name": "Cybersecurity and Data Protection",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s89",
+     "name": "Artificial Intelligence Ecosystem Development",
+     "mentions": 3,
+     "lever": "Rules and incentives steering AI and automation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-188 Rules and incentives steering AI and automation",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     4
+    ],
+    [
+     "Digital and ICT sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s29",
+     "name": "Civic values, rule of law and youth engagement",
+     "mentions": 5,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Youth",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s50",
+     "name": "Tolerance and anti-extremism promotion",
+     "mentions": 1,
+     "lever": "Reducing polarisation between groups and parties",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     5
+    ],
+    [
+     "LV-224 Reducing polarisation between groups and parties",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     5
+    ],
+    [
+     "Local communities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s84",
+     "name": "Ports, Logistics, and Multimodal Freight Development",
+     "mentions": 5,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s76",
+     "name": "SME Export Development",
+     "mentions": 1,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     5
+    ],
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Maritime and ports sector",
+     5
+    ],
+    [
+     "MSMEs",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s97",
+     "name": "Oil, Gas, and Regional Energy Trade Development",
+     "mentions": 3,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s9",
+     "name": "Power generation and renewable energy expansion",
+     "mentions": 2,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     3
+    ],
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s68",
+     "name": "Labour Market Inclusion, Skills, and Worker Protection",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s21",
+     "name": "Pandemic social protection for irregular workers",
+     "mentions": 1,
+     "lever": "Extend pensions and health insurance to informal workers",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Informal workers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-007 Extend pensions and health insurance to informal workers",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     4
+    ],
+    [
+     "Loan or guarantee (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Informal workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s26",
+     "name": "Economic sector restructuring and competitiveness reform",
+     "mentions": 4,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Regulatory reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s95",
+     "name": "Judicial Service Modernization",
+     "mentions": 1,
+     "lever": "Commercial courts, contract enforcement, dispute settlement",
+     "instrument": "Information system or platform",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     4
+    ],
+    [
+     "LV-166 Commercial courts, contract enforcement, dispute settlement",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Regulatory reform (Authority)",
+     4
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Courts and justice sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s56",
+     "name": "Water resource efficiency and non-traditional water supply",
+     "mentions": 4,
+     "lever": "Water pricing, allocation rules, conservation and efficiency measures",
+     "instrument": "Information campaign (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "egypt_vision_2016-2030#s96",
+     "name": "Transboundary Water Cooperation and Water Conservation",
+     "mentions": 1,
+     "lever": "River basin institutions and cross-border water cooperation",
+     "instrument": "",
+     "target": "River basins and deltas",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-081 Water pricing, allocation rules, conservation and efficiency measures",
+     4
+    ],
+    [
+     "LV-084 River basin institutions and cross-border water cooperation",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     5
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     4
+    ],
+    [
+     "River basins and deltas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s91",
+     "name": "Monitoring, Evaluation, and Government Data Systems",
+     "mentions": 5,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s51",
+     "name": "Child protection and vulnerable child services",
+     "mentions": 4,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s33",
+     "name": "Employment promotion and worker protection",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax incentive (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s65",
+     "name": "Targeted investment incentives and priority area promotion",
+     "mentions": 3,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Tax incentive",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax incentive",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s55",
+     "name": "Climate governance and emissions reduction",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s66",
+     "name": "Export diversification and global market integration",
+     "mentions": 2,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Trade promotion programme (Organisation)",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     2
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Trade promotion programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s12",
+     "name": "National resilience and contingency preparedness system",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Pandemics",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ],
+    [
+     "Shifts in Globalisation",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s39",
+     "name": "Pandemic preparedness and critical care capacity",
+     "mentions": 1,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "egypt_vision_2016-2030#s74",
+     "name": "Pharmaceutical and Vaccine Manufacturing Modernization",
+     "mentions": 1,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Pharmaceutical sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 14,
+   "mentions": 78,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Coordination across agencies and levels",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 9,
+   "mentions": 34,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 4,
+   "mentions": 29,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 15,
+   "mentions": 89,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Environmental quality",
+     4
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 14,
+   "mentions": 50,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Water resources",
+     2
+    ],
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 2,
+   "mentions": 3,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 6,
+   "mentions": 33,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     2
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 3,
+   "mentions": 16,
+   "families": [
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Lagging regions and place-based development",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 3,
+   "mentions": 26,
+   "families": [
+    [
+     "Horizontal accountability",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 5,
+   "mentions": 42,
+   "families": [
+    [
+     "Social cohesion and trust",
+     2
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ],
+    [
+     "Participatory decision-making",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Cultural heritage and tourism assets",
+    "evidence": [
+     "Tourism promotion and eco-tourism development [egypt_vision_2016-2030#s49]",
+     "Sports, culture and heritage access expansion [egypt_vision_2016-2030#s47]",
+     "Cultural industries and digital cultural transformation [egypt_vision_2016-2030#s48]"
+    ]
+   },
+   {
+    "advantage": "Potential for renewable energy and cleaner energy markets",
+    "evidence": [
+     "Renewable Energy Expansion and Market Development [egypt_vision_2016-2030#s80]",
+     "Clean Energy Access and Energy Efficiency [egypt_vision_2016-2030#s88]",
+     "Energy efficiency and cleaner energy use [egypt_vision_2016-2030#s57]"
+    ]
+   },
+   {
+    "advantage": "A large MSME and informal enterprise base that can be formalised and financed",
+    "evidence": [
+     "Business environment reform and informal economy formalization [egypt_vision_2016-2030#s7]",
+     "SME Formalization, Entrepreneurship, and Enterprise Growth Support [egypt_vision_2016-2030#s75]",
+     "SME and Microenterprise Finance Expansion [egypt_vision_2016-2030#s70]"
+    ]
+   },
+   {
+    "advantage": "State and partner platforms able to mobilise development finance and PPPs",
+    "evidence": [
+     "Development Cooperation and Partnership Coordination [egypt_vision_2016-2030#s92]",
+     "Development financing mobilization and incentives [egypt_vision_2016-2030#s19]",
+     "Infrastructure Financing and Public-Private Partnership Reform [egypt_vision_2016-2030#s79]"
+    ]
+   },
+   {
+    "advantage": "A public sector platform that can be digitised for service delivery",
+    "evidence": [
+     "Digital government and public service transformation [egypt_vision_2016-2030#s3]",
+     "Digital regulation, data governance and statistical systems [egypt_vision_2016-2030#s24]"
+    ]
+   },
+   {
+    "advantage": "Human capital development institutions in education and training",
+    "evidence": [
+     "Education system modernization and curriculum reform [egypt_vision_2016-2030#s28]",
+     "Labour market skills and employment readiness [egypt_vision_2016-2030#s5]",
+     "Digital skills, inclusion and future workforce development [egypt_vision_2016-2030#s23]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate transition to expand renewable energy, improve efficiency, crowd in green investment, and grow eco-tourism.",
+    "evidence": [
+     "egypt_vision_2016-2030#s80",
+     "egypt_vision_2016-2030#s88",
+     "egypt_vision_2016-2030#s54",
+     "egypt_vision_2016-2030#s49"
+    ]
+   },
+   {
+    "megatrend": "Environmental Degradation and Pollution",
+    "opportunity": "Turn environmental stress into green industry, recycling, waste valorization, and cleaner production opportunities.",
+    "evidence": [
+     "egypt_vision_2016-2030#s73",
+     "egypt_vision_2016-2030#s62",
+     "egypt_vision_2016-2030#s61",
+     "egypt_vision_2016-2030#s54"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Use resource pressure to accelerate renewable energy, efficiency, circular economy activity, and infrastructure partnerships.",
+    "evidence": [
+     "egypt_vision_2016-2030#s80",
+     "egypt_vision_2016-2030#s57",
+     "egypt_vision_2016-2030#s13",
+     "egypt_vision_2016-2030#s83"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital change to modernise government, expand fintech, support technology entrepreneurship, and build digital skills.",
+    "evidence": [
+     "egypt_vision_2016-2030#s3",
+     "egypt_vision_2016-2030#s71",
+     "egypt_vision_2016-2030#s25",
+     "egypt_vision_2016-2030#s23"
+    ]
+   },
+   {
+    "megatrend": "Pandemics",
+    "opportunity": "Use pandemic preparedness to build remote learning and digital delivery systems that keep services running during shocks.",
+    "evidence": [
+     "egypt_vision_2016-2030#s41",
+     "egypt_vision_2016-2030#s3",
+     "egypt_vision_2016-2030#s23"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Formalise and finance small firms",
+    "objective": "Growth",
+    "sentence": "Facing domestic pressure from informality and weak enterprise capability, and building on a large MSME base, Egypt works through business formalisation and small-firm finance to Growth, using regulatory reform, loans and guarantees, and subsidies for MSMEs, startups and innovators.",
+    "risks": [],
+    "pressures": "Informality and weak enterprise capability.",
+    "advantage": "A large MSME and informal enterprise base that can be formalised and financed",
+    "families": [
+     "F-30"
+    ],
+    "levers": [
+     "LV-144",
+     "LV-142",
+     "LV-143"
+    ],
+    "instruments": [
+     "Regulatory reform (Authority)",
+     "Loan or guarantee",
+     "Subsidy (Money)"
+    ],
+    "targets": [
+     "MSMEs",
+     "Startups and innovators"
+    ],
+    "gap": "This priority has no budget shown in the input.",
+    "card": "Egypt bets on formalising and financing small firms to widen growth and jobs.",
+    "evidence": [
+     "egypt_vision_2016-2030#s75",
+     "egypt_vision_2016-2030#s7",
+     "egypt_vision_2016-2030#s70",
+     "egypt_vision_2016-2030#s25"
+    ],
+    "mentions": 30,
+    "share": 0.056
+   },
+   {
+    "title": "Mobilise finance through partnerships",
+    "objective": "Governance",
+    "sentence": "Facing resource and energy pressures and climate change, and building on development-partner and PPP platforms, Egypt works through revenue, financing and partnership systems to Governance, using public financial management reform, funds and public-private partnerships for development partners and diplomatic missions.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "State and partner platforms able to mobilise development finance and PPPs",
+    "families": [
+     "F-52"
+    ],
+    "levers": [
+     "LV-207",
+     "LV-206"
+    ],
+    "instruments": [
+     "Public financial management reform (Organisation)",
+     "Fund (Money)",
+     "Public-private partnership (Organisation)"
+    ],
+    "targets": [
+     "Development partners and diplomatic missions"
+    ],
+    "gap": "Targets are institutional rather than end-user groups, so who benefits on the ground is not named.",
+    "card": "Egypt bets on public finance and partnerships to fund infrastructure and reform.",
+    "evidence": [
+     "egypt_vision_2016-2030#s92",
+     "egypt_vision_2016-2030#s77",
+     "egypt_vision_2016-2030#s19",
+     "egypt_vision_2016-2030#s83"
+    ],
+    "mentions": 33,
+    "share": 0.061
+   },
+   {
+    "title": "Shift to cleaner energy",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, resource and energy pressures, and pollution, and building on renewable energy potential, Egypt works through clean technology deployment and efficiency measures to Wellbeing, using facilities, tax incentives and plans for firms and enterprises.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Potential for renewable energy and cleaner energy markets",
+    "families": [
+     "F-13"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-066"
+    ],
+    "instruments": [
+     "Facility or network built (Organisation)",
+     "Tax incentive (Money)",
+     "Plan or strategy (Information)"
+    ],
+    "targets": [
+     "Firms and enterprises"
+    ],
+    "gap": "The focus is on firms; households and workers affected by the transition are not clearly named.",
+    "card": "Egypt bets on renewable energy and efficiency to ease pressure on energy, climate and pollution.",
+    "evidence": [
+     "egypt_vision_2016-2030#s80",
+     "egypt_vision_2016-2030#s88",
+     "egypt_vision_2016-2030#s57",
+     "egypt_vision_2016-2030#s54"
+    ],
+    "mentions": 25,
+    "share": 0.046
+   },
+   {
+    "title": "Modernise education and skills",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and pandemic disruption, and building on education and training institutions, Egypt works through curriculum reform, schooling access and work skills to Wellbeing, using curriculum reform, training programmes, facilities, funds and partnerships for the education sector, TVET learners, apprentices and workers.",
+    "risks": [
+     "Technological Change",
+     "Pandemics"
+    ],
+    "pressures": "",
+    "advantage": "Human capital development institutions in education and training",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-053",
+     "LV-052",
+     "LV-059",
+     "LV-062"
+    ],
+    "instruments": [
+     "Curriculum reform (Authority)",
+     "Training programme (Organisation)",
+     "Facility or network built (Organisation)",
+     "Fund",
+     "Public-private partnership (Organisation)"
+    ],
+    "targets": [
+     "Education sector",
+     "TVET learners and apprentices",
+     "Workers"
+    ],
+    "gap": "No specific youth, rural or poor learner groups are named in these families.",
+    "card": "Egypt bets on better schooling and job skills to prepare people for work and shocks.",
+    "evidence": [
+     "egypt_vision_2016-2030#s28",
+     "egypt_vision_2016-2030#s5",
+     "egypt_vision_2016-2030#s23",
+     "egypt_vision_2016-2030#s42"
+    ],
+    "mentions": 37,
+    "share": 0.069
+   },
+   {
+    "title": "Tighten integrity and oversight",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding and increased polarisation, Egypt works through anti-corruption systems, legislative oversight, participation, administrative reform and digital government to Governance, using institutional reform, laws, partnership mechanisms and digital platforms for parliament, electoral bodies, stakeholders and the public sector.",
+    "risks": [
+     "Democratic Backsliding",
+     "Increased Polarisation",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-57",
+     "F-47",
+     "F-50",
+     "F-53",
+     "F-43"
+    ],
+    "levers": [
+     "LV-217",
+     "LV-216",
+     "LV-189",
+     "LV-195",
+     "LV-208"
+    ],
+    "instruments": [
+     "Institutional reform (Organisation)",
+     "Law or regulation (Authority)",
+     "Partnership mechanism (Organisation)",
+     "Information system or platform (Information)",
+     "Plan or strategy (Information)"
+    ],
+    "targets": [
+     "Parliament and electoral bodies",
+     "Stakeholders",
+     "Public sector",
+     "Students",
+     "Cities"
+    ],
+    "gap": "Several governance problems are met mainly with plans, platforms and participation mechanisms, with little indication of financing or enforcement depth.",
+    "card": "Egypt bets on cleaner, more digital and more participatory government to strengthen state capability.",
+    "evidence": [
+     "egypt_vision_2016-2030#s1",
+     "egypt_vision_2016-2030#s27",
+     "egypt_vision_2016-2030#s2",
+     "egypt_vision_2016-2030#s3",
+     "egypt_vision_2016-2030#s11"
+    ],
+    "mentions": 86,
+    "share": 0.16
+   },
+   {
+    "title": "Protect living conditions",
+    "objective": "Wellbeing",
+    "sentence": "Facing pollution, climate risks and domestic pressure from poor housing and basic services, Egypt works through social protection, water and sanitation, housing and settlement upgrading to Wellbeing, using cash transfers, subsidies, housing programmes and network expansion for firms, urban areas and informal settlements.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Pandemics"
+    ],
+    "pressures": "Poor housing and basic services.",
+    "advantage": "",
+    "families": [
+     "F-06",
+     "F-09"
+    ],
+    "levers": [
+     "LV-020",
+     "LV-041",
+     "LV-039",
+     "LV-038"
+    ],
+    "instruments": [
+     "Cash transfer (Money)",
+     "Subsidy (Money)",
+     "Housing programme (Organisation)",
+     "Facility or network built"
+    ],
+    "targets": [
+     "Firms and enterprises",
+     "Water sector",
+     "Urban areas",
+     "Informal settlements"
+    ],
+    "gap": "Social protection expansion is prominent, but the input does not name household beneficiary groups beyond firms in the pandemic relief strategy.",
+    "card": "Egypt bets on social protection and basic services to protect living standards.",
+    "evidence": [
+     "egypt_vision_2016-2030#s32",
+     "egypt_vision_2016-2030#s82",
+     "egypt_vision_2016-2030#s44",
+     "egypt_vision_2016-2030#s45"
+    ],
+    "mentions": 35,
+    "share": 0.065
+   }
+  ],
+  "summary": "Egypt Vision 2030 bets on a dual track: raise growth by formalising firms and mobilising finance, while protecting wellbeing through cleaner energy, education, social protection and basic services. It also commits to stronger state capability through anti-corruption, oversight, participation, digital government and administrative reform, with climate, pollution, technology and polarisation as recurring pressures.",
+  "to_check": [
+   "Does the full plan assign budgets or financing envelopes to the major strategy families that show no budget in this input?",
+   "Does the plan specify which household groups are prioritised under social protection expansion, such as poor households, older persons, persons with disabilities or children?",
+   "Are there plan commitments on labour market job creation outcomes linked to SME formalisation and skills strategies?",
+   "Does the plan contain a fuller strategy on biodiversity beyond climate resilience planning?",
+   "Are there concrete measures in the plan responding to shifts in globalisation beyond regional cooperation and partnership development?",
+   "Does the plan discuss population growth, ageing or youth bulges in more detail than the demographic-shift strategies shown here?",
+   "Are there implementation timelines or lead institutions for the governance and anti-corruption reforms?",
+   "Does the plan define how women's empowerment is operationalised beyond the strategy title and planning instrument shown here?"
+  ]
+ }
+}

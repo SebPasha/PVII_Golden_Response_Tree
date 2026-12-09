@@ -1,0 +1,4532 @@
+{
+ "plan": "mongolia_ndp_2024-2028",
+ "country": "Mongolia",
+ "slug": "mongolia",
+ "title": "Government Action Plan 2024-2028",
+ "region": "East Asia",
+ "period": "2024-2028",
+ "doc_type": "ndp",
+ "strategies": 138,
+ "mentions": 630,
+ "on_a_lever": 108,
+ "objectives": {
+  "Not placed": 17,
+  "Wellbeing": 57,
+  "Governance": 21,
+  "Growth": 43
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 81,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s73",
+     "name": "Foreign policy and strategic international partnerships",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s1",
+     "name": "Cultural heritage preservation and promotion",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Public cultural services (Organisation)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s77",
+     "name": "Regional tourism and cultural economy development",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s2",
+     "name": "Cultural and creative industries development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Creative and cultural sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s47",
+     "name": "National defense capability and defense industry development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s70",
+     "name": "Youth development, participation, and transition support",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s57",
+     "name": "Sports services and public physical fitness promotion",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Public service programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s48",
+     "name": "Border security and border management modernization",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s109",
+     "name": "Construction and real estate sector governance reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "Construction sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s137",
+     "name": "Develop defense cooperation, industry, and military training systems",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "International cooperation agreement (Authority)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s54",
+     "name": "Macroeconomic stabilization and recovery support",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s67",
+     "name": "Mining exploration and geological information development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s88",
+     "name": "Public interest governance and action plan implementation management",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s129",
+     "name": "Protect civic freedoms and peaceful assembly rights",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s71",
+     "name": "State governance and constitutional reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Government agencies",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation",
+      "Growing Populism"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Increased Polarisation",
+     17
+    ],
+    [
+     "Technological Change",
+     7
+    ],
+    [
+     "Democratic Backsliding",
+     1
+    ],
+    [
+     "Growing Populism",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     20
+    ],
+    [
+     "Public cultural services (Organisation)",
+     12
+    ],
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Law or regulation (Authority)",
+     8
+    ],
+    [
+     "Information campaign (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     30
+    ],
+    [
+     "Information",
+     29
+    ],
+    [
+     "Authority",
+     11
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     12
+    ],
+    [
+     "Armed forces and security sector",
+     9
+    ],
+    [
+     "Creative and cultural sector",
+     7
+    ],
+    [
+     "Youth",
+     6
+    ],
+    [
+     "Local communities",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.129
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s32",
+     "name": "Develop utility-scale renewable energy and storage projects",
+     "mentions": 11,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s27",
+     "name": "Renewable energy and integrated grid development",
+     "mentions": 8,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s29",
+     "name": "Hydropower development",
+     "mentions": 8,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s18",
+     "name": "Green development, clean technology, and green finance",
+     "mentions": 7,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s120",
+     "name": "Clean heating and low-emission building standards",
+     "mentions": 2,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Standards",
+     "target": "Buildings",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s30",
+     "name": "Energy efficiency and tariff reform",
+     "mentions": 1,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Tariff reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s80",
+     "name": "Green finance architecture",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     35
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     27
+    ],
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     16
+    ],
+    [
+     "Law or regulation (Authority)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Standards",
+     2
+    ],
+    [
+     "Tariff reform (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     18
+    ],
+    [
+     "Authority",
+     12
+    ],
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     11
+    ],
+    [
+     "Buildings",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.06
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s79",
+     "name": "Water supply, sanitation, and public utilities modernization",
+     "mentions": 8,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s90",
+     "name": "Ger area housing, insulation, and subcenter redevelopment",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Urban poor and slum residents",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s41",
+     "name": "Affordable housing finance and delivery",
+     "mentions": 6,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s107",
+     "name": "Energy-efficient and green housing transition",
+     "mentions": 5,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Loan or guarantee",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s20",
+     "name": "Urban water supply, sewerage, and flood protection",
+     "mentions": 4,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Rural and urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s91",
+     "name": "Urban sanitation and decentralized wastewater services",
+     "mentions": 1,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural and urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     18
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Resource and Energy Pressures",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     8
+    ],
+    [
+     "Public works programme (Organisation)",
+     7
+    ],
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Loan or guarantee",
+     5
+    ],
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     8
+    ],
+    [
+     "Urban poor and slum residents",
+     7
+    ],
+    [
+     "Rural and urban areas",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.049
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s23",
+     "name": "Regional transport and logistics connectivity",
+     "mentions": 16,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s24",
+     "name": "Strategic railway network expansion and modernization",
+     "mentions": 8,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s135",
+     "name": "Expand digital connectivity, satellite infrastructure, and emerging technology capability",
+     "mentions": 6,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     24
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     16
+    ],
+    [
+     "Facility or network built",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "unclassed",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     16
+    ],
+    [
+     "Rail sector",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.048
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s56",
+     "name": "Power generation and electricity network expansion",
+     "mentions": 10,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s33",
+     "name": "Expand high-voltage transmission and grid infrastructure",
+     "mentions": 7,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s28",
+     "name": "Urban energy and heating infrastructure expansion",
+     "mentions": 6,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Rural and urban areas",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s121",
+     "name": "Alternative heat supply technology deployment",
+     "mentions": 4,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s119",
+     "name": "Transport operations and pricing reform",
+     "mentions": 2,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Procurement reform (Authority)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s89",
+     "name": "Nuclear energy preparation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     20
+    ],
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     7
+    ],
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     27
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     23
+    ],
+    [
+     "Facility or network built (Organisation)",
+     4
+    ],
+    [
+     "Procurement reform (Authority)",
+     2
+    ],
+    [
+     "Research funding (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     23
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Rural and urban areas",
+     6
+    ],
+    [
+     "Transport sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.048
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s3",
+     "name": "Higher education governance and research university reform",
+     "mentions": 5,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Standards (Authority)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s94",
+     "name": "Regional education and skills infrastructure expansion",
+     "mentions": 5,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s101",
+     "name": "Early childhood development, school readiness, and school nutrition",
+     "mentions": 5,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s36",
+     "name": "Teacher workforce development and incentives",
+     "mentions": 4,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Training programme (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s60",
+     "name": "Digital and quality reform of general education",
+     "mentions": 4,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Standards (Authority)",
+     "target": "Students",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s95",
+     "name": "Regional science, research, and laboratory capacity",
+     "mentions": 3,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s126",
+     "name": "Strengthen research platforms, universities, and laboratory specialization",
+     "mentions": 2,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility or network built",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     15
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     5
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     4
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     9
+    ],
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "Authority",
+     9
+    ],
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     8
+    ],
+    [
+     "Universities and higher education institutions",
+     7
+    ],
+    [
+     "Children",
+     5
+    ],
+    [
+     "Teachers and educators",
+     4
+    ],
+    [
+     "Students",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.044
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s6",
+     "name": "Public administration reform and civil service professionalization",
+     "mentions": 8,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Civil service reform programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s9",
+     "name": "Civil service capacity and rights-based inclusion",
+     "mentions": 5,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s10",
+     "name": "Develop civil service workforce skills, welfare, and career support",
+     "mentions": 5,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Training programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s19",
+     "name": "Environmental law compliance and public awareness",
+     "mentions": 3,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s103",
+     "name": "Education governance, financing transparency, and leadership reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s110",
+     "name": "State modernization and regulatory simplification",
+     "mentions": 3,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s116",
+     "name": "Environmental assessment streamlining",
+     "mentions": 1,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     18
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     4
+    ],
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Civil service reform programme (Organisation)",
+     8
+    ],
+    [
+     "Training programme (Organisation)",
+     5
+    ],
+    [
+     "Law or regulation",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     18
+    ],
+    [
+     "Education sector",
+     3
+    ],
+    [
+     "Government agencies",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.044
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s78",
+     "name": "Regional innovation, industrial, and special economic zone development",
+     "mentions": 17,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s26",
+     "name": "Agro-processing and livestock export development",
+     "mentions": 6,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Industrial policy (Information)",
+     "target": "Livestock and dairy sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s65",
+     "name": "Construction materials industry and quality infrastructure",
+     "mentions": 3,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "",
+     "target": "Construction sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s84",
+     "name": "Free zones, border trade infrastructure, and investor support",
+     "mentions": 1,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     18
+    ],
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     6
+    ],
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     18
+    ],
+    [
+     "Industrial policy (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     18
+    ],
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     17
+    ],
+    [
+     "Livestock and dairy sector",
+     6
+    ],
+    [
+     "Construction sector",
+     3
+    ],
+    [
+     "Investors",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.043
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s105",
+     "name": "Primary and decentralized health service delivery",
+     "mentions": 5,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s31",
+     "name": "Improve electrical safety and fire prevention systems",
+     "mentions": 4,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s37",
+     "name": "Disease prevention and public health preparedness",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s63",
+     "name": "Health workforce development and incentives",
+     "mentions": 3,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Training programme (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s64",
+     "name": "Pharmaceutical regulation and medical product access",
+     "mentions": 3,
+     "lever": "Procurement, pricing, regulation and supply of medicines",
+     "instrument": "Law or regulation",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s136",
+     "name": "Strengthen drug control, addiction treatment, and alcohol harm prevention",
+     "mentions": 2,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "People who use drugs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s81",
+     "name": "Genetic, reproductive, and maternal-child health services",
+     "mentions": 1,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "Diagnostic services programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     5
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     4
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     3
+    ],
+    [
+     "LV-045 Procurement, pricing, regulation and supply of medicines",
+     3
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     2
+    ],
+    [
+     "LV-046 Maternal, newborn and child health programmes, including immunisation",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     4
+    ],
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ],
+    [
+     "Law or regulation",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Information",
+     3
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     8
+    ],
+    [
+     "Health workers",
+     3
+    ],
+    [
+     "Patients",
+     3
+    ],
+    [
+     "People who use drugs",
+     2
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s52",
+     "name": "Active and public urban mobility improvement",
+     "mentions": 6,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "Cities",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s53",
+     "name": "Urban housing redevelopment and multi-center city expansion",
+     "mentions": 6,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Rural and urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s134",
+     "name": "Strengthen urban planning, local elections, and neighborhood upgrading",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s51",
+     "name": "Urban service networks and social infrastructure expansion",
+     "mentions": 3,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built",
+     "target": "Rural and urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s87",
+     "name": "Land administration and urban planning system reform",
+     "mentions": 1,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     14
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     6
+    ],
+    [
+     "LV-137 Land-use and building regulation affecting housing supply",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     11
+    ],
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ],
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Rural and urban areas",
+     9
+    ],
+    [
+     "Cities",
+     6
+    ],
+    [
+     "Urban areas",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s61",
+     "name": "Inclusive access and infrastructure for general education",
+     "mentions": 10,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s59",
+     "name": "Disability inclusion and support services",
+     "mentions": 7,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Support services programme (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s130",
+     "name": "Modernize migration registration and detention facilities",
+     "mentions": 2,
+     "lever": "Civil registration, identity documents and one-stop registration",
+     "instrument": "Register",
+     "target": "Migrants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s108",
+     "name": "Inclusive urban design and accessibility reform",
+     "mentions": 1,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Standards (Authority)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     18
+    ],
+    [
+     "LV-009 Civil registration, identity documents and one-stop registration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     10
+    ],
+    [
+     "Support services programme (Organisation)",
+     7
+    ],
+    [
+     "Register",
+     2
+    ],
+    [
+     "Standards (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     10
+    ],
+    [
+     "Persons with disabilities",
+     7
+    ],
+    [
+     "Migrants",
+     2
+    ],
+    [
+     "Urban areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s82",
+     "name": "Social insurance and pension system reform",
+     "mentions": 8,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Health insurance (Money)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s40",
+     "name": "Targeted welfare benefits and middle-class income protection",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Middle-income households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s4",
+     "name": "Health financing and system performance reform",
+     "mentions": 3,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health financing reform (Money)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s83",
+     "name": "Integrated social protection and citizen savings support",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-022 Pensions and old-age allowances",
+     8
+    ],
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Health insurance (Money)",
+     8
+    ],
+    [
+     "Cash transfer (Money)",
+     5
+    ],
+    [
+     "Health financing reform (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Middle-income households",
+     5
+    ],
+    [
+     "Health sector",
+     3
+    ],
+    [
+     "General population",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s14",
+     "name": "Digital government and citizen-centered public services",
+     "mentions": 17,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s15",
+     "name": "Digital transformation of labour and social protection services",
+     "mentions": 1,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "",
+     "target": "Social sectors",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     18
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     17
+    ],
+    [
+     "Social sectors",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s75",
+     "name": "Crop production, irrigation, and agricultural intensification",
+     "mentions": 7,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Campaign programme (Organisation)",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s25",
+     "name": "Veterinary health and animal disease control",
+     "mentions": 5,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Livestock and dairy sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s76",
+     "name": "Climate-resilient pasture water and livestock genetic resources",
+     "mentions": 5,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "",
+     "target": "Livestock and dairy sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s125",
+     "name": "Develop agricultural human capital for herders and farmers",
+     "mentions": 1,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Training programme (Organisation)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     12
+    ],
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     5
+    ],
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Pandemics",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Campaign programme (Organisation)",
+     7
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Livestock and dairy sector",
+     10
+    ],
+    [
+     "Farmers",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s72",
+     "name": "Judicial governance and specialized justice reform",
+     "mentions": 11,
+     "lever": "Judicial independence and safeguards of checks and balances",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s44",
+     "name": "Anti-corruption, transparency, and accountability reform",
+     "mentions": 7,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Payment of arrears (Money)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-215 Judicial independence and safeguards of checks and balances",
+     11
+    ],
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     11
+    ],
+    [
+     "Payment of arrears (Money)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     11
+    ],
+    [
+     "Money",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s13",
+     "name": "Heavy industry and strategic industrial projects",
+     "mentions": 14,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s106",
+     "name": "Traditional medicine and pharmaceutical industry development",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Industrial development programme (Organisation)",
+     "target": "Pharmaceutical sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     14
+    ],
+    [
+     "Industrial development programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Pharmaceutical sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s49",
+     "name": "Disaster preparedness, early warning, and strategic reserves",
+     "mentions": 14,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Technological Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Technological Change",
+     14
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     14
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s74",
+     "name": "Trade facilitation, export promotion, and foreign investment support",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Trade agreement (Authority)",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s115",
+     "name": "Trade policy, export facilitation, and special economic zones",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s117",
+     "name": "Port modernization and border logistics efficiency",
+     "mentions": 3,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "Information system or platform (Information)",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s118",
+     "name": "Airport infrastructure and air transport liberalization",
+     "mentions": 3,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     3
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Trade agreement (Authority)",
+     4
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     8
+    ],
+    [
+     "Maritime and ports sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s133",
+     "name": "Strengthen victim protection, state accountability, and rehabilitation in justice services",
+     "mentions": 6,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Compensation scheme (Money)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s21",
+     "name": "Organized crime, drug control, and community safety",
+     "mentions": 2,
+     "lever": "Enforcement against trafficking, drug markets and organised crime",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s22",
+     "name": "Public safety surveillance and road safety control",
+     "mentions": 2,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     6
+    ],
+    [
+     "LV-037 Enforcement against trafficking, drug markets and organised crime",
+     2
+    ],
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Compensation scheme (Money)",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     6
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Victims and survivors",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s102",
+     "name": "Digital skills, English, and e-learning expansion",
+     "mentions": 5,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s62",
+     "name": "Market-responsive vocational and technical education development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "TVET learners and apprentices",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s100",
+     "name": "Apprenticeship and skills certification reform",
+     "mentions": 2,
+     "lever": "Apprenticeships, dual systems, internships, cooperative education",
+     "instrument": "Law or regulation (Authority)",
+     "target": "TVET learners and apprentices",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     5
+    ],
+    [
+     "LV-060 Apprenticeships, dual systems, internships, cooperative education",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     8
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "TVET learners and apprentices",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s66",
+     "name": "Financial sector and capital market reform",
+     "mentions": 8,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Stock market listing (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s111",
+     "name": "Digital payments, e-commerce, and export finance",
+     "mentions": 2,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Information system or platform",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     8
+    ],
+    [
+     "LV-148 Mobile money and digital payments",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Stock market listing (Organisation)",
+     8
+    ],
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s46",
+     "name": "Waste management, recycling, and circular economy systems",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s128",
+     "name": "Reduce urban air pollution through clean housing and green building measures",
+     "mentions": 3,
+     "lever": "Measures that cut people's exposure to polluted air and water",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s16",
+     "name": "Pollution reduction and green urban environment improvement",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s124",
+     "name": "Develop leather industry environmental infrastructure",
+     "mentions": 1,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built",
+     "target": "Textile, apparel and leather sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     4
+    ],
+    [
+     "LV-086 Measures that cut people's exposure to polluted air and water",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     5
+    ],
+    [
+     "Textile, apparel and leather sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s34",
+     "name": "Employment services, labor market inclusion, and workplace modernization",
+     "mentions": 9,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s39",
+     "name": "Research commercialization and university-industry cooperation reform",
+     "mentions": 6,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s38",
+     "name": "Science, technology, and innovation research capacity and infrastructure",
+     "mentions": 3,
+     "lever": "R&D funding, public and private",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     6
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax incentive (Money)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s11",
+     "name": "Family policy and integrated family support services",
+     "mentions": 4,
+     "lever": "Family support, parenting and household programmes",
+     "instrument": "Family support programme (Organisation)",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s69",
+     "name": "Gender equality and women's participation",
+     "mentions": 4,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-010 Family support, parenting and household programmes",
+     4
+    ],
+    [
+     "LV-011 Quotas, reserved seats and leadership programmes",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Family support programme (Organisation)",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Families",
+     4
+    ],
+    [
+     "Women and girls",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s43",
+     "name": "SME clustering, financing, incubation, and oversight",
+     "mentions": 8,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "MSMEs",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s93",
+     "name": "Regional settlement, housing, and urban infrastructure development",
+     "mentions": 6,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s50",
+     "name": "Regional development policy and spatial planning",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s85",
+     "name": "Regional enterprise incentives and progressive tax policy",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Tax incentive",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ],
+    [
+     "Tax incentive",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     6
+    ],
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s55",
+     "name": "Food security and domestic food production support",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Campaign programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s5",
+     "name": "Food, product, and hazardous materials safety control",
+     "mentions": 3,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "",
+     "target": "Consumers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Campaign programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     4
+    ],
+    [
+     "Consumers",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s17",
+     "name": "Protected areas, biodiversity assessment, and species conservation",
+     "mentions": 6,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s127",
+     "name": "Strengthen mining rehabilitation and environmental compliance",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     6
+    ],
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     6
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s7",
+     "name": "Citizen participation and civil society engagement in governance",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Transparency rules (Authority)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Transparency rules (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s96",
+     "name": "Childcare, early childhood care, and parental support",
+     "mentions": 4,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Mothers and young children",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s97",
+     "name": "Men's health and occupational safety promotion",
+     "mentions": 2,
+     "lever": "Workplace safety rules and inspection",
+     "instrument": "Information campaign (Information)",
+     "target": "Men",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     4
+    ],
+    [
+     "LV-006 Workplace safety rules and inspection",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Mothers and young children",
+     4
+    ],
+    [
+     "Men",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s132",
+     "name": "Strengthen digital transparency and public asset governance",
+     "mentions": 4,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s131",
+     "name": "Reform media freedom and independent public broadcasting",
+     "mentions": 2,
+     "lever": "Independent media support and press freedom",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     4
+    ],
+    [
+     "LV-212 Independent media support and press freedom",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s45",
+     "name": "Integrated water resource management and source protection",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Resource and Energy Pressures",
+     5
+    ],
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s138",
+     "name": "Establish comprehensive national risk management and international cooperation systems",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "mongolia_ndp_2024-2028#s92",
+     "name": "Integrated urban monitoring and disaster risk management",
+     "mentions": 1,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Pandemics",
+     4
+    ],
+    [
+     "Resource and Energy Pressures",
+     4
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s114",
+     "name": "Property rights, investment climate, and commercial justice reform",
+     "mentions": 5,
+     "lever": "Tenure security and land titling",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s123",
+     "name": "Strengthen livestock cooperatives and herder production systems",
+     "mentions": 5,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "Public service programme (Organisation)",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public service programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Cooperatives and social enterprises",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s42",
+     "name": "Tourism competitiveness and destination development",
+     "mentions": 4,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s113",
+     "name": "Tax system modernization and regional differentiation",
+     "mentions": 4,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax or levy (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s12",
+     "name": "Child rights protection and enforcement",
+     "mentions": 3,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "",
+     "target": "Children",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Children",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s58",
+     "name": "Elderly care and long-term care services",
+     "mentions": 3,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Care services programme (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Care services programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s68",
+     "name": "Domestic fuel security and oil refining",
+     "mentions": 3,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s8",
+     "name": "State-owned enterprise governance and public procurement reform",
+     "mentions": 2,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s35",
+     "name": "Public investment and sovereign fund financing framework",
+     "mentions": 2,
+     "lever": "Resource revenue funds and stabilisation rules",
+     "instrument": "Fund",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-090 Resource revenue funds and stabilisation rules",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s112",
+     "name": "Large project and manufacturing investment promotion",
+     "mentions": 2,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Subsidy (Money)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s98",
+     "name": "Migration return and reintegration support",
+     "mentions": 1,
+     "lever": "Skilled emigration, return and retention",
+     "instrument": "Business advisory service (Organisation)",
+     "target": "Returning migrants",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-162 Skilled emigration, return and retention",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Business advisory service (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Returning migrants",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s99",
+     "name": "Poverty and labor market measurement modernization",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "mongolia_ndp_2024-2028#s104",
+     "name": "Online safety standards in education",
+     "mentions": 1,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Standards",
+     "target": "Schools",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 17,
+   "mentions": 95,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Living environment and basic services",
+     4
+    ],
+    [
+     "Smallholder productivity",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 2,
+   "mentions": 9,
+   "families": [
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 11,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 18,
+   "mentions": 75,
+   "families": [
+    [
+     "Environmental quality",
+     4
+    ],
+    [
+     "Living environment and basic services",
+     3
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 12,
+   "mentions": 77,
+   "families": [
+    [
+     "Infrastructure services",
+     4
+    ],
+    [
+     "Climate stabilisation and just transition",
+     3
+    ],
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 2,
+   "mentions": 8,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     2
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 9,
+   "mentions": 58,
+   "families": [
+    [
+     "Digital delivery and DPI",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 6,
+   "mentions": 21,
+   "families": [
+    [
+     "Exclusion from social and political spaces",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 5,
+   "mentions": 26,
+   "families": [
+    [
+     "Horizontal accountability",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Information and transparency",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 1,
+   "mentions": 1,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Increased Polarisation": {
+   "strategies": 2,
+   "mentions": 17,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Renewable energy potential and power development base",
+    "evidence": [
+     "Develop utility-scale renewable energy and storage projects [mongolia_ndp_2024-2028#s32]",
+     "Renewable energy and integrated grid development [mongolia_ndp_2024-2028#s27]",
+     "Hydropower development [mongolia_ndp_2024-2028#s29]"
+    ]
+   },
+   {
+    "advantage": "Strategic regional location for transport, rail and border trade",
+    "evidence": [
+     "Regional transport and logistics connectivity [mongolia_ndp_2024-2028#s23]",
+     "Strategic railway network expansion and modernization [mongolia_ndp_2024-2028#s24]",
+     "Free zones, border trade infrastructure, and investor support [mongolia_ndp_2024-2028#s84]"
+    ]
+   },
+   {
+    "advantage": "Livestock and agro-processing base",
+    "evidence": [
+     "Agro-processing and livestock export development [mongolia_ndp_2024-2028#s26]",
+     "Veterinary health and animal disease control [mongolia_ndp_2024-2028#s25]",
+     "Climate-resilient pasture water and livestock genetic resources [mongolia_ndp_2024-2028#s76]"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and creative economy assets",
+    "evidence": [
+     "Cultural heritage preservation and promotion [mongolia_ndp_2024-2028#s1]",
+     "Regional tourism and cultural economy development [mongolia_ndp_2024-2028#s77]",
+     "Cultural and creative industries development [mongolia_ndp_2024-2028#s2]"
+    ]
+   },
+   {
+    "advantage": "Higher education and research institutions to build on",
+    "evidence": [
+     "Higher education governance and research university reform [mongolia_ndp_2024-2028#s3]",
+     "Regional science, research, and laboratory capacity [mongolia_ndp_2024-2028#s95]",
+     "Strengthen research platforms, universities, and laboratory specialization [mongolia_ndp_2024-2028#s126]"
+    ]
+   },
+   {
+    "advantage": "State reform and digital public service platforms",
+    "evidence": [
+     "Digital government and citizen-centered public services [mongolia_ndp_2024-2028#s14]",
+     "Public administration reform and civil service professionalization [mongolia_ndp_2024-2028#s6]",
+     "State modernization and regulatory simplification [mongolia_ndp_2024-2028#s110]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate push to expand renewables, green finance, efficient housing, and climate-resilient farming.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s18",
+     "mongolia_ndp_2024-2028#s27",
+     "mongolia_ndp_2024-2028#s107",
+     "mongolia_ndp_2024-2028#s75",
+     "mongolia_ndp_2024-2028#s76"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital change to modernize public services, schools, connectivity, and creative industries.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s14",
+     "mongolia_ndp_2024-2028#s60",
+     "mongolia_ndp_2024-2028#s135",
+     "mongolia_ndp_2024-2028#s2"
+    ]
+   },
+   {
+    "megatrend": "Increased Polarisation",
+    "opportunity": "Use strategic partnerships to widen Mongolia's external room to manoeuvre.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s73"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Power and grids first",
+    "objective": "Growth",
+    "sentence": "Facing resource and energy pressures, and building on renewable energy potential and power development base, Mongolia works through energy supply and grid expansion to Growth, using renewable plants, hydropower, transmission lines, heating networks, storage, tariff reform, and green finance for the energy sector, buildings, and rural and urban areas.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Climate Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Renewable energy potential and power development base",
+    "families": [
+     "F-13",
+     "F-26"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-066",
+     "LV-129",
+     "LV-132",
+     "LV-130"
+    ],
+    "instruments": [
+     "Facility or network built",
+     "Law or regulation (Authority)",
+     "Standards",
+     "Tariff reform (Authority)",
+     "Plan or strategy (Information)",
+     "Procurement reform (Authority)",
+     "Research funding (Information)"
+    ],
+    "targets": [
+     "Energy sector",
+     "Buildings",
+     "Rural and urban areas",
+     "Transport sector"
+    ],
+    "gap": "The plan commits heavily here, but only one strategy mentions tariff reform and one mentions green finance architecture, so financing and price signals look thinner than the build-out.",
+    "card": "Mongolia bets on more power, grids and cleaner heat to support growth and reduce energy stress.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s32",
+     "mongolia_ndp_2024-2028#s27",
+     "mongolia_ndp_2024-2028#s56",
+     "mongolia_ndp_2024-2028#s33",
+     "mongolia_ndp_2024-2028#s28"
+    ],
+    "mentions": 68,
+    "share": 0.108
+   },
+   {
+    "title": "Connect regions to markets",
+    "objective": "Growth",
+    "sentence": "Facing distance and uneven regional access, and building on strategic regional location for transport, rail and border trade, Mongolia works through transport corridors, railways, industrial zones, and digital links to Growth, using roads, rail, logistics facilities, special economic zones, free zones, and satellite infrastructure for regions, investors, and the rail sector.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "Long distances, weak regional market access, and uneven territorial development.",
+    "advantage": "Strategic regional location for transport, rail and border trade",
+    "families": [
+     "F-25",
+     "F-27"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127",
+     "LV-135",
+     "LV-133",
+     "LV-134"
+    ],
+    "instruments": [
+     "Facility or network built (Organisation)",
+     "Facility or network built",
+     "Industrial policy (Information)"
+    ],
+    "targets": [
+     "Regions",
+     "Rail sector",
+     "Investors",
+     "Livestock and dairy sector",
+     "Construction sector"
+    ],
+    "gap": "Shifts in Globalisation is named in the plan's megatrend coverage, but trade and export resilience responses are sparse beyond connectivity and zones.",
+    "card": "Mongolia bets on rail, logistics, zones and digital links to turn geography into regional growth.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s23",
+     "mongolia_ndp_2024-2028#s24",
+     "mongolia_ndp_2024-2028#s78",
+     "mongolia_ndp_2024-2028#s84",
+     "mongolia_ndp_2024-2028#s135"
+    ],
+    "mentions": 57,
+    "share": 0.09
+   },
+   {
+    "title": "Upgrade cities and housing",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate risks, pollution, and poor urban living conditions, Mongolia works through housing, water, sanitation, flood protection, and urban redevelopment to Wellbeing, using housing finance, utility upgrades, subcenter redevelopment, green building standards, and neighborhood upgrading for urban poor and slum residents, cities, and rural and urban areas.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "Poor housing, inadequate services, and strained urban living conditions.",
+    "advantage": "",
+    "families": [
+     "F-09",
+     "F-28"
+    ],
+    "levers": [
+     "LV-041",
+     "LV-039",
+     "LV-138",
+     "LV-136",
+     "LV-137"
+    ],
+    "instruments": [
+     "Law or regulation (Authority)",
+     "Public works programme (Organisation)",
+     "Plan or strategy (Information)",
+     "Loan or guarantee",
+     "Facility or network built",
+     "Agency or coordinating body (Organisation)"
+    ],
+    "targets": [
+     "Urban poor and slum residents",
+     "Water sector",
+     "Rural and urban areas",
+     "Cities",
+     "Urban areas"
+    ],
+    "gap": "The plan commits to many urban upgrades, but no explicit target group is named for some urban planning and mobility strategies beyond places.",
+    "card": "Mongolia bets on better housing and urban services to make cities healthier, safer and more liveable.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s79",
+     "mongolia_ndp_2024-2028#s90",
+     "mongolia_ndp_2024-2028#s41",
+     "mongolia_ndp_2024-2028#s53",
+     "mongolia_ndp_2024-2028#s134"
+    ],
+    "mentions": 52,
+    "share": 0.083
+   },
+   {
+    "title": "Build skills and services",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and technological change, and building on higher education and research institutions to build on, Mongolia works through education reform, early childhood support, health services, and social protection to Wellbeing, using school and university expansion, teacher incentives, digital learning reform, primary care, health workforce training, pensions, and targeted benefits for children, students, teachers, patients, and middle-income households.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Higher education and research institutions to build on",
+    "families": [
+     "F-11",
+     "F-10",
+     "F-06"
+    ],
+    "levers": [
+     "LV-058",
+     "LV-055",
+     "LV-054",
+     "LV-053",
+     "LV-042",
+     "LV-050",
+     "LV-044",
+     "LV-045",
+     "LV-049",
+     "LV-046",
+     "LV-022",
+     "LV-023"
+    ],
+    "instruments": [
+     "Standards (Authority)",
+     "Facility or network built",
+     "Public-private partnership (Organisation)",
+     "Training programme (Organisation)",
+     "Facility or network built (Organisation)",
+     "Law or regulation (Authority)",
+     "Plan or strategy (Information)",
+     "Health insurance (Money)",
+     "Cash transfer (Money)",
+     "Health financing reform (Money)"
+    ],
+    "targets": [
+     "Children",
+     "Students",
+     "Teachers and educators",
+     "Universities and higher education institutions",
+     "Regions",
+     "General population",
+     "Health workers",
+     "Patients",
+     "Women and girls",
+     "Middle-income households",
+     "Health sector"
+    ],
+    "gap": "Pandemics and Biodiversity Loss appear in the plan's megatrend coverage, but direct responses are narrow, mainly veterinary control and general public health preparedness.",
+    "card": "Mongolia bets on education, health and income protection to prepare people for change and reduce insecurity.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s3",
+     "mongolia_ndp_2024-2028#s101",
+     "mongolia_ndp_2024-2028#s60",
+     "mongolia_ndp_2024-2028#s105",
+     "mongolia_ndp_2024-2028#s82"
+    ],
+    "mentions": 68,
+    "share": 0.108
+   },
+   {
+    "title": "Modernize the state",
+    "objective": "Governance",
+    "sentence": "Facing technological change and democratic backsliding, and building on state reform and digital public service platforms, Mongolia works through civil service reform, digital government, justice reform, and anti-corruption measures to Governance, using online services, civil service programmes, training, legal reform, and integrity systems for civil servants, government agencies, social sectors, and the general population.",
+    "risks": [
+     "Technological Change",
+     "Democratic Backsliding"
+    ],
+    "pressures": "Cumbersome procedures and weak trust in public institutions.",
+    "advantage": "State reform and digital public service platforms",
+    "families": [
+     "F-50",
+     "F-53",
+     "F-57"
+    ],
+    "levers": [
+     "LV-192",
+     "LV-196",
+     "LV-195",
+     "LV-208",
+     "LV-215",
+     "LV-217"
+    ],
+    "instruments": [
+     "Civil service reform programme (Organisation)",
+     "Training programme (Organisation)",
+     "Law or regulation",
+     "Law or regulation (Authority)",
+     "Facility or network built (Organisation)",
+     "Payment of arrears (Money)"
+    ],
+    "targets": [
+     "Civil servants",
+     "Government agencies",
+     "Social sectors",
+     "General population",
+     "Education sector"
+    ],
+    "gap": "Growing Populism is named once in the plan's megatrend coverage, but there is no clear governance response aimed at it.",
+    "card": "Mongolia bets on a more digital, professional and accountable state to improve delivery and protect institutions.",
+    "evidence": [
+     "mongolia_ndp_2024-2028#s14",
+     "mongolia_ndp_2024-2028#s6",
+     "mongolia_ndp_2024-2028#s10",
+     "mongolia_ndp_2024-2028#s72",
+     "mongolia_ndp_2024-2028#s44"
+    ],
+    "mentions": 64,
+    "share": 0.102
+   }
+  ],
+  "summary": "The plan bets on infrastructure-led transformation: more power, grids, transport, rail, industrial zones, housing, and urban services to ease energy, climate, and connectivity constraints. Alongside this, it commits to building human capabilities and a more digital, professional state so growth is supported by better services, social protection, and stronger institutions.",
+  "to_check": [
+   "What budget, if any, is attached to the major energy, transport, housing, and governance families in the plan document?",
+   "Does the plan identify specific export markets or trade corridors for the logistics, railway, and free zone strategies?",
+   "Are there named implementation agencies or timelines for the digital government and civil service reforms?",
+   "Does the plan specify financing sources for affordable housing and ger area redevelopment?",
+   "Are there measurable targets for renewable energy capacity, grid expansion, or emissions reduction in the plan document?",
+   "Does the plan define how anti-corruption and judicial reforms will be monitored during 2024-2028?"
+  ]
+ }
+}
