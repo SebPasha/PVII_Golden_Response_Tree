@@ -221,6 +221,15 @@ data["set"]["blinks"] = [[pidx[x["plan_id"]], int(x["response_id"].split("#s")[1
                          for x in (csv.DictReader(open(_bl, encoding="utf-8")) if os.path.exists(_bl) else [])
                          if x["plan_id"] in pidx and x["budget_plan_id"] in pidx]
 
+# documents collected for the gap list (collected_documents.csv here, uploaded to pv2-sources) but not run yet: the
+# Timeline tab draws them in outline beside the documents run; a country not on the tree yet gets a row of its own
+_cd = os.path.join(HERE, "collected_documents.csv")
+data["set"]["collected"] = [{"cn": x["country"], "reg": x["region"], "c": cidx.get(x["slug"], -1), "k": x["doc_type"],
+                             "t": x["title"], "s": int(x["period_start"]), "e": int(x["period_end"]), "src": x["period_source"],
+                             "part": x["completeness"] == "partial", "path": x["blob_path"]}
+                            for x in (csv.DictReader(open(_cd, encoding="utf-8")) if os.path.exists(_cd) else [])
+                            if x["region"] in REG_ORDER]
+
 # the Regional messages tab (regional.py writes it; the tab says so when it is missing)
 _rg = os.path.join(SRC, "regional.json")
 data["regional"] = json.load(open(_rg, encoding="utf-8")) if os.path.exists(_rg) else None
