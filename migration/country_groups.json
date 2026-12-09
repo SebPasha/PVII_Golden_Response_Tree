@@ -1,7 +1,7 @@
 {
  "_source": {
   "income": "World Bank country income classification, fiscal year 2027 (July 2026 list). Ethiopia has no group in that list.",
-  "rhdr": "UNDP Human Development Report 2025 (values for 2023) and its four groups. Taiwan is not in the UNDP table."
+  "rhdr": "UNDP Human Development Report 2025 (values for 2023) and its four groups."
  },
  "brunei": ["HIC", 0.837], "cambodia": ["LMIC", 0.606], "indonesia": ["UMIC", 0.728], "laos": ["LMIC", 0.617],
  "malaysia": ["UMIC", 0.819], "myanmar": ["LMIC", 0.609], "philippines": ["LMIC", 0.720], "thailand": ["UMIC", 0.798],

@@ -2726,7 +2726,7 @@ function indHtml(id, o) {
 function drawIndices() {
   const I = RGN.indices; if (!I) { $("#regional .rg-ind").hidden = true; return; }
   const r = RGS.r, x = I.reg[r] || {}, w = I.world, cn = RGS.c;
-  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · <span class="me">blue: ${esc(cn || "")}</span> · tick: average of all ${w.n}`;
+  $("#rg-ind-h").innerHTML = `The concept note's four indices · gold: ${esc(r)} (${x.n} countries) · ${cn ? `<span class="me">blue: ${esc(cn)}</span>` : "select a country on the map to mark it in blue"} · tick: average of all ${w.n}`;
   $("#rg-ind").innerHTML = indHtml("rg-ind", { name: r, x, w, wLab: "average", cn, cI: (I.countries || {})[cn] || null,
     subV: k => (RGN.sub.reg[r] || {})[k] || 0, subW: k => RGN.sub.world[k] || 0, grpV: k => (RGN.grp.reg[r] || {})[k] || 0, grpW: k => RGN.grp.world[k] || 0 });
   IND["rg-ind"].redraw = drawIndices;
@@ -2811,7 +2811,8 @@ function drawMap() {
 }
 function drawCountry() {
   const CS = RGN.countries, inV = Object.keys(CS).filter(c => rgIn(c, RGS.r)).sort();
-  if (!RGS.c || !inV.includes(RGS.c)) RGS.c = inV.slice().sort((a, b) => CS[b].n - CS[a].n)[0];
+  // no country is picked until one is selected on the map (9 Dec 2026, Sebastian: "don't default to China")
+  if (RGS.c && !inV.includes(RGS.c)) RGS.c = null;
 }
 // under the map (8 Dec 2026, Sebastian: "just the titles, lessons from which leading country for each risk", and "dynamic
 // depending on country"): for the country chosen on the map, each storm's title names the country in the region whose
