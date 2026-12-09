@@ -122,9 +122,9 @@ header p { margin: 6px 0 0; color: var(--muted); max-width: 64ch }
 .storm:focus { outline: none }
 .storm ellipse { fill: var(--storm) }
 .storm.calm ellipse:not(.ring) { fill: none; stroke: var(--storm); stroke-opacity: .35; stroke-dasharray: 2 3 }
-.storm text { font: 500 10.5px var(--mono); letter-spacing: .06em; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round }
+.storm text { font: 500 12px var(--mono); letter-spacing: .06em; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round }
 .storm.calm text { fill: var(--muted) }
-.storm text.sn { font-size: 9.5px; fill: var(--storm) }
+.storm text.sn { font-size: 11px; fill: var(--storm) }
 .storm .ring { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-dasharray: 2 4 }
 .storm:hover ellipse:not(.ring), .storm:focus-visible ellipse:not(.ring) { stroke: var(--gold); stroke-width: 1.2 }
 /* the oak: wood, crown, lobed leaves; families are the words, levers open on demand */
@@ -948,7 +948,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
       <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
-    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-std" checked> Standard branches</label><label><input type="checkbox" id="t-fan"> Families and levers</label><label id="t-lev-l" hidden><input type="checkbox" id="t-lev"> Show levers</label><span class="muted" id="t-hint"></span></div><div class="zbox"><svg id="tree" viewBox="-70 -210 1540 1260" role="img" aria-label="The mother tree: an oak whose foliage is the responses on the RHDR framework"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
+    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-std" checked> Standard branches</label><label><input type="checkbox" id="t-fan"> Families and levers</label><label id="t-lev-l" hidden><input type="checkbox" id="t-lev"> Show levers</label><span class="muted" id="t-hint"></span></div><div class="zbox"><svg id="tree" viewBox="-70 -300 1540 1350" role="img" aria-label="The mother tree: an oak whose foliage is the responses on the RHDR framework"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
     </div>
     <div class="side" id="side">
       <button type="button" class="sheet-h" id="sheet-h" aria-expanded="false" aria-controls="side"><span id="sheet-t">Selection</span><b id="sheet-b">Open</b></button>
@@ -1981,33 +1981,53 @@ function drawSky() {
   });
   const big = Math.max(1, ...clouds.map(c => c.n));
   clouds.forEach(c => {
-    c.t = Math.sqrt(c.n / big); c.rx = 42 + 46 * c.t; c.ry = 17 + 9 * c.t;
+    c.t = Math.sqrt(c.n / big); c.rx = 54 + 76 * c.t; c.ry = 23 + 19 * c.t;
     const w = c.r.toUpperCase().split(" "), cut = w.length > 2 ? Math.ceil(w.length / 2) : w.length;
     c.lines = cut < w.length ? [w.slice(0, cut).join(" "), w.slice(cut).join(" ")] : [w.join(" ")];
-    c.half = Math.max(c.rx, Math.max(...c.lines.map(l => l.length)) * 3.4 + 8);
+    c.half = Math.max(c.rx, Math.max(...c.lines.map(l => l.length)) * 3.9 + 10);
   });
-  // spread across the sky in the order of where their rain falls, two staggered rows
-  const nC = clouds.length;
-  [...clouds].sort((a, b) => a.x - b.x).forEach((c, i) => { c.x = 95 + i * 1210 / Math.max(1, nC - 1); c.row = i % 2; });
+  // the sky: the whole width, down the crown's shoulders. Two rows ride above the tree, the heaviest storms highest
+  // and darkest, with the biggest in the middle; the lightest hang lower at the sides, where the crown falls away.
+  const nC = clouds.length, byN = [...clouds].sort((a, b) => b.n - a.n || (a.r < b.r ? -1 : 1));
+  const X0 = 20, X1 = 1420, SKY = [-232, -102];
+  // how far from the middle a cloud whose foot is at y must sit to stay clear of the crown
+  const clearOf = y => { const u = (OC.y - y) / (OC.ry + 34); return u >= 1 ? 0 : (OC.rx + 44) * Math.sqrt(1 - u * u); };
+  const row = i => i < 4 ? 0 : i < 8 ? 1 : 2;
+  const inRow = r => byN.filter((c, i) => row(i) === r).length;
+  const place = (c, x, y) => { c.x = Math.max(X0 + c.half, Math.min(X1 - c.half, x)); c.y = y; };
+  let low = 0;
+  byN.forEach((c, i) => {
+    c.hi = nC > 1 ? 1 - i / (nC - 1) : 1;
+    const r = row(i);
+    if (r < 2) {
+      const n = inRow(r), k = i - r * 4, c0 = Math.floor((n - 1) / 2), j = c0 + (k % 2 ? (k + 1) / 2 : -k / 2);   // the biggest in the middle, then out
+      place(c, X0 + (X1 - X0) * (j + 0.5) / n + (r ? 26 : -26), SKY[r] + (k % 2 ? 8 : -8));
+      return;
+    }
+    const y = 44 + Math.floor(low / 2) * 122, sd = low % 2 ? 1 : -1; low++;
+    place(c, CX + sd * (clearOf(y + 1.5 * c.ry + 40) + c.half + 12), y);
+  });
   let sd = 11; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
   clouds.forEach(c => {
-    const cy = -150 + c.row * 62, dim = state.risk && state.risk !== c.r, a = dim ? 0.22 : 1;
+    const cy = c.y, dim = state.risk && state.risk !== c.r, a = dim ? 0.22 : 1;
     const g = el("g", { class: "storm" + (c.n ? "" : " calm"), tabindex: 0, role: "button", "aria-pressed": String(state.risk === c.r),
       "aria-label": `${c.r}: ${c.n.toLocaleString()} responses in view` }, gSky);
     el("title", {}, g).textContent = c.n
       ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk. Select it to light the families that answer it.`
       : `${c.r}: no response in view carries this risk`;
     // a cumulus: five bumps on a flat base, a shaded underside and lit tops; darker and bigger the more responses carry the risk
-    const q = c.n ? Math.round(16 + 50 * c.t) : 7, mix = v => `color-mix(in oklab, var(--storm) ${Math.max(3, Math.min(92, v))}%, var(--surface))`;
+    const q = c.n ? Math.round(20 + 38 * c.t + 22 * c.hi) : 8, mix = v => `color-mix(in oklab, var(--storm) ${Math.max(3, Math.min(94, v))}%, var(--surface))`;
     const gc = el("g", { class: "cl", opacity: a }, g), BUMP = [[-0.6, 0.0, 0.62], [-0.3, -0.42, 0.82], [0.08, -0.62, 1.0], [0.44, -0.3, 0.8], [0.7, 0.08, 0.55]];
-    const shape = (dx, dy, fill) => { BUMP.forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx + dx, cy: cy + by * c.ry + dy, r: br * c.ry, fill }, gc));
-      el("rect", { x: c.x - 0.92 * c.rx + dx, y: cy - 0.05 * c.ry + dy, width: 1.84 * c.rx, height: 0.85 * c.ry, rx: 0.42 * c.ry, fill }, gc); };
-    if (c.n) shape(2.5, 4.5, mix(q + 20));
+    const shape = (dx, dy, fill, k) => { const K = k || 1;
+      BUMP.forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx + dx, cy: cy + by * c.ry + dy, r: br * c.ry * K, fill }, gc));
+      el("rect", { x: c.x - 0.92 * c.rx * K + dx, y: cy - 0.05 * c.ry + dy, width: 1.84 * c.rx * K, height: 0.85 * c.ry * K, rx: 0.42 * c.ry, fill }, gc); };
+    if (c.n) { shape(0, 0, mix(q + 30), 1.08); shape(3, 5, mix(q + 16)); }   // a rim, so each cloud keeps its own edge
     shape(0, 0, mix(q));
-    if (c.n) { BUMP.slice(0, 4).forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx - 0.2 * br * c.ry, cy: cy + by * c.ry - 0.24 * br * c.ry, r: br * c.ry * 0.62, fill: mix(q - 9) }, gc));
-      el("rect", { x: c.x - 0.8 * c.rx, y: cy + 0.5 * c.ry, width: 1.6 * c.rx, height: 0.3 * c.ry, rx: 0.15 * c.ry, fill: mix(q + 11) }, gc); }
+    if (c.n) { BUMP.slice(0, 4).forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx - 0.2 * br * c.ry, cy: cy + by * c.ry - 0.26 * br * c.ry, r: br * c.ry * 0.62, fill: mix(q - 11) }, gc));
+      BUMP.slice(1, 4).forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx - 0.3 * br * c.ry, cy: cy + by * c.ry - 0.38 * br * c.ry, r: br * c.ry * 0.3, fill: mix(q - 20) }, gc));
+      el("rect", { x: c.x - 0.8 * c.rx, y: cy + 0.5 * c.ry, width: 1.6 * c.rx, height: 0.3 * c.ry, rx: 0.15 * c.ry, fill: mix(q + 13) }, gc); }
     const tx = el("text", { x: c.x, y: cy + 0.36 * c.ry + (c.lines.length > 1 ? -3 : 3), "text-anchor": "middle", opacity: dim ? 0.4 : 1 }, g);
-    c.lines.forEach((l, i) => (el("tspan", { x: c.x, dy: i ? 12 : 0 }, tx).textContent = l));
+    c.lines.forEach((l, i) => (el("tspan", { x: c.x, dy: i ? 13 : 0 }, tx).textContent = l));
     if (c.n) el("text", { x: c.x, y: cy + 0.8 * c.ry + 15, "text-anchor": "middle", class: "sn", opacity: dim ? 0.4 : 1 }, g).textContent = c.n.toLocaleString();
     if (state.risk === c.r) el("ellipse", { cx: c.x, cy: cy - 0.15 * c.ry, rx: c.half + 10, ry: 1.3 * c.ry + 14, class: "ring" }, g);
     g.addEventListener("click", () => setRisk(state.risk === c.r ? null : c.r));
