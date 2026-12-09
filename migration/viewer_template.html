@@ -2396,7 +2396,7 @@ function drawTopAud() {
   const ps = PLN.filter(p => AUD.on.has(p.doc_type) && inS(AUD.reg, CTY[p.c].region)), by = k => ps.filter(p => p.doc_type === k);
   const rn = (xs, w) => xs.reduce((a, p) => a + p.n, 0).toLocaleString() + " " + w;
   const tiles = [[String(new Set(ps.map(p => p.c)).size), "countries", "", "gold"], [ps.length.toLocaleString(), "documents on the tree", rn(ps, "responses and budget lines"), "gold"],
-    ...AUDC.filter(([k]) => AUD.on.has(k)).map(([k, l]) => [by(k).length.toLocaleString(), esc(l.toLowerCase()), rn(by(k), k === "budget" ? "lines" : "responses"), ""])];
+    ...AUDC.filter(([k]) => AUD.on.has(k)).map(([k, l]) => [by(k).length.toLocaleString(), esc(l.startsWith("UNGA") ? l : l.toLowerCase()), rn(by(k), k === "budget" ? "lines" : "responses"), ""])];
   drawTop("top-aud", "Key messages · what was read, and how far it compares", cards, tiles);
 }
 function drawAuditList() {
@@ -2608,18 +2608,19 @@ function drawTopMain() {
     const c = CTY[ci], x = RGN.countries[c.name], K = (D.kmsg || {})[c.slug];
     const pi = x ? PLN.findIndex(p => p.id === x.plan_id) : -1, pre = !!x && (sel.size === C.plans.length || (sel.size === 1 && sel.has(pi)));
     if (pre) {
-      const reg = x.region, sc = RGN.scal, plan = `${x.plan}, ${x.start === x.end ? x.start : x.start + "–" + x.end}`;
+      const reg = x.region, sc = RGN.scal;
       const top = x.mega.slice().sort((a, b) => b[1] - a[1])[0] || ["", 0];
       const v = { risk: x.m.risk, top: [top[1] ? top[0] : "", top[1] / (x.n || 1)], lever: x.m.lever, tr: x.m.tr, qt: x.m.qt,
         pil: { "People-first Approach": x.m.people, "Smarter Growth": x.m.growth, "Making Change Happen": x.m.mch } };
       const a = { risk: sc.risk_any[reg], topOf: k => (RGN.risk.reg[reg] || {})[k] || 0, lever: sc.lever[reg], pil: RGN.pil.reg[reg] || {}, tr: (RGN.ori.reg[reg] || {}).transformative || 0, qt: sc.qt[reg] };
       const tiles = kpiSet(v, a, reg);
-      if (K && K.plan === x.plan_id) drawTop("top-main", `Key messages · ${c.name} · ${plan} · written by step K from the plan's responses`, kCards(K), tiles, K.summary, kExtra(K));
-      else drawTop("top-main", `Key messages · ${c.name} · latest national plan: ${plan}`, chainCards(x.chains.slice(0, 6), c.name, true), tiles);
+      if (K && K.plan === x.plan_id) drawTop("top-main", `Key messages · ${c.name} · ${short(x.plan, 54)}, ${x.start === x.end ? x.start : x.start + "–" + x.end} · written by the model from the plan's responses (step K)`, kCards(K), tiles, K.summary, kExtra(K));
+      else drawTop("top-main", `Key messages · ${c.name} · latest national plan: ${short(x.plan, 60)}, ${x.start === x.end ? x.start : x.start + "–" + x.end}`, chainCards(x.chains.slice(0, 6), c.name, true), tiles);
       return;
     }
   }
   const rows = C.rows, A = allStats(), who = mode === "country" ? CTY[ci].name : null;
+  if (!rows.length) { el.innerHTML = `<p class="muted">No response in view${who ? " for " + esc(who) : ""}: switch on another source, or clear the filters above.</p>`; return; }
   drawTop("top-main", `Key messages · ${who ? who + ", " + selLabel() : C.name} · ${rows.length.toLocaleString()} responses in view`,
     chainCards(liveChains(rows, who, gid => (A.g[gid] || 0) / A.n), who, false), kpiSet(viewStats(rows), rows.length === A.n ? null : A.st, "all countries"));
 }
