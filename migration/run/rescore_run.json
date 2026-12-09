@@ -1,0 +1,47 @@
+{
+ "responses": 6344,
+ "scored": 6344,
+ "errors": 0,
+ "guards": {
+  "set to reactive: no phrase found": 28
+ },
+ "orientation": {
+  "transformative": 2465,
+  "inactive": 962,
+  "reactive": 1582,
+  "proactive": 1335
+ },
+ "risk_urgency": {
+  "0": 3991,
+  "-2": 1292,
+  "1": 796,
+  "2": 146,
+  "-1": 119
+ },
+ "basis": {
+  "paragraph": 5546,
+  "quote": 798
+ },
+ "model": "gpt-5.4",
+ "ledger": {
+  "stages": {
+   "R": {
+    "calls": 529,
+    "cache_hits": 0,
+    "in": 2413354,
+    "out": 174163,
+    "cost": 4.758322499999998,
+    "errors": 0,
+    "est_in": 0,
+    "est_out": 0,
+    "est_cost": 0.0,
+    "seconds": 360.8,
+    "p95_seconds": 9.4
+   }
+  },
+  "calls": 529,
+  "cost": 4.758322,
+  "cache_hits": 0,
+  "dry_run": false
+ }
+}
