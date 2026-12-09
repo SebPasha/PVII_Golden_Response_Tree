@@ -182,6 +182,55 @@ for r in regions:
                 "risk_up": {k: sum(x[k] > 0 for x in rd) for k in out["risk"]["keys"]}, "risk_n": len(rd)}
 out["trend"] = trend
 
+# the concept note's four indices (PV2 Concept Note, "Project Outputs"; 9 Dec 2026), per country from its latest
+# national plan, then the mean over a region's countries:
+#  fot  Future-oriented thinking: inactive 1, reactive 2, proactive 3, transformative 4, averaged over the responses.
+#       The runs so far fold inactive and reactive into business as usual (bau_kind is empty), so BAU counts 1.5.
+#  urg  Perception of urgency, on the note's -1 to 1 range: low -1, medium 0, high 1 (stated urgency, not sentiment).
+#  pri  Policy prioritisation: share of responses on each RHDR pillar.
+#  aln  Alignment between plans and budgets: log(plan share / budget share) per pillar, 0 = aligned, positive = the
+#       budget gives the pillar less than the plan does. Budget years in the plan's period whose lines add up to the
+#       stated total (comparable), programme lines only (overhead lines placed by rule are left out).
+import math
+ORI = {"transformative": 4, "proactive": 3, "reactive": 2, "inactive": 1}
+URG = {"high": 1, "medium": 0, "low": -1}
+bud_by = defaultdict(list)
+for r in srcs["budget"][0]:
+    if r.get("comparable") == "Y" and r.get("statement_type") != "overhead" and r.get("amount_base"):
+        try:
+            bud_by[r["country"]].append((int(r["period_start"]), pillar(r)[0], float(r["amount_base"])))
+        except ValueError:
+            pass
+ind_c = {}
+for c in cty:
+    rs = by_plan[latest[c]["plan_id"]]
+    o = [ORI.get(r["response_orientation"], ORI.get(r.get("bau_kind") or "", 1.5) if r["response_orientation"] == "BAU" else None) for r in rs]
+    o = [x for x in o if x is not None]
+    u = [URG[r["stated_urgency"]] for r in rs if r["stated_urgency"] in URG]
+    p0, p1 = int(latest[c]["period_start"]), int(latest[c]["period_end"])
+    b = [x for x in bud_by.get(c, []) if p0 <= x[0] <= p1 and x[1]]
+    bt = Counter()
+    for _, pl, a in b:
+        bt[pl] += a
+    tot = sum(bt.values())
+    pri = prof[c]["pil"]
+    aln = {k: math.log(pri[k] / (bt[k] / tot)) for k in PILLARS if tot and pri.get(k) and bt.get(k)} if tot else {}
+    ind_c[c] = {"fot": statistics.mean(o) if o else None, "urg": statistics.mean(u) if u else None, "pri": pri,
+                "aln": aln, "aln_years": sorted({x[0] for x in b})}
+
+
+def ind_mean(cs):
+    cs = [c for c in cs if c not in thin]
+    f = lambda k: [ind_c[c][k] for c in cs if ind_c[c][k] is not None]
+    al = [c for c in cs if len(ind_c[c]["aln"]) == 3]
+    return {"fot": statistics.mean(f("fot")) if f("fot") else None, "urg": statistics.mean(f("urg")) if f("urg") else None,
+            "pri": mean_of([ind_c[c]["pri"] for c in cs], PILLARS),
+            "aln": {k: statistics.mean(ind_c[c]["aln"][k] for c in al) for k in PILLARS} if al else {}, "aln_n": len(al), "n": len(cs)}
+
+
+out["indices"] = {"world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},
+                  "countries": {c: {k: v for k, v in ind_c[c].items() if k != "pri"} for c in cty}}
+
 # coverage and comparability, per country
 cov = []
 for c in sorted(cty):
