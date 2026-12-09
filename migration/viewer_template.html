@@ -120,13 +120,10 @@ header p { margin: 6px 0 0; color: var(--muted); max-width: 64ch }
 #ct tr.grow td:first-child:hover { color: var(--gold) }
 .storm { cursor: pointer }
 .storm:focus { outline: none }
-.storm ellipse { fill: var(--storm) }
-.storm.calm ellipse:not(.ring) { fill: none; stroke: var(--storm); stroke-opacity: .35; stroke-dasharray: 2 3 }
-.storm text { font: 500 10.5px var(--mono); letter-spacing: .06em; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round }
+.storm text { font: 600 12.5px var(--mono); letter-spacing: .06em; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round }
 .storm.calm text { fill: var(--muted) }
-.storm text.sn { font-size: 9.5px; fill: var(--storm) }
-.storm .ring { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-dasharray: 2 4 }
-.storm:hover ellipse:not(.ring), .storm:focus-visible ellipse:not(.ring) { stroke: var(--gold); stroke-width: 1.2 }
+.storm.back { opacity: .4 } .storm.on text { fill: var(--gold) }
+.storm:hover text, .storm:focus-visible text { fill: var(--gold) }
 /* the oak: wood, crown, lobed leaves; families are the words, levers open on demand */
 .limb { stroke: none }
 .crown path { pointer-events: none }
@@ -948,7 +945,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
       <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
-    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-std" checked> Standard branches</label><label><input type="checkbox" id="t-fan"> Families and levers</label><label id="t-lev-l" hidden><input type="checkbox" id="t-lev"> Show levers</label><span class="muted" id="t-hint"></span></div><div class="zbox"><svg id="tree" viewBox="-70 -210 1540 1260" role="img" aria-label="The mother tree: an oak whose foliage is the responses on the RHDR framework"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
+    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-std" checked> Standard branches</label><label><input type="checkbox" id="t-fan"> Families and levers</label><label id="t-lev-l" hidden><input type="checkbox" id="t-lev"> Show levers</label><span class="muted" id="t-hint"></span></div><div class="zbox"><svg id="tree" viewBox="-70 -300 1540 1350" role="img" aria-label="The mother tree: an oak whose foliage is the responses on the RHDR framework"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
     </div>
     <div class="side" id="side">
       <button type="button" class="sheet-h" id="sheet-h" aria-expanded="false" aria-controls="side"><span id="sheet-t">Selection</span><b id="sheet-b">Open</b></button>
@@ -1979,40 +1976,80 @@ function drawSky() {
     const tn = top.reduce((a, [, v]) => a + v, 0);
     return { r, n, on: on.slice(0, 8), x: tn ? top.reduce((a, [k, v]) => a + at(k).x * v, 0) / tn : CX };
   });
-  const big = Math.max(1, ...clouds.map(c => c.n));
-  clouds.forEach(c => {
-    c.t = Math.sqrt(c.n / big); c.rx = 42 + 46 * c.t; c.ry = 17 + 9 * c.t;
-    const w = c.r.toUpperCase().split(" "), cut = w.length > 2 ? Math.ceil(w.length / 2) : w.length;
-    c.lines = cut < w.length ? [w.slice(0, cut).join(" "), w.slice(cut).join(" ")] : [w.join(" ")];
-    c.half = Math.max(c.rx, Math.max(...c.lines.map(l => l.length)) * 3.4 + 8);
-  });
-  // spread across the sky in the order of where their rain falls, two staggered rows
-  const nC = clouds.length;
-  [...clouds].sort((a, b) => a.x - b.x).forEach((c, i) => { c.x = 95 + i * 1210 / Math.max(1, nC - 1); c.row = i % 2; });
-  let sd = 11; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
-  clouds.forEach(c => {
-    const cy = -150 + c.row * 62, dim = state.risk && state.risk !== c.r, a = dim ? 0.22 : 1;
-    const g = el("g", { class: "storm" + (c.n ? "" : " calm"), tabindex: 0, role: "button", "aria-pressed": String(state.risk === c.r),
-      "aria-label": `${c.r}: ${c.n.toLocaleString()} responses in view` }, gSky);
+  // the sky is built like the crown: one bank of cloud puffs, split into a patch per storm, each patch sized by the
+  // responses in view that carry it. Higher in the sky is darker, and the heaviest storms ride highest.
+  clouds.forEach(c => { const w = c.r.toUpperCase().split(" "), cut = w.length > 2 ? Math.ceil(w.length / 2) : w.length;
+    c.lines = cut < w.length ? [w.slice(0, cut).join(" "), w.slice(cut).join(" ")] : [w.join(" ")]; });
+  const tot = clouds.reduce((a, c) => a + c.n, 0) || 1;
+  const W = clouds.map(c => Math.max(0.012, c.n / tot));           // a storm with nothing in view keeps a small cloud
+  const L = skyLayout(W);
+  clouds.forEach((c, i) => {
+    const ps = L[i] || [], dim = state.risk && state.risk !== c.r;
+    const g = el("g", { class: "storm" + (c.n ? "" : " calm") + (dim ? " back" : "") + (state.risk === c.r ? " on" : ""),
+      tabindex: 0, role: "button", "aria-pressed": String(state.risk === c.r), "aria-label": `${c.r}: ${c.n.toLocaleString()} responses in view` }, gSky);
     el("title", {}, g).textContent = c.n
-      ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk. Select it to light the families that answer it.`
+      ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk, ${Math.round(100 * c.n / tot)}% of all risk mentions. Select it to light the families that answer it.`
       : `${c.r}: no response in view carries this risk`;
-    // a cumulus: five bumps on a flat base, a shaded underside and lit tops; darker and bigger the more responses carry the risk
-    const q = c.n ? Math.round(16 + 50 * c.t) : 7, mix = v => `color-mix(in oklab, var(--storm) ${Math.max(3, Math.min(92, v))}%, var(--surface))`;
-    const gc = el("g", { class: "cl", opacity: a }, g), BUMP = [[-0.6, 0.0, 0.62], [-0.3, -0.42, 0.82], [0.08, -0.62, 1.0], [0.44, -0.3, 0.8], [0.7, 0.08, 0.55]];
-    const shape = (dx, dy, fill) => { BUMP.forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx + dx, cy: cy + by * c.ry + dy, r: br * c.ry, fill }, gc));
-      el("rect", { x: c.x - 0.92 * c.rx + dx, y: cy - 0.05 * c.ry + dy, width: 1.84 * c.rx, height: 0.85 * c.ry, rx: 0.42 * c.ry, fill }, gc); };
-    if (c.n) shape(2.5, 4.5, mix(q + 20));
-    shape(0, 0, mix(q));
-    if (c.n) { BUMP.slice(0, 4).forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx - 0.2 * br * c.ry, cy: cy + by * c.ry - 0.24 * br * c.ry, r: br * c.ry * 0.62, fill: mix(q - 9) }, gc));
-      el("rect", { x: c.x - 0.8 * c.rx, y: cy + 0.5 * c.ry, width: 1.6 * c.rx, height: 0.3 * c.ry, rx: 0.15 * c.ry, fill: mix(q + 11) }, gc); }
-    const tx = el("text", { x: c.x, y: cy + 0.36 * c.ry + (c.lines.length > 1 ? -3 : 3), "text-anchor": "middle", opacity: dim ? 0.4 : 1 }, g);
-    c.lines.forEach((l, i) => (el("tspan", { x: c.x, dy: i ? 12 : 0 }, tx).textContent = l));
-    if (c.n) el("text", { x: c.x, y: cy + 0.8 * c.ry + 15, "text-anchor": "middle", class: "sn", opacity: dim ? 0.4 : 1 }, g).textContent = c.n.toLocaleString();
-    if (state.risk === c.r) el("ellipse", { cx: c.x, cy: cy - 0.15 * c.ry, rx: c.half + 10, ry: 1.3 * c.ry + 14, class: "ring" }, g);
+    if (!ps.length) return;
+    const off = ((i * 0.6180339 + 0.37) % 1 - 0.5) * 11;     // each storm a shade of its own, so patches tell apart
+    const f1 = v => v.toFixed(1), tone = p => Math.max(4, Math.min(94, Math.round(
+      (c.n ? 30 : 12) + off + 44 * (SKY_B - p.y) / (SKY_B - SKY_T) + (p.e ? 22 : 0) + (p.j - 0.5) * 7)));
+    const mix = v => `color-mix(in oklab, var(--storm) ${v}%, var(--surface))`;
+    let h = "";
+    [...ps].sort((a, b) => (b.e ? 1 : 0) - (a.e ? 1 : 0) || a.y - b.y).forEach(p => {
+      h += `<circle cx="${f1(p.x)}" cy="${f1(p.y)}" r="${f1(p.r)}" fill="${mix(tone(p))}"/>`;
+      if (!p.e) h += `<circle cx="${f1(p.x - p.r * 0.26)}" cy="${f1(p.y - p.r * 0.3)}" r="${f1(p.r * 0.6)}" fill="${mix(Math.max(4, tone(p) - 13))}"/>`;
+    });
+    g.insertAdjacentHTML("beforeend", h);
+    const half = Math.max(...c.lines.map(l => l.length)) * 4.2 + 8;   // keep the name inside the frame
+    const cx = Math.max(-54 + half, Math.min(1454 - half, ps.reduce((a, p) => a + p.x, 0) / ps.length));
+    const cy = ps.reduce((a, p) => a + p.y, 0) / ps.length;
+    const t = el("text", { x: cx, y: cy + 4, "text-anchor": "middle" }, g);
+    c.lines.forEach((l, i) => (el("tspan", { x: cx, dy: i ? 13 : 0 }, t).textContent = l));
     g.addEventListener("click", () => setRisk(state.risk === c.r ? null : c.r));
     g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setRisk(state.risk === c.r ? null : c.r); } });
   });
+}
+// the cloud puffs of the sky: a jittered field over the open sky, grouped into puffs so a patch's edge is lumpy
+const SKY_T = -292, SKY_B = 338;
+const SKYP = (() => {
+  const s = 26, pts = [], puffs = []; let sd = 31; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
+  const low = x => { const u = (x - OC.x) / (OC.rx + 18), gap = 30 + 9 * Math.sin(x * 0.021) + 7 * Math.sin(x * 0.047 + 1.3);
+    return Math.min(SKY_B, Math.abs(u) < 1 ? OC.y - (OC.ry + 18) * Math.sqrt(1 - u * u) - gap : SKY_B); };
+  for (let y = SKY_T; y < SKY_B; y += 74) for (let x = -40; x < 1460; x += 96) puffs.push([x + (rnd() - 0.5) * 52, y + (rnd() - 0.5) * 40]);
+  for (let j = 0, y = SKY_T; y < SKY_B; y += s * 0.84, j++)
+    for (let x = -30 + (j % 2 ? s / 2 : 0); x < 1450; x += s) {
+      const px = x + (rnd() - 0.5) * s * 0.5, py = y + (rnd() - 0.5) * s * 0.5, j2 = rnd();
+      if (py > low(px)) continue;
+      let qi = 0, bd = 1e9; puffs.forEach((q, i) => { const d = (q[0] - px) ** 2 + (q[1] - py) ** 2 * 1.6; if (d < bd) { bd = d; qi = i; } });
+      pts.push({ x: px, y: py, r: s * (0.78 + 0.3 * j2), j: j2, q: qi, qx: puffs[qi][0], qy: puffs[qi][1] });
+    }
+  return pts;
+})();
+// patches over that field, one a storm, each holding its share of the puffs; the heaviest sit high and in the middle
+function skyLayout(W) {
+  const P = SKYP, n = W.length, ord = W.map((w, i) => [w, i]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
+  const A = W.map(() => ({ x: CX, y: (SKY_T + SKY_B) / 2, w: 0 }));
+  ord.forEach((k, rank) => { const side = rank % 2 ? 1 : -1, step = Math.ceil(rank / 2);
+    A[k].x = CX + side * step * 1340 / Math.max(2, n); A[k].y = SKY_T + 90 + rank * (SKY_B - SKY_T - 150) / Math.max(1, n - 1); });
+  const tg = W.map(w => P.length * w / W.reduce((a, v) => a + v, 0)), own = new Int16Array(P.length), eta = 26 * 26 * 0.9;
+  for (let it = 0; it < 120; it++) {
+    const cnt = new Array(n).fill(0), sx = new Array(n).fill(0), sy = new Array(n).fill(0);
+    P.forEach((p, i) => { let b = -1, bd = 1e18;
+      for (let k = 0; k < n; k++) { const d = (p.x - A[k].x) ** 2 + (p.y - A[k].y) ** 2 * 2.2 - A[k].w + (it >= 90 ? (((p.q * 0.6180339 + k * 0.381966) % 1) - 0.5) * 9000 : 0);
+        if (d < bd) { bd = d; b = k; } }
+      own[i] = b; if (b >= 0) { cnt[b]++; sx[b] += p.x; sy[b] += p.y; } });
+    for (let k = 0; k < n; k++) { A[k].w += eta * (tg[k] - cnt[k]) / Math.sqrt(it / 12 + 1);
+      if (it < 85 && it % 6 === 5 && cnt[k]) { A[k].x += 0.5 * (sx[k] / cnt[k] - A[k].x); A[k].y += 0.5 * (sy[k] / cnt[k] - A[k].y); } }
+  }
+  // a puff that touches another storm's patch is the seam between them
+  const out = W.map(() => []), edge = new Uint8Array(P.length), lim = 34 * 34;
+  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+    if (own[i] === own[j] || own[i] < 0 || own[j] < 0) continue;
+    if ((P[i].x - P[j].x) ** 2 + (P[i].y - P[j].y) ** 2 <= lim) edge[i] = edge[j] = 1;
+  }
+  P.forEach((p, i) => { if (own[i] >= 0) out[own[i]].push({ ...p, e: edge[i] }); });
+  return out;
 }
 function selLabel() {
   if (mode !== "country") return C.name + (year ? `, plans in force in ${year}` : "");
