@@ -136,6 +136,30 @@ header p { margin: 6px 0 0; color: var(--muted); max-width: 64ch }
 .leaf:focus-visible .lf { stroke: var(--gold); stroke-width: 3 }
 #tree:not(.show-lv) .bud:not(.open), #tree:not(.show-lv) .glbl, #tree:not(.show-lv) .gnode, #tree:not(.show-lv) .splbl { display: none }
 #tree.no-std .gen, #tree.no-std .std { display: none }
+/* the oak in full bloom (the default): the RHDR framework only, foliage in the three pillar colours.
+   The earlier fan of families and levers stays behind a tick. */
+#tree:not(.show-fan) .fan { display: none }
+#tree.show-fan .oak { display: none }
+.bk-sh { fill: #000; fill-opacity: .17; pointer-events: none } .bk-hi { fill: #fff; fill-opacity: .1; pointer-events: none } .bk-fl { fill: #000; fill-opacity: .2; pointer-events: none }
+.bk-f { fill: none; stroke: #000; stroke-opacity: .26; stroke-linecap: round } .bk-l { fill: none; stroke: #fff; stroke-opacity: .09; stroke-width: 1.4; stroke-linecap: round }
+.mound { fill: color-mix(in oklab, var(--people) 26%, var(--surface)) } .mound.hi { fill: color-mix(in oklab, var(--people) 16%, var(--surface)) }
+.tuft { fill: none; stroke: color-mix(in oklab, var(--people) 70%, var(--surface)); stroke-width: 1.5; stroke-linecap: round }
+.storm .cl { transition: opacity .2s } .storm:hover text:not(.sn), .storm:focus-visible text:not(.sn) { fill: var(--gold) }
+.bough { cursor: pointer; --pc: var(--muted) }
+.bough.p-SMG { --pc: var(--economy) } .bough.p-PFA { --pc: var(--people) } .bough.p-MCH { --pc: var(--gov) }
+.bough.std.p-SMG { --pc: color-mix(in oklab, var(--economy) 42%, var(--muted)) } .bough.std.p-PFA { --pc: color-mix(in oklab, var(--people) 42%, var(--muted)) } .bough.std.p-MCH { --pc: color-mix(in oklab, var(--gov) 42%, var(--muted)) }
+.bough .t0 { fill: color-mix(in oklab, var(--pc) 58%, #000) } .bough .t1 { fill: color-mix(in oklab, var(--pc) 78%, #000) }
+.bough .t2 { fill: var(--pc) } .bough .t3 { fill: color-mix(in oklab, var(--pc) 80%, #fff) } .bough .t4 { fill: color-mix(in oklab, var(--pc) 62%, #fff) }
+.bough .o0 { fill: color-mix(in oklab, var(--muted) 46%, var(--surface)) } .bough .o1 { fill: color-mix(in oklab, var(--muted) 34%, var(--surface)) } .bough .o2 { fill: color-mix(in oklab, var(--muted) 24%, var(--surface)) }
+.bough .e { fill: color-mix(in oklab, var(--pc) 48%, #000) } .bough .e1 { fill: color-mix(in oklab, var(--pc) 58%, #000) } .bough .oe { fill: color-mix(in oklab, var(--muted) 62%, var(--surface)) } .bough .se { fill: color-mix(in oklab, var(--pc) 60%, var(--surface)) }
+.bough .bare { fill: var(--pc); opacity: .3 }
+.bough .s0 { fill: color-mix(in oklab, var(--pc) 44%, var(--surface)) } .bough .s1 { fill: color-mix(in oklab, var(--pc) 34%, var(--surface)) } .bough .s2 { fill: color-mix(in oklab, var(--pc) 25%, var(--surface)) }
+.bough:focus { outline: none }
+.bough:focus-visible .bare, .bough:hover .bare { opacity: .6 }
+.blab { font: 600 16px var(--body); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; text-anchor: middle }
+.blab .pc { font: 650 19px var(--mono) }
+.blab.sel { fill: var(--gold) }
+.blab.back { opacity: .45 }
 .topts { position: sticky; left: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; padding: 10px 14px 0; font-size: 13px }
 .topts label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap }
 .topts input { accent-color: var(--gold); margin: 0 }
@@ -887,7 +911,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="lg">Timeline</span><span class="sh" aria-hidden="true">Timeline</span></button>
       <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden><span id="m-un-n" hidden></span></button>
     </div>
-    <details class="how"><summary>How to read the tree</summary><p>Storms are the risks; the tree is the response that gives shelter and fruit. Each storm cloud above the tree is sized by how many responses in view carry that risk; select one to light the families that answer it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
+    <details class="how"><summary>How to read the tree</summary><p>Storms are the risks; the tree is the response that gives shelter and fruit. The oak shows the RHDR framework only: economy on the left, people in the middle, governance on the right, one bough a subpillar. Foliage is the responses. Across all countries the tree is in full bloom, each bough's patch sized by its responses. In a narrower view (a region, a country, a plan) a bough keeps its full patch when its share of the responses matches or beats the all-country share, and thins in proportion when it falls short; the dots mark where the full tree has leaves. Pick a storm to light the part of each bough that answers it. Tick "Families and levers" for the detailed fan underneath.</p></details>
     <div class="counts" id="counts" hidden></div>
     <button type="button" id="install" hidden>Install the app</button>
   </header>
@@ -924,7 +948,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
       <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
-    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-lev"> Show levers</label><label><input type="checkbox" id="t-std" checked> Standard branches</label><span class="muted">Select a family to open its levers</span></div><div class="zbox"><svg id="tree" viewBox="-70 -210 1540 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
+    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-std" checked> Standard branches</label><label><input type="checkbox" id="t-fan"> Families and levers</label><label id="t-lev-l" hidden><input type="checkbox" id="t-lev"> Show levers</label><span class="muted" id="t-hint"></span></div><div class="zbox"><svg id="tree" viewBox="-70 -210 1540 1260" role="img" aria-label="The mother tree: an oak whose foliage is the responses on the RHDR framework"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
     </div>
     <div class="side" id="side">
       <button type="button" class="sheet-h" id="sheet-h" aria-expanded="false" aria-controls="side"><span id="sheet-t">Selection</span><b id="sheet-b">Open</b></button>
@@ -1086,6 +1110,14 @@ function el(tag, attrs, parent) {
   for (const k in attrs) e.setAttribute(k, attrs[k]);
   (parent || svg).appendChild(e); return e;
 }
+function limbBand(P, w0, w1, f0, f1, attrs, parent, ease) {
+  const A = [], B = [];
+  for (let i = 0; i <= 24; i++) { const t = i / 24, b = bez(P, t), w = w0 + (w1 - w0) * Math.pow(t, 0.75);
+    if (ease) { const u = Math.max(0, Math.min(1, (t - ease) / 0.2)), k = u * u * (3 - 2 * u), fm = (f0 + f1) / 2, a0 = fm + (f0 - fm) * k, a1 = fm + (f1 - fm) * k;   // the band comes in gradually
+      A.push(`${(b.x + b.nx * w * a0).toFixed(1)},${(b.y + b.ny * w * a0).toFixed(1)}`); B.push(`${(b.x + b.nx * w * a1).toFixed(1)},${(b.y + b.ny * w * a1).toFixed(1)}`); continue; }
+    A.push(`${(b.x + b.nx * w * f0).toFixed(1)},${(b.y + b.ny * w * f0).toFixed(1)}`); B.push(`${(b.x + b.nx * w * f1).toFixed(1)},${(b.y + b.ny * w * f1).toFixed(1)}`); }
+  return el("path", { d: `M${A.join("L")}L${B.reverse().join("L")}Z`, ...attrs }, parent);
+}
 function geom(r0, a0, r1, a1) {
   const p0 = r0 === 0 ? [CX, CY] : pol(r0, a0);
   const p3 = pol(r1, a1);
@@ -1130,19 +1162,59 @@ const gSky = el("g", { class: "sky" });
 // ground, crown and trunk: a broad oak
 el("ellipse", { cx: CX, cy: 966, rx: 430, ry: 20, fill: "var(--bark)", opacity: 0.1 });
 el("path", { d: `M${CX - 420},966 Q${CX},950 ${CX + 420},966`, fill: "none", stroke: "var(--line)", "stroke-width": 2 });
-const gCrown = el("g", { class: "crown" });
-el("path", { d: `M${CX - 96},966 C${CX - 60},952 ${CX - 44},925 ${CX - 46},880 C${CX - 50},830 ${CX - 34},790 ${CX - 38},750 C${CX - 40},${CY + 10} ${CX - 30},${CY - 12} ${CX - 14},${CY - 22} L${CX + 14},${CY - 22} C${CX + 30},${CY - 12} ${CX + 42},${CY + 10} ${CX + 40},750 C${CX + 36},790 ${CX + 52},830 ${CX + 48},880 C${CX + 46},925 ${CX + 62},952 ${CX + 96},966 Z`, fill: "var(--bark)" });
+const gCrown = el("g", { class: "crown fan" });
+const gOakL = el("g", { class: "oak" });
+const gTrunk = el("g", { class: "fan" });
+el("path", { d: `M${CX - 96},966 C${CX - 60},952 ${CX - 44},925 ${CX - 46},880 C${CX - 50},830 ${CX - 34},790 ${CX - 38},750 C${CX - 40},${CY + 10} ${CX - 30},${CY - 12} ${CX - 14},${CY - 22} L${CX + 14},${CY - 22} C${CX + 30},${CY - 12} ${CX + 42},${CY + 10} ${CX + 40},750 C${CX + 36},790 ${CX + 52},830 ${CX + 48},880 C${CX + 46},925 ${CX + 62},952 ${CX + 96},966 Z`, fill: "var(--bark)" }, gTrunk);
 [[-1, 150, 978], [1, 150, 978], [-1, 210, 970], [1, 205, 972], [-1, 100, 986], [1, 95, 988]].forEach(([sd, d, y]) => {
   const x0 = CX + sd * 40, x1 = CX + sd * d;
-  el("path", { d: `M${x0},950 Q${CX + sd * d * 0.55},${y - 8} ${x1},${y} Q${CX + sd * d * 0.55},${y - 2} ${x0},962 Z`, fill: "var(--bark)" });
+  el("path", { d: `M${x0},950 Q${CX + sd * d * 0.55},${y - 8} ${x1},${y} Q${CX + sd * d * 0.55},${y - 2} ${x0},962 Z`, fill: "var(--bark)" }, gTrunk);
 });
-[[-22, 0.5], [-8, 0.35], [10, 0.45], [24, 0.3]].forEach(([dx, o]) => el("path", { d: `M${CX + dx * 1.6},955 C${CX + dx * 1.2},890 ${CX + dx * 1.4},820 ${CX + dx * 0.9},${CY + 20}`, fill: "none", stroke: "#000", "stroke-opacity": o * 0.25, "stroke-width": 2, "stroke-linecap": "round" }));
-
-const gBranches = el("g", {});
-const gNodes = el("g", {});
-const gLeaves = el("g", {});
-const gBuds = el("g", {});
-const gRain = el("g", {});
+[[-22, 0.5], [-8, 0.35], [10, 0.45], [24, 0.3]].forEach(([dx, o]) => el("path", { d: `M${CX + dx * 1.6},955 C${CX + dx * 1.2},890 ${CX + dx * 1.4},820 ${CX + dx * 0.9},${CY + 20}`, fill: "none", stroke: "#000", "stroke-opacity": o * 0.25, "stroke-width": 2, "stroke-linecap": "round" }, gTrunk));
+// the oak's own trunk: stout, widening to the fork, its roots over a grass mound, bark in light and shade.
+// Its three limbs (one a pillar) are drawn with the foliage.
+{ const g = el("g", { class: "oak trunk" }), X = CX; let sd = 23; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
+  el("ellipse", { cx: X, cy: 971, rx: 520, ry: 14, class: "mound" }, g);
+  el("ellipse", { cx: X - 30, cy: 968, rx: 400, ry: 7, class: "mound hi" }, g);
+  [[-1, 190, 972, 54], [1, 182, 974, 52], [-1, 132, 980, 42], [1, 126, 981, 42], [-1, 236, 968, 30], [1, 226, 969, 30]].forEach(([d, r, y, w]) =>
+    limbBand([[X + d * 38, 905], [X + d * 70, 955], [X + d * r * 0.55, y - 16], [X + d * r, y]], w, 3, -0.5, 0.5, { fill: "var(--bark)" }, g));
+  const d = `M${X - 90},968 C${X - 74},932 ${X - 64},890 ${X - 61},850 C${X - 59},820 ${X - 58},796 ${X - 57},776 Q${X},748 ${X + 57},776 C${X + 58},796 ${X + 60},820 ${X + 63},850 C${X + 66},890 ${X + 76},932 ${X + 92},968 Z`;
+  el("path", { d, fill: "var(--bark)" }, g);
+  svg.appendChild(gOakL);   // the limbs sit on the wood and under its bark, so they grow out of the trunk
+  const g2 = el("g", { class: "oak trunk" });
+  el("path", { d }, el("clipPath", { id: "oakclip" }, g2));
+  // the bark fades out towards the fork, where the limbs' own light and shade take over
+  { const lg = el("linearGradient", { id: "oakfade", x1: 0, y1: 0, x2: 0, y2: 1, gradientUnits: "userSpaceOnUse" }, g2); lg.setAttribute("y1", 772); lg.setAttribute("y2", 832);
+    el("stop", { offset: 0, "stop-color": "#000" }, lg); el("stop", { offset: 1, "stop-color": "#fff" }, lg);
+    el("rect", { x: X - 200, y: 700, width: 400, height: 300, fill: "url(#oakfade)" }, el("mask", { id: "oakmask", maskUnits: "userSpaceOnUse", x: X - 200, y: 700, width: 400, height: 300 }, g2)); }
+  const c = el("g", { "clip-path": "url(#oakclip)", "pointer-events": "none" }, el("g", { mask: "url(#oakmask)" }, g2));
+  el("path", { d: `M${X + 18},700 C${X + 6},800 ${X + 22},900 ${X + 36},985 L${X + 160},985 L${X + 160},700 Z`, class: "bk-sh" }, c);
+  el("path", { d: `M${X + 46},700 C${X + 38},800 ${X + 48},900 ${X + 64},985 L${X + 160},985 L${X + 160},700 Z`, class: "bk-sh" }, c);
+  el("path", { d: `M${X - 110},700 L${X - 44},700 C${X - 52},800 ${X - 46},900 ${X - 62},985 L${X - 110},985 Z`, class: "bk-hi" }, c);
+  // furrows: long wavy ridges of bark, a lit edge beside each
+  [-58, -45, -33, -20, -8, 5, 17, 30, 42, 54, 64].forEach((dx, i) => {
+    const f = 1 + (968 - 842) / 900, w = 5 + rnd() * 7, x0 = X + dx * 1.34, x1 = X + dx, x2 = X + dx * 0.98, y1 = 770 + rnd() * 26;
+    const pd = `M${x0},${966 - rnd() * 10} C${x0 - dx * 0.2 + w},920 ${x1 - w},890 ${x1 + w * 0.4},845 S${x1 + w},790 ${x2},${y1}`;
+    el("path", { d: pd, class: "bk-f", "stroke-width": 1.6 + rnd() * 1.8 }, c);
+    el("path", { d: pd, class: "bk-l", transform: "translate(-2.6 0)" }, c);
+  });
+  for (let i = 0; i < 34; i++) { const x = X - 58 + rnd() * 118, y = 790 + rnd() * 160, l = 10 + rnd() * 22, k = (x - X) * 0.05;
+    el("path", { d: `M${x.toFixed(1)},${y.toFixed(1)} q${(k + rnd() * 3 - 1.5).toFixed(1)},${(l / 2).toFixed(1)} ${(k * 1.4).toFixed(1)},${l.toFixed(1)}`, class: "bk-f", "stroke-width": 1 + rnd() }, c); }
+  // a knot
+  [[13, 18, 0.16], [9, 13, 0.2], [5, 8, 0.3]].forEach(([rx, ry, o]) => el("ellipse", { cx: X + 20, cy: 858, rx, ry, fill: "none", stroke: "#000", "stroke-opacity": o, "stroke-width": 1.6, transform: `rotate(-8 ${X + 20} 858)` }, c));
+  el("ellipse", { cx: X + 20, cy: 858, rx: 3, ry: 5, fill: "#000", "fill-opacity": 0.35 }, c);
+  // grass at the foot
+  for (let i = 0; i < 46; i++) { const x = X - 500 + rnd() * 1000, y = 966 + rnd() * 12 - Math.abs(x - X) * 0.004, hgt = 6 + rnd() * 9, lean = rnd() * 6 - 3;
+    el("path", { d: `M${x.toFixed(1)},${y.toFixed(1)} q${(lean - 2).toFixed(1)},${(-hgt * 0.6).toFixed(1)} ${(lean - 3).toFixed(1)},${(-hgt).toFixed(1)} M${x.toFixed(1)},${y.toFixed(1)} q${(lean + 2).toFixed(1)},${(-hgt * 0.5).toFixed(1)} ${(lean + 4).toFixed(1)},${(-hgt * 0.85).toFixed(1)}`, class: "tuft" }, g2); }
+}
+const gBranches = el("g", { class: "fan" });
+const gNodes = el("g", { class: "fan" });
+const gPil = el("g", {});
+const gLeaves = el("g", { class: "fan" });
+const gBuds = el("g", { class: "fan" });
+const gRain = el("g", { class: "fan" });
+const gFol = el("g", { class: "oak fol" }), gFolT = el("g", { class: "oak" });
+const PSUB = {};
 const twig = {};
 
 ORDER.forEach(([pc, sps]) => {
@@ -1184,10 +1256,10 @@ ORDER.forEach(([pc, sps]) => {
   });
   { const b = branch(R_P, pAng[pc], R_L, ang[HOLD[pc]], 1.6, "var(--bark)", gBranches); b.setAttribute("stroke-dasharray", "5 4"); b.classList.add("std"); }
   const lxp = pc === "PFA" ? CX : pc === "SMG" ? CX - 310 : CX + 310;
-  const lyp = 1000;
-  const pg = el("g", { class: "node", tabindex: 0 }, gNodes);
+  const lyp = 1012;
+  const pg = el("g", { class: "node", tabindex: 0 }, gPil);
   const t1 = el("text", { x: lxp, y: lyp, "text-anchor": "middle", class: "plbl", fill: col }, pg); t1.textContent = PL[pc].name;
-  const t2 = el("text", { x: lxp, y: lyp + 18, "text-anchor": "middle", class: "plsub" }, pg); t2.textContent = PROLE[pc] + " · " + nl + " levers";
+  const t2 = el("text", { x: lxp, y: lyp + 18, "text-anchor": "middle", class: "plsub" }, pg); t2.textContent = PROLE[pc] + " · " + nl + " levers"; PSUB[pc] = [t2, nl];
   pg.addEventListener("click", () => show({ p: pc }));
   pg.addEventListener("keydown", e => { if (e.key === "Enter") show({ p: pc }); });
 });
@@ -1295,6 +1367,155 @@ function sizeBud(B, r, fill, hollow) {
   B.c.setAttribute("stroke-dasharray", hollow ? "1.5 1.5" : "");
 }
 
+// ---------- the oak in full bloom: the RHDR framework only ----------
+// 9 Dec 2026, Sebastian: show only the RHDR framework, foliage in three colours, its amount by the number of responses,
+// the template a tree in full bloom. The crown is a bed of leaf clumps. Each RHDR subpillar (and, on a tick, each
+// pillar's standard branch) owns a patch of it sized by its responses across all countries, so the all-country tree is
+// in full bloom. In a narrower view a bough keeps the part of its patch that its share of the view's responses earns
+// against the all-country share (full when it matches or beats it).
+const OC = { x: 700, y: 405, rx: 610, ry: 380, s: 17 };
+const OAKP = (() => {
+  const s = OC.s, pts = [], puffs = []; let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
+  for (let j = 0, y = OC.y - OC.ry * 1.15; y < OC.y + OC.ry * 1.15; y += 62, j++)
+    for (let x = OC.x - OC.rx * 1.15 + (j % 2 ? 36 : 0); x < OC.x + OC.rx * 1.15; x += 72) puffs.push([x + (rnd() - 0.5) * 40, y + (rnd() - 0.5) * 34]);
+  for (let j = 0, y = OC.y - OC.ry * 1.15; y < OC.y + OC.ry * 1.15; y += s * 0.866, j++)
+    for (let x = OC.x - OC.rx * 1.15 + (j % 2 ? s / 2 : 0); x < OC.x + OC.rx * 1.15; x += s) {
+      const px = x + (rnd() - 0.5) * s * 0.55, py = y + (rnd() - 0.5) * s * 0.55, r = s * (0.62 + 0.26 * rnd()), j2 = rnd(), rot = rnd(), nz = rnd();
+      const dx = (px - OC.x) / OC.rx, dy = (py - OC.y) / OC.ry, a = Math.atan2(dy, dx);
+      const rim = 1 + 0.055 * Math.sin(a * 5 + 0.6) + 0.04 * Math.sin(a * 11 + 2) + 0.02 * Math.sin(a * 23);
+      // the crown opens over the trunk, so the fork and the limbs show, and hangs lower at the sides
+      const t = Math.min(1, Math.max(0, (Math.abs(px - OC.x) - 70) / 330)), yb = 588 + 150 * t * t * (3 - 2 * t) + 14 * Math.sin(px / 37);
+      if (dx * dx + dy * dy > rim * rim || py > yb) continue;
+      let qi = 0, bd = 1e9; puffs.forEach((q, i) => { const d = (q[0] - px) ** 2 + (q[1] - py) ** 2; if (d < bd) { bd = d; qi = i; } });
+      // light from the upper left: within the clump's puff, and a little over the whole crown
+      const l = ((puffs[qi][0] - px) * 0.45 + (puffs[qi][1] - py) * 0.9) / 40 + 0.45 * (OC.y - py) / OC.ry + 0.2 * (OC.x - px) / OC.rx;
+      pts.push({ x: px, y: py, r, rot, nz, q: qi, qx: puffs[qi][0], qy: puffs[qi][1], t: Math.max(0, Math.min(4, Math.round(1.9 + 1.4 * l + (j2 - 0.5) * 1.4))) });
+    }
+  return pts;
+})();
+// patches: a power diagram over the clumps, its weights tuned until each patch holds its share of them, each anchor
+// moved towards the middle of its patch; the last passes roughen the edges puff by puff
+function oakLayout(keys, T) {
+  const tot = keys.reduce((a, k) => a + (T[k.k] || 0), 0) || 1, P = OAKP, n = keys.length;
+  const A = keys.map(k => {
+    const pi = ["SMG", "PFA", "MCH"].indexOf(k.pc), sib = keys.filter(x => x.pc === k.pc && !x.std), j = sib.indexOf(k), m = sib.length;
+    if (k.std) return { x: OC.x + (pi - 1) * 310, y: pi === 1 ? 500 : 600, w: 0 };   // standard branches stay low, by the fork
+    const c = [150, 90, 30][pi], ang = (c + (m > 1 ? 44 * (0.5 - j / (m - 1)) : 0)) * Math.PI / 180, rho = j % 2 ? 0.42 : 0.74;
+    return { x: OC.x + OC.rx * rho * Math.cos(ang), y: OC.y - OC.ry * rho * Math.sin(ang), w: 0 };
+  });
+  const tg = keys.map(k => P.length * (T[k.k] || 0) / tot), own = new Int16Array(P.length), eta = OC.s * OC.s * 0.9;
+  for (let it = 0; it < 140; it++) {
+    const cnt = new Array(n).fill(0), sx = new Array(n).fill(0), sy = new Array(n).fill(0);
+    P.forEach((p, i) => { let b = -1, bd = 1e18;
+      for (let k = 0; k < n; k++) { if (!tg[k]) continue;
+        const d = (p.x - A[k].x) ** 2 + (p.y - A[k].y) ** 2 - A[k].w + (it >= 100 ? (((p.q * 0.6180339 + k * 0.381966) % 1) - 0.5) * 11000 : 0);
+        if (d < bd) { bd = d; b = k; } }
+      own[i] = b; if (b >= 0) { cnt[b]++; sx[b] += p.x; sy[b] += p.y; } });
+    for (let k = 0; k < n; k++) { A[k].w += eta * (tg[k] - cnt[k]) / Math.sqrt(it / 12 + 1);
+      if (it < 100 && it % 6 === 5 && cnt[k] && !keys[k].std) { A[k].x += 0.6 * (sx[k] / cnt[k] - A[k].x); A[k].y += 0.6 * (sy[k] / cnt[k] - A[k].y); } }
+  }
+  // the seam: clumps that touch another bough's patch stay in shade (both sides between pillars, one side within one)
+  const edge = new Uint8Array(P.length), lim = (OC.s * 1.3) ** 2, lim2 = (OC.s * 1.12) ** 2;
+  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+    if (own[i] === own[j] || own[i] < 0 || own[j] < 0) continue;
+    const dy = P[i].y - P[j].y; if (dy > 23 || dy < -23) continue;
+    const d2 = (P[i].x - P[j].x) ** 2 + dy * dy; if (d2 > lim) continue;
+    if (keys[own[i]].pc !== keys[own[j]].pc) { if (d2 <= lim2) edge[i] = edge[j] = 2; } else edge[own[i] > own[j] ? i : j] |= 1;
+  }
+  const cells = {};
+  keys.forEach((k, i) => {
+    const ps = []; P.forEach((p, j) => { if (own[j] === i) ps.push({ ...p, e: edge[j] }); }); if (!ps.length) return;
+    const cx = ps.reduce((a, p) => a + p.x, 0) / ps.length, cy = ps.reduce((a, p) => a + p.y, 0) / ps.length;
+    // leaves come puff by puff from the middle of the patch, so a thin bough is a lumpy clump, not a disc
+    ps.forEach(p => { p.d = Math.hypot(p.qx - cx, (p.qy - cy) * 1.15) + 0.3 * Math.hypot(p.x - cx, p.y - cy); }); ps.sort((a, b) => a.d - b.d);
+    cells[k.k] = { ...k, pts: ps, cx, cy, R: Math.max(...ps.map(p => Math.hypot(p.x - cx, p.y - cy))) || 1, T: T[k.k] || 0 };
+  });
+  return { cells, tot };
+}
+// a limb with its bark: the wood, shade on the side away from the light (upper left), a lit edge and two furrows
+function limbP(P, w0, w1, fill, parent, ease) {
+  const e = limbBand(P, w0, w1, -0.5, 0.5, { fill }, parent), m = bez(P, 0.6), sg = (m.nx * -0.5 + m.ny * -0.85) > 0 ? 1 : -1;
+  limbBand(P, w0, w1, -0.5 * sg, -0.08 * sg, { class: "bk-sh" }, parent, ease);
+  limbBand(P, w0, w1, 0.5 * sg, 0.3 * sg, { class: "bk-hi" }, parent, ease);
+  if (w0 > 16) [-0.2, 0.14].forEach(f => limbBand(P, w0, w1, f, f + 0.035, { class: "bk-fl" }, parent, ease));
+  return e;
+}
+const LEAF1 = oakLeaf(1);
+function wrapW(s, w) { const out = [""]; s.split(" ").forEach(x => { const l = out[out.length - 1]; if (l && (l + " " + x).length > w) out.push(x); else out[out.length - 1] = (l + " " + x).trim(); }); return out; }
+// n: responses in view by bough. o.part: responses carrying the storm picked (the lit part of each bough),
+// o.dim: boughs set back, o.sel: the bough picked
+function oakDraw(L, n, o = {}) {
+  gOakL.innerHTML = ""; gFol.innerHTML = ""; gFolT.innerHTML = "";
+  const cells = Object.values(L.cells), nt = cells.reduce((a, c) => a + (n[c.k] || 0), 0) || 1;
+  // limbs: the trunk forks into one limb a pillar, each limb into its boughs
+  const TT = { SMG: [CX - 24, 836], PFA: [CX, 846], MCH: [CX + 24, 836] };
+  ORDER.forEach(([pc]) => {
+    const cs = cells.filter(c => c.pc === pc); if (!cs.length) return;
+    const w = cs.reduce((a, c) => a + c.T, 0) || 1, px = cs.reduce((a, c) => a + c.cx * c.T, 0) / w, py = cs.reduce((a, c) => a + c.cy * c.T, 0) / w;
+    const t0 = TT[pc], hub = [t0[0] + (px - t0[0]) * 0.5, Math.min(600, t0[1] + (py - t0[1]) * 0.55)], wP = 30 + 60 * w / L.tot;
+    limbP([t0, [t0[0] + (hub[0] - t0[0]) * 0.08, t0[1] - (t0[1] - hub[1]) * 0.55], [hub[0] - (hub[0] - t0[0]) * 0.45, hub[1] + (t0[1] - hub[1]) * 0.3], hub], wP * 1.25, wP * 0.7, "var(--bark)", gOakL, 0.12);
+    cs.forEach(c => {
+      const dx = c.cx - hub[0], wS = c.std ? 7 : 8 + 38 * Math.sqrt(c.T / L.tot);
+      limbP([hub, [hub[0] + (hub[0] - t0[0]) * 0.3 + dx * 0.12, hub[1] + (hub[1] - t0[1]) * 0.3], [c.cx - dx * 0.4, c.cy + Math.abs(dx) * 0.14 + 16], [c.cx, c.cy]], Math.min(wP * 0.7, wS * 1.25), 3, "var(--bark)", gOakL);
+    });
+  });
+  const f1 = v => v.toFixed(1);
+  cells.forEach(c => {
+    const nk = n[c.k] || 0, sh = nk / nt, all = c.T / L.tot, k = nk ? Math.max(1, Math.round(c.pts.length * Math.min(1, sh / all))) : 0;
+    const np = o.part ? (o.part[c.k] || 0) : nk, lit = o.part ? Math.round(k * Math.min(1, np / (nk || 1))) : k, dim = o.dim && o.dim.has(c.k);
+    const g = el("g", { class: `bough p-${c.pc}${c.std ? " std" : ""}${dim ? " back" : ""}`, tabindex: 0, role: "button", "data-k": c.k, "aria-label": c.name }, gFol);
+    el("title", {}, g).textContent = `${c.name}: ${nk.toLocaleString()} responses in view, ${Math.round(100 * sh)}% of them (all countries ${Math.round(100 * all)}%)`
+      + (o.part ? `. ${np.toLocaleString()} carry ${o.partName}.` : sh < all * 0.995 ? ". Thinner than the all-country tree." : "");
+    let h = "";
+    c.pts.slice(k).forEach(p => { h += `<circle class="bare" cx="${f1(p.x)}" cy="${f1(p.y)}" r="1.7"/>`; });
+    // dark clumps first, lit ones last, so the lit leaves sit in front
+    // set back (no match, or another bough is picked) the leaves stay solid but pale, so no limb shows through
+    const pale = dim ? "o" : o.sel && o.sel !== c.k ? "s" : "o";
+    // each bough is lit as one mass too (upper left in the light, lower right in shade), which sets it off from the next
+    const tone = p => Math.max(0, Math.min(4, p.t + Math.round(1.1 * ((c.cx - p.x) * 0.5 + (c.cy - p.y) * 0.85) / c.R)));
+    c.pts.slice(0, k).map((p, i) => ({ p, t: tone(p), on: i < lit && !dim && !(o.sel && o.sel !== c.k) })).sort((a, b) => (b.p.e ? 1 : 0) - (a.p.e ? 1 : 0) || a.t - b.t || a.p.y - b.p.y).forEach(({ p, t, on }) => {
+      const rr = p.r * 1.1, a = p.rot * 6.2832;
+      if (p.e) { const ce = on ? (p.e > 1 ? "e" : "e1") : pale + "e";   // the seam: one band of shade, deeper between pillars
+        h += `<circle class="${ce}" cx="${f1(p.x)}" cy="${f1(p.y)}" r="${f1(p.r * 0.95)}"/><path class="${ce}" d="${LEAF1}" transform="translate(${f1(p.x - rr * Math.cos(a))} ${f1(p.y - rr * Math.sin(a))}) rotate(${Math.round(p.rot * 360)}) scale(${f1(rr)})"/>`; return; }
+      h += `<circle class="${on ? "t" + Math.max(0, t - 1) : pale + Math.min(2, t >> 1)}" cx="${f1(p.x)}" cy="${f1(p.y + 1.5)}" r="${f1(p.r * 0.92)}"/>`
+        + `<path class="${on ? "t" + t : pale + Math.min(2, (t + 1) >> 1)}" d="${LEAF1}" transform="translate(${f1(p.x - rr * Math.cos(a))} ${f1(p.y - rr * Math.sin(a))}) rotate(${Math.round(p.rot * 360)}) scale(${f1(rr)})"/>`;
+    });
+    g.insertAdjacentHTML("beforeend", h);
+    const ls = wrapW(c.name, 16), t = el("text", { x: c.cx, y: c.cy - (ls.length - 1) * 9 - 5, class: "blab" + (o.sel === c.k ? " sel" : "") + (dim ? " back" : "") }, gFolT);
+    ls.forEach((l, i) => { el("tspan", { x: c.cx, dy: i ? 18 : 0 }, t).textContent = l; });
+    el("tspan", { x: c.cx, dy: 22, class: "pc" }, t).textContent = Math.round(100 * (o.part ? np / (nk || 1) : sh)) + "%";
+  });
+  ORDER.forEach(([pc]) => { if (!PSUB[pc]) return; const m = cells.filter(c => c.pc === pc).reduce((a, c) => a + (n[c.k] || 0), 0);
+    PSUB[pc][0].textContent = PROLE[pc] + " · " + Math.round(100 * m / nt) + "% of responses"; });
+}
+const oakKeyOf = r => r[4] && F[r[4]] ? F[r[4]].subpillar_code : r[3] === "STD" ? r[6] : null;
+function oakCount(rows) { const m = {}; rows.forEach(r => { const k = oakKeyOf(r); if (k) m[k] = (m[k] || 0) + 1; }); return m; }
+const OAK = { sig: "", L: null };
+function drawOak() {
+  let c; try { c = C; } catch (e) { return; }
+  if (!c) return;
+  const std = $("#t-std").checked, sig = [...active].sort().join(",") + ":" + ROWS.length + ":" + std;
+  if (OAK.sig !== sig) {
+    const keys = []; ORDER.forEach(([pc, sps]) => { sps.forEach(sc => keys.push({ k: sc, pc, name: SP[sc].name })); if (std) keys.push({ k: HOLD[pc], pc, std: true, name: HNAME[HOLD[pc]] }); });
+    OAK.sig = sig; OAK.L = oakLayout(keys, oakCount(ROWS.filter(onSrc)));
+  }
+  const rows = rowsOn(), o = {}, so = state.o || {}, fam = so.f || (so.v && V[so.v] ? V[so.v].family_id : null);
+  if (state.risk) { o.part = oakCount(rows.filter(r => r[9].includes(state.risk))); o.partName = state.risk; }
+  o.sel = so.s || so.h || (fam && F[fam] ? F[fam].subpillar_code : so.g && G[so.g] ? G[so.g].subpillar_code : null);
+  const HL = state.hl, q = state.q;
+  if (q || HL || so.p) {
+    o.dim = new Set(Object.values(OAK.L.cells).filter(x => {
+      if (so.p && !q && !HL) return x.pc !== so.p;
+      if (x.std) return !(q && qFam.has(x.k));
+      return !D.families.some(f => f.subpillar_code === x.k && matches(f, q) && (!HL || HL.has("f:" + f.family_id) || f.lever_ids.some(l => HL.has(l))));
+    }).map(x => x.k));
+  }
+  oakDraw(OAK.L, oakCount(rows), o);
+}
+{ const pick = g => { const k = g.dataset.k; show(SP[k] ? { s: k } : { h: k }); };
+  gFol.addEventListener("click", e => { const g = e.target.closest(".bough"); if (g) pick(g); });
+  gFol.addEventListener("keydown", e => { const g = e.target.closest(".bough"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(g); } }); }
+
 // ---------- storms ----------
 const cloudSvg = '<svg viewBox="0 0 24 16" aria-hidden="true"><path d="M6 15a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 18 5.5 4.8 4.8 0 0 1 18.5 15z"/></svg>';
 const storms = $("#storms");
@@ -1338,7 +1559,7 @@ function matches(f, q) {
 }
 function paint() {
   gRain.innerHTML = "";
-  const HL = state.hl, gH = svg.querySelector("#hlg") || el("g", { id: "hlg", "pointer-events": "none" });
+  const HL = state.hl, gH = svg.querySelector("#hlg") || el("g", { id: "hlg", class: "fan", "pointer-events": "none" });
   gH.innerHTML = "";
   D.families.forEach(f => {
     const L = leafEl[f.family_id];
@@ -1370,6 +1591,7 @@ function paint() {
     g.classList.toggle("dim", state.d !== d.lever_id && state.sel !== d.family_id && !!(state.risk || state.q));
   });
   gBranches.style.opacity = (state.risk || state.q || HL) ? 0.6 : 1;
+  drawOak();
 }
 
 // ---------- panel ----------
@@ -1733,6 +1955,7 @@ function paintCountry() {
     if (!x) { sizeBud(B, 1.8, B.col, true); return; }
     sizeBud(B, 2.2 + 4.3 * Math.sqrt(x.n / vmax), "var(--gold)", false);
   });
+  drawOak();
   drawSky();
 }
 // ---------- the sky: one storm cloud per risk ----------
@@ -1758,7 +1981,7 @@ function drawSky() {
   });
   const big = Math.max(1, ...clouds.map(c => c.n));
   clouds.forEach(c => {
-    c.t = Math.sqrt(c.n / big); c.rx = 40 + 50 * c.t; c.ry = 15 + 10 * c.t;
+    c.t = Math.sqrt(c.n / big); c.rx = 42 + 46 * c.t; c.ry = 17 + 9 * c.t;
     const w = c.r.toUpperCase().split(" "), cut = w.length > 2 ? Math.ceil(w.length / 2) : w.length;
     c.lines = cut < w.length ? [w.slice(0, cut).join(" "), w.slice(cut).join(" ")] : [w.join(" ")];
     c.half = Math.max(c.rx, Math.max(...c.lines.map(l => l.length)) * 3.4 + 8);
@@ -1774,12 +1997,19 @@ function drawSky() {
     el("title", {}, g).textContent = c.n
       ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk. Select it to light the families that answer it.`
       : `${c.r}: no response in view carries this risk`;
-    [[-0.45, 0.2, 0.62], [0.4, 0.25, 0.58], [0, -0.05, 0.82]].forEach(([dx, dy, k]) =>
-      el("ellipse", { cx: c.x + dx * c.rx, cy: cy + dy * c.ry, rx: c.rx * k, ry: c.ry * (k + 0.25), "fill-opacity": c.n ? (0.18 + 0.5 * c.t) * a : 0 }, g));
-    const tx = el("text", { x: c.x, y: cy + (c.lines.length > 1 ? -2 : 4), "text-anchor": "middle", opacity: dim ? 0.4 : 1 }, g);
+    // a cumulus: five bumps on a flat base, a shaded underside and lit tops; darker and bigger the more responses carry the risk
+    const q = c.n ? Math.round(16 + 50 * c.t) : 7, mix = v => `color-mix(in oklab, var(--storm) ${Math.max(3, Math.min(92, v))}%, var(--surface))`;
+    const gc = el("g", { class: "cl", opacity: a }, g), BUMP = [[-0.6, 0.0, 0.62], [-0.3, -0.42, 0.82], [0.08, -0.62, 1.0], [0.44, -0.3, 0.8], [0.7, 0.08, 0.55]];
+    const shape = (dx, dy, fill) => { BUMP.forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx + dx, cy: cy + by * c.ry + dy, r: br * c.ry, fill }, gc));
+      el("rect", { x: c.x - 0.92 * c.rx + dx, y: cy - 0.05 * c.ry + dy, width: 1.84 * c.rx, height: 0.85 * c.ry, rx: 0.42 * c.ry, fill }, gc); };
+    if (c.n) shape(2.5, 4.5, mix(q + 20));
+    shape(0, 0, mix(q));
+    if (c.n) { BUMP.slice(0, 4).forEach(([bx, by, br]) => el("circle", { cx: c.x + bx * c.rx - 0.2 * br * c.ry, cy: cy + by * c.ry - 0.24 * br * c.ry, r: br * c.ry * 0.62, fill: mix(q - 9) }, gc));
+      el("rect", { x: c.x - 0.8 * c.rx, y: cy + 0.5 * c.ry, width: 1.6 * c.rx, height: 0.3 * c.ry, rx: 0.15 * c.ry, fill: mix(q + 11) }, gc); }
+    const tx = el("text", { x: c.x, y: cy + 0.36 * c.ry + (c.lines.length > 1 ? -3 : 3), "text-anchor": "middle", opacity: dim ? 0.4 : 1 }, g);
     c.lines.forEach((l, i) => (el("tspan", { x: c.x, dy: i ? 12 : 0 }, tx).textContent = l));
-    if (c.n) el("text", { x: c.x, y: cy + c.ry + 4 + (c.lines.length > 1 ? 6 : 0), "text-anchor": "middle", class: "sn", opacity: dim ? 0.4 : 1 }, g).textContent = c.n.toLocaleString();
-    if (state.risk === c.r) el("ellipse", { cx: c.x, cy: cy + 2, rx: c.half + 6, ry: c.ry + 12, class: "ring" }, g);
+    if (c.n) el("text", { x: c.x, y: cy + 0.8 * c.ry + 15, "text-anchor": "middle", class: "sn", opacity: dim ? 0.4 : 1 }, g).textContent = c.n.toLocaleString();
+    if (state.risk === c.r) el("ellipse", { cx: c.x, cy: cy - 0.15 * c.ry, rx: c.half + 10, ry: 1.3 * c.ry + 14, class: "ring" }, g);
     g.addEventListener("click", () => setRisk(state.risk === c.r ? null : c.r));
     g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setRisk(state.risk === c.r ? null : c.r); } });
   });
@@ -3429,11 +3659,14 @@ addEventListener("load", () => { if (["#regional", "#audit"].includes(location.h
   document.addEventListener("keydown", e => { if (e.key === "Escape") show(false); });
   new MutationObserver(name).observe($(".modes"), { subtree: true, attributes: true, attributeFilter: ["aria-selected"] }); name(); }
 
-// tree options: levers on demand, standard branches on a tick (both remembered)
-{ const t = $("#tree"), lv = $("#t-lev"), st = $("#t-std");
+// tree options (remembered): standard branches on a tick; the fan of families and levers on a tick, with its levers
+{ const t = $("#tree"), lv = $("#t-lev"), st = $("#t-std"), fan = $("#t-fan");
   const get = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === "1"; } catch (e) { return d; } };
   const put = (k, v) => { try { localStorage.setItem(k, v ? "1" : "0"); } catch (e) {} };
-  lv.checked = get("gt-lev", false); st.checked = get("gt-std", true);
-  const set = () => { t.classList.toggle("show-lv", lv.checked); t.classList.toggle("no-std", !st.checked); put("gt-lev", lv.checked); put("gt-std", st.checked); };
-  lv.addEventListener("change", set); st.addEventListener("change", set); set(); }
+  lv.checked = get("gt-lev", false); st.checked = get("gt-std", true); fan.checked = get("gt-fan", false);
+  const set = () => { t.classList.toggle("show-fan", fan.checked); t.classList.toggle("show-lv", fan.checked && lv.checked); t.classList.toggle("no-std", !st.checked);
+    $("#t-lev-l").hidden = !fan.checked;
+    $("#t-hint").textContent = fan.checked ? "Select a family to open its levers" : "Foliage: responses in view, against the all-country tree in full bloom. Select a bough to read it.";
+    put("gt-lev", lv.checked); put("gt-std", st.checked); put("gt-fan", fan.checked); drawOak(); };
+  lv.addEventListener("change", set); st.addEventListener("change", set); fan.addEventListener("change", set); set(); }
 </script>
