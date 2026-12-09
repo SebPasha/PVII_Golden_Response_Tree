@@ -23,6 +23,14 @@ To redo the paid steps as well (gpt-5.4 through Azure, keys in `workflow/.env` a
 
     ./run_migration.sh pv2_data ../data/migration_out --paid
 
+`rescore_run.py` (9 Dec 2026) re-reads each country's latest national plan, response by response with up to three of
+its passages, on the concept note's four orientation levels and on five levels of how urgently the risk is described;
+its answers are saved in `run/rescore.csv`, which `regional.py` turns into the two index cards on the Regional tab.
+The run cost $5.66 in all (gpt-5.4; 6,475 answers, dry run $11). A response with no paragraph and no quote is left out. Eight
+countries have no paragraph files and are read from quotes alone; `--quote-check` measured that such readings run
+about 0.1 lower on both indices (`run/rescore_quote_check.csv`), so they keep their own value on the page but stay
+out of the region means.
+
 Each mapping run prices itself with a dry run first and stops at its `--max-cost`. Answers are
 cached, so a run that stops can be started again and pays only for what is missing. The paid runs of
 17 to 19 November 2026 cost about $93: national plans $17, sector plans $46.56, UNGA $2.63,
