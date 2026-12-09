@@ -127,8 +127,19 @@ header p { margin: 6px 0 0; color: var(--muted); max-width: 64ch }
 .storm text.sn { font-size: 9.5px; fill: var(--storm) }
 .storm .ring { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-dasharray: 2 4 }
 .storm:hover ellipse:not(.ring), .storm:focus-visible ellipse:not(.ring) { stroke: var(--gold); stroke-width: 1.2 }
-.sky-rain line { stroke: var(--storm); stroke-width: 1.1; stroke-dasharray: 4 6; stroke-linecap: round; pointer-events: none }
-@media (prefers-reduced-motion: no-preference) { @keyframes fall { to { stroke-dashoffset: -20 } } .sky-rain line { animation: fall 1.4s linear infinite } }
+/* the oak: wood, crown, lobed leaves; families are the words, levers open on demand */
+.limb { stroke: none }
+.crown circle { pointer-events: none }
+.leaf .lf { stroke-width: 1; stroke-linejoin: round }
+.leaf text { font-size: 12.5px; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round }
+.sel .lf { stroke: var(--gold) !important; stroke-width: 2.5 }
+.leaf:focus-visible .lf { stroke: var(--gold); stroke-width: 3 }
+#tree:not(.show-lv) .bud:not(.open), #tree:not(.show-lv) .glbl, #tree:not(.show-lv) .gnode, #tree:not(.show-lv) .splbl { display: none }
+#tree.no-std .gen, #tree.no-std .std { display: none }
+.topts { position: sticky; left: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; padding: 10px 14px 0; font-size: 13px }
+.topts label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap }
+.topts input { accent-color: var(--gold); margin: 0 }
+.topts .muted { font-size: 12px }
 
 /* outline */
 .outline { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; display: grid; gap: 10px }
@@ -835,7 +846,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <button type="button" class="mode" id="m-aud" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="lg">Timeline</span><span class="sh" aria-hidden="true">Timeline</span></button>
       <button type="button" class="mode" id="m-un" role="tab" aria-selected="false" hidden><span id="m-un-n" hidden></span></button>
     </div>
-    <details class="how"><summary>How to read the tree</summary><p>Storms are the risks that bring the rain; the tree is the response that gives shelter and fruit. Each storm cloud above the tree sits over the leaves whose responses carry that risk, sized by how many responses in view do, and rains on them; select a cloud to see the families the literature ties to it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
+    <details class="how"><summary>How to read the tree</summary><p>Storms are the risks; the tree is the response that gives shelter and fruit. Each storm cloud above the tree is sized by how many responses in view carry that risk; select one to light the families that answer it. Economy grows on the left, people in the middle, governance on the right. Under each RHDR subpillar (its code at the fork) the twigs are the framework families, each from a published framework, named at their fork; the leaves are our families, sized by the responses on them; the buds along each twig are the levers, what a government does, gold where responses sit. The dashed branch beside each pillar holds the responses that fit no family.</p></details>
     <div class="counts" id="counts" hidden></div>
     <button type="button" id="install" hidden>Install the app</button>
   </header>
@@ -871,7 +882,7 @@ header #install { grid-column: 3; grid-row: 1; justify-self: end }
       <div class="zw"><div class="zbox"><svg id="forest" role="img"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
       <details class="fk"><summary>How to read the plant</summary><div class="fkey" id="fkey"></div></details>
     </section>
-    <div class="canvas"><div class="zbox"><svg id="tree" viewBox="0 -210 1400 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
+    <div class="canvas"><div class="topts"><label><input type="checkbox" id="t-lev"> Show levers</label><label><input type="checkbox" id="t-std" checked> Standard branches</label><span class="muted">Select a family to open its levers</span></div><div class="zbox"><svg id="tree" viewBox="-70 -210 1540 1260" role="img" aria-label="Mother tree v4 canopy"></svg></div><div class="zctl"><button type="button" data-zm="-1" aria-label="Zoom out">−</button><button type="button" class="fit" data-zm="0" aria-label="Fit to screen">Fit</button><button type="button" data-zm="1" aria-label="Zoom in">+</button></div></div>
     </div>
     <div class="side" id="side">
       <button type="button" class="sheet-h" id="sheet-h" aria-expanded="false" aria-controls="side"><span id="sheet-t">Selection</span><b id="sheet-b">Open</b></button>
@@ -1013,6 +1024,7 @@ ORDER.forEach(([pc, sps], pi) => {
 });
 const span = u - 1;
 const ang = {};
+const HPC0 = Object.fromEntries(Object.entries(HOLD).map(([p, h]) => [h, p]));
 slots.forEach(s => ang[s.fid] = A0 + (A1 - A0) * s.u / span);
 const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
 const gAng = {}, sAng = {}, pAng = {};
@@ -1042,6 +1054,24 @@ function branch(r0, a0, r1, a1, w, col, parent) {
   const [p0, p1, p2, p3] = geom(r0, a0, r1, a1);
   return el("path", { d: `M${p0} C${p1} ${p2} ${p3}`, class: "br", stroke: col, "stroke-width": w }, parent);
 }
+// a tapered limb: a filled shape that narrows from w0 to w1 along the curve
+function limb(r0, a0, r1, a1, w0, w1, fill, parent) {
+  const P = geom(r0, a0, r1, a1), A = [], B = [];
+  for (let i = 0; i <= 20; i++) {
+    const t = i / 20, b = bez(P, t), w = (w0 + (w1 - w0) * Math.pow(t, 0.7)) / 2;
+    A.push(`${(b.x + b.nx * w).toFixed(1)},${(b.y + b.ny * w).toFixed(1)}`); B.push(`${(b.x - b.nx * w).toFixed(1)},${(b.y - b.ny * w).toFixed(1)}`);
+  }
+  return el("path", { d: `M${A.join("L")}L${B.reverse().join("L")}Z`, class: "limb", fill }, parent);
+}
+// an oak leaf, lobed, from its stalk at the origin along +x, 2·rx long
+function oakLeaf(rx) {
+  const n = 30, A = [], B = [];
+  for (let i = 0; i <= n; i++) {
+    const t = i / n, w = rx * 0.6 * Math.sin(Math.PI * Math.pow(t, 0.85)) * (1 + 0.16 * Math.cos(t * Math.PI * 6)), x = 2 * rx * t;
+    A.push(`${x.toFixed(1)},${(-w).toFixed(1)}`); B.push(`${x.toFixed(1)},${w.toFixed(1)}`);
+  }
+  return `M${A.join("L")}L${B.reverse().join("L")}Z`;
+}
 function bez(P4, t) {
   const s = 1 - t, k = [s * s * s, 3 * s * s * t, 3 * s * t * t, t * t * t];
   const d = [-3 * s * s, 3 * s * s - 6 * s * t, 6 * s * t - 3 * t * t, 3 * t * t];
@@ -1053,10 +1083,17 @@ function bez(P4, t) {
 
 const gSky = el("g", { class: "sky" });
 
-// ground and trunk
-el("path", { d: `M${CX - 330},962 Q${CX},944 ${CX + 330},962`, fill: "none", stroke: "var(--line)", "stroke-width": 2 });
-el("path", { d: `M${CX - 34},962 C${CX - 18},880 ${CX - 14},780 ${CX - 8},${CY} L${CX + 8},${CY} C${CX + 14},780 ${CX + 18},880 ${CX + 34},962 Z`, fill: "var(--bark)" });
-[[-1, 70], [1, 70], [-1, 120], [1, 120]].forEach(([s, d]) => el("path", { d: `M${CX + s * 20},955 Q${CX + s * d * 0.6},968 ${CX + s * d},975`, fill: "none", stroke: "var(--bark)", "stroke-width": 3, "stroke-linecap": "round" }));
+// ground, crown and trunk: a broad oak
+el("ellipse", { cx: CX, cy: 966, rx: 430, ry: 20, fill: "var(--bark)", opacity: 0.1 });
+el("path", { d: `M${CX - 420},966 Q${CX},950 ${CX + 420},966`, fill: "none", stroke: "var(--line)", "stroke-width": 2 });
+el("defs", {}).innerHTML = '<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>';
+const gCrown = el("g", { class: "crown", filter: "url(#soft)" });
+el("path", { d: `M${CX - 96},966 C${CX - 60},952 ${CX - 44},925 ${CX - 46},880 C${CX - 50},830 ${CX - 34},790 ${CX - 38},750 C${CX - 40},${CY + 10} ${CX - 30},${CY - 12} ${CX - 14},${CY - 22} L${CX + 14},${CY - 22} C${CX + 30},${CY - 12} ${CX + 42},${CY + 10} ${CX + 40},750 C${CX + 36},790 ${CX + 52},830 ${CX + 48},880 C${CX + 46},925 ${CX + 62},952 ${CX + 96},966 Z`, fill: "var(--bark)" });
+[[-1, 150, 978], [1, 150, 978], [-1, 210, 970], [1, 205, 972], [-1, 100, 986], [1, 95, 988]].forEach(([sd, d, y]) => {
+  const x0 = CX + sd * 40, x1 = CX + sd * d;
+  el("path", { d: `M${x0},950 Q${CX + sd * d * 0.55},${y - 8} ${x1},${y} Q${CX + sd * d * 0.55},${y - 2} ${x0},962 Z`, fill: "var(--bark)" });
+});
+[[-22, 0.5], [-8, 0.35], [10, 0.45], [24, 0.3]].forEach(([dx, o]) => el("path", { d: `M${CX + dx * 1.6},955 C${CX + dx * 1.2},890 ${CX + dx * 1.4},820 ${CX + dx * 0.9},${CY + 20}`, fill: "none", stroke: "#000", "stroke-opacity": o * 0.25, "stroke-width": 2, "stroke-linecap": "round" }));
 
 const gBranches = el("g", {});
 const gNodes = el("g", {});
@@ -1068,17 +1105,20 @@ const twig = {};
 ORDER.forEach(([pc, sps]) => {
   const col = PCOL[pc];
   const nl = sps.reduce((n, s) => n + lvOfSub(s), 0);
-  branch(0, 90, R_P, pAng[pc], 2 + Math.sqrt(nl) * 1.1, col, gBranches).setAttribute("stroke", "var(--bark)");
+  const wP = 30 + Math.sqrt(nl) * 1.3;
+  limb(0, 90, R_P, pAng[pc], wP, wP * 0.62, "var(--bark)", gBranches);
   sps.forEach(sc => {
-    branch(R_P, pAng[pc], R_S, sAng[sc], 1.5 + Math.sqrt(lvOfSub(sc)) * 0.95, col, gBranches);
+    const wS = 9 + Math.sqrt(lvOfSub(sc)) * 1.5;
+    limb(R_P, pAng[pc], R_S, sAng[sc], wS * 1.25, wS * 0.6, "var(--bark)", gBranches);
     D.groups.filter(g => g.subpillar_code === sc).forEach(g => {
-      branch(R_S, sAng[sc], R_G, gAng[g.group_id], 1 + Math.sqrt(lvOfGroup(g)) * 0.65, lvOfGroup(g) ? col : "var(--muted)", gBranches);
+      const wG = 3 + Math.sqrt(lvOfGroup(g)) * 0.95;
+      limb(R_S, sAng[sc], R_G, gAng[g.group_id], wG * 1.3, wG * 0.55, "var(--bark)", gBranches).setAttribute("opacity", lvOfGroup(g) ? 0.95 : 0.45);
       g.family_ids.forEach(fid => {
-        branch(R_G, gAng[g.group_id], R_L, ang[fid], 0.8 + Math.sqrt(nLv(F[fid])) * 0.42, nLv(F[fid]) ? col : "var(--muted)", gBranches);
+        limb(R_G, gAng[g.group_id], R_L, ang[fid], 1.6 + Math.sqrt(nLv(F[fid])) * 0.55, 0.9, nLv(F[fid]) ? col : "var(--muted)", gBranches).setAttribute("opacity", 0.8);
         twig[fid] = geom(R_G, gAng[g.group_id], R_L, ang[fid]);
       });
       const [gx, gy] = pol(R_G, gAng[g.group_id]);
-      const n = el("circle", { cx: gx, cy: gy, r: 4.5, fill: "var(--surface)", stroke: lvOfGroup(g) ? col : "var(--muted)", "stroke-width": 2, class: "node", tabindex: 0, "data-g": g.group_id }, gNodes);
+      const n = el("circle", { cx: gx, cy: gy, r: 4.5, fill: "var(--surface)", stroke: lvOfGroup(g) ? col : "var(--muted)", "stroke-width": 2, class: "node gnode", tabindex: 0, "data-g": g.group_id }, gNodes);
       el("title", {}, n).textContent = `Framework family ${g.group}: ${g.family_ids.length} families, ${lvOfGroup(g)} levers. Basis: ${g.basis}`;
       {
         const a = gAng[g.group_id], flip = a > 90 || a < -90, [tx, ty] = pol(R_G - 9, a);
@@ -1091,7 +1131,7 @@ ORDER.forEach(([pc, sps]) => {
       n.addEventListener("keydown", e => { if (e.key === "Enter") show({ g: g.group_id }); });
     });
     const [sx, sy] = pol(R_S, sAng[sc]);
-    const sn = el("g", { class: "node", tabindex: 0 }, gNodes);
+    const sn = el("g", { class: "node splbl", tabindex: 0 }, gNodes);
     el("circle", { cx: sx, cy: sy, r: 7, fill: col }, sn);
     const [lx, ly] = pol(R_S - 26, sAng[sc]);
     const t = el("text", { x: lx, y: ly + 4, "text-anchor": "middle", class: "splbl" }, sn); t.textContent = sc;
@@ -1099,7 +1139,7 @@ ORDER.forEach(([pc, sps]) => {
     sn.addEventListener("click", () => show({ s: sc }));
     sn.addEventListener("keydown", e => { if (e.key === "Enter") show({ s: sc }); });
   });
-  branch(R_P, pAng[pc], R_L, ang[HOLD[pc]], 1.6, col, gBranches).setAttribute("stroke-dasharray", "5 4");
+  { const b = branch(R_P, pAng[pc], R_L, ang[HOLD[pc]], 1.6, "var(--bark)", gBranches); b.setAttribute("stroke-dasharray", "5 4"); b.classList.add("std"); }
   const lxp = pc === "PFA" ? CX : pc === "SMG" ? CX - 310 : CX + 310;
   const lyp = 1000;
   const pg = el("g", { class: "node", tabindex: 0 }, gNodes);
@@ -1109,6 +1149,25 @@ ORDER.forEach(([pc, sps]) => {
   pg.addEventListener("keydown", e => { if (e.key === "Enter") show({ p: pc }); });
 });
 
+// the crown: soft foliage masses behind the leaves, tinted by pillar
+{ let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) - 1) / 2147483646;
+  for (let a = A0 + 2; a >= A1 - 2; a -= 2.5) for (let j = 0; j < 2; j++) {
+    const [x, y] = pol(R_S + rnd() * (R_L - R_S + 10), a + (rnd() - 0.5) * 3);
+    el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (38 + rnd() * 30).toFixed(1), fill: "#7f9a52", "fill-opacity": 0.07 }, gCrown);
+  }
+  slots.forEach(sl => {
+    const pc = HPC0[sl.fid] || SP[F[sl.fid].subpillar_code].pillar, a = ang[sl.fid];
+    for (let j = 0; j < 4; j++) {
+      const [x, y] = pol(R_G + rnd() * (R_L - R_G + 10), a + (rnd() - 0.5) * 4);
+      el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (34 + rnd() * 30).toFixed(1), fill: PCOL[pc], "fill-opacity": 0.09 }, gCrown);
+    }
+    for (let j = 0; j < 2; j++) {
+      const [x, y] = pol(R_S + rnd() * (R_G - R_S), a + (rnd() - 0.5) * 5);
+      el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (40 + rnd() * 36).toFixed(1), fill: PCOL[pc], "fill-opacity": 0.06 }, gCrown);
+    }
+  });
+}
+
 // leaves (families)
 const leafEl = {};
 D.families.forEach(f => {
@@ -1117,7 +1176,8 @@ D.families.forEach(f => {
   const rx = 6 + Math.sqrt(n) * 3.1, ry = rx * 0.5;
   const [x, y] = pol(R_L + rx, a);
   const g = el("g", { class: "leaf" + (n ? "" : " dead"), tabindex: 0, "data-f": f.family_id }, gLeaves);
-  const e = el("ellipse", { cx: x, cy: y, rx, ry, transform: `rotate(${-a} ${x} ${y})`, fill: col, "fill-opacity": 0.82, stroke: col }, g);
+  const [sx0, sy0] = pol(R_L, a);
+  const e = el("path", { class: "lf", d: oakLeaf(rx), transform: `translate(${sx0} ${sy0}) rotate(${-a})`, fill: col, "fill-opacity": 0.78, stroke: col }, g);
   const flip = a > 90 || a < -90;
   const [tx, ty] = pol(R_L + 2 * rx + 7, a);
   const name = f.family.length > 44 ? f.family.slice(0, 42) + "…" : f.family;
@@ -1161,8 +1221,9 @@ const genEl = {};
 ORDER.forEach(([pc]) => {
   const id = HOLD[pc], a = ang[id], col = PCOL[pc], rx = 8;
   const [x, y] = pol(R_L + rx, a);
-  const g = el("g", { class: "leaf gen", tabindex: 0, "data-h": id }, gLeaves);
-  const e = el("ellipse", { cx: x, cy: y, rx, ry: rx * 0.5, transform: `rotate(${-a} ${x} ${y})`, fill: col, "fill-opacity": 0.82, stroke: col }, g);
+  const g = el("g", { class: "leaf gen std", tabindex: 0, "data-h": id }, gLeaves);
+  const [sx0, sy0] = pol(R_L, a);
+  const e = el("path", { class: "lf", d: oakLeaf(rx), transform: `translate(${sx0} ${sy0}) rotate(${-a})`, fill: col, "fill-opacity": 0.78, stroke: col }, g);
   const flip = a > 90 || a < -90;
   const [tx, ty] = pol(R_L + 2 * rx + 7, a);
   const t = el("text", { x: tx, y: ty, dy: "0.35em", "text-anchor": flip ? "end" : "start", transform: `rotate(${flip ? 180 - a : -a} ${tx} ${ty})` }, g);
@@ -1174,10 +1235,10 @@ ORDER.forEach(([pc]) => {
 });
 const gFruit = el("g", { "pointer-events": "none" });
 function sizeLeaf(L, rx, label, hollow) {
-  const [x, y] = pol(R_L + rx, L.a);
-  L.e.setAttribute("cx", x); L.e.setAttribute("cy", y); L.e.setAttribute("rx", rx); L.e.setAttribute("ry", rx * 0.5);
-  L.e.setAttribute("transform", `rotate(${-L.a} ${x} ${y})`);
-  L.e.setAttribute("fill-opacity", hollow ? 0 : 0.82);
+  const [x, y] = pol(R_L + rx, L.a), [sx0, sy0] = pol(R_L, L.a);
+  L.e.setAttribute("d", oakLeaf(rx));
+  L.e.setAttribute("transform", `translate(${sx0} ${sy0}) rotate(${-L.a})`);
+  L.e.setAttribute("fill-opacity", hollow ? 0 : 0.78);
   L.e.setAttribute("stroke-dasharray", hollow ? "2 2" : "");
   const [tx, ty] = pol(R_L + 2 * rx + 7, L.a);
   L.t.setAttribute("x", tx); L.t.setAttribute("y", ty);
@@ -1255,14 +1316,8 @@ function paint() {
       if (HL && HL.has(lid)) el("circle", { class: "hlring", cx: B.x, cy: B.y, r: 9 }, gH);
       B.g.classList.toggle("dim", !lon && !selF);
       B.g.classList.toggle("on", state.lv === lid);
+      B.g.classList.toggle("open", selF);
     });
-    if (kind) {
-      const rg = el("g", { class: "rain" + (kind === "cond" ? " cond" : "") }, gRain);
-      for (let i = -1; i <= 1; i++) {
-        const [x0, y0] = pol(R_L + L.rx + i * 6, L.a + i * 0.6);
-        el("line", { x1: x0 - 3, y1: y0 - 26, x2: x0 + 1, y2: y0 - 12 }, rg);
-      }
-    }
   });
   Object.keys(genEl).forEach(id => {
     const L = genEl[id];
@@ -1274,7 +1329,7 @@ function paint() {
     g.classList.toggle("on", state.d === d.lever_id);
     g.classList.toggle("dim", state.d !== d.lever_id && state.sel !== d.family_id && !!(state.risk || state.q));
   });
-  gBranches.style.opacity = (state.risk || state.q || HL) ? 0.45 : 1;
+  gBranches.style.opacity = (state.risk || state.q || HL) ? 0.6 : 1;
 }
 
 // ---------- panel ----------
@@ -1362,7 +1417,7 @@ function show(o) {
     const direct = D.families.filter(f => riskKind(f, r) === "direct"), cond = D.families.filter(f => riskKind(f, r) === "cond");
     const lvs = D.levers.filter(v => (v.risks || []).includes(r)).map(v => v.lever_id);
     h = `<div class="sect"><div class="eyebrow">Storm</div><h2>${esc(r)}</h2></div>
-      <p class="muted">Leaves with rain are the families the literature links to this risk. Dashed rain: the link holds only under conditions.</p>
+      <p class="muted">The leaves left lit are the families the literature links to this risk.</p>
       <div class="sect"><div class="eyebrow">Families tagged (${direct.length})</div>${familyList(direct.map(f => f.family_id))}</div>
       ${cond.length ? `<div class="sect"><div class="eyebrow">Conditional (${cond.length})</div>${familyList(cond.map(f => f.family_id))}</div>` : ""}
       <div class="sect"><div class="eyebrow">Levers it is tagged on (${lvs.length})</div>${leverList(lvs)}</div>`;
@@ -1384,7 +1439,7 @@ function show(o) {
         <div><span class="sw" style="background:var(--gov)"></span>Making Change Happen: governance, the 12 Future-Ready Governance dimensions grouped in four subpillars</div>
         <div><span class="sw" style="background:var(--muted);width:7px;height:7px"></span>A lever: hover a bud for its joins-when and joins-not tests</div>
       </div>
-      <p class="muted">Select a storm to see where its rain falls. Select a leaf to read the family and its levers; select a bud to read the lever, its tests and its evidence.</p>
+      <p class="muted">Select a storm to light the families that answer it. Select a leaf to read the family and open its levers; select a lever to read its tests and its evidence.</p>
       <div class="sect"><div class="eyebrow">Standard branches</div><p class="muted">${D.holding.map(x => esc(x.name)).join(" · ")}</p></div>`;
   }
   if (CM && o.v) h = h.replace("<!--CTRY-->", countryLever(o.v));
@@ -2046,11 +2101,11 @@ function paintCountry() {
   D.families.forEach(f => {
     const L = leafEl[f.family_id], x = fam[f.family_id], n = x ? x.n : 0;
     if (!nLv(f)) { sizeLeaf(L, 5, short(L.name, 44), false); return; }
-    sizeLeaf(L, n ? 5 + 17 * Math.sqrt(n / max) : 4, short(L.name, n ? 38 : 44) + (n ? `  ${n.toLocaleString()}` : ""), !n);
+    sizeLeaf(L, n ? 6 + 18 * Math.sqrt(n / max) : 4, short(L.name, 44), !n);
   });
   Object.keys(genEl).forEach(id => {
     const L = genEl[id], n = gen[id] || 0;
-    sizeLeaf(L, n ? 5 + 17 * Math.sqrt(n / max) : 4, L.name + (n ? `  ${n.toLocaleString()}` : ""), !n);
+    sizeLeaf(L, n ? 6 + 18 * Math.sqrt(n / max) : 4, L.name, !n);
   });
   D.levers.forEach(v => {
     const B = budEl[v.lever_id], x = lev[v.lever_id];
@@ -2096,17 +2151,8 @@ function drawSky() {
     const g = el("g", { class: "storm" + (c.n ? "" : " calm"), tabindex: 0, role: "button", "aria-pressed": String(state.risk === c.r),
       "aria-label": `${c.r}: ${c.n.toLocaleString()} responses in view` }, gSky);
     el("title", {}, g).textContent = c.n
-      ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk; rain falls on the ${c.on.length === 1 ? "leaf" : c.on.length + " leaves"} carrying most of them`
+      ? `${c.r}: ${c.n.toLocaleString()} responses in view carry this risk. Select it to light the families that answer it.`
       : `${c.r}: no response in view carries this risk`;
-    const rain = el("g", { class: "sky-rain", opacity: a }, g), vmax = Math.max(1, ...c.on.map(([, v]) => v));
-    c.on.forEach(([k, v]) => {
-      const L = at(k), m = Math.max(1, Math.round((1 + 2 * c.t) * v / vmax));
-      for (let j = 0; j < m; j++) {
-        const x0 = c.x + (rnd() - 0.5) * c.rx * 1.3, y0 = cy + c.ry * 0.7, tx = L.x + (rnd() - 0.5) * 10, ty = L.y;
-        const f = (0.22 + 0.3 * c.t) * (0.7 + 0.3 * rnd());
-        el("line", { x1: x0, y1: y0, x2: x0 + (tx - x0) * f, y2: y0 + (ty - y0) * f, "stroke-opacity": 0.2 + 0.45 * c.t }, rain);
-      }
-    });
     [[-0.45, 0.2, 0.62], [0.4, 0.25, 0.58], [0, -0.05, 0.82]].forEach(([dx, dy, k]) =>
       el("ellipse", { cx: c.x + dx * c.rx, cy: cy + dy * c.ry, rx: c.rx * k, ry: c.ry * (k + 0.25), "fill-opacity": c.n ? (0.18 + 0.5 * c.t) * a : 0 }, g));
     const tx = el("text", { x: c.x, y: cy + (c.lines.length > 1 ? -2 : 4), "text-anchor": "middle", opacity: dim ? 0.4 : 1 }, g);
@@ -3471,4 +3517,12 @@ addEventListener("load", () => { if (["#regional", "#audit"].includes(location.h
   document.addEventListener("click", e => { if (!e.target.closest("#modes, #menu-btn")) show(false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") show(false); });
   new MutationObserver(name).observe($(".modes"), { subtree: true, attributes: true, attributeFilter: ["aria-selected"] }); name(); }
+
+// tree options: levers on demand, standard branches on a tick (both remembered)
+{ const t = $("#tree"), lv = $("#t-lev"), st = $("#t-std");
+  const get = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === "1"; } catch (e) { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, v ? "1" : "0"); } catch (e) {} };
+  lv.checked = get("gt-lev", false); st.checked = get("gt-std", true);
+  const set = () => { t.classList.toggle("show-lv", lv.checked); t.classList.toggle("no-std", !st.checked); put("gt-lev", lv.checked); put("gt-std", st.checked); };
+  lv.addEventListener("change", set); st.addEventListener("change", set); set(); }
 </script>
