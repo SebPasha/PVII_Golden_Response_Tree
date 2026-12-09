@@ -1,0 +1,6883 @@
+{
+ "plan": "philippines_ndp_2023-2028",
+ "country": "Philippines",
+ "slug": "philippines",
+ "title": "Philippine Development Plan 2023-2028",
+ "region": "South-East Asia",
+ "period": "2023-2028",
+ "doc_type": "ndp",
+ "strategies": 235,
+ "mentions": 1711,
+ "on_a_lever": 194,
+ "objectives": {
+  "Governance": 57,
+  "Growth": 83,
+  "Wellbeing": 80,
+  "Not placed": 15
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "chains": [
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 101,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s80",
+     "name": "Advance innovation governance, startup support, and science and technology ecosystems",
+     "mentions": 49,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s10",
+     "name": "Strengthen ease of doing business and regulatory burden reduction",
+     "mentions": 22,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Procurement reform (Organisation)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s35",
+     "name": "Expand startup, MSME, and innovation financing and business support",
+     "mentions": 18,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s36",
+     "name": "MSME development, training, and access to finance",
+     "mentions": 8,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s152",
+     "name": "Strengthen energy project permitting and online investment facilitation",
+     "mentions": 2,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Information system or platform (Information)",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s169",
+     "name": "Countryside enterprise incentives and local business development",
+     "mentions": 1,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s233",
+     "name": "MSME product development and local enterprise stimulus",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     67
+    ],
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     25
+    ],
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     49
+    ],
+    [
+     "Pandemics",
+     30
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     67
+    ],
+    [
+     "Procurement reform (Organisation)",
+     22
+    ],
+    [
+     "Training programme (Organisation)",
+     8
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ],
+    [
+     "Subsidy (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     67
+    ],
+    [
+     "Organisation",
+     30
+    ],
+    [
+     "Information",
+     2
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     22
+    ],
+    [
+     "Startups and innovators",
+     18
+    ],
+    [
+     "MSMEs",
+     10
+    ],
+    [
+     "Investors",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.02,
+    "2024": 1.23
+   },
+   "share": 0.059
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 84,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s86",
+     "name": "Strengthen cultural governance, legislation, and coordination across national and local institutions",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s44",
+     "name": "Promote sustainable finance, natural capital accounting, and sustainable consumption and production",
+     "mentions": 15,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s106",
+     "name": "Strengthen defense, diplomacy, and national security posture",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s134",
+     "name": "Strengthen digital promotion and protection systems for creative and cultural content",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Creative and cultural sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s217",
+     "name": "Advance rules-based diplomacy and regional security partnerships",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s161",
+     "name": "Strengthen consumer protection, product safety, and complaint redress systems",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Consumers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s218",
+     "name": "Strengthen maritime security, surveillance, and sovereignty enforcement",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s64",
+     "name": "Advance indigenous energy development and petroleum exploration",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Petroleum exploration programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s145",
+     "name": "Human rights protection and rights-based security governance",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s146",
+     "name": "Defense industry development and export promotion",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Tax incentive (Money)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s210",
+     "name": "Infrastructure asset management and maintenance",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Asset management system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s188",
+     "name": "Promote one-town-one-product upgrading and regional enterprise development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s212",
+     "name": "Underground utility corridor development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s221",
+     "name": "Review indigenous peoples' jurisdiction in ancestral domain justice",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Legal review (Information)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s228",
+     "name": "National peace and security strategy implementation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     15
+    ],
+    [
+     "Biodiversity Loss",
+     15
+    ],
+    [
+     "Resource and Energy Pressures",
+     15
+    ],
+    [
+     "Technological Change",
+     13
+    ],
+    [
+     "Democratic Backsliding",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     21
+    ],
+    [
+     "Law or regulation",
+     17
+    ],
+    [
+     "Plan or strategy (Information)",
+     15
+    ],
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     30
+    ],
+    [
+     "Authority",
+     29
+    ],
+    [
+     "unclassed",
+     17
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     26
+    ],
+    [
+     "Consumers",
+     4
+    ],
+    [
+     "Armed forces and security sector",
+     3
+    ],
+    [
+     "Firms and enterprises",
+     2
+    ],
+    [
+     "Indigenous peoples",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.049
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 75,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s42",
+     "name": "Strengthen law enforcement, policing, and public safety services",
+     "mentions": 24,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s219",
+     "name": "Expand rehabilitation, family contact, release, and reintegration support for persons deprived of liberty",
+     "mentions": 15,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Public service delivery programme (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s83",
+     "name": "Expand alternative and community-based dispute resolution for faster local justice",
+     "mentions": 13,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s84",
+     "name": "Expand legal aid, victim support, and rights-based justice services for vulnerable groups",
+     "mentions": 10,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Legal aid service (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s11",
+     "name": "Expand judicial capacity and decongest penal facilities",
+     "mentions": 9,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Public service delivery programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s222",
+     "name": "Community-based rehabilitation and reintegration for drug offenders and former detainees",
+     "mentions": 3,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Rehabilitation programme (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s116",
+     "name": "Justice system modernization, decongestion, and access to justice",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     27
+    ],
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     24
+    ],
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     23
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     34
+    ],
+    [
+     "Democratic Backsliding",
+     33
+    ],
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Public service delivery programme (Organisation)",
+     24
+    ],
+    [
+     "Facility or network built (Organisation)",
+     13
+    ],
+    [
+     "Legal aid service (Organisation)",
+     10
+    ],
+    [
+     "Rehabilitation programme (Organisation)",
+     3
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     50
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     18
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.85,
+    "2024": 0.2
+   },
+   "share": 0.044
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 72,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s55",
+     "name": "Expand technical and vocational education and training aligned with labor market needs",
+     "mentions": 28,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "TVET learners and apprentices",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s95",
+     "name": "TVET quality assurance and standards modernization",
+     "mentions": 22,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s56",
+     "name": "Develop innovation-oriented skills, talent, and workforce readiness for priority industries",
+     "mentions": 11,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Priority and productive sectors",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s96",
+     "name": "Work-based training and apprenticeship modernization",
+     "mentions": 7,
+     "lever": "Apprenticeships, dual systems, internships, cooperative education",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s174",
+     "name": "Human capital system harmonization and qualifications framework reform",
+     "mentions": 3,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Qualifications framework (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s168",
+     "name": "Alternative and parallel learning recognition systems",
+     "mentions": 1,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Alternative learning programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     39
+    ],
+    [
+     "LV-061 Qualification frameworks, skills certification, occupational standards",
+     26
+    ],
+    [
+     "LV-060 Apprenticeships, dual systems, internships, cooperative education",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     61
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     46
+    ],
+    [
+     "Qualifications framework (Authority)",
+     3
+    ],
+    [
+     "Alternative learning programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     47
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "TVET learners and apprentices",
+     28
+    ],
+    [
+     "Priority and productive sectors",
+     11
+    ],
+    [
+     "Students",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.82
+   },
+   "share": 0.042
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 71,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s37",
+     "name": "Expand trade agreements, market diversification, and export promotion",
+     "mentions": 25,
+     "lever": "",
+     "instrument": "Trade agreement",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s26",
+     "name": "Upgrade maritime, aviation, and logistics infrastructure for resilient supply chains",
+     "mentions": 20,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s38",
+     "name": "Develop national quality infrastructure and standards systems for industrial competitiveness",
+     "mentions": 17,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s29",
+     "name": "Modernize customs, ports, and trade logistics systems",
+     "mentions": 9,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     20
+    ],
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     17
+    ],
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     25
+    ],
+    [
+     "Technological Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Trade agreement",
+     25
+    ],
+    [
+     "Facility or network built",
+     20
+    ],
+    [
+     "Standards",
+     17
+    ],
+    [
+     "Law or regulation (Authority)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     62
+    ],
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     20
+    ],
+    [
+     "Trade and commerce sector",
+     9
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.19
+   },
+   "share": 0.041
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 63,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s103",
+     "name": "Promote competition policy, enforcement, and pro-competitive regulation",
+     "mentions": 51,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s34",
+     "name": "Improve the business environment through investment and regulatory reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Regulatory reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s204",
+     "name": "Separate regulatory and proprietary functions in government-owned corporations and strengthen internal audit",
+     "mentions": 4,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s208",
+     "name": "Government asset privatization and disposition",
+     "mentions": 2,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Privatization programme (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s167",
+     "name": "Improve commercial dispute resolution and contract enforcement",
+     "mentions": 1,
+     "lever": "Commercial courts, contract enforcement, dispute settlement",
+     "instrument": "Court reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     51
+    ],
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     6
+    ],
+    [
+     "LV-166 Commercial courts, contract enforcement, dispute settlement",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     51
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     51
+    ],
+    [
+     "Regulatory reform (Authority)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Privatization programme (Organisation)",
+     2
+    ],
+    [
+     "Court reform (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     51
+    ],
+    [
+     "Authority",
+     9
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     51
+    ],
+    [
+     "State-owned enterprises",
+     4
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.037
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 63,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s54",
+     "name": "Basic education quality reform and curriculum modernization",
+     "mentions": 30,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "School improvement programme (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s143",
+     "name": "Expand affordable, resilient, and inclusive housing finance and subsidies",
+     "mentions": 12,
+     "lever": "Scholarships, fee abolition, stipends and student loans",
+     "instrument": "Subsidy",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s57",
+     "name": "Higher education and local training program alignment with emerging skills",
+     "mentions": 7,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Roadmap or strategy (Information)",
+     "target": "Universities and higher education institutions",
+     "risks": [
+      "Technological Change",
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s112",
+     "name": "School infrastructure completion and resilient education facilities upgrading",
+     "mentions": 7,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s60",
+     "name": "Civic, disaster, and reserve training integration in education",
+     "mentions": 3,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum requirement (Authority)",
+     "target": "Students",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s159",
+     "name": "Integrate arts, culture, and creative skills into education and technical training pathways",
+     "mentions": 3,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s94",
+     "name": "Early childhood care and development quality strengthening",
+     "mentions": 1,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Public service delivery programme (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     36
+    ],
+    [
+     "LV-056 Scholarships, fee abolition, stipends and student loans",
+     12
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     7
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     7
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     30
+    ],
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Technological Change",
+     7
+    ],
+    [
+     "Shifts in Globalisation",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "School improvement programme (Organisation)",
+     30
+    ],
+    [
+     "Subsidy",
+     12
+    ],
+    [
+     "Roadmap or strategy (Information)",
+     7
+    ],
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Curriculum requirement (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     31
+    ],
+    [
+     "unclassed",
+     19
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     36
+    ],
+    [
+     "Universities and higher education institutions",
+     7
+    ],
+    [
+     "Schools",
+     7
+    ],
+    [
+     "Children",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.16,
+    "2024": 0.76
+   },
+   "share": 0.037
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 59,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s155",
+     "name": "Advance Industry 4.0 adoption, AI capability, and firm digital readiness",
+     "mentions": 10,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change",
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s88",
+     "name": "Strengthen agricultural research, technology development, and commercialization",
+     "mentions": 8,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Research funding (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s157",
+     "name": "Build STI infrastructure, laboratories, and regional research capacity",
+     "mentions": 8,
+     "lever": "R&D funding, public and private",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s39",
+     "name": "Technology upgrading, innovation facilities, and shared services for MSMEs",
+     "mentions": 7,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s156",
+     "name": "Promote technology transfer, commercialization, and public uptake of innovation outputs",
+     "mentions": 7,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Technology commercialization programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s190",
+     "name": "Strengthen industrial research, science-for-change, and technology adoption support",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s179",
+     "name": "Advance food technology, fortification, and nutritious product innovation",
+     "mentions": 4,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s158",
+     "name": "Health research, innovation, and health impact assessment",
+     "mentions": 3,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research capacity building (Information)",
+     "target": "Researchers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s12",
+     "name": "Support vaccine research, trials, and clinical evaluation",
+     "mentions": 2,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "Researchers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s59",
+     "name": "Science, technology, and innovation capacity development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Research and innovation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s166",
+     "name": "Education stakeholder and industry partnership strengthening",
+     "mentions": 1,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Stakeholders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s220",
+     "name": "Optimize space science and technology applications for national development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-114 R&D funding, public and private",
+     17
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     17
+    ],
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     8
+    ],
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Technological Change",
+     18
+    ],
+    [
+     "Shifts in Globalisation",
+     17
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ],
+    [
+     "Resource and Energy Pressures",
+     8
+    ],
+    [
+     "Pandemics",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     21
+    ],
+    [
+     "Plan or strategy (Information)",
+     10
+    ],
+    [
+     "Facility or network built",
+     8
+    ],
+    [
+     "Technology commercialization programme (Organisation)",
+     7
+    ],
+    [
+     "Research capacity building (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     34
+    ],
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     10
+    ],
+    [
+     "Agriculture sector",
+     8
+    ],
+    [
+     "MSMEs",
+     7
+    ],
+    [
+     "Priority and productive sectors",
+     7
+    ],
+    [
+     "Researchers",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.1
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 59,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s102",
+     "name": "Deepen capital markets and strengthen financial consumer protection",
+     "mentions": 18,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s115",
+     "name": "Strengthen financial inclusion and inclusive finance systems",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s17",
+     "name": "Expand affordable agricultural credit, financing, and insurance for small producers",
+     "mentions": 12,
+     "lever": "Microcredit, credit scoring and access",
+     "instrument": "Loan or guarantee",
+     "target": "Producers and suppliers",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s133",
+     "name": "Expand financial inclusion, savings, and digital finance access for households",
+     "mentions": 11,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Public service delivery programme (Organisation)",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     18
+    ],
+    [
+     "LV-146 Microcredit, credit scoring and access",
+     12
+    ],
+    [
+     "LV-148 Mobile money and digital payments",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     30
+    ],
+    [
+     "Demographic Shifts",
+     18
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ],
+    [
+     "Technological Change",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     18
+    ],
+    [
+     "Information system or platform (Information)",
+     18
+    ],
+    [
+     "Loan or guarantee",
+     12
+    ],
+    [
+     "Public service delivery programme (Organisation)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     18
+    ],
+    [
+     "Information",
+     18
+    ],
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Consumers",
+     18
+    ],
+    [
+     "Producers and suppliers",
+     12
+    ],
+    [
+     "Households",
+     11
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.33
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 58,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s72",
+     "name": "Streamline justice sector processes and strengthen institutional coordination",
+     "mentions": 23,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Organisational reform programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s124",
+     "name": "Government rightsizing and civil service restructuring",
+     "mentions": 13,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Civil service restructuring programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s6",
+     "name": "Strengthen local government fiscal devolution and revenue strengthening",
+     "mentions": 8,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Tax or levy (Authority)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s70",
+     "name": "Modernize public sector human resource management and civil service capability",
+     "mentions": 6,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Civil servants",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s223",
+     "name": "Flexible work, workforce wellbeing, and HR digital systems in government",
+     "mentions": 6,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s200",
+     "name": "Establish atomic and radiation regulatory governance",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     25
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     23
+    ],
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     35
+    ]
+   ],
+   "instruments": [
+    [
+     "Organisational reform programme (Organisation)",
+     23
+    ],
+    [
+     "Civil service restructuring programme (Organisation)",
+     13
+    ],
+    [
+     "Tax or levy (Authority)",
+     8
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     36
+    ],
+    [
+     "Authority",
+     14
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     19
+    ],
+    [
+     "Local and subnational governments",
+     8
+    ],
+    [
+     "Public sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1.21,
+    "2024": 0.16
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 55,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s135",
+     "name": "Climate and disaster risk governance, planning, and coordination",
+     "mentions": 16,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s117",
+     "name": "Financial sector coordination, regulation, and consumer confidence",
+     "mentions": 12,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Law or regulation",
+     "target": "Financial sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s138",
+     "name": "Strengthen local nutrition governance, workforce, and coordination systems",
+     "mentions": 10,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Information campaign (Information)",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s142",
+     "name": "Strengthen social protection coordination, safeguards, communication, and partnerships",
+     "mentions": 8,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s8",
+     "name": "Support Bangsamoro transition governance and intergovernmental institutions",
+     "mentions": 5,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Special and autonomous regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s99",
+     "name": "Disaster risk reduction capacity building, hazard mapping, and coordination",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s123",
+     "name": "Strengthen interagency coordination and collaborative governance",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     55
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Technological Change",
+     12
+    ],
+    [
+     "Pandemics",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Coordinating body (Organisation)",
+     16
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     15
+    ],
+    [
+     "Law or regulation",
+     12
+    ],
+    [
+     "Information campaign (Information)",
+     10
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     33
+    ],
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     12
+    ],
+    [
+     "Local and subnational governments",
+     10
+    ],
+    [
+     "Special and autonomous regions",
+     5
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.02
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s53",
+     "name": "Ensure learning continuity through flexible and distance education delivery",
+     "mentions": 16,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Public service delivery programme (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Pandemics",
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s73",
+     "name": "Digitalize justice administration and expand ICT-enabled access to courts and case management",
+     "mentions": 16,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s3",
+     "name": "Expand the national digital identification and foundational registry system",
+     "mentions": 9,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Register",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s68",
+     "name": "Accelerate digital government and interoperable public service delivery",
+     "mentions": 6,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s92",
+     "name": "Reduce the cost of digital participation through broadband, logistics, payments, and consumer protection",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     47
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     16
+    ],
+    [
+     "Democratic Backsliding",
+     16
+    ],
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Public service delivery programme (Organisation)",
+     16
+    ],
+    [
+     "Information system or platform",
+     16
+    ],
+    [
+     "Register",
+     9
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     25
+    ],
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     16
+    ],
+    [
+     "General population",
+     6
+    ],
+    [
+     "Consumers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.6
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s74",
+     "name": "Expand digital connectivity and broadband infrastructure nationwide",
+     "mentions": 18,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s198",
+     "name": "Accelerate MSME digital adoption, e-commerce participation, and enterprise upgrading",
+     "mentions": 12,
+     "lever": "E-commerce platforms, digital trade skills and delivery",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s30",
+     "name": "Road, highway, and logistics corridor development",
+     "mentions": 9,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s4",
+     "name": "Promote digital transactions, business digitalization, and secure online commerce",
+     "mentions": 7,
+     "lever": "E-commerce platforms, digital trade skills and delivery",
+     "instrument": "Programme (Organisation)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s189",
+     "name": "Support MSME digitalization, fabrication access, and startup platforms",
+     "mentions": 6,
+     "lever": "E-commerce platforms, digital trade skills and delivery",
+     "instrument": "Shared service facility (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s33",
+     "name": "Port and maritime transport infrastructure modernization",
+     "mentions": 1,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-128 E-commerce platforms, digital trade skills and delivery",
+     25
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     18
+    ],
+    [
+     "LV-124 National road, rail and inland transport networks",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     27
+    ],
+    [
+     "Loan or guarantee (Money)",
+     12
+    ],
+    [
+     "Programme (Organisation)",
+     7
+    ],
+    [
+     "Shared service facility (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     27
+    ],
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "Money",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     18
+    ],
+    [
+     "Road sector",
+     9
+    ],
+    [
+     "Firms and enterprises",
+     7
+    ],
+    [
+     "Maritime and ports sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.84,
+    "2023": 0.19,
+    "2024": 3.48
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 51,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s140",
+     "name": "Stabilize food supply, prices, and access through diversified sourcing and market measures",
+     "mentions": 19,
+     "lever": "Food access and food price measures",
+     "instrument": "Market intervention measures (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s18",
+     "name": "Strengthen food safety, quality regulation, and quarantine systems across agri-food chains",
+     "mentions": 14,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Law or regulation",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s137",
+     "name": "Strengthen nutrition continuity, feeding, and first 1,000 days services",
+     "mentions": 14,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "Feeding programme (Organisation)",
+     "target": "Mothers and young children",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s180",
+     "name": "Integrate nutrition objectives into social protection programs",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Programme design standard (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s77",
+     "name": "Improve nutrition access and strategic food transfers for vulnerable households",
+     "mentions": 1,
+     "lever": "Food access and food price measures",
+     "instrument": "Cash transfer (Money)",
+     "target": "Vulnerable households",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-028 Food access and food price measures",
+     20
+    ],
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     14
+    ],
+    [
+     "LV-029 Maternal and infant nutrition programmes, breastfeeding",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     14
+    ],
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Market intervention measures (Authority)",
+     19
+    ],
+    [
+     "Law or regulation",
+     14
+    ],
+    [
+     "Feeding programme (Organisation)",
+     14
+    ],
+    [
+     "Programme design standard (Authority)",
+     3
+    ],
+    [
+     "Cash transfer (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     22
+    ],
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Consumers",
+     19
+    ],
+    [
+     "Food and agro-processing sector",
+     14
+    ],
+    [
+     "Mothers and young children",
+     14
+    ],
+    [
+     "Vulnerable households",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.01
+   },
+   "share": 0.03
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s101",
+     "name": "Implement fiscal, revenue, and tax administration reforms for macroeconomic stability",
+     "mentions": 24,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s148",
+     "name": "Infrastructure financing and partnership mobilization",
+     "mentions": 11,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s121",
+     "name": "Public expenditure, budget modernization, and procurement reform",
+     "mentions": 10,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s165",
+     "name": "Budget planning, evaluation, and alignment with national priorities",
+     "mentions": 1,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Budget reform (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     24
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     11
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     24
+    ],
+    [
+     "Climate Change",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Tax or levy (Authority)",
+     24
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     11
+    ],
+    [
+     "Budget reform (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     24
+    ],
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     10
+    ],
+    [
+     "Government agencies",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.027
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s50",
+     "name": "Reform water sector governance and expand drinking water sources",
+     "mentions": 14,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Organisational restructuring (Organisation)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s51",
+     "name": "Water supply and sanitation infrastructure expansion",
+     "mentions": 9,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s61",
+     "name": "Enforce health, safety, and environmental standards in housing and urban areas",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Standards",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s114",
+     "name": "Expand social protection and housing support for vulnerable households",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Vulnerable households",
+     "risks": [
+      "Climate Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s100",
+     "name": "Expand affordable, resilient, and inclusive housing supply and settlement options",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Public housing programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s149",
+     "name": "Social infrastructure acceleration and local delivery strengthening",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s154",
+     "name": "Missionary electrification and universal electricity access support",
+     "mentions": 2,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s78",
+     "name": "Reorient human settlements policy and expand safe, inclusive housing and urban services",
+     "mentions": 1,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     23
+    ],
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     17
+    ],
+    [
+     "LV-038 Household electrification and affordable connections",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Organisational restructuring (Organisation)",
+     14
+    ],
+    [
+     "Facility or network built",
+     9
+    ],
+    [
+     "Standards",
+     7
+    ],
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Public housing programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "unclassed",
+     16
+    ],
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     23
+    ],
+    [
+     "Urban areas",
+     8
+    ],
+    [
+     "Vulnerable households",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.86
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s125",
+     "name": "National planning, monitoring, and evaluation system strengthening",
+     "mentions": 21,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s62",
+     "name": "Strategic public infrastructure investment and Build, Build, Build delivery",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s147",
+     "name": "Integrated infrastructure planning and convergence",
+     "mentions": 8,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s90",
+     "name": "Strengthen agricultural planning, registries, and management information systems for targeting and coordination",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s171",
+     "name": "Pandemic recovery mainstreaming and multisector resilience planning",
+     "mentions": 1,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s235",
+     "name": "Local energy planning and code implementation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     30
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     10
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     30
+    ],
+    [
+     "Facility or network built (Organisation)",
+     9
+    ],
+    [
+     "Information system or platform",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     30
+    ],
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     4
+    ],
+    [
+     "Government agencies",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s81",
+     "name": "Implement peacebuilding, Bangsamoro transition, and conflict-area support",
+     "mentions": 17,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Peace process (Organisation)",
+     "target": "Conflict-affected areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s104",
+     "name": "Implement the whole-of-nation approach to end local communist armed conflict",
+     "mentions": 8,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s105",
+     "name": "Advance localized peace engagement, dialogue, and community participation",
+     "mentions": 8,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Dialogue process (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s160",
+     "name": "Promote peace education, social healing, and reconciliation",
+     "mentions": 8,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s52",
+     "name": "Implement a whole-of-government values formation and civic participation agenda",
+     "mentions": 2,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-226 Reconciliation, peace processes and transitional justice",
+     41
+    ],
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     24
+    ],
+    [
+     "Increased Polarisation",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Peace process (Organisation)",
+     17
+    ],
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Dialogue process (Information)",
+     8
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     8
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     25
+    ],
+    [
+     "Information",
+     18
+    ]
+   ],
+   "targets": [
+    [
+     "Conflict-affected areas",
+     17
+    ],
+    [
+     "Local communities",
+     8
+    ],
+    [
+     "Students",
+     8
+    ],
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s19",
+     "name": "Expand social assistance and income support for poor and vulnerable households",
+     "mentions": 16,
+     "lever": "Unconditional cash transfers and allowances",
+     "instrument": "Cash transfer",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s97",
+     "name": "Unemployment protection and active labor market support",
+     "mentions": 7,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Insurance",
+     "target": "Jobseekers and unemployed",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s118",
+     "name": "Expand health insurance coverage and financial protection",
+     "mentions": 5,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s141",
+     "name": "Expand disability-responsive social protection and health coverage",
+     "mentions": 4,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Information campaign (Information)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s207",
+     "name": "Pension system reform for military and uniformed personnel",
+     "mentions": 3,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Fund",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s229",
+     "name": "Income protection and vulnerability reduction measures",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Income support measures (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s75",
+     "name": "Advance universal health care and strengthen integrated health service delivery",
+     "mentions": 1,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance (Money)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-025 Unconditional cash transfers and allowances",
+     16
+    ],
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     10
+    ],
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     7
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer",
+     16
+    ],
+    [
+     "Insurance",
+     7
+    ],
+    [
+     "Health insurance",
+     5
+    ],
+    [
+     "Information campaign (Information)",
+     4
+    ],
+    [
+     "Fund",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     31
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     16
+    ],
+    [
+     "Jobseekers and unemployed",
+     7
+    ],
+    [
+     "General population",
+     6
+    ],
+    [
+     "Persons with disabilities",
+     4
+    ],
+    [
+     "Armed forces and security sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.83,
+    "2023": 0.34,
+    "2024": 0.3
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s196",
+     "name": "Expand and upgrade the services sector through digitalization, market development, and firm capability building",
+     "mentions": 7,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "Training programme (Organisation)",
+     "target": "Services sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s27",
+     "name": "Support transport modernization and electric vehicle transition",
+     "mentions": 6,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Training programme (Organisation)",
+     "target": "Transport sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s170",
+     "name": "Economic sector revitalization and domestic production expansion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Industrial policy (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s191",
+     "name": "Promote targeted industrial incentives and regional production centers",
+     "mentions": 5,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s192",
+     "name": "Develop health and life sciences manufacturing capacity",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy (Money)",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Pandemics",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s194",
+     "name": "Promote electric vehicle and clean energy industrial development",
+     "mentions": 3,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s93",
+     "name": "Support high-value services, IT-BPM growth, and firm diversification",
+     "mentions": 2,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Services sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s193",
+     "name": "Promote food processing competitiveness and agribusiness manufacturing",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Tax incentive (Money)",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s201",
+     "name": "Develop the bamboo industry through research, incentives, and institutional support",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s231",
+     "name": "Automotive and electric vehicle industry development",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy (Money)",
+     "target": "Advanced manufacturing and electronics",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     24
+    ],
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ],
+    [
+     "Pandemics",
+     4
+    ],
+    [
+     "Technological Change",
+     4
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     13
+    ],
+    [
+     "Subsidy (Money)",
+     6
+    ],
+    [
+     "Industrial policy (Authority)",
+     5
+    ],
+    [
+     "Trade agreement (Authority)",
+     5
+    ],
+    [
+     "Tax incentive (Money)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "Money",
+     11
+    ],
+    [
+     "Authority",
+     10
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Services sector",
+     9
+    ],
+    [
+     "Transport sector",
+     6
+    ],
+    [
+     "Pharmaceutical sector",
+     4
+    ],
+    [
+     "Food and agro-processing sector",
+     2
+    ],
+    [
+     "Manufacturing sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.08
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s45",
+     "name": "Strengthen solid waste and hazardous waste management systems",
+     "mentions": 11,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s206",
+     "name": "Environmental and corrective taxation for extractive, polluting, and unhealthy products",
+     "mentions": 9,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Tax or levy",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s113",
+     "name": "Strengthen water quality management, wastewater treatment, and pollution control",
+     "mentions": 5,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Wastewater treatment facilities (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s224",
+     "name": "Green and blue economy enterprise and livelihood development",
+     "mentions": 4,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Enterprise development programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s49",
+     "name": "Waste-to-energy development",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s178",
+     "name": "Reduce food waste and expand food donation, composting, and redistribution systems",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s47",
+     "name": "Promote green production, ecolabelling, and sustainable public procurement",
+     "mentions": 2,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s185",
+     "name": "Promote circular agriculture through waste utilization and composting",
+     "mentions": 1,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Information campaign (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     18
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     14
+    ],
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     33
+    ],
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Resource and Energy Pressures",
+     10
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     12
+    ],
+    [
+     "Tax or levy",
+     9
+    ],
+    [
+     "Wastewater treatment facilities (Organisation)",
+     5
+    ],
+    [
+     "Enterprise development programme (Organisation)",
+     4
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Information",
+     12
+    ],
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     5
+    ],
+    [
+     "Agriculture sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.46
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 34,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s126",
+     "name": "Build labor market information and public employment service systems",
+     "mentions": 13,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s127",
+     "name": "Employment facilitation, labor standards, and workforce transition support",
+     "mentions": 10,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s128",
+     "name": "Expand employment opportunities for youth, vulnerable groups, and displaced workers",
+     "mentions": 7,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Public employment service (Organisation)",
+     "target": "Youth",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s182",
+     "name": "Rationalize livelihood and public works employment programs",
+     "mentions": 3,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s129",
+     "name": "Strengthen youth employment transition, workplace support, and women's labor participation",
+     "mentions": 1,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Employment programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     34
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     10
+    ],
+    [
+     "Climate Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     13
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     10
+    ],
+    [
+     "Public employment service (Organisation)",
+     7
+    ],
+    [
+     "Public works programme (Organisation)",
+     3
+    ],
+    [
+     "Employment programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ],
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     8
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.02,
+    "2024": 1.07
+   },
+   "share": 0.02
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s14",
+     "name": "Strengthen food production support, value chains, and farmer resilience",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s16",
+     "name": "Strengthen agricultural extension, farmer training, and science-based decision support",
+     "mentions": 7,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Training programme (Organisation)",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s151",
+     "name": "Modernize irrigation, water management, and sustainable land use for agriculture",
+     "mentions": 6,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     7
+    ],
+    [
+     "LV-151 Irrigation and on-farm water management",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     31
+    ],
+    [
+     "Technological Change",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     25
+    ],
+    [
+     "Facility or network built (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     31
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     31
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.15,
+    "2023": 0.31,
+    "2024": 0.3
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s13",
+     "name": "Upgrade health facilities and quality assurance systems",
+     "mentions": 9,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s139",
+     "name": "Promote healthy lifestyles, nutrition literacy, and behavior change",
+     "mentions": 8,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Law or regulation (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s31",
+     "name": "Transport safety, security, and gateway health protection",
+     "mentions": 6,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Safety and security measures (Authority)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s107",
+     "name": "Implement anti-illegal drugs prevention and enforcement measures",
+     "mentions": 3,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Law or regulation (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s173",
+     "name": "Hospital and specialty care capacity enhancement",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s144",
+     "name": "Strengthen health service delivery and workforce capacity",
+     "mentions": 1,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Building and running services (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     11
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     8
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     6
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     3
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     11
+    ],
+    [
+     "Facility or network built",
+     9
+    ],
+    [
+     "Safety and security measures (Authority)",
+     6
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ],
+    [
+     "Building and running services (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     17
+    ],
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     11
+    ],
+    [
+     "Health facilities and providers",
+     9
+    ],
+    [
+     "Transport sector",
+     6
+    ],
+    [
+     "Patients",
+     2
+    ],
+    [
+     "Health workers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.09,
+    "2024": 0.81
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s108",
+     "name": "Integrated flood management and water-related risk information systems",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Hazard-prone areas",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s91",
+     "name": "Build climate resilience and anticipatory risk management across agriculture and fisheries",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Public service programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s46",
+     "name": "Climate adaptation and disaster risk reduction mainstreaming in planning and local governance",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Planning requirement (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s131",
+     "name": "Strengthen industry roadmaps, business continuity planning, and enterprise resilience support",
+     "mentions": 4,
+     "lever": "Preparedness and continuity planning incentives",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s63",
+     "name": "Climate-resilient infrastructure design and risk integration",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s150",
+     "name": "Build resilient public facilities and evacuation centers for disaster and climate risks",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s177",
+     "name": "Require risk-informed local planning and development approvals",
+     "mentions": 2,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s216",
+     "name": "Strengthen marine pollution preparedness and critical infrastructure protection",
+     "mentions": 1,
+     "lever": "Preparedness and continuity planning incentives",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Marine and maritime areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-N03 Preparedness and continuity planning incentives",
+     5
+    ],
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     4
+    ],
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Resource and Energy Pressures",
+     13
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     7
+    ],
+    [
+     "Public service programme (Organisation)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Planning requirement (Authority)",
+     4
+    ],
+    [
+     "Standards (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     12
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Hazard-prone areas",
+     7
+    ],
+    [
+     "Agriculture sector",
+     6
+    ],
+    [
+     "Firms and enterprises",
+     4
+    ],
+    [
+     "Local and subnational governments",
+     2
+    ],
+    [
+     "Marine and maritime areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.59
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s65",
+     "name": "Renewable energy deployment and clean energy transition mechanisms",
+     "mentions": 11,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s225",
+     "name": "Climate mitigation policy implementation and low-carbon transition",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s111",
+     "name": "Alternative fuels, energy efficiency, and energy resilience",
+     "mentions": 4,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s234",
+     "name": "Green technology manufacturing, commercialization, and export competitiveness",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s214",
+     "name": "Deploy energy storage, smart metering, and clean energy innovation",
+     "mentions": 2,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s226",
+     "name": "Carbon pricing, carbon markets, and carbon accounting systems",
+     "mentions": 1,
+     "lever": "Price emissions through carbon taxes or emissions trading",
+     "instrument": "Carbon pricing or market",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s227",
+     "name": "Climate and environmental legislation development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     16
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     4
+    ],
+    [
+     "LV-064 Price emissions through carbon taxes or emissions trading",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ],
+    [
+     "Resource and Energy Pressures",
+     18
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ],
+    [
+     "Biodiversity Loss",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Tax incentive (Money)",
+     11
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Information campaign (Information)",
+     4
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     11
+    ],
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.68
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s5",
+     "name": "Reform ICT market regulation and open access to accelerate telecommunications infrastructure rollout",
+     "mentions": 7,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "Telecommunications and postal sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s109",
+     "name": "Power sector reform, market competition, and system modernization",
+     "mentions": 5,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s110",
+     "name": "Transmission expansion and universal electrification",
+     "mentions": 5,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s211",
+     "name": "Power sector cost reduction and grid investment coordination",
+     "mentions": 4,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s215",
+     "name": "Prepare nuclear energy governance and feasibility assessment",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s153",
+     "name": "Advance energy and water sector reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s232",
+     "name": "Power system maintenance and outage planning",
+     "mentions": 1,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     12
+    ],
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     5
+    ],
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     4
+    ],
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     7
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Public works programme (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Research funding (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Telecommunications and postal sector",
+     7
+    ],
+    [
+     "Energy sector",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.03
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s132",
+     "name": "Promote investment liberalization, competition reform, and market access expansion",
+     "mentions": 19,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s40",
+     "name": "Promote global value chain participation and export-oriented industry clusters",
+     "mentions": 4,
+     "lever": "Global and regional value chain participation and upgrading",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s197",
+     "name": "Liberalize investment and operationalize economic reform measures for services and enterprise growth",
+     "mentions": 3,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s209",
+     "name": "Renewable energy investment liberalization",
+     "mentions": 1,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     23
+    ],
+    [
+     "LV-122 Global and regional value chain participation and upgrading",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     19
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     27
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     27
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.98
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s130",
+     "name": "Promote industrial clustering, innovation, and MSME competitiveness",
+     "mentions": 11,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s15",
+     "name": "Strengthen agricultural value chains, market access, and producer linkages",
+     "mentions": 7,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Value chain development programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s195",
+     "name": "Transform ecozones and investment promotion for industrial dispersion",
+     "mentions": 3,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s41",
+     "name": "Promote domestic mineral processing and downstream industrial use",
+     "mentions": 1,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s187",
+     "name": "Promote nutritious local food value chains and indigenous food research",
+     "mentions": 1,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Research funding (Information)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     11
+    ],
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     9
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     11
+    ],
+    [
+     "Value chain development programme (Organisation)",
+     7
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Research funding (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     18
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     11
+    ],
+    [
+     "Agriculture sector",
+     7
+    ],
+    [
+     "Mining and extractives sector",
+     1
+    ],
+    [
+     "Food and agro-processing sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.58
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s32",
+     "name": "Promote sustainable transport, active mobility, and greener urban spaces",
+     "mentions": 15,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s79",
+     "name": "Promote smart, healthy, and sustainable urban renewal",
+     "mentions": 6,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s25",
+     "name": "Implement integrated transport policy, planning, and public transport rationalization",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s175",
+     "name": "Expand urban greening and green public spaces",
+     "mentions": 1,
+     "lever": "Urban green and public-space provision",
+     "instrument": "Information campaign (Information)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     16
+    ],
+    [
+     "LV-138 Urban planning and serviced expansion",
+     6
+    ],
+    [
+     "LV-N05 Urban green and public-space provision",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     15
+    ],
+    [
+     "Pandemics",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     15
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     22
+    ],
+    [
+     "Transport sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.01
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s199",
+     "name": "Strengthen market intelligence, satellite accounts, and data systems for services and industry development",
+     "mentions": 10,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "Services sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s85",
+     "name": "Integrate justice information systems and electronic order transmission across agencies",
+     "mentions": 4,
+     "lever": "Shared registries, data standards",
+     "instrument": "Information system or platform",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s48",
+     "name": "Natural capital accounting and environmental information systems",
+     "mentions": 3,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s69",
+     "name": "Institutionalize community-based statistics and governance monitoring systems",
+     "mentions": 3,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform (Information)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s2",
+     "name": "Advance digital infrastructure, e-health, and whole-of-government digital transformation",
+     "mentions": 2,
+     "lever": "Shared registries, data standards",
+     "instrument": "Facility or network built",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     16
+    ],
+    [
+     "LV-180 Shared registries, data standards",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Biodiversity Loss",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     17
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     19
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Services sector",
+     10
+    ],
+    [
+     "Courts and justice sector",
+     4
+    ],
+    [
+     "Local communities",
+     3
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.57,
+    "2024": 0.24
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s23",
+     "name": "Emergency food and essential supplies assistance for vulnerable groups",
+     "mentions": 12,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "In-kind transfer (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s20",
+     "name": "Safe evacuation, transition housing, and psychosocial support in disasters",
+     "mentions": 6,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "Support service programme (Organisation)",
+     "target": "Disaster-affected households",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s21",
+     "name": "Provide emergency assistance and repatriation support for overseas Filipinos",
+     "mentions": 2,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "Emergency assistance programme (Organisation)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-199 Relief delivery and victim assistance",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Pandemics",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "In-kind transfer (Organisation)",
+     12
+    ],
+    [
+     "Support service programme (Organisation)",
+     6
+    ],
+    [
+     "Emergency assistance programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     20
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     12
+    ],
+    [
+     "Disaster-affected households",
+     6
+    ],
+    [
+     "Migrant workers",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.16,
+    "2024": 0.02
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s66",
+     "name": "Revive and expand tourism through destination development, promotion, standards, and local governance",
+     "mentions": 17,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     17
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s119",
+     "name": "Scale up preventive, promotive, and reproductive health services",
+     "mentions": 17,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Health service delivery (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     17
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Health service delivery (Organisation)",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     17
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s24",
+     "name": "Child labor prevention, registry, and family-based support",
+     "mentions": 10,
+     "lever": "Income support and schooling that take children out of work",
+     "instrument": "Register",
+     "target": "Children",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s181",
+     "name": "Strengthen protection, legal support, and awareness for women and gender-based violence survivors",
+     "mentions": 4,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Legal aid service (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s22",
+     "name": "Expand protective social welfare services for children, older persons, and displaced households",
+     "mentions": 2,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Cash transfer (Money)",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-014 Income support and schooling that take children out of work",
+     10
+    ],
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     4
+    ],
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Register",
+     10
+    ],
+    [
+     "Legal aid service (Organisation)",
+     4
+    ],
+    [
+     "Cash transfer (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     10
+    ],
+    [
+     "Victims and survivors",
+     4
+    ],
+    [
+     "Older persons",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-54",
+   "family": "Crisis and risk communication",
+   "group": "Crisis communication and public engagement",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s98",
+     "name": "Disaster preparedness information, drills, and resilience promotion",
+     "mentions": 16,
+     "lever": "Public risk communication, warning dissemination and community",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-209 Public risk communication, warning dissemination and community",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     16
+    ],
+    [
+     "Pandemics",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     16
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     16
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s162",
+     "name": "Strengthen transparency, disclosure, and open budgeting",
+     "mentions": 8,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Disclosure requirements (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s120",
+     "name": "Expand access to information, open data, and digital government services",
+     "mentions": 6,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Disclosure requirements (Authority)",
+     8
+    ],
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     8
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s7",
+     "name": "Deepen citizen participation, feedback, and open governance mechanisms",
+     "mentions": 13,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s43",
+     "name": "Protect and rehabilitate forests, watersheds, protected areas, and terrestrial ecosystems",
+     "mentions": 10,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Protected area management (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s87",
+     "name": "Strengthen fisheries management through ecosystem-based governance and municipal water delineation",
+     "mentions": 2,
+     "lever": "Community or co-management rules for shared resources",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s202",
+     "name": "Pilot innovative environmental financing through payment for ecosystem services",
+     "mentions": 1,
+     "lever": "Payments for ecosystem services, conservation-linked livelihoods",
+     "instrument": "Payment for ecosystem services",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     10
+    ],
+    [
+     "LV-074 Community or co-management rules for shared resources",
+     2
+    ],
+    [
+     "LV-077 Payments for ecosystem services, conservation-linked livelihoods",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     13
+    ],
+    [
+     "Biodiversity Loss",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Protected area management (Organisation)",
+     10
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ],
+    [
+     "Payment for ecosystem services",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 1.14
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-58",
+   "family": "Reform commitment and coalitions",
+   "group": "Coalitions and commitment",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s183",
+     "name": "Strengthen labor governance, social dialogue, and wage-setting institutions",
+     "mentions": 12,
+     "lever": "Tripartite social dialogue and wage bargaining",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-220 Tripartite social dialogue and wage bargaining",
+     12
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s89",
+     "name": "Accelerate agrarian reform parcelization, land titling, and tenure security",
+     "mentions": 6,
+     "lever": "Tenure security and land titling",
+     "instrument": "Land title distribution (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s67",
+     "name": "Climate-resilient land administration, tenure security, and spatial planning",
+     "mentions": 5,
+     "lever": "Tenure security and land titling",
+     "instrument": "Register",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Land title distribution (Organisation)",
+     6
+    ],
+    [
+     "Register",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.01
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s28",
+     "name": "Farm-to-market and rural logistics infrastructure for agriculture",
+     "mentions": 7,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s136",
+     "name": "Promote digital platforms and online access across food markets",
+     "mentions": 3,
+     "lever": "Digital market access and trading tools",
+     "instrument": "Information system or platform",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     7
+    ],
+    [
+     "LV-N08 Digital market access and trading tools",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     7
+    ],
+    [
+     "Trade and commerce sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.34
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s76",
+     "name": "Strengthen health system preparedness, pandemic response capacity, and health technologies",
+     "mentions": 10,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Health protocols (Authority)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Health protocols (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-45",
+   "family": "Policy experimentation",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s205",
+     "name": "Financial innovation and fintech regulatory enablement",
+     "mentions": 9,
+     "lever": "Pilots, sandboxes and scaling of what works",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-184 Pilots, sandboxes and scaling of what works",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s163",
+     "name": "Debt management and fiscal sustainability",
+     "mentions": 4,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s164",
+     "name": "Macroeconomic stability, fiscal discipline, and medium-term fiscal framework",
+     "mentions": 4,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Tax or levy (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-35",
+   "family": "Displaced workers and local adjustment",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s58",
+     "name": "Adult learning and lifelong reskilling for displaced and at-risk workers",
+     "mentions": 7,
+     "lever": "Reskilling and support for workers displaced by automation",
+     "instrument": "Training programme (Organisation)",
+     "target": "Jobseekers and unemployed",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-160 Reskilling and support for workers displaced by automation",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Jobseekers and unemployed",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.41
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s122",
+     "name": "Strengthen government performance management, quality systems, and incentives",
+     "mentions": 6,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Fund",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s203",
+     "name": "Integrate climate compliance into government performance incentives and local governance awards",
+     "mentions": 1,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Performance incentive (Money)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     6
+    ],
+    [
+     "Performance incentive (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     6
+    ],
+    [
+     "Local and subnational governments",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s1",
+     "name": "Protect data privacy and strengthen government cybersecurity",
+     "mentions": 5,
+     "lever": "Data protection law and rights",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s172",
+     "name": "Health innovation regulation, foresight, and public-private experimentation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Health sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-185 Data protection law and rights",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     5
+    ],
+    [
+     "Health sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s71",
+     "name": "Strengthen anti-corruption enforcement, reporting, and accountability systems",
+     "mentions": 5,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Civil servants",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.04
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s184",
+     "name": "Improve inclusive access and anti-discrimination in education and labor markets",
+     "mentions": 5,
+     "lever": "Non-discrimination rules and their enforcement in hiring",
+     "instrument": "Anti-discrimination mechanisms (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-001 Non-discrimination rules and their enforcement in hiring",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Anti-discrimination mechanisms (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s176",
+     "name": "Strengthen housing data systems, beneficiary registries, and policy monitoring",
+     "mentions": 4,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s213",
+     "name": "Develop natural gas supply security and regulatory readiness",
+     "mentions": 3,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "philippines_ndp_2023-2028#s186",
+     "name": "Build domestic agricultural input production and buffer stocks",
+     "mentions": 1,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Subsidy (Money)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ],
+    [
+     "Shifts in Globalisation",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Subsidy (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.01
+   },
+   "share": 0.002
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s82",
+     "name": "Protect and reintegrate overseas Filipinos through coordinated welfare and employment support",
+     "mentions": 3,
+     "lever": "Skilled emigration, return and retention",
+     "instrument": "Support service programme (Organisation)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-162 Skilled emigration, return and retention",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Support service programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.01,
+    "2024": 0.15
+   },
+   "share": 0.002
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s230",
+     "name": "Accessible and inclusive tourism development",
+     "mentions": 3,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.002
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "philippines_ndp_2023-2028#s9",
+     "name": "Reform electoral administration and inclusive voting systems",
+     "mentions": 1,
+     "lever": "Electoral competition and integrity",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Voters",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-210 Electoral competition and integrity",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ],
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Voters",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 49,
+   "mentions": 367,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     5
+    ],
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Smallholder productivity",
+     3
+    ],
+    [
+     "Living natural capital",
+     3
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 19,
+   "mentions": 214,
+   "families": [
+    [
+     "Administrative, local and regulatory capacity",
+     3
+    ],
+    [
+     "Small-firm capability and business formalisation",
+     2
+    ],
+    [
+     "Development planning",
+     2
+    ],
+    [
+     "Electoral accountability",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 7,
+   "mentions": 36,
+   "families": [
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Statistics and data sharing",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 17,
+   "mentions": 114,
+   "families": [
+    [
+     "Environmental quality",
+     6
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Finance for small borrowers and savers",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 14,
+   "mentions": 72,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 11,
+   "mentions": 96,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ],
+    [
+     "Foreign capital, knowledge and networks",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 23,
+   "mentions": 295,
+   "families": [
+    [
+     "Skills for work",
+     3
+    ],
+    [
+     "Innovation system and appropriability",
+     3
+    ],
+    [
+     "Regulatory adaptation to technology",
+     2
+    ],
+    [
+     "Internal connectivity",
+     2
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 2,
+   "mentions": 25,
+   "families": [
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Finance for small borrowers and savers",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 8,
+   "mentions": 87,
+   "families": [
+    [
+     "Social cohesion and trust",
+     3
+    ],
+    [
+     "Personal security",
+     2
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 8,
+   "families": [
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Maritime and logistics position",
+    "evidence": [
+     "Upgrade maritime, aviation, and logistics infrastructure for resilient supply chains [philippines_ndp_2023-2028#s26]",
+     "Modernize customs, ports, and trade logistics systems [philippines_ndp_2023-2028#s29]",
+     "Port and maritime transport infrastructure modernization [philippines_ndp_2023-2028#s33]"
+    ]
+   },
+   {
+    "advantage": "Large MSME and startup base",
+    "evidence": [
+     "Advance innovation governance, startup support, and science and technology ecosystems [philippines_ndp_2023-2028#s80]",
+     "Expand startup, MSME, and innovation financing and business support [philippines_ndp_2023-2028#s35]",
+     "MSME development, training, and access to finance [philippines_ndp_2023-2028#s36]"
+    ]
+   },
+   {
+    "advantage": "Existing science, technology and research institutions",
+    "evidence": [
+     "Build STI infrastructure, laboratories, and regional research capacity [philippines_ndp_2023-2028#s157]",
+     "Promote technology transfer, commercialization, and public uptake of innovation outputs [philippines_ndp_2023-2028#s156]",
+     "Strengthen industrial research, science-for-change, and technology adoption support [philippines_ndp_2023-2028#s190]"
+    ]
+   },
+   {
+    "advantage": "Agricultural production and research base",
+    "evidence": [
+     "Strengthen agricultural research, technology development, and commercialization [philippines_ndp_2023-2028#s88]",
+     "Expand affordable agricultural credit, financing, and insurance for small producers [philippines_ndp_2023-2028#s17]",
+     "Strengthen food safety, quality regulation, and quarantine systems across agri-food chains [philippines_ndp_2023-2028#s18]"
+    ]
+   },
+   {
+    "advantage": "Digital public infrastructure platform",
+    "evidence": [
+     "Expand the national digital identification and foundational registry system [philippines_ndp_2023-2028#s3]",
+     "Accelerate digital government and interoperable public service delivery [philippines_ndp_2023-2028#s68]",
+     "Reduce the cost of digital participation through broadband, logistics, payments, and consumer protection [philippines_ndp_2023-2028#s92]"
+    ]
+   },
+   {
+    "advantage": "Local government system and devolution architecture",
+    "evidence": [
+     "Strengthen local government fiscal devolution and revenue strengthening [philippines_ndp_2023-2028#s6]",
+     "Climate and disaster risk governance, planning, and coordination [philippines_ndp_2023-2028#s135]",
+     "Support Bangsamoro transition governance and intergovernmental institutions [philippines_ndp_2023-2028#s8]"
+    ]
+   }
+  ],
+  "opportunities": [],
+  "messages": [
+   {
+    "title": "Back MSMEs and startups",
+    "objective": "Growth",
+    "sentence": "Facing technological change and pandemic disruption, and building on a large MSME and startup base, Philippines works through small-firm capability and formalisation to Growth, using startup support, easier permits, finance, training, and online business systems for MSMEs, startups, firms, and investors.",
+    "risks": [
+     "Technological Change",
+     "Pandemics"
+    ],
+    "pressures": "",
+    "advantage": "Large MSME and startup base",
+    "families": [
+     "F-30"
+    ],
+    "levers": [
+     "LV-143",
+     "LV-144",
+     "LV-142"
+    ],
+    "instruments": [
+     "startup support and incubation [Organisation]",
+     "simplified business registration and permits [Authority]",
+     "training programmes [Organisation]",
+     "online business systems [Information]",
+     "subsidies and financing support [Money]"
+    ],
+    "targets": [
+     "Firms and enterprises",
+     "Startups and innovators",
+     "MSMEs",
+     "Investors"
+    ],
+    "gap": "The family has a small budget relative to its weight, and much of the package leans on facilitation and information rather than larger-scale finance.",
+    "card": "The plan bets on easier entry, startup support, and MSME finance to raise enterprise growth and resilience.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s80",
+     "philippines_ndp_2023-2028#s10",
+     "philippines_ndp_2023-2028#s35",
+     "philippines_ndp_2023-2028#s36"
+    ],
+    "mentions": 101,
+    "share": 0.059
+   },
+   {
+    "title": "Safer communities, faster justice",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate shocks, democratic backsliding, and slow local justice, Philippines works through policing, legal aid, dispute resolution, and rehabilitation to Wellbeing, using public safety services, legal aid, community mediation, court capacity, and reintegration support for vulnerable groups and persons deprived of liberty.",
+    "risks": [
+     "Climate Change",
+     "Democratic Backsliding",
+     "Technological Change"
+    ],
+    "pressures": "slow justice, congested penal facilities",
+    "advantage": "",
+    "families": [
+     "F-08"
+    ],
+    "levers": [
+     "LV-036",
+     "LV-033",
+     "LV-035"
+    ],
+    "instruments": [
+     "public safety services [Organisation]",
+     "legal aid services [Organisation]",
+     "community dispute resolution [Organisation]",
+     "rehabilitation and reintegration programmes [Organisation]",
+     "justice information systems [Information]"
+    ],
+    "targets": [
+     "Prisoners and offenders",
+     "Vulnerable and marginalised groups"
+    ],
+    "gap": "The message is heavily service-oriented, but the plan names no broader target group beyond vulnerable groups and offenders.",
+    "card": "The plan bets on policing, legal aid, and rehabilitation to improve safety and access to justice.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s42",
+     "philippines_ndp_2023-2028#s83",
+     "philippines_ndp_2023-2028#s84",
+     "philippines_ndp_2023-2028#s11",
+     "philippines_ndp_2023-2028#s219"
+    ],
+    "mentions": 75,
+    "share": 0.044
+   },
+   {
+    "title": "Train workers for new jobs",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change, Philippines works through market-aligned TVET, skills standards, and apprenticeships to Wellbeing, using training programmes, qualifications reform, and work-based learning for TVET learners, apprentices, students, and priority sectors.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-12"
+    ],
+    "levers": [
+     "LV-059",
+     "LV-061",
+     "LV-060"
+    ],
+    "instruments": [
+     "technical and vocational training [Organisation]",
+     "skills standards and certification [Authority]",
+     "apprenticeships and work-based learning [Organisation]",
+     "alternative learning recognition [Organisation]"
+    ],
+    "targets": [
+     "TVET learners and apprentices",
+     "Priority and productive sectors",
+     "Students"
+    ],
+    "gap": "The package is tightly focused on technological change; no specific vulnerable group is named for inclusion in the skills push.",
+    "card": "The plan bets on TVET, standards, and apprenticeships to prepare workers for changing industries.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s55",
+     "philippines_ndp_2023-2028#s95",
+     "philippines_ndp_2023-2028#s56",
+     "philippines_ndp_2023-2028#s96"
+    ],
+    "mentions": 72,
+    "share": 0.042
+   },
+   {
+    "title": "Trade and logistics upgrade",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation and technological change, and building on a maritime and logistics position, Philippines works through trade agreements, standards, ports, and customs modernization to Growth, using export promotion, logistics infrastructure, quality systems, and border reforms for the trade, transport, and commerce sectors.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Maritime and logistics position",
+    "families": [
+     "F-20"
+    ],
+    "levers": [
+     "LV-102",
+     "LV-101",
+     "LV-103"
+    ],
+    "instruments": [
+     "trade agreements",
+     "export promotion [Organisation]",
+     "ports and logistics infrastructure [Organisation]",
+     "standards and certification [Authority]",
+     "customs and border procedure reform [Authority]"
+    ],
+    "targets": [
+     "Transport sector",
+     "Trade and commerce sector"
+    ],
+    "gap": "This priority has modest budget support relative to its weight and infrastructure ambition.",
+    "card": "The plan bets on trade deals, logistics, and standards to keep exports competitive and supply chains resilient.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s37",
+     "philippines_ndp_2023-2028#s26",
+     "philippines_ndp_2023-2028#s38",
+     "philippines_ndp_2023-2028#s29"
+    ],
+    "mentions": 71,
+    "share": 0.041
+   },
+   {
+    "title": "Make government work digitally",
+    "objective": "Governance",
+    "sentence": "Facing pandemics, democratic backsliding, and technological change, and building on digital public infrastructure, Philippines works through digital identity and online service delivery to Governance, using digital ID, registries, interoperable e-government, digital courts, and distance learning systems for the general population, students, and consumers.",
+    "risks": [
+     "Pandemics",
+     "Democratic Backsliding",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Digital public infrastructure platform",
+    "families": [
+     "F-53"
+    ],
+    "levers": [
+     "LV-208"
+    ],
+    "instruments": [
+     "digital identification system [Information]",
+     "foundational registry [Information]",
+     "interoperable digital government services [Information]",
+     "digital court administration [Information]",
+     "distance education delivery [Organisation]"
+    ],
+    "targets": [
+     "Students",
+     "General population",
+     "Consumers"
+    ],
+    "gap": "The family is strongly digital and information-system based; where exclusion is driven by access costs, implementation may also need more money and service capacity.",
+    "card": "The plan bets on digital ID and online services to keep government, courts, and learning accessible.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s53",
+     "philippines_ndp_2023-2028#s73",
+     "philippines_ndp_2023-2028#s3",
+     "philippines_ndp_2023-2028#s68",
+     "philippines_ndp_2023-2028#s92"
+    ],
+    "mentions": 53,
+    "share": 0.031
+   },
+   {
+    "title": "Connect firms and places",
+    "objective": "Growth",
+    "sentence": "Facing technological change, and building on a large MSME base, Philippines works through broadband, e-commerce, and transport links to Growth, using broadband rollout, roads and logistics corridors, digital transaction support, and MSME digitalization services for MSMEs, firms, and transport sectors.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Large MSME and startup base",
+    "families": [
+     "F-25"
+    ],
+    "levers": [
+     "LV-128",
+     "LV-127",
+     "LV-124"
+    ],
+    "instruments": [
+     "broadband infrastructure [Organisation]",
+     "roads and logistics corridors [Organisation]",
+     "digital transaction support [Organisation]",
+     "shared service facilities [Organisation]",
+     "loans or guarantees [Money]"
+    ],
+    "targets": [
+     "MSMEs",
+     "Road sector",
+     "Firms and enterprises",
+     "Maritime and ports sector"
+    ],
+    "gap": "The package stresses connectivity and adoption, but no explicit household or lagging-region target is named in this family.",
+    "card": "The plan bets on broadband, e-commerce, and transport links to help firms reach markets and digitize.",
+    "evidence": [
+     "philippines_ndp_2023-2028#s74",
+     "philippines_ndp_2023-2028#s198",
+     "philippines_ndp_2023-2028#s30",
+     "philippines_ndp_2023-2028#s4",
+     "philippines_ndp_2023-2028#s189"
+    ],
+    "mentions": 53,
+    "share": 0.031
+   }
+  ],
+  "summary": "The plan bets on raising productivity and resilience by helping firms formalise, digitise, innovate, and reach markets through better logistics, competition, and connectivity. Alongside that, it commits to stronger human capital, safer communities, and more capable digital and local government to manage shocks and deliver services.",
+  "to_check": [
+   "Does the plan identify specific industries or corridors as priority beneficiaries of the MSME, logistics, and skills agenda beyond the broad groups listed here?",
+   "What domestic justice bottlenecks, crime trends, or case backlogs does the plan cite to justify the push on policing, courts, and penal decongestion?",
+   "How far does the national digital identification and foundational registry system already cover the population, and what implementation milestones does the plan set?",
+   "Are there plan-wide budget allocations outside family budgets that materially fund trade logistics, broadband, TVET, or justice modernization?",
+   "Does the plan document state explicit national strengths or opportunities that should be quoted directly, such as geography, demographics, or sector capabilities?",
+   "Why does the plan mention Increased Polarisation once and Growing Populism not at all; is there discussion elsewhere in the document that is not captured in the strategy tree?"
+  ]
+ }
+}

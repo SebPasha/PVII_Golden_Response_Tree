@@ -1,0 +1,4722 @@
+{
+ "plan": "indonesia_ndp_2025-2029",
+ "country": "Indonesia",
+ "slug": "indonesia",
+ "title": "National Medium-Term Development Plan 2025-2029",
+ "region": "South-East Asia",
+ "period": "2025-2029",
+ "doc_type": "ndp",
+ "strategies": 159,
+ "mentions": 838,
+ "on_a_lever": 109,
+ "objectives": {
+  "Governance": 42,
+  "Not placed": 19,
+  "Wellbeing": 50,
+  "Growth": 48
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 71,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s151",
+     "name": "Regional Transfer System Reform and Local Spending Quality Improvement",
+     "mentions": 25,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Intergovernmental fiscal transfer (Money)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s9",
+     "name": "Regulatory reform and simplification",
+     "mentions": 12,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Regulatory reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s130",
+     "name": "Free Nutritious Meals Delivery Systems and Governance",
+     "mentions": 11,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s1",
+     "name": "Bureaucratic and civil service reform",
+     "mentions": 10,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Bureaucratic reform programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s5",
+     "name": "Special autonomy governance and development in Aceh, Papua, West Papua, and Yogyakarta",
+     "mentions": 5,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Special autonomy policy (Authority)",
+     "target": "Special and autonomous regions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s4",
+     "name": "Decentralization, regional autonomy, and local government capacity reform",
+     "mentions": 3,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Capacity building programme (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s120",
+     "name": "Water Supply and Domestic Wastewater Governance Reform",
+     "mentions": 2,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s86",
+     "name": "Village governance and village law implementation",
+     "mentions": 1,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Law or regulation",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s116",
+     "name": "Public Sector Compensation Adjustment",
+     "mentions": 1,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Public sector wage increase (Money)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s141",
+     "name": "Prosecution and Law Enforcement Institutional Strengthening",
+     "mentions": 1,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     25
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     23
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     12
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     9
+    ],
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Intergovernmental fiscal transfer (Money)",
+     25
+    ],
+    [
+     "Regulatory reform (Authority)",
+     12
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     11
+    ],
+    [
+     "Bureaucratic reform programme (Organisation)",
+     10
+    ],
+    [
+     "Special autonomy policy (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     28
+    ],
+    [
+     "Money",
+     26
+    ],
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     28
+    ],
+    [
+     "Civil servants",
+     10
+    ],
+    [
+     "Special and autonomous regions",
+     5
+    ],
+    [
+     "Water sector",
+     2
+    ],
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.085
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 67,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s79",
+     "name": "Comprehensive fiscal reform and revenue mobilization",
+     "mentions": 22,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Agency capacity expansion (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s19",
+     "name": "Development Financing and Blended Finance Mobilization",
+     "mentions": 12,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Fund (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s8",
+     "name": "Integrated government planning, budgeting, and delivery systems",
+     "mentions": 11,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s95",
+     "name": "National Strategic Project Governance and Delivery",
+     "mentions": 10,
+     "lever": "Public investment management",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s101",
+     "name": "Adaptive Fiscal Framework and Productive Public Spending",
+     "mentions": 5,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s3",
+     "name": "Development financing coordination and stakeholder mobilization",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s150",
+     "name": "Priority Programme Budgeting and Infrastructure Spending Alignment",
+     "mentions": 3,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s17",
+     "name": "Fiscal policy, spending quality, and subsidy reform",
+     "mentions": 1,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Subsidy",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     23
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     19
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     12
+    ],
+    [
+     "LV-204 Public investment management",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     30
+    ],
+    [
+     "Shifts in Globalisation",
+     25
+    ],
+    [
+     "Resource and Energy Pressures",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     29
+    ],
+    [
+     "Agency capacity expansion (Organisation)",
+     22
+    ],
+    [
+     "Fund (Money)",
+     12
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ],
+    [
+     "Subsidy",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     29
+    ],
+    [
+     "Organisation",
+     25
+    ],
+    [
+     "Money",
+     12
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.08
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 66,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s133",
+     "name": "Excellent Schools Development",
+     "mentions": 18,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s134",
+     "name": "School and Madrasah Facilities Revitalization",
+     "mentions": 13,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s131",
+     "name": "Free Nutritious Meals Support Infrastructure and Supply Chain",
+     "mentions": 11,
+     "lever": "School health, sanitation and nutrition services",
+     "instrument": "Standards (Authority)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s55",
+     "name": "Teacher Management and Education Governance Strengthening",
+     "mentions": 7,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Management reform (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s53",
+     "name": "Education Access, Quality, and Inclusion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s54",
+     "name": "Universal Basic and Secondary Education Access",
+     "mentions": 4,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Cash transfer (Money)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s128",
+     "name": "Education Quality, Curriculum, and Learning Reform",
+     "mentions": 3,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s147",
+     "name": "Expanded Access to Basic, Boarding, and Distance Education",
+     "mentions": 3,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s56",
+     "name": "Library Services and Reading Culture Promotion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     38
+    ],
+    [
+     "LV-057 School health, sanitation and nutrition services",
+     11
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     7
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Building and running facilities (Organisation)",
+     23
+    ],
+    [
+     "Facility or network built",
+     13
+    ],
+    [
+     "Standards (Authority)",
+     11
+    ],
+    [
+     "Management reform (Organisation)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     38
+    ],
+    [
+     "unclassed",
+     13
+    ],
+    [
+     "Authority",
+     11
+    ],
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     31
+    ],
+    [
+     "Students",
+     11
+    ],
+    [
+     "Food and agro-processing sector",
+     11
+    ],
+    [
+     "Teachers and educators",
+     7
+    ],
+    [
+     "Children",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.079
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 61,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s36",
+     "name": "Village economic development and village governance strengthening",
+     "mentions": 13,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Rural development programme (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s40",
+     "name": "Papua and West Papua Inclusive Development Acceleration",
+     "mentions": 13,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Community empowerment programme (Organisation)",
+     "target": "Lagging regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s37",
+     "name": "Rural-urban linkages and regional market connectivity",
+     "mentions": 11,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Area development programme (Organisation)",
+     "target": "Rural and urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s75",
+     "name": "Basic Infrastructure for Poverty Reduction and Rural Development",
+     "mentions": 10,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s38",
+     "name": "Regional economic growth centers and commodity-based area development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Area development programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s39",
+     "name": "Border area development and connectivity",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Infrastructure development programme (Organisation)",
+     "target": "Border areas",
+     "risks": [
+      "Climate Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s152",
+     "name": "Aceh Special Autonomy and Regional Economic Development",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Fund",
+     "target": "Special and autonomous regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s83",
+     "name": "Disadvantaged regions development policy framework",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Lagging regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s97",
+     "name": "Affirmative Human Resource Development for Lagging Regions",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Training programme (Organisation)",
+     "target": "Lagging regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     42
+    ],
+    [
+     "LV-140 Rural non-farm enterprise and job creation",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Area development programme (Organisation)",
+     17
+    ],
+    [
+     "Rural development programme (Organisation)",
+     13
+    ],
+    [
+     "Community empowerment programme (Organisation)",
+     13
+    ],
+    [
+     "Facility or network built",
+     10
+    ],
+    [
+     "Infrastructure development programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     47
+    ],
+    [
+     "unclassed",
+     13
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     23
+    ],
+    [
+     "Lagging regions",
+     15
+    ],
+    [
+     "Rural and urban areas",
+     11
+    ],
+    [
+     "Border areas",
+     3
+    ],
+    [
+     "Special and autonomous regions",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.073
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 57,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s51",
+     "name": "Primary health services and disease control",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s52",
+     "name": "Referral Health Services and Hospital Governance",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s146",
+     "name": "Priority Referral Hospital and Specialized Health Service Strengthening",
+     "mentions": 9,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health service programme (Organisation)",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s48",
+     "name": "Disease prevention, health security, and healthy living promotion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [
+      "Pandemics",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s49",
+     "name": "Drug abuse prevention, treatment, and regional control",
+     "mentions": 1,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "People who use drugs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     9
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     25
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public health service programme (Organisation)",
+     9
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Information",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     25
+    ],
+    [
+     "Patients",
+     22
+    ],
+    [
+     "Health facilities and providers",
+     9
+    ],
+    [
+     "People who use drugs",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.068
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 48,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s72",
+     "name": "National defense capability and defense industry development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Building and running forces (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s136",
+     "name": "Strategic State Investment and Sovereign Asset Management Reform",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Fund (Money)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s108",
+     "name": "Public Communication, Media Professionalism, and Information Access",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s71",
+     "name": "Maritime and border security enforcement",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s99",
+     "name": "Political, Legal, and Bureaucratic Reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s105",
+     "name": "Internal Security, Policing, and Criminal Justice Capacity",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Security service programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s18",
+     "name": "Inflation control, logistics governance, and macroeconomic stability",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s29",
+     "name": "Trade, investment, and international economic diplomacy",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Economic diplomacy (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s58",
+     "name": "Cultural Development, Heritage Preservation, and Indigenous Rights",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Protected area development (Organisation)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s74",
+     "name": "Sports system, culture, and infrastructure development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s89",
+     "name": "Public Diplomacy and Foreign Policy Coordination",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s106",
+     "name": "Foreign Policy, Boundary Resolution, and International Cooperation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s12",
+     "name": "Public Communication and Information Governance",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s80",
+     "name": "National Security, Defense, and Law Enforcement Capacity",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Deradicalization programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s93",
+     "name": "Transformative Development Agenda",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     6
+    ],
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund (Money)",
+     8
+    ],
+    [
+     "Building and running forces (Organisation)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     22
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Money",
+     8
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     7
+    ],
+    [
+     "Indigenous peoples",
+     2
+    ],
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s27",
+     "name": "Industrial downstreaming and priority industry development",
+     "mentions": 27,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Industrial development programme (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s46",
+     "name": "Agro-Processing, Export Promotion, and Farmer Industry Partnerships",
+     "mentions": 11,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Subsidy (Money)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s28",
+     "name": "Special Economic Zones and Investment Facilitation Reform",
+     "mentions": 4,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Special economic zone (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s96",
+     "name": "Industrial Ecosystem Development and SME Supply Chain Integration",
+     "mentions": 2,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s148",
+     "name": "Agriculture, Fisheries, and Tourism Production Zone Development",
+     "mentions": 2,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     40
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Industrial development programme (Organisation)",
+     27
+    ],
+    [
+     "Subsidy (Money)",
+     11
+    ],
+    [
+     "Special economic zone (Authority)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     29
+    ],
+    [
+     "Money",
+     11
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     27
+    ],
+    [
+     "Farmers",
+     11
+    ],
+    [
+     "MSMEs",
+     2
+    ],
+    [
+     "Agriculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.055
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 41,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s11",
+     "name": "Development planning monitoring, evaluation, and corrective control",
+     "mentions": 33,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Monitoring and evaluation framework (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s156",
+     "name": "Integrated Government Monitoring Information Systems",
+     "mentions": 7,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s132",
+     "name": "Health Programme Monitoring and Digital Performance Management",
+     "mentions": 1,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     41
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Monitoring and evaluation framework (Information)",
+     33
+    ],
+    [
+     "Information system or platform",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     33
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     40
+    ],
+    [
+     "Health sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.049
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 36,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s138",
+     "name": "Village Poverty Reduction and Adaptive Social Protection",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Social protection programme (Organisation)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s139",
+     "name": "Integrated Socio-Economic Data and Targeting Systems",
+     "mentions": 6,
+     "lever": "Targeting systems, poverty registries and eligibility rules",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s67",
+     "name": "Poverty targeting, integrated data, and social security institutional strengthening",
+     "mentions": 5,
+     "lever": "Targeting systems, poverty registries and eligibility rules",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s69",
+     "name": "Adaptive and Climate-Responsive Social Protection",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s84",
+     "name": "Social protection and poverty reduction policy reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s66",
+     "name": "National poverty reduction policy and community empowerment",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Community empowerment programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s68",
+     "name": "Integrated social protection and social assistance reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-024 Targeting systems, poverty registries and eligibility rules",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     19
+    ],
+    [
+     "Demographic Shifts",
+     14
+    ],
+    [
+     "Resource and Energy Pressures",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Social protection programme (Organisation)",
+     14
+    ],
+    [
+     "Information system or platform",
+     6
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ],
+    [
+     "Information system or platform (Information)",
+     5
+    ],
+    [
+     "Community empowerment programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.043
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s129",
+     "name": "Free Nutritious Meals Programme",
+     "mentions": 14,
+     "lever": "School meals",
+     "instrument": "Public feeding programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s50",
+     "name": "Stunting reduction and child nutrition",
+     "mentions": 11,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "Nutrition programme (Organisation)",
+     "target": "Children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s44",
+     "name": "Food security and agricultural productivity",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s143",
+     "name": "Food Price Stabilization and Inflation Control",
+     "mentions": 1,
+     "lever": "Food access and food price measures",
+     "instrument": "Information campaign (Information)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-032 School meals",
+     14
+    ],
+    [
+     "LV-029 Maternal and infant nutrition programmes, breastfeeding",
+     11
+    ],
+    [
+     "LV-028 Food access and food price measures",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Public feeding programme (Organisation)",
+     14
+    ],
+    [
+     "Nutrition programme (Organisation)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     25
+    ],
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     11
+    ],
+    [
+     "Agriculture sector",
+     7
+    ],
+    [
+     "Consumers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.039
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s16",
+     "name": "Financial sector deepening and innovative financing",
+     "mentions": 22,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s20",
+     "name": "Financial Sector and Islamic Finance Deepening",
+     "mentions": 5,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s103",
+     "name": "Digital Payments and Financial Access Expansion",
+     "mentions": 2,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s125",
+     "name": "Capital Market, Pension, and Sustainable Finance Development",
+     "mentions": 1,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Pension savings account (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     28
+    ],
+    [
+     "LV-148 Mobile money and digital payments",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     22
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Information system or platform",
+     2
+    ],
+    [
+     "Pension savings account (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     27
+    ],
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s31",
+     "name": "Livelihoods, Entrepreneurship, and Local Economic Empowerment for Poverty Reduction",
+     "mentions": 18,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Training programme (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s32",
+     "name": "Entrepreneurship, Creative Economy, and Cooperative-Based Production Development",
+     "mentions": 7,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Training programme (Organisation)",
+     "target": "Entrepreneurs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s26",
+     "name": "MSME and cooperative enterprise development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Business development programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     25
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     25
+    ],
+    [
+     "Business development programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     30
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     18
+    ],
+    [
+     "Entrepreneurs",
+     7
+    ],
+    [
+     "MSMEs",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s42",
+     "name": "Metropolitan and urban area development",
+     "mentions": 14,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Metropolitan areas",
+     "risks": [
+      "Climate Change",
+      "Demographic Shifts",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s113",
+     "name": "Transport Connectivity and Urban Mass Transit Development",
+     "mentions": 6,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s41",
+     "name": "National capital relocation and metropolitan development",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     19
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Demographic Shifts",
+     14
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     19
+    ],
+    [
+     "Facility or network built",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Metropolitan areas",
+     14
+    ],
+    [
+     "Urban areas",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s35",
+     "name": "Tourism destination development and international marketing",
+     "mentions": 18,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Tourists and visitors",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s34",
+     "name": "Tourism destination development and revitalization",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     18
+    ],
+    [
+     "Biodiversity Loss",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     20
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     20
+    ]
+   ],
+   "targets": [
+    [
+     "Tourists and visitors",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s64",
+     "name": "Integrated social welfare delivery and data systems",
+     "mentions": 6,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s157",
+     "name": "One Data Indonesia and Government Interoperability",
+     "mentions": 6,
+     "lever": "Shared registries, data standards",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s7",
+     "name": "Digital Government, Data Integration, and Cybersecurity",
+     "mentions": 4,
+     "lever": "Shared registries, data standards",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s115",
+     "name": "National Large-Scale Base Map Development",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-180 Shared registries, data standards",
+     10
+    ],
+    [
+     "LV-181 Build, digitise and maintain the registries",
+     6
+    ],
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     16
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s59",
+     "name": "Affordable housing and slum upgrading",
+     "mentions": 11,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban poor and slum residents",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s43",
+     "name": "Sanitation and wastewater service acceleration",
+     "mentions": 3,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s94",
+     "name": "Basic Housing and Settlement Services for Low-Income Households",
+     "mentions": 3,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Affordable housing provision (Organisation)",
+     "target": "Low-income households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     14
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Public works programme (Organisation)",
+     3
+    ],
+    [
+     "Affordable housing provision (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "Urban poor and slum residents",
+     11
+    ],
+    [
+     "Water sector",
+     3
+    ],
+    [
+     "Low-income households",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s87",
+     "name": "Sustainable Energy Transition and Access",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s110",
+     "name": "Energy Transition, Supply Expansion, and Subsidy Reform",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Subsidy",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s109",
+     "name": "Circular Economy and Resource Efficiency Transition",
+     "mentions": 2,
+     "lever": "Circular-economy and producer-responsibility regulation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s149",
+     "name": "Just and Renewable Energy Transition",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s154",
+     "name": "Green and Circular Finance Instruments",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s124",
+     "name": "Low-Carbon Power Generation and Energy Storage",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     4
+    ],
+    [
+     "LV-N02 Circular-economy and producer-responsibility regulation",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     8
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Subsidy",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s10",
+     "name": "Anti-corruption and integrity strengthening",
+     "mentions": 8,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s2",
+     "name": "Justice System Reform and Legal Services",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s76",
+     "name": "Justice System Reform and Anti-Corruption Strengthening",
+     "mentions": 1,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     11
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     12
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s22",
+     "name": "Waste Management and Pollution Control",
+     "mentions": 10,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s24",
+     "name": "Environmental Quality Management and Pollution Control",
+     "mentions": 1,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s159",
+     "name": "Food Waste Reduction and Recovery",
+     "mentions": 1,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     11
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ],
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     11
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s45",
+     "name": "Agricultural Research, Technology Dissemination, and Farmer Market Access",
+     "mentions": 5,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Research funding (Information)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s98",
+     "name": "Research, Innovation, and National Talent Development",
+     "mentions": 3,
+     "lever": "R&D funding, public and private",
+     "instrument": "National talent management programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s73",
+     "name": "National science, technology, and innovation ecosystem development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s30",
+     "name": "Creative economy incubation, clustering, and commercialization",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Business incubation programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s153",
+     "name": "Creative Product Intellectual Property Support",
+     "mentions": 1,
+     "lever": "Intellectual property systems and enforcement",
+     "instrument": "Intellectual property registration (Authority)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     5
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     3
+    ],
+    [
+     "LV-116 Intellectual property systems and enforcement",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     7
+    ],
+    [
+     "National talent management programme (Organisation)",
+     3
+    ],
+    [
+     "Business incubation programme (Organisation)",
+     1
+    ],
+    [
+     "Intellectual property registration (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     5
+    ],
+    [
+     "Creative and cultural sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s62",
+     "name": "National Digital Connectivity and Broadcasting Infrastructure",
+     "mentions": 3,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s90",
+     "name": "Logistics, Tourism, and Domestic Economic Connectivity",
+     "mentions": 3,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Logistics and freight",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s121",
+     "name": "Integrated Infrastructure for Basic Services and Economic Transformation",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s61",
+     "name": "Digital infrastructure and digital transformation mainstreaming",
+     "mentions": 2,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s122",
+     "name": "Multimodal Transport Connectivity and Logistics Services",
+     "mentions": 1,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Logistics and freight",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     5
+    ],
+    [
+     "LV-124 National road, rail and inland transport networks",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Logistics and freight",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s107",
+     "name": "Pancasila, Democracy, and National Cohesion Strengthening",
+     "mentions": 5,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s6",
+     "name": "Religious moderation, harmony, and community services",
+     "mentions": 2,
+     "lever": "Structured contact and cooperation across groups",
+     "instrument": "Community outreach programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s78",
+     "name": "Human Rights Education, Complaints, and Past Violations Resolution",
+     "mentions": 2,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s91",
+     "name": "Religious Harmony and Social Cohesion",
+     "mentions": 2,
+     "lever": "Structured contact and cooperation across groups",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     5
+    ],
+    [
+     "LV-229 Structured contact and cooperation across groups",
+     4
+    ],
+    [
+     "LV-226 Reconciliation, peace processes and transitional justice",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ],
+    [
+     "Increased Polarisation",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     5
+    ],
+    [
+     "Community outreach programme (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s21",
+     "name": "Climate adaptation and low-carbon development planning",
+     "mentions": 9,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s100",
+     "name": "SDG Mainstreaming, Action Planning, and Partnership Support",
+     "mentions": 2,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s57",
+     "name": "Higher Education, Vocational Skills, and Talent Development",
+     "mentions": 9,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s92",
+     "name": "Labor Productivity and Workforce Development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Universities and higher education institutions",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s144",
+     "name": "Commercial Law Modernization and Dispute Resolution Reform",
+     "mentions": 6,
+     "lever": "Commercial courts, contract enforcement, dispute settlement",
+     "instrument": "Law or regulation",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s142",
+     "name": "State-Owned Enterprise Restructuring and Productivity Enhancement",
+     "mentions": 3,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "State-owned enterprise restructuring (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-166 Commercial courts, contract enforcement, dispute settlement",
+     6
+    ],
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ],
+    [
+     "Shifts in Globalisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     6
+    ],
+    [
+     "State-owned enterprise restructuring (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     6
+    ],
+    [
+     "State-owned enterprises",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s33",
+     "name": "Export promotion, market expansion, and trade cooperation",
+     "mentions": 3,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Trade agreement (Authority)",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s135",
+     "name": "National Logistics System and Economic Connectivity Strengthening",
+     "mentions": 3,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Information system or platform (Information)",
+     "target": "Logistics and freight",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s112",
+     "name": "Domestic and Export Trade Competitiveness Strengthening",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Trade promotion programme (Organisation)",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     3
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Trade agreement (Authority)",
+     3
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ],
+    [
+     "Trade promotion programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Information",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     5
+    ],
+    [
+     "Logistics and freight",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s82",
+     "name": "Halal industry and sharia economy development",
+     "mentions": 3,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Industrial development programme (Organisation)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s63",
+     "name": "Digital Economy, ICT Industry, and Skills Development",
+     "mentions": 2,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "Business support programme (Organisation)",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s117",
+     "name": "Sustainable Blue Economy Development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Area development programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s137",
+     "name": "Industrial Regulatory Reform and Smart Industry Standards",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Standards",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Technological Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     3
+    ],
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Biodiversity Loss",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Technological Change",
+     1
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Industrial development programme (Organisation)",
+     3
+    ],
+    [
+     "Business support programme (Organisation)",
+     2
+    ],
+    [
+     "Area development programme (Organisation)",
+     2
+    ],
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     3
+    ],
+    [
+     "Digital and ICT sector",
+     2
+    ],
+    [
+     "Manufacturing sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s65",
+     "name": "Family Resilience and Empowerment",
+     "mentions": 6,
+     "lever": "Family support, parenting and household programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s70",
+     "name": "Gender Equality and Social Inclusion Mainstreaming",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-010 Family support, parenting and household programmes",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Families",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s140",
+     "name": "Inclusive Community-Based Regional Development",
+     "mentions": 7,
+     "lever": "Community-driven development and community enterprise funds",
+     "instrument": "Community empowerment programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-222 Community-driven development and community enterprise funds",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Community empowerment programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s88",
+     "name": "Sustainable Land, Forest, and Coastal Ecosystem Management",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Ecosystem restoration programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s23",
+     "name": "Ecosystem Restoration and Forest Protection",
+     "mentions": 2,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s25",
+     "name": "Forest Conservation, Social Forestry, and Biodiversity Management",
+     "mentions": 1,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     2
+    ],
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Ecosystem restoration programme (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s60",
+     "name": "National cybersecurity operations strengthening",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Rapid response team (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s104",
+     "name": "Cybersecurity, Cipher, and Signal Security Strengthening",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Agency capacity expansion (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s118",
+     "name": "Cybersecurity and Cyber Resilience Legal Framework",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ],
+    [
+     "Democratic Backsliding",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Rapid response team (Organisation)",
+     2
+    ],
+    [
+     "Agency capacity expansion (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s81",
+     "name": "Disaster risk reduction and climate adaptation mainstreaming",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public investment programme (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s13",
+     "name": "Spatial Planning and Regional Development Regulation",
+     "mentions": 2,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Law or regulation",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Biodiversity Loss",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Public investment programme (Money)",
+     3
+    ],
+    [
+     "Law or regulation",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s47",
+     "name": "Maternal, reproductive, family planning, and nutrition services improvement",
+     "mentions": 2,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Public health service programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "indonesia_ndp_2025-2029#s114",
+     "name": "Farmer Regeneration and Agricultural Workforce Renewal",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public health service programme (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     2
+    ],
+    [
+     "Farmers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s102",
+     "name": "Monetary, Exchange Rate, and Macroprudential Stability Policy",
+     "mentions": 4,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     4
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s77",
+     "name": "Protection and Legal Access for Women, Children, and Marginalized Groups",
+     "mentions": 3,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Legal aid services (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Legal aid services (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s155",
+     "name": "Performance Incentives for Development Delivery",
+     "mentions": 3,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s15",
+     "name": "Open government, transparency, and public participation",
+     "mentions": 2,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Public participation mechanism (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public participation mechanism (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s111",
+     "name": "Integrated Water Security, Flood Protection, and Sanitation Services",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s123",
+     "name": "Electricity Infrastructure Expansion and Grid Modernization",
+     "mentions": 2,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s14",
+     "name": "Political and electoral governance reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s85",
+     "name": "Protection and governance of migrant workers and citizens abroad",
+     "mentions": 1,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Consular protection services (Organisation)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Consular protection services (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "indonesia_ndp_2025-2029#s145",
+     "name": "Agrarian Reform and Digital Land Administration",
+     "mentions": 1,
+     "lever": "Tenure security and land titling",
+     "instrument": "Register (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Register (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 24,
+   "mentions": 169,
+   "families": [
+    [
+     "Revenue and spending systems",
+     3
+    ],
+    [
+     "Lagging regions and place-based development",
+     3
+    ],
+    [
+     "Finance for small borrowers and savers",
+     2
+    ],
+    [
+     "Living natural capital",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 2,
+   "mentions": 25,
+   "families": [
+    [
+     "Health security",
+     2
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 7,
+   "mentions": 35,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Tourism export destinations",
+     1
+    ],
+    [
+     "Lagging regions and place-based development",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 16,
+   "mentions": 81,
+   "families": [
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Development planning",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 9,
+   "mentions": 24,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Revenue and spending systems",
+     2
+    ],
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Contingency buffers and pre-arranged finance",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 5,
+   "mentions": 37,
+   "families": [
+    [
+     "Revenue and spending systems",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Contingency buffers and pre-arranged finance",
+     1
+    ],
+    [
+     "Competition, contracts and state ownership",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 7,
+   "mentions": 24,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     2
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 6,
+   "mentions": 50,
+   "families": [
+    [
+     "Lagging regions and place-based development",
+     1
+    ],
+    [
+     "Urban systems",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Food security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 5,
+   "mentions": 21,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ],
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 5,
+   "families": [
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Village and local governance platforms",
+    "evidence": [
+     "Village economic development and village governance strengthening [indonesia_ndp_2025-2029#s36]",
+     "Village governance and village law implementation [indonesia_ndp_2025-2029#s86]",
+     "Regional Transfer System Reform and Local Spending Quality Improvement [indonesia_ndp_2025-2029#s151]"
+    ]
+   },
+   {
+    "advantage": "Commodity base for downstream industry and agro-processing",
+    "evidence": [
+     "Industrial downstreaming and priority industry development [indonesia_ndp_2025-2029#s27]",
+     "Agro-Processing, Export Promotion, and Farmer Industry Partnerships [indonesia_ndp_2025-2029#s46]",
+     "Regional economic growth centers and commodity-based area development [indonesia_ndp_2025-2029#s38]"
+    ]
+   },
+   {
+    "advantage": "Tourism destinations and natural assets",
+    "evidence": [
+     "Tourism destination development and international marketing [indonesia_ndp_2025-2029#s35]",
+     "Tourism destination development and revitalization [indonesia_ndp_2025-2029#s34]"
+    ]
+   },
+   {
+    "advantage": "Special and autonomous regions as development platforms",
+    "evidence": [
+     "Papua and West Papua Inclusive Development Acceleration [indonesia_ndp_2025-2029#s40]",
+     "Aceh Special Autonomy and Regional Economic Development [indonesia_ndp_2025-2029#s152]",
+     "Special autonomy governance and development in Aceh, Papua, West Papua, and Yogyakarta [indonesia_ndp_2025-2029#s5]"
+    ]
+   },
+   {
+    "advantage": "Islamic finance and domestic financial system potential",
+    "evidence": [
+     "Financial Sector and Islamic Finance Deepening [indonesia_ndp_2025-2029#s20]",
+     "Financial sector deepening and innovative financing [indonesia_ndp_2025-2029#s16]",
+     "Capital Market, Pension, and Sustainable Finance Development [indonesia_ndp_2025-2029#s125]"
+    ]
+   },
+   {
+    "advantage": "State delivery and monitoring systems",
+    "evidence": [
+     "Integrated government planning, budgeting, and delivery systems [indonesia_ndp_2025-2029#s8]",
+     "Development planning monitoring, evaluation, and corrective control [indonesia_ndp_2025-2029#s11]",
+     "One Data Indonesia and Government Interoperability [indonesia_ndp_2025-2029#s157]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate pressure to mobilize adaptive finance, climate-responsive social protection, place-based rural development, and more resilient housing and tourism systems.",
+    "evidence": [
+     "Comprehensive fiscal reform and revenue mobilization [indonesia_ndp_2025-2029#s79]",
+     "Adaptive Fiscal Framework and Productive Public Spending [indonesia_ndp_2025-2029#s101]",
+     "Village Poverty Reduction and Adaptive Social Protection [indonesia_ndp_2025-2029#s138]",
+     "Regional economic growth centers and commodity-based area development [indonesia_ndp_2025-2029#s38]",
+     "Affordable housing and slum upgrading [indonesia_ndp_2025-2029#s59]"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use global shifts to deepen trade diplomacy, attract blended finance, and push export-oriented industrial and special economic zone development.",
+    "evidence": [
+     "Trade, investment, and international economic diplomacy [indonesia_ndp_2025-2029#s29]",
+     "Development Financing and Blended Finance Mobilization [indonesia_ndp_2025-2029#s19]",
+     "Comprehensive fiscal reform and revenue mobilization [indonesia_ndp_2025-2029#s79]",
+     "Industrial downstreaming and priority industry development [indonesia_ndp_2025-2029#s27]",
+     "Special Economic Zones and Investment Facilitation Reform [indonesia_ndp_2025-2029#s28]"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use technological change to expand distance education, digital payments, interoperable government data, and digital government systems.",
+    "evidence": [
+     "Expanded Access to Basic, Boarding, and Distance Education [indonesia_ndp_2025-2029#s147]",
+     "Digital Payments and Financial Access Expansion [indonesia_ndp_2025-2029#s103]",
+     "One Data Indonesia and Government Interoperability [indonesia_ndp_2025-2029#s157]",
+     "Digital Government, Data Integration, and Cybersecurity [indonesia_ndp_2025-2029#s7]"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use demographic pressure to justify child nutrition, universal schooling, adaptive social protection, and urban and border development.",
+    "evidence": [
+     "Stunting reduction and child nutrition [indonesia_ndp_2025-2029#s50]",
+     "Universal Basic and Secondary Education Access [indonesia_ndp_2025-2029#s54]",
+     "Village Poverty Reduction and Adaptive Social Protection [indonesia_ndp_2025-2029#s138]",
+     "Metropolitan and urban area development [indonesia_ndp_2025-2029#s42]",
+     "Border area development and connectivity [indonesia_ndp_2025-2029#s39]"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Stronger local state delivery",
+    "objective": "Governance",
+    "sentence": "Facing uneven local capacity and service delivery pressures, and building on village and local governance platforms, Indonesia works through stronger subnational finance and administrative reform to Governance, using fiscal transfers, regulatory reform, bureaucratic reform, and special autonomy policies for local governments, civil servants, rural areas, and autonomous regions.",
+    "risks": [],
+    "pressures": "Uneven local capacity, weak spending quality, and delivery bottlenecks across regions.",
+    "advantage": "Village and local governance platforms",
+    "families": [
+     "F-50",
+     "F-52",
+     "F-44"
+    ],
+    "levers": [
+     "LV-194",
+     "LV-196",
+     "LV-192",
+     "LV-193",
+     "LV-202",
+     "LV-205",
+     "LV-182"
+    ],
+    "instruments": [
+     "Intergovernmental fiscal transfer (Money)",
+     "Regulatory reform (Authority)",
+     "Bureaucratic reform programme (Organisation)",
+     "Special autonomy policy (Authority)",
+     "Fund (Money)",
+     "Agency or coordinating body (Organisation)",
+     "Monitoring and evaluation framework (Information)"
+    ],
+    "targets": [
+     "Local and subnational governments",
+     "Civil servants",
+     "Special and autonomous regions",
+     "Rural areas",
+     "Government agencies"
+    ],
+    "gap": "Monitoring relies heavily on information systems and frameworks; the plan says less here about enforcement when agencies fail to correct course.",
+    "card": "Indonesia bets on stronger local state capacity to make spending and services work across regions.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s151",
+     "indonesia_ndp_2025-2029#s9",
+     "indonesia_ndp_2025-2029#s1",
+     "indonesia_ndp_2025-2029#s79",
+     "indonesia_ndp_2025-2029#s11"
+    ],
+    "mentions": 179,
+    "share": 0.214
+   },
+   {
+    "title": "Schools and child nutrition",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic pressures and learning and nutrition gaps, Indonesia works through school expansion and child feeding to Wellbeing, using school upgrading, teacher management, nutritious meals infrastructure, feeding programmes, and nutrition services for children, students, schools, and teachers.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change"
+    ],
+    "pressures": "Learning quality gaps, dropout risks, and child nutrition problems.",
+    "advantage": "",
+    "families": [
+     "F-11",
+     "F-07"
+    ],
+    "levers": [
+     "LV-052",
+     "LV-057",
+     "LV-054",
+     "LV-053",
+     "LV-032",
+     "LV-029",
+     "LV-028"
+    ],
+    "instruments": [
+     "Building and running facilities (Organisation)",
+     "Facility or network built",
+     "Training programme (Organisation)",
+     "Standards (Authority)",
+     "Public feeding programme (Organisation)",
+     "Nutrition programme (Organisation)",
+     "Information campaign (Information)"
+    ],
+    "targets": [
+     "Children",
+     "Students",
+     "Schools",
+     "Teachers and educators",
+     "Consumers",
+     "Agriculture sector"
+    ],
+    "gap": "Food price stabilization appears only once, so affordability and market-side food shocks are lightly covered beside school meals and nutrition programmes.",
+    "card": "Indonesia bets on schools and meals to build human capital from childhood.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s133",
+     "indonesia_ndp_2025-2029#s134",
+     "indonesia_ndp_2025-2029#s131",
+     "indonesia_ndp_2025-2029#s129",
+     "indonesia_ndp_2025-2029#s50"
+    ],
+    "mentions": 99,
+    "share": 0.118
+   },
+   {
+    "title": "Rural and lagging regions",
+    "objective": "Growth",
+    "sentence": "Facing climate risks and persistent regional inequality, and building on village and special autonomy platforms, Indonesia works through place-based development and connectivity to Growth, using village development, rural infrastructure, market linkages, community empowerment, and special regional programmes for rural areas, lagging regions, border areas, and autonomous regions.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Demographic Shifts"
+    ],
+    "pressures": "Persistent gaps between leading and lagging regions and weak rural connectivity.",
+    "advantage": "Special and autonomous regions as development platforms",
+    "families": [
+     "F-29",
+     "F-06"
+    ],
+    "levers": [
+     "LV-139",
+     "LV-140",
+     "LV-024"
+    ],
+    "instruments": [
+     "Area development programme (Organisation)",
+     "Rural development programme (Organisation)",
+     "Community empowerment programme (Organisation)",
+     "Infrastructure development programme (Organisation)",
+     "Social protection programme (Organisation)",
+     "Information system or platform"
+    ],
+    "targets": [
+     "Rural areas",
+     "Lagging regions",
+     "Border areas",
+     "Special and autonomous regions",
+     "Local communities"
+    ],
+    "gap": "The social protection side names local communities broadly; more precise beneficiary groups would make the inclusion bet clearer.",
+    "card": "Indonesia bets on villages, connectivity, and special regions to spread growth beyond core areas.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s36",
+     "indonesia_ndp_2025-2029#s40",
+     "indonesia_ndp_2025-2029#s37",
+     "indonesia_ndp_2025-2029#s75",
+     "indonesia_ndp_2025-2029#s138"
+    ],
+    "mentions": 97,
+    "share": 0.116
+   },
+   {
+    "title": "Downstream industry and MSMEs",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation and pressure to create jobs, and building on a commodity base for downstream industry and agro-processing, Indonesia works through supply-chain linkages and enterprise support to Growth, using industrial programmes, agro-processing partnerships, special economic zones, training, and business development for manufacturers, farmers, MSMEs, entrepreneurs, and poor households.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "Need for jobs, stronger domestic value addition, and small-firm upgrading.",
+    "advantage": "Commodity base for downstream industry and agro-processing",
+    "families": [
+     "F-27",
+     "F-30"
+    ],
+    "levers": [
+     "LV-133",
+     "LV-135",
+     "LV-143"
+    ],
+    "instruments": [
+     "Industrial development programme (Organisation)",
+     "Subsidy (Money)",
+     "Special economic zone (Authority)",
+     "Facility or network built",
+     "Training programme (Organisation)",
+     "Business development programme (Organisation)"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Farmers",
+     "MSMEs",
+     "Entrepreneurs",
+     "Poor households",
+     "Agriculture sector"
+    ],
+    "gap": "The family mix stresses programmes and training; financing and regulatory competition tools for small firms are less visible inside this message.",
+    "card": "Indonesia bets on processing its commodities and linking MSMEs into value chains.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s27",
+     "indonesia_ndp_2025-2029#s46",
+     "indonesia_ndp_2025-2029#s28",
+     "indonesia_ndp_2025-2029#s31",
+     "indonesia_ndp_2025-2029#s32"
+    ],
+    "mentions": 76,
+    "share": 0.091
+   },
+   {
+    "title": "Health system readiness",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemic and pollution risks, Indonesia works through stronger primary care, referral hospitals, and disease control to Wellbeing, using public health service programmes, hospital governance, specialized service strengthening, information campaigns, and enforcement for the general population, patients, providers, and people who use drugs.",
+    "risks": [
+     "Pandemics",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "Service coverage and referral quality pressures in the health system.",
+    "advantage": "",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-049"
+    ],
+    "instruments": [
+     "Public health service programme (Organisation)",
+     "Information campaign (Information)",
+     "Inspection and enforcement (Authority)"
+    ],
+    "targets": [
+     "General population",
+     "Patients",
+     "Health facilities and providers",
+     "People who use drugs"
+    ],
+    "gap": "The plan names pandemics strongly but shows little on broader health financing instruments within this family.",
+    "card": "Indonesia bets on primary care and referral hospitals to strengthen health security.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s51",
+     "indonesia_ndp_2025-2029#s52",
+     "indonesia_ndp_2025-2029#s146",
+     "indonesia_ndp_2025-2029#s48"
+    ],
+    "mentions": 57,
+    "share": 0.068
+   },
+   {
+    "title": "Finance and urban transition",
+    "objective": "Growth",
+    "sentence": "Facing climate, demographic, and pollution pressures, and building on domestic financial system potential, Indonesia works through financial deepening and urban development to Growth, using innovative finance, digital payments, capital market development, metropolitan planning, mass transit, and capital-area development for MSMEs, metropolitan residents, and urban areas.",
+    "risks": [
+     "Climate Change",
+     "Demographic Shifts",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "Urban congestion, expanding city demand, and need for investment finance.",
+    "advantage": "Islamic finance and domestic financial system potential",
+    "families": [
+     "F-31",
+     "F-28"
+    ],
+    "levers": [
+     "LV-145",
+     "LV-148",
+     "LV-138",
+     "LV-136"
+    ],
+    "instruments": [
+     "Information system or platform",
+     "Plan or strategy (Information)",
+     "Pension savings account (Money)",
+     "Facility or network built (Organisation)",
+     "Facility or network built"
+    ],
+    "targets": [
+     "MSMEs",
+     "Metropolitan areas",
+     "Urban areas"
+    ],
+    "gap": "Finance instruments are weighted toward plans and platforms; where investment needs are large, stronger money or regulatory tools are less visible in this family.",
+    "card": "Indonesia bets on deeper finance and better cities to support the next growth phase.",
+    "evidence": [
+     "indonesia_ndp_2025-2029#s16",
+     "indonesia_ndp_2025-2029#s20",
+     "indonesia_ndp_2025-2029#s103",
+     "indonesia_ndp_2025-2029#s42",
+     "indonesia_ndp_2025-2029#s113"
+    ],
+    "mentions": 55,
+    "share": 0.066
+   }
+  ],
+  "summary": "Indonesia’s plan bets on a stronger delivery state, especially through local government reform, fiscal systems, and monitoring, while investing heavily in schools, child nutrition, health, and lagging regions. For growth, it leans on downstream industry, rural and regional connectivity, MSME support, urban development, and deeper finance to respond to climate, demographic, and global economic pressures.",
+  "to_check": [
+   "What budget, if any, is attached by year to the major family bets, especially local governance reform, education, health, and place-based development?",
+   "Does the plan specify which commodities are prioritized under industrial downstreaming and agro-processing partnerships?",
+   "What legal or institutional changes underpin special economic zones and investment facilitation reform?",
+   "How is the Free Nutritious Meals Programme financed and phased across 2025-2029?",
+   "What indicators does the plan use to define lagging regions and track progress in Papua, West Papua, Aceh, and border areas?",
+   "How does the plan operationalize climate-responsive social protection during shocks?",
+   "What cybersecurity or data protection rules support One Data Indonesia and digital government integration?",
+   "Does the plan include any response to Growing Populism, which appears uncovered in the megatrend mapping?",
+   "What is the single strategy linked to Increased Polarisation, and what instrument does it use?"
+  ]
+ }
+}
