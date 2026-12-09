@@ -1,0 +1,1467 @@
+{
+ "plan": "tuvalu_vision_2021-2030",
+ "country": "Tuvalu",
+ "slug": "tuvalu",
+ "title": "Te Kete: National Strategy for Sustainable Development 2021-2030",
+ "region": "Pacific",
+ "period": "2021-2030",
+ "doc_type": "vision",
+ "strategies": 28,
+ "mentions": 216,
+ "on_a_lever": 15,
+ "objectives": {
+  "Wellbeing": 11,
+  "Governance": 8,
+  "Not placed": 5,
+  "Growth": 4
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s23",
+     "name": "National buildings, facilities planning and maintenance",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Facility maintenance programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s6",
+     "name": "Justice system strengthening and constitutional reform",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s20",
+     "name": "Cultural heritage services and creative industries development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Industry development programme (Organisation)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s12",
+     "name": "Tourism and eco-tourism market development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Strategic marketing campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s21",
+     "name": "Village-based reciprocity and community economic strengthening",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Community development programme (Organisation)",
+     "target": "Rural communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility maintenance programme (Organisation)",
+     14
+    ],
+    [
+     "Law or regulation",
+     8
+    ],
+    [
+     "Industry development programme (Organisation)",
+     5
+    ],
+    [
+     "Strategic marketing campaign (Information)",
+     2
+    ],
+    [
+     "Community development programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     20
+    ],
+    [
+     "unclassed",
+     8
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     5
+    ],
+    [
+     "Rural communities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.139
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s19",
+     "name": "Devolution policy, coordination and island resource allocation",
+     "mentions": 13,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Devolution policy (Information)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s18",
+     "name": "Falekaupule and Kaupule institutional capacity and governance strengthening",
+     "mentions": 12,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Capacity-building programme (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s28",
+     "name": "Public service performance and merit-based reform",
+     "mentions": 2,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Public service reform programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     14
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Devolution policy (Information)",
+     13
+    ],
+    [
+     "Capacity-building programme (Organisation)",
+     12
+    ],
+    [
+     "Public service reform programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Information",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     13
+    ],
+    [
+     "Local and subnational governments",
+     12
+    ],
+    [
+     "Public sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.125
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s1",
+     "name": "Climate adaptation finance and national resilience planning",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Climate fund (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s22",
+     "name": "Climate-resilient housing and public building upgrade",
+     "mentions": 6,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Climate-resilient housing programme (Organisation)",
+     "target": "Buildings",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     16
+    ],
+    [
+     "Biodiversity Loss",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Climate fund (Money)",
+     16
+    ],
+    [
+     "Climate-resilient housing programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     16
+    ],
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Buildings",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.102
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s3",
+     "name": "National planning alignment, partnerships and performance management",
+     "mentions": 15,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     15
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.069
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s11",
+     "name": "Private sector enabling environment, commercialization and access to finance",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Labour mobility scheme (Organisation)",
+     "target": "Services sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Labour mobility scheme (Organisation)",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Services sector",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.065
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s14",
+     "name": "Non-communicable disease prevention, nutrition and mental health promotion",
+     "mentions": 8,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Health promotion campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s13",
+     "name": "Primary and secondary health service strengthening",
+     "mentions": 6,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Health service strengthening programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     8
+    ],
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Health promotion campaign (Information)",
+     8
+    ],
+    [
+     "Health service strengthening programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ],
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.065
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s9",
+     "name": "Sustainable fisheries development and fisheries revenue management",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Fisheries management regime (Authority)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Fisheries management regime (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.046
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s10",
+     "name": "Agricultural productivity, food production and agribusiness development",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Agricultural extension service (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agricultural extension service (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.046
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s15",
+     "name": "Curriculum reform and education-to-skills alignment",
+     "mentions": 5,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Authority)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "tuvalu_vision_2021-2030#s16",
+     "name": "Digital learning and language inclusion in education",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Digital learning programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Curriculum reform (Authority)",
+     5
+    ],
+    [
+     "Digital learning programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     5
+    ],
+    [
+     "Students",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s27",
+     "name": "Water security, storage expansion and sanitation policy implementation",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Water sector",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s17",
+     "name": "Inclusive participation of civil society, gender groups and social institutions",
+     "mentions": 8,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Mainstreaming framework (Information)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Mainstreaming framework (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.037
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s8",
+     "name": "Macroeconomic and fiscal resilience management",
+     "mentions": 7,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Macroeconomic management framework (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Macroeconomic management framework (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s26",
+     "name": "Renewable energy transition and fuel dependency reduction",
+     "mentions": 7,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Climate Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s2",
+     "name": "Cultural revitalization and traditional governance promotion",
+     "mentions": 6,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s4",
+     "name": "Digital connectivity, e-government and digital economy development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s5",
+     "name": "Cybersecurity and digital legal framework development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s7",
+     "name": "Environmental safeguards and waste management",
+     "mentions": 6,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Waste management service (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Waste management service (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s24",
+     "name": "Maritime transport and harbour infrastructure improvement",
+     "mentions": 6,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Maritime and ports sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "tuvalu_vision_2021-2030#s25",
+     "name": "Air transport and road connectivity development",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.019
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 5,
+   "mentions": 45,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Public wealth: resource rents and the balance sheet",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 22,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 2,
+   "mentions": 22,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 2,
+   "mentions": 16,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Technological Change": {
+   "strategies": 2,
+   "mentions": 12,
+   "families": [
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 1,
+   "mentions": 8,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Strong local governance institutions",
+    "evidence": [
+     "Falekaupule and Kaupule institutional capacity and governance strengthening",
+     "Devolution policy, coordination and island resource allocation"
+    ]
+   },
+   {
+    "advantage": "Fisheries resources and fisheries-based revenue potential",
+    "evidence": [
+     "Sustainable fisheries development and fisheries revenue management"
+    ]
+   },
+   {
+    "advantage": "Community reciprocity and social institutions",
+    "evidence": [
+     "Village-based reciprocity and community economic strengthening",
+     "Inclusive participation of civil society, gender groups and social institutions",
+     "Cultural revitalization and traditional governance promotion"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and creative assets",
+    "evidence": [
+     "Cultural heritage services and creative industries development",
+     "Tourism and eco-tourism market development"
+    ]
+   },
+   {
+    "advantage": "Renewable energy transition potential",
+    "evidence": [
+     "Renewable energy transition and fuel dependency reduction"
+    ]
+   },
+   {
+    "advantage": "Digital connectivity as a platform for delivery and the economy",
+    "evidence": [
+     "Digital connectivity, e-government and digital economy development",
+     "Digital learning and language inclusion in education"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate finance and resilience planning to upgrade housing and public buildings while strengthening national resilience.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s1",
+     "tuvalu_vision_2021-2030#s22"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Link resilience planning to protection of ecosystems and natural assets as part of adaptation finance.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s1"
+    ]
+   },
+   {
+    "megatrend": "Environmental Degradation and Pollution",
+    "opportunity": "Use national resilience planning and climate finance to protect environmental assets alongside adaptation.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s1"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Cut fuel dependence through renewable energy transition and strengthen water security and storage.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s26",
+     "tuvalu_vision_2021-2030#s27"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Build a digital economy and e-government, backed by cybersecurity and digital rules.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s4",
+     "tuvalu_vision_2021-2030#s5"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Climate-proof homes and assets",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change, Environmental Degradation and Pollution, and Biodiversity Loss, Tuvalu works through resilient infrastructure to protect wellbeing, using climate funds and resilient housing upgrades for buildings.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-14"
+    ],
+    "levers": [
+     "LV-070"
+    ],
+    "instruments": [
+     "climate funds (Money)",
+     "climate-resilient housing programme (Organisation)"
+    ],
+    "targets": [
+     "buildings"
+    ],
+    "gap": "The plan names climate risks heavily, but this family names buildings rather than the people or places most exposed.",
+    "card": "Tuvalu bets on climate finance and resilient buildings to protect lives and essential assets.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s1",
+     "tuvalu_vision_2021-2030#s22"
+    ],
+    "mentions": 22,
+    "share": 0.102
+   },
+   {
+    "title": "Shift power to islands",
+    "objective": "Governance",
+    "sentence": "Facing domestic pressure for stronger local delivery, and building on strong local governance institutions, Tuvalu works through decentralisation and public sector reform to improve governance, using devolution policy, capacity building and public service reform for local governments, communities and the public sector.",
+    "risks": [],
+    "pressures": "Weak local delivery and coordination across islands.",
+    "advantage": "Strong local governance institutions",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-192",
+     "LV-193"
+    ],
+    "instruments": [
+     "devolution policy (Information)",
+     "capacity-building programme (Organisation)",
+     "public service reform programme (Organisation)"
+    ],
+    "targets": [
+     "local communities",
+     "local and subnational governments",
+     "public sector"
+    ],
+    "gap": "A core governance priority relies partly on an Information instrument for devolution, with no budget shown.",
+    "card": "Tuvalu bets on devolved, stronger island institutions to improve service delivery and accountability.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s19",
+     "tuvalu_vision_2021-2030#s18",
+     "tuvalu_vision_2021-2030#s28"
+    ],
+    "mentions": 27,
+    "share": 0.125
+   },
+   {
+    "title": "Keep government on plan",
+    "objective": "Governance",
+    "sentence": "Facing domestic pressure for fragmented implementation, Tuvalu works through coordinated national planning to strengthen governance, using plans, partnerships and performance management across government.",
+    "risks": [],
+    "pressures": "Fragmented implementation and coordination.",
+    "advantage": "",
+    "families": [
+     "F-42"
+    ],
+    "levers": [
+     "LV-178"
+    ],
+    "instruments": [
+     "national plans and strategies (Information)"
+    ],
+    "targets": [],
+    "gap": "No target group is named, and the family uses only an Information instrument where delivery may also need money and organisational change.",
+    "card": "Tuvalu bets on tighter planning and performance management to turn commitments into coordinated action.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s3"
+    ],
+    "mentions": 15,
+    "share": 0.069
+   },
+   {
+    "title": "Back private sector livelihoods",
+    "objective": "Growth",
+    "sentence": "Facing domestic pressure for limited private sector opportunity, Tuvalu works through enterprise support and commercialisation to grow incomes, using labour mobility and access-to-finance measures for the services sector.",
+    "risks": [],
+    "pressures": "Limited private sector opportunity and finance.",
+    "advantage": "",
+    "families": [
+     "F-30"
+    ],
+    "levers": [],
+    "instruments": [
+     "labour mobility scheme (Organisation)"
+    ],
+    "targets": [
+     "services sector"
+    ],
+    "gap": "The strategy promises access to finance and an enabling environment, but the listed instrument is only a labour mobility scheme.",
+    "card": "Tuvalu bets on a more commercial private sector to expand jobs and incomes.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s11"
+    ],
+    "mentions": 14,
+    "share": 0.065
+   },
+   {
+    "title": "Prevent illness early",
+    "objective": "Wellbeing",
+    "sentence": "Facing domestic pressure from non-communicable disease and mental health needs, Tuvalu works through prevention and stronger primary care to improve wellbeing, using health promotion and service strengthening for the general population.",
+    "risks": [],
+    "pressures": "Non-communicable disease, nutrition problems and mental health needs.",
+    "advantage": "",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-047",
+     "LV-042"
+    ],
+    "instruments": [
+     "health promotion campaign (Information)",
+     "health service strengthening programme (Organisation)"
+    ],
+    "targets": [
+     "general population"
+    ],
+    "gap": "Pandemics are absent from the plan's megatrend coverage despite the emphasis on health security.",
+    "card": "Tuvalu bets on prevention and stronger basic health services to improve everyday health.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s14",
+     "tuvalu_vision_2021-2030#s13"
+    ],
+    "mentions": 14,
+    "share": 0.065
+   },
+   {
+    "title": "Use ocean and land better",
+    "objective": "Growth",
+    "sentence": "Facing food and income pressures, and building on fisheries resources and fisheries-based revenue potential, Tuvalu works through fisheries management and agricultural extension to support growth, using fisheries rules and farm extension for fisheries, aquaculture and agriculture.",
+    "risks": [],
+    "pressures": "Food production and livelihood pressures.",
+    "advantage": "Fisheries resources and fisheries-based revenue potential",
+    "families": [
+     "F-15",
+     "F-32"
+    ],
+    "levers": [],
+    "instruments": [
+     "fisheries management regime (Authority)",
+     "agricultural extension service (Organisation)"
+    ],
+    "targets": [
+     "fisheries and aquaculture sector",
+     "agriculture sector"
+    ],
+    "gap": "This production push is important, but no budget is shown and no climate risk is attached to agriculture despite Tuvalu's wider climate focus.",
+    "card": "Tuvalu bets on fisheries and food production to support incomes, revenue and local supply.",
+    "evidence": [
+     "tuvalu_vision_2021-2030#s9",
+     "tuvalu_vision_2021-2030#s10"
+    ],
+    "mentions": 20,
+    "share": 0.093
+   }
+  ],
+  "summary": "The plan bets on protecting a highly climate-exposed country while improving the basics of state capability, especially island-level governance, planning and service delivery. It also commits to broaden livelihoods through private sector activity, fisheries, agriculture, digital development and human development investments in health and education.",
+  "to_check": [
+   "Does the plan assign annual budgets or financing sources to each strategy or family beyond the information provided here?",
+   "What domestic implementation bottlenecks does the plan itself identify for decentralisation and public service reform?",
+   "Are there specific laws, dates or institutions proposed for constitutional reform and justice system strengthening?",
+   "Does the plan specify priority islands, settlements or vulnerable groups for climate-resilient housing and public building upgrades?",
+   "What concrete financial instruments or institutions are proposed to deliver private sector access to finance?",
+   "Does the plan include any pandemic preparedness or emergency health measures outside the strategy list provided here?",
+   "Are there quantified renewable energy targets or milestones in the plan document?",
+   "Does the plan identify baseline conditions or targets for water storage, sanitation coverage or service quality?"
+  ]
+ }
+}

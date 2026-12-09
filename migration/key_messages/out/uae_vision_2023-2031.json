@@ -1,0 +1,903 @@
+{
+ "plan": "uae_vision_2023-2031",
+ "country": "United Arab Emirates",
+ "slug": "uae",
+ "title": "We the UAE 2031",
+ "region": "Arab States",
+ "period": "2023-2031",
+ "doc_type": "vision",
+ "strategies": 19,
+ "mentions": 29,
+ "on_a_lever": 11,
+ "objectives": {
+  "Governance": 7,
+  "Wellbeing": 6,
+  "Growth": 6
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s14",
+     "name": "Future-Ready Legislative Framework",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "uae_vision_2023-2031#s11",
+     "name": "Humanitarian Assistance and Global Peace Dialogue",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uae_vision_2023-2031#s12",
+     "name": "Development Knowledge Sharing and International Cooperation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uae_vision_2023-2031#s18",
+     "name": "Global Cooperation for Sustainable Resource Production",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.241
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s1",
+     "name": "National Strategic Planning and Government Agenda Coordination",
+     "mentions": 4,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.138
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s10",
+     "name": "Sustainability Science and Innovation Capacity",
+     "mentions": 2,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uae_vision_2023-2031#s19",
+     "name": "Local Research and Innovation Capacity Development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.103
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s13",
+     "name": "Modernisation of Judicial Services and Dispute Resolution",
+     "mentions": 3,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Courts and justice sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.103
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s3",
+     "name": "Financial Inclusion and Employment Opportunities",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.069
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s2",
+     "name": "Dignified Housing Access",
+     "mentions": 1,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s4",
+     "name": "Early Childhood Development and Learning",
+     "mentions": 1,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s5",
+     "name": "Integrated Accessible Healthcare Delivery",
+     "mentions": 1,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s6",
+     "name": "Community Cohesion and Civic Participation",
+     "mentions": 1,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s7",
+     "name": "Lifelong Learning and Workforce Upskilling",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s8",
+     "name": "Priority Economic Sector Development",
+     "mentions": 1,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s9",
+     "name": "Infrastructure for Emerging Economic Sectors",
+     "mentions": 1,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s15",
+     "name": "Digital Transformation of Public Services",
+     "mentions": 1,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s16",
+     "name": "Advanced Digital Security",
+     "mentions": 1,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uae_vision_2023-2031#s17",
+     "name": "Sustainable Local Food and Water Production",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Shifts in Globalisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Technological Change": {
+   "strategies": 1,
+   "mentions": 1,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "State capacity for long-term national planning and agenda coordination",
+    "evidence": [
+     "National Strategic Planning and Government Agenda Coordination [uae_vision_2023-2031#s1]"
+    ]
+   },
+   {
+    "advantage": "Judicial and dispute-resolution institutions the plan can modernise",
+    "evidence": [
+     "Modernisation of Judicial Services and Dispute Resolution [uae_vision_2023-2031#s13]"
+    ]
+   },
+   {
+    "advantage": "An existing platform for frontier sustainability science and research",
+    "evidence": [
+     "Sustainability Science and Innovation Capacity [uae_vision_2023-2031#s10]",
+     "Local Research and Innovation Capacity Development [uae_vision_2023-2031#s19]"
+    ]
+   },
+   {
+    "advantage": "Public-service digital platforms and delivery systems",
+    "evidence": [
+     "Digital Transformation of Public Services [uae_vision_2023-2031#s15]",
+     "Advanced Digital Security [uae_vision_2023-2031#s16]"
+    ]
+   },
+   {
+    "advantage": "Capacity for international cooperation, humanitarian action and knowledge sharing",
+    "evidence": [
+     "Humanitarian Assistance and Global Peace Dialogue [uae_vision_2023-2031#s11]",
+     "Development Knowledge Sharing and International Cooperation [uae_vision_2023-2031#s12]",
+     "Global Cooperation for Sustainable Resource Production [uae_vision_2023-2031#s18]"
+    ]
+   },
+   {
+    "advantage": "Ability to develop priority and emerging economic sectors with supporting infrastructure",
+    "evidence": [
+     "Priority Economic Sector Development [uae_vision_2023-2031#s8]",
+     "Infrastructure for Emerging Economic Sectors [uae_vision_2023-2031#s9]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital transformation, cybersecurity and frontier research capacity to upgrade public services and innovation.",
+    "evidence": [
+     "uae_vision_2023-2031#s15",
+     "uae_vision_2023-2031#s16",
+     "uae_vision_2023-2031#s10",
+     "uae_vision_2023-2031#s19"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Plan from the centre",
+    "objective": "Governance",
+    "sentence": "Facing coordination pressures across government, and building on state capacity for long-term national planning and agenda coordination, United Arab Emirates works through coordinated national planning to Governance, using agenda coordination and future-ready laws for government institutions.",
+    "risks": [],
+    "pressures": "Need to coordinate national priorities and government action over the long term.",
+    "advantage": "State capacity for long-term national planning and agenda coordination",
+    "families": [
+     "off-tree",
+     "F-42"
+    ],
+    "levers": [
+     "LV-178"
+    ],
+    "instruments": [
+     "government agenda coordination",
+     "future-ready laws and regulations [Law or regulation]"
+    ],
+    "targets": [
+     "government institutions"
+    ],
+    "gap": "This is one of the heaviest priorities, but no budget is shown and no public-facing beneficiary group is named.",
+    "card": "The plan bets on central coordination and future-ready rules to keep delivery aligned across government.",
+    "evidence": [
+     "uae_vision_2023-2031#s1",
+     "uae_vision_2023-2031#s14"
+    ],
+    "mentions": 11,
+    "share": 0.379
+   },
+   {
+    "title": "Project influence abroad",
+    "objective": "Governance",
+    "sentence": "Facing external uncertainty, and building on capacity for international cooperation, humanitarian action and knowledge sharing, United Arab Emirates works through diplomacy and international cooperation to Governance, using humanitarian dialogue, knowledge sharing and cooperation on sustainable resource production for international partners.",
+    "risks": [],
+    "pressures": "Need to sustain international engagement and cooperation.",
+    "advantage": "Capacity for international cooperation, humanitarian action and knowledge sharing",
+    "families": [
+     "off-tree"
+    ],
+    "levers": [],
+    "instruments": [
+     "humanitarian assistance and peace dialogue [Law or regulation]",
+     "development knowledge sharing [Law or regulation]",
+     "international cooperation on sustainable resource production [Law or regulation]"
+    ],
+    "targets": [
+     "international partners"
+    ],
+    "gap": "The plan commits to external cooperation, but the input names no domestic beneficiary groups or budget.",
+    "card": "The plan bets on diplomacy, aid and knowledge sharing to strengthen the UAE's international role.",
+    "evidence": [
+     "uae_vision_2023-2031#s11",
+     "uae_vision_2023-2031#s12",
+     "uae_vision_2023-2031#s18"
+    ],
+    "mentions": 7,
+    "share": 0.241
+   },
+   {
+    "title": "Modern justice and redress",
+    "objective": "Wellbeing",
+    "sentence": "Facing pressures for faster and fairer dispute resolution, and building on judicial and dispute-resolution institutions the plan can modernise, United Arab Emirates works through access-to-justice mechanisms to Wellbeing, using modernised judicial services and dispute resolution for courts and justice sector users.",
+    "risks": [],
+    "pressures": "Need for accessible, effective justice and dispute resolution.",
+    "advantage": "Judicial and dispute-resolution institutions the plan can modernise",
+    "families": [
+     "F-08"
+    ],
+    "levers": [
+     "LV-035"
+    ],
+    "instruments": [
+     "modernised judicial services",
+     "dispute resolution services"
+    ],
+    "targets": [
+     "courts and justice sector",
+     "justice sector users"
+    ],
+    "gap": "The target is framed around institutions rather than people, so the intended beneficiary groups are only partly specified.",
+    "card": "The plan bets on modern courts and dispute resolution to improve everyday security and trust.",
+    "evidence": [
+     "uae_vision_2023-2031#s13"
+    ],
+    "mentions": 3,
+    "share": 0.103
+   },
+   {
+    "title": "Build frontier innovation",
+    "objective": "Growth",
+    "sentence": "Facing Technological Change and competitiveness pressures, and building on an existing platform for frontier sustainability science and research, United Arab Emirates works through mission-oriented innovation to Growth, using research capacity building and innovation facilities for researchers and innovation actors.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "Need to strengthen local research and innovation capacity.",
+    "advantage": "An existing platform for frontier sustainability science and research",
+    "families": [
+     "F-23"
+    ],
+    "levers": [
+     "LV-118"
+    ],
+    "instruments": [
+     "sustainability science capacity [Facility or network built]",
+     "local research and innovation capacity development [Facility or network built]"
+    ],
+    "targets": [
+     "researchers",
+     "innovation actors"
+    ],
+    "gap": "Technological Change is addressed, but mostly through capacity and platforms; the plan shows little on financing, market uptake or regulation for innovation beyond cybersecurity.",
+    "card": "The plan bets on frontier science and local R&D capacity to drive future growth.",
+    "evidence": [
+     "uae_vision_2023-2031#s10",
+     "uae_vision_2023-2031#s19"
+    ],
+    "mentions": 3,
+    "share": 0.103
+   },
+   {
+    "title": "Protect incomes and basics",
+    "objective": "Wellbeing",
+    "sentence": "Facing pressures on jobs, inclusion and basic living conditions, United Arab Emirates works through economic security and basic services to Wellbeing, using financial inclusion, employment opportunities, housing access, healthcare delivery, early childhood support and workforce upskilling for people needing jobs and services.",
+    "risks": [],
+    "pressures": "Need for jobs, financial inclusion, housing, healthcare, early learning and skills.",
+    "advantage": "",
+    "families": [
+     "F-06",
+     "F-09",
+     "F-11",
+     "F-10",
+     "F-12"
+    ],
+    "levers": [
+     "LV-041",
+     "LV-055",
+     "LV-042"
+    ],
+    "instruments": [
+     "financial inclusion measures",
+     "employment opportunities",
+     "housing access",
+     "integrated healthcare delivery",
+     "early childhood development and learning",
+     "lifelong learning and workforce upskilling"
+    ],
+    "targets": [
+     "people needing jobs and financial access",
+     "households needing housing",
+     "children",
+     "health service users",
+     "workers"
+    ],
+    "gap": "This bundle covers several social priorities, but most strategies name no clear target groups and no budget is shown.",
+    "card": "The plan bets on jobs, inclusion and core services to raise everyday wellbeing.",
+    "evidence": [
+     "uae_vision_2023-2031#s3",
+     "uae_vision_2023-2031#s2",
+     "uae_vision_2023-2031#s4",
+     "uae_vision_2023-2031#s5",
+     "uae_vision_2023-2031#s7"
+    ],
+    "mentions": 6,
+    "share": 0.207
+   },
+   {
+    "title": "Digitise services safely",
+    "objective": "Governance",
+    "sentence": "Facing Technological Change, and building on public-service digital platforms and delivery systems, United Arab Emirates works through digital public service delivery and cybersecurity to Governance, using online service platforms and advanced digital security systems for public service users and government agencies.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "Need for secure, efficient digital public services.",
+    "advantage": "Public-service digital platforms and delivery systems",
+    "families": [
+     "F-53",
+     "F-46"
+    ],
+    "levers": [
+     "LV-208",
+     "LV-186"
+    ],
+    "instruments": [
+     "digital public services platform [Information system or platform]",
+     "advanced digital security system [Information system or platform]"
+    ],
+    "targets": [
+     "public service users",
+     "government agencies"
+    ],
+    "gap": "For technological risks, the response is mainly digital systems and information platforms; the plan shows little on rules, funding or inclusion for users left behind.",
+    "card": "The plan bets on digital public services and cybersecurity to modernise government safely.",
+    "evidence": [
+     "uae_vision_2023-2031#s15",
+     "uae_vision_2023-2031#s16"
+    ],
+    "mentions": 2,
+    "share": 0.069
+   }
+  ],
+  "summary": "The plan bets on a strong coordinating state, modern rules and digital government, while also using diplomacy and cooperation to project influence abroad. For growth and wellbeing, it commits to frontier innovation, selected sector development and a broad but lighter social package of jobs, housing, health, learning and justice.",
+  "to_check": [
+   "Is there a published budget or medium-term expenditure framework that funds these strategy families between 2023 and 2031?",
+   "Which specific priority sectors are covered under Priority Economic Sector Development?",
+   "What population groups are explicitly prioritised for Financial Inclusion and Employment Opportunities?",
+   "Does the plan define measurable targets or milestones for Digital Transformation of Public Services and Advanced Digital Security?",
+   "Are there implementation arrangements linking sustainability science and local research capacity to firms and commercial adoption?",
+   "Does the plan document explain why Climate Change, Pandemics, Biodiversity Loss, Environmental Degradation and Pollution, Resource and Energy Pressures, Shifts in Globalisation, Demographic Shifts, Democratic Backsliding, Growing Populism and Increased Polarisation are not addressed through named strategies?"
+  ]
+ }
+}

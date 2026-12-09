@@ -1,0 +1,3715 @@
+{
+ "plan": "vietnam_ndp_2016-2020",
+ "country": "Viet Nam",
+ "slug": "vietnam",
+ "title": "Socio-Economic Development Plan 2016-2020",
+ "region": "South-East Asia",
+ "period": "2016-2020",
+ "doc_type": "ndp",
+ "strategies": 104,
+ "mentions": 403,
+ "on_a_lever": 66,
+ "objectives": {
+  "Governance": 24,
+  "Not placed": 16,
+  "Wellbeing": 25,
+  "Growth": 39
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 67,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s23",
+     "name": "Cultural Development, Heritage Protection, and Creative Industries",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s39",
+     "name": "External Relations and International Partnership Development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s18",
+     "name": "National Defense, Security and Defense Industry Development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Military capacity building (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s2",
+     "name": "Reform Monetary Policy and Exchange Rate Management",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Monetary policy operations (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s26",
+     "name": "Services and Domestic Market Development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s36",
+     "name": "Maritime and Marine Economy Development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Maritime and ports sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s44",
+     "name": "Tourism Development, Promotion and Capacity Building",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s70",
+     "name": "Macroeconomic Stabilization and Fiscal Management",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s88",
+     "name": "Domestic Market and Retail System Development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Traders and retailers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s38",
+     "name": "Market Economy Institutional Reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s22",
+     "name": "Develop Cultural Heritage, Community Culture, and Sports Facilities",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s103",
+     "name": "Market Economy Institutions and Administrative Procedure Modernization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s33",
+     "name": "Expand airport and air traffic infrastructure",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s49",
+     "name": "Reform State Institutions and Legislative Systems",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Parliament and electoral bodies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s72",
+     "name": "Trade Competitiveness, Branding, and Consumer Protection",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Standards (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     5
+    ],
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     21
+    ],
+    [
+     "Information campaign (Information)",
+     10
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     9
+    ],
+    [
+     "Military capacity building (Organisation)",
+     7
+    ],
+    [
+     "Monetary policy operations (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     31
+    ],
+    [
+     "Organisation",
+     21
+    ],
+    [
+     "Authority",
+     9
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     10
+    ],
+    [
+     "Armed forces and security sector",
+     7
+    ],
+    [
+     "Maritime and ports sector",
+     5
+    ],
+    [
+     "Traders and retailers",
+     5
+    ],
+    [
+     "Local communities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.166
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s86",
+     "name": "Public Investment Management Reform",
+     "mentions": 13,
+     "lever": "Public investment management",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s5",
+     "name": "Public and Non-State Investment Mobilization for Socio-Economic Infrastructure",
+     "mentions": 8,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s71",
+     "name": "Public Investment Planning and Prioritization Reform",
+     "mentions": 7,
+     "lever": "Public investment management",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s84",
+     "name": "State Budget and Expenditure Restructuring",
+     "mentions": 3,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Budget rule reform (Authority)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-204 Public investment management",
+     20
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     8
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     13
+    ],
+    [
+     "Public-private partnership",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Budget rule reform (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Investors",
+     8
+    ],
+    [
+     "Government agencies",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.077
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s4",
+     "name": "National Infrastructure Expansion",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s96",
+     "name": "Regional Planning and Development Coordination",
+     "mentions": 8,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s104",
+     "name": "Socio-Economic Development Plan Implementation and Monitoring",
+     "mentions": 5,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s43",
+     "name": "Plan Implementation, National Mobilization and Civic Oversight",
+     "mentions": 3,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s65",
+     "name": "Economic Planning and Forecasting Reform",
+     "mentions": 3,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     19
+    ],
+    [
+     "Facility or network built (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     19
+    ],
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.067
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s30",
+     "name": "Industrial Policy and High-Technology Industry Development",
+     "mentions": 17,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Technological Change",
+      "Environmental Degradation and Pollution",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s45",
+     "name": "Export Structure Upgrading and Market Diversification",
+     "mentions": 4,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s46",
+     "name": "Pharmaceutical and Vaccine Industry Development",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Industrial development programme (Organisation)",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s91",
+     "name": "Economic Restructuring and Growth Model Reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     21
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     21
+    ],
+    [
+     "Technological Change",
+     17
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ],
+    [
+     "Pandemics",
+     4
+    ],
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     17
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Industrial development programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     17
+    ],
+    [
+     "Pharmaceutical sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.065
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s1",
+     "name": "Decentralization and Local Government Reform",
+     "mentions": 9,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s41",
+     "name": "Administrative Reform and Civil Service Modernization",
+     "mentions": 6,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Public service reform (Organisation)",
+     "target": "Civil servants",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s50",
+     "name": "Public Service Delivery and Provider Autonomy Reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public service delivery reform (Organisation)",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s66",
+     "name": "Administrative Procedure Reform and One-Stop Public Service Delivery",
+     "mentions": 3,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Administrative procedure reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s63",
+     "name": "Government Apparatus Restructuring and Functional Reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s59",
+     "name": "Reform salary systems and public service remuneration",
+     "mentions": 1,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Public sector pay reform (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     9
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     7
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     15
+    ],
+    [
+     "Increased Polarisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     9
+    ],
+    [
+     "Public service reform (Organisation)",
+     6
+    ],
+    [
+     "Public service delivery reform (Organisation)",
+     3
+    ],
+    [
+     "Administrative procedure reform (Authority)",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     12
+    ],
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     9
+    ],
+    [
+     "Civil servants",
+     7
+    ],
+    [
+     "Service users",
+     3
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.06
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s10",
+     "name": "Higher Education and Skills Development",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Demographic Shifts",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s9",
+     "name": "Education and Training System Reform and Expansion",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s51",
+     "name": "Primary Education Quality and Access Improvement",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Education reform programme (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     12
+    ],
+    [
+     "Technological Change",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     12
+    ],
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Education reform programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     12
+    ],
+    [
+     "Children",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.052
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s27",
+     "name": "High-Technology Development and Enterprise Innovation",
+     "mentions": 13,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s12",
+     "name": "Science and Technology Services and Market Development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s11",
+     "name": "Science, Technology and Innovation System Development",
+     "mentions": 1,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     13
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     14
+    ],
+    [
+     "Information campaign (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     17
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s25",
+     "name": "Restructure and Equitize State-Owned Enterprises",
+     "mentions": 7,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "State enterprise reform (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s29",
+     "name": "Enterprise Development and Competition Reform",
+     "mentions": 4,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s85",
+     "name": "Competition and Consumer Protection Enforcement",
+     "mentions": 2,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s92",
+     "name": "Agriculture and Forestry Company Reform",
+     "mentions": 2,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Agency reform (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s60",
+     "name": "Reform market institutions, competition, and business law",
+     "mentions": 1,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     9
+    ],
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "State enterprise reform (Organisation)",
+     7
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Law or regulation",
+     3
+    ],
+    [
+     "Agency reform (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     9
+    ],
+    [
+     "Consumers",
+     2
+    ],
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.04
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s31",
+     "name": "Agricultural Restructuring and Modernization",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Public investment programme (Money)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s55",
+     "name": "Climate-Resilient Irrigation and Disaster Warning for Agriculture",
+     "mentions": 2,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Facility or network built",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     16
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public investment programme (Money)",
+     14
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     14
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     14
+    ],
+    [
+     "Farmers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.04
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s102",
+     "name": "Natural Resources, Land and Water Governance Reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s8",
+     "name": "Industrial Pollution Control and Environmental Compliance",
+     "mentions": 4,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s53",
+     "name": "Urban Wastewater, Drainage, and Waste Treatment",
+     "mentions": 4,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     4
+    ],
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     4
+    ],
+    [
+     "Urban areas",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s14",
+     "name": "Healthcare Service Delivery and System Strengthening",
+     "mentions": 6,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s83",
+     "name": "Social Infrastructure Investment",
+     "mentions": 5,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s75",
+     "name": "Primary Health Care, Preventive Medicine, and Epidemic Control",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Health services provision (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Health services provision (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s87",
+     "name": "Business Environment and Administrative Reform",
+     "mentions": 5,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s28",
+     "name": "Promote enterprise development and entrepreneurship",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Entrepreneurs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s48",
+     "name": "Reform Business Entry and Investment Procedures",
+     "mentions": 2,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "One-stop shop procedures (Organisation)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s64",
+     "name": "SME Finance and Business Support",
+     "mentions": 2,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Loan or guarantee",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     7
+    ],
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "One-stop shop procedures (Organisation)",
+     2
+    ],
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     7
+    ],
+    [
+     "Entrepreneurs",
+     2
+    ],
+    [
+     "MSMEs",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.027
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s16",
+     "name": "Targeted Poverty Reduction and Social Assistance",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Poor households",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s13",
+     "name": "Universal Health Coverage and Financial Protection",
+     "mentions": 2,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Health insurance",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     8
+    ],
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s6",
+     "name": "Climate Change Adaptation and Disaster Risk Reduction",
+     "mentions": 9,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s73",
+     "name": "Market Price Liberalization with Social Protection",
+     "mentions": 4,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Price liberalisation regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s19",
+     "name": "Power Sector Expansion and Electricity Market Development",
+     "mentions": 3,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s24",
+     "name": "Upgrade Broadcasting, Telecommunications, and Information Infrastructure",
+     "mentions": 1,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     4
+    ],
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     3
+    ],
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Price liberalisation regulation (Authority)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s34",
+     "name": "International Economic Integration Governance",
+     "mentions": 5,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s21",
+     "name": "Import Management and Strategic Technology Imports",
+     "mentions": 1,
+     "lever": "Own tariff and import liberalisation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s79",
+     "name": "Export Standards and Enterprise Upgrading for International Markets",
+     "mentions": 1,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Standards",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     5
+    ],
+    [
+     "LV-106 Own tariff and import liberalisation",
+     1
+    ],
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Trade agreement (Authority)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ],
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s42",
+     "name": "Anti-Corruption, Transparency and Legislative Oversight",
+     "mentions": 5,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s40",
+     "name": "Legal System, Judicial Reform and Law Enforcement",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     5
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s54",
+     "name": "Employment Creation and Labor Market Development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s99",
+     "name": "Employment Services and Social Insurance Reform",
+     "mentions": 2,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Insurance (Money)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s58",
+     "name": "Wage, Salary and Labor Protection Reform",
+     "mentions": 1,
+     "lever": "Minimum wages",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s100",
+     "name": "Wage Policy and Labour Relations Reform",
+     "mentions": 1,
+     "lever": "Minimum wages",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-158 Minimum wages",
+     2
+    ],
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     3
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ],
+    [
+     "Insurance (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s90",
+     "name": "Public Debt and State Loan Management",
+     "mentions": 7,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Government agencies",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s56",
+     "name": "New Rural Development and Rural Livelihoods",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s67",
+     "name": "Infrastructure Access for Poor and Underserved Areas",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     3
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s97",
+     "name": "Special Economic Zones and Economic Corridors",
+     "mentions": 4,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s74",
+     "name": "Regional Economic Connectivity and Special Zone Development",
+     "mentions": 2,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s32",
+     "name": "National Transport Infrastructure Expansion",
+     "mentions": 5,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s82",
+     "name": "Climate and Disaster-Resilient Infrastructure",
+     "mentions": 5,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s3",
+     "name": "Banking Sector Modernization and Supervision",
+     "mentions": 4,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s15",
+     "name": "Social Insurance and Social Security System Expansion",
+     "mentions": 4,
+     "lever": "Extend pensions and health insurance to informal workers",
+     "instrument": "Insurance",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-007 Extend pensions and health insurance to informal workers",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Insurance",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s17",
+     "name": "Elderly Care and Family Support",
+     "mentions": 3,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Public health services (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s52",
+     "name": "Maternal and Reproductive Health Services",
+     "mentions": 1,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Health services provision (Organisation)",
+     "target": "Women and girls",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     3
+    ],
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Public health services (Organisation)",
+     3
+    ],
+    [
+     "Health services provision (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     3
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s93",
+     "name": "Social Cohesion and Community Wellbeing",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Public service programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s68",
+     "name": "Ethnic Minority Cultural Preservation and Inclusion",
+     "mentions": 1,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Ethnic minorities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s81",
+     "name": "Patriotic Mobilization and National Unity Campaigns",
+     "mentions": 1,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     2
+    ],
+    [
+     "Public service programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     2
+    ],
+    [
+     "Ethnic minorities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s89",
+     "name": "Financial and Capital Market Development",
+     "mentions": 4,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s7",
+     "name": "Forestry, Tree Planting, and Urban Greening",
+     "mentions": 3,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Biodiversity Loss",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s35",
+     "name": "Factor, Land, and Real Estate Market Development",
+     "mentions": 2,
+     "lever": "Land registries, rental markets and transaction rules",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s69",
+     "name": "Ethnic Minority Land Rights and Local Service Access",
+     "mentions": 1,
+     "lever": "Tenure security and land titling",
+     "instrument": "Public sector recruitment (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-168 Land registries, rental markets and transaction rules",
+     2
+    ],
+    [
+     "LV-167 Tenure security and land titling",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public sector recruitment (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s98",
+     "name": "Food Safety and Agricultural Risk Management",
+     "mentions": 2,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s101",
+     "name": "Medicines, Medical Supplies, Food Safety and Population Health",
+     "mentions": 1,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Industrial development incentive (Money)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ],
+    [
+     "Industrial development incentive (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     2
+    ],
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s20",
+     "name": "Renewable Energy and Energy Efficiency Promotion",
+     "mentions": 2,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s37",
+     "name": "Cooperative and Collective Economy Development",
+     "mentions": 2,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Cooperatives and social enterprises",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s47",
+     "name": "Gender Equality Mainstreaming and Women's Advancement",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "vietnam_ndp_2016-2020#s80",
+     "name": "Youth Development and Public Leadership Placement",
+     "mentions": 1,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-011 Quotas, reserved seats and leadership programmes",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     1
+    ],
+    [
+     "Youth",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s57",
+     "name": "Public Order, Safety and Crime Prevention",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s95",
+     "name": "Foreign Direct Investment Attraction and Screening",
+     "mentions": 2,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s61",
+     "name": "Housing and Urban Construction Investment Promotion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax incentive (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s62",
+     "name": "Overseas Labour Deployment and Export Management",
+     "mentions": 1,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Training programme (Organisation)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s76",
+     "name": "Water Resource Protection and Climate-Resilient Water Infrastructure",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s77",
+     "name": "Public Sector Digital Government",
+     "mentions": 1,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "vietnam_ndp_2016-2020#s94",
+     "name": "Marine Environment Survey and Coastal Safety",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Research programme (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Research programme (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 12,
+   "mentions": 50,
+   "families": [
+    [
+     "Smallholder productivity",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 4,
+   "mentions": 13,
+   "families": [
+    [
+     "Health security",
+     2
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ],
+    [
+     "Food security",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 3,
+   "mentions": 8,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Statistics and data sharing",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 9,
+   "mentions": 48,
+   "families": [
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 8,
+   "mentions": 24,
+   "families": [
+    [
+     "Infrastructure services",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 7,
+   "mentions": 52,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Cost of reaching foreign markets",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 9,
+   "mentions": 52,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     3
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Infrastructure services",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 6,
+   "mentions": 31,
+   "families": [
+    [
+     "Human and demographic capital",
+     2
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 3,
+   "mentions": 18,
+   "families": [
+    [
+     "Administrative, local and regulatory capacity",
+     2
+    ],
+    [
+     "Development planning",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 6,
+   "families": [
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Manufacturing base for industrial upgrading",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s30",
+     "vietnam_ndp_2016-2020#s45"
+    ]
+   },
+   {
+    "advantage": "Agricultural base and farming population",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s31",
+     "vietnam_ndp_2016-2020#s55"
+    ]
+   },
+   {
+    "advantage": "Maritime position and marine economy potential",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s36",
+     "vietnam_ndp_2016-2020#s39"
+    ]
+   },
+   {
+    "advantage": "Tourism, cultural heritage and creative industries",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s23",
+     "vietnam_ndp_2016-2020#s44"
+    ]
+   },
+   {
+    "advantage": "State planning and public investment coordination capacity",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s4",
+     "vietnam_ndp_2016-2020#s96",
+     "vietnam_ndp_2016-2020#s104"
+    ]
+   },
+   {
+    "advantage": "Higher education and skills base",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s10",
+     "vietnam_ndp_2016-2020#s9"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Build a more climate-resilient farm sector and irrigation base through agricultural restructuring, resilient irrigation and disaster warning.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s31",
+     "vietnam_ndp_2016-2020#s55"
+    ]
+   },
+   {
+    "megatrend": "Pandemics",
+    "opportunity": "Develop domestic pharmaceutical and vaccine production alongside stronger health and epidemic-control systems.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s46",
+     "vietnam_ndp_2016-2020#s14",
+     "vietnam_ndp_2016-2020#s75"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Move up export markets and deepen international integration through export upgrading, trade governance and external partnerships.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s45",
+     "vietnam_ndp_2016-2020#s34",
+     "vietnam_ndp_2016-2020#s39"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use high-technology industry, enterprise innovation, skills and digital infrastructure to upgrade growth.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s30",
+     "vietnam_ndp_2016-2020#s27",
+     "vietnam_ndp_2016-2020#s10",
+     "vietnam_ndp_2016-2020#s24"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Raise workforce capability and protect living standards through higher education, training, poverty reduction and health coverage.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s10",
+     "vietnam_ndp_2016-2020#s16",
+     "vietnam_ndp_2016-2020#s13"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Upgrade industry and exports",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, technological change and pollution pressures, and building on a manufacturing base, Viet Nam works through industrial upgrading to Growth, using industrial programmes, export upgrading plans and production facilities for manufacturers and pharmaceutical producers.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change",
+     "Environmental Degradation and Pollution",
+     "Pandemics",
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "Manufacturing base for industrial upgrading",
+    "families": [
+     "F-22",
+     "F-23"
+    ],
+    "levers": [
+     "LV-112",
+     "LV-111",
+     "LV-118",
+     "LV-115"
+    ],
+    "instruments": [
+     "industrial development programme (Organisation)",
+     "facility or network built (Organisation)",
+     "plan or strategy (Information)",
+     "research funding (Information)",
+     "information campaign (Information)"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Pharmaceutical sector"
+    ],
+    "gap": "Innovation support relies heavily on Information instruments, with little direct finance or regulation for firm adoption beyond industrial programmes.",
+    "card": "Viet Nam bets on higher-tech industry and export upgrading to keep growth competitive and more resilient.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s30",
+     "vietnam_ndp_2016-2020#s45",
+     "vietnam_ndp_2016-2020#s46",
+     "vietnam_ndp_2016-2020#s27"
+    ],
+    "mentions": 43,
+    "share": 0.107
+   },
+   {
+    "title": "Plan and fund infrastructure",
+    "objective": "Governance",
+    "sentence": "Facing shifts in globalisation, Viet Nam works through coordinated planning and investment management to Governance, using infrastructure plans, investment prioritisation, PPPs and budget reforms for investors and government agencies.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "State planning and public investment coordination capacity",
+    "families": [
+     "F-52",
+     "F-42"
+    ],
+    "levers": [
+     "LV-204",
+     "LV-206",
+     "LV-205",
+     "LV-178"
+    ],
+    "instruments": [
+     "plan or strategy (Information)",
+     "public-private partnership",
+     "law or regulation",
+     "budget rule reform (Authority)",
+     "facility or network built (Organisation)"
+    ],
+    "targets": [
+     "Investors",
+     "Government agencies"
+    ],
+    "gap": "This priority is planning-heavy; the input gives no family budget figures, so delivery scale cannot be checked.",
+    "card": "Viet Nam bets on tighter planning and investment discipline to turn scarce capital into infrastructure and delivery.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s86",
+     "vietnam_ndp_2016-2020#s5",
+     "vietnam_ndp_2016-2020#s71",
+     "vietnam_ndp_2016-2020#s4",
+     "vietnam_ndp_2016-2020#s96"
+    ],
+    "mentions": 58,
+    "share": 0.144
+   },
+   {
+    "title": "Modernise the state locally",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding and increased polarisation risks, Viet Nam works through decentralisation and administrative reform to Governance, using laws, civil service reform, one-stop services and agency restructuring for local governments, civil servants and service users.",
+    "risks": [
+     "Democratic Backsliding",
+     "Increased Polarisation"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-193",
+     "LV-192",
+     "LV-196"
+    ],
+    "instruments": [
+     "law or regulation (Authority)",
+     "public service reform (Organisation)",
+     "public service delivery reform (Organisation)",
+     "administrative procedure reform (Authority)",
+     "agency or coordinating body (Organisation)"
+    ],
+    "targets": [
+     "Local and subnational governments",
+     "Civil servants",
+     "Service users",
+     "Government agencies"
+    ],
+    "gap": "",
+    "card": "Viet Nam bets on decentralised, simpler administration to make the state work better for citizens and delivery.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s1",
+     "vietnam_ndp_2016-2020#s41",
+     "vietnam_ndp_2016-2020#s66",
+     "vietnam_ndp_2016-2020#s50"
+    ],
+    "mentions": 24,
+    "share": 0.06
+   },
+   {
+    "title": "Build skills for transition",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and technological change, and building on a higher education and skills base, Viet Nam works through education and training to Wellbeing, using training programmes and education reform for students, children and future workers.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Higher education and skills base",
+    "families": [
+     "F-11"
+    ],
+    "levers": [],
+    "instruments": [
+     "training programme (Organisation)",
+     "plan or strategy (Information)",
+     "education reform programme (Organisation)"
+    ],
+    "targets": [
+     "Students",
+     "Children"
+    ],
+    "gap": "No adult workers, teachers or displaced workers are named as target groups despite the technological transition focus.",
+    "card": "Viet Nam bets on education and skills to prepare people for ageing and technological change.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s10",
+     "vietnam_ndp_2016-2020#s9",
+     "vietnam_ndp_2016-2020#s51"
+    ],
+    "mentions": 21,
+    "share": 0.052
+   },
+   {
+    "title": "Climate-proof farms and land",
+    "objective": "Growth",
+    "sentence": "Facing climate change, resource pressure and pollution, and building on an agricultural base, Viet Nam works through farm productivity and environmental control to Growth, using agricultural restructuring, irrigation, disaster warning and pollution enforcement for farmers, agriculture and urban-industrial areas.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "Agricultural base and farming population",
+    "families": [
+     "F-32",
+     "F-17",
+     "F-39"
+    ],
+    "levers": [
+     "LV-151",
+     "LV-085",
+     "LV-088",
+     "LV-170"
+    ],
+    "instruments": [
+     "public investment programme (Money)",
+     "facility or network built",
+     "inspection and enforcement (Authority)",
+     "plan or strategy (Information)"
+    ],
+    "targets": [
+     "Farmers",
+     "Agriculture sector",
+     "Manufacturing sector",
+     "Urban areas"
+    ],
+    "gap": "Disaster risk reduction is covered mainly by plans and warning systems; stronger funded adaptation measures beyond agriculture are not evident here.",
+    "card": "Viet Nam bets on resilient agriculture and tighter environmental control to protect production and living conditions.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s31",
+     "vietnam_ndp_2016-2020#s55",
+     "vietnam_ndp_2016-2020#s6",
+     "vietnam_ndp_2016-2020#s8",
+     "vietnam_ndp_2016-2020#s102"
+    ],
+    "mentions": 38,
+    "share": 0.094
+   },
+   {
+    "title": "Protect health and incomes",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics and demographic shifts, Viet Nam works through health services and social protection to Wellbeing, using health facilities, preventive care, poverty reduction plans and health insurance for the general population and poor households.",
+    "risks": [
+     "Pandemics",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-06"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-023"
+    ],
+    "instruments": [
+     "facility or network built (Organisation)",
+     "health services provision (Organisation)",
+     "plan or strategy (Information)",
+     "health insurance"
+    ],
+    "targets": [
+     "General population",
+     "Poor households"
+    ],
+    "gap": "The plan names broad populations, but no specific elderly group is targeted despite demographic-shift risks.",
+    "card": "Viet Nam bets on stronger health systems and basic protection to cushion shocks and ageing pressures.",
+    "evidence": [
+     "vietnam_ndp_2016-2020#s14",
+     "vietnam_ndp_2016-2020#s75",
+     "vietnam_ndp_2016-2020#s16",
+     "vietnam_ndp_2016-2020#s13"
+    ],
+    "mentions": 23,
+    "share": 0.057
+   }
+  ],
+  "summary": "The plan bets on structural transformation led by industrial upgrading, export diversification, infrastructure planning and a more capable state. It pairs that growth strategy with investments in skills, health, social protection and climate resilience to manage technological, demographic and environmental pressures.",
+  "to_check": [
+   "Does the plan document identify specific budget allocations by family or programme that would show whether these priorities are funded at scale?",
+   "What domestic pressures, if any, does the plan explicitly name behind administrative reform, beyond the coded megatrend risks?",
+   "Does the plan document state any national strengths or opportunities in Viet Nam's location, workforce or institutions that should be cited directly?",
+   "Are there named programmes or laws for digital transformation or innovation implementation beyond the strategy titles listed here?",
+   "Does the plan contain specific measures for ageing populations or elderly care that are not visible in the strategy tree?",
+   "Are there concrete adaptation investments outside agriculture and early warning, especially for coastal or urban areas, elsewhere in the plan?"
+  ]
+ }
+}

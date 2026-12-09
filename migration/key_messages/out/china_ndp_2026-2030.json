@@ -1,0 +1,6494 @@
+{
+ "plan": "china_ndp_2026-2030",
+ "country": "China",
+ "slug": "china",
+ "title": "15th Five-Year Plan",
+ "region": "East Asia",
+ "period": "2026-2030",
+ "doc_type": "ndp",
+ "strategies": 265,
+ "mentions": 1034,
+ "on_a_lever": 171,
+ "objectives": {
+  "Growth": 105,
+  "Not placed": 44,
+  "Wellbeing": 84,
+  "Governance": 32
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 154,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s55",
+     "name": "Delivering national defense modernization goals",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s107",
+     "name": "Public cultural services and smart access expansion",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Public cultural service system (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s158",
+     "name": "Socialist cultural development and ideological guidance",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s54",
+     "name": "Strengthening national security, public safety, and risk governance",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s70",
+     "name": "Strengthening central leadership and governance modernization",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s75",
+     "name": "Cross-Strait policy, integration, and exchange",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s4",
+     "name": "Domestic demand and consumption expansion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s56",
+     "name": "Defense governance, budgeting, and military-civil integration reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s108",
+     "name": "Literary and artistic creation and cultural institution reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Creation planning mechanism (Organisation)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s109",
+     "name": "Cultural heritage protection, archaeology, and digital preservation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s110",
+     "name": "International communication and cultural exchange expansion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Cultural exchange programme (Organisation)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s129",
+     "name": "Media system reform and online content governance",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Media and broadcasting sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s141",
+     "name": "Advancing deep-sea, deep-earth, polar, and planetary exploration",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s215",
+     "name": "Macroeconomic governance and policy coordination",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Policy coordination mechanism (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s216",
+     "name": "Global initiatives and multilateral cooperation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     24
+    ],
+    [
+     "Shifts in Globalisation",
+     17
+    ],
+    [
+     "Democratic Backsliding",
+     16
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Pandemics",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ],
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     34
+    ],
+    [
+     "Law or regulation (Authority)",
+     20
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     17
+    ],
+    [
+     "Public cultural service system (Organisation)",
+     7
+    ],
+    [
+     "Information system or platform (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     63
+    ],
+    [
+     "Information",
+     60
+    ],
+    [
+     "Authority",
+     25
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     16
+    ],
+    [
+     "General population",
+     7
+    ],
+    [
+     "Local communities",
+     7
+    ],
+    [
+     "Armed forces and security sector",
+     6
+    ],
+    [
+     "Government agencies",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.149
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 114,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s140",
+     "name": "Advancing AI theory, models, algorithms, and AI+ deployment",
+     "mentions": 22,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s25",
+     "name": "Strengthening the national innovation system and basic research",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s11",
+     "name": "Build an enterprise-led innovation and technology transfer system",
+     "mentions": 10,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Institutional reform (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s27",
+     "name": "Reforming science and technology institutions, funding, and evaluation",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Institutional reform (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s137",
+     "name": "Integrating education, science, technology, and talent development",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "National strategy (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s28",
+     "name": "Building science and technology platforms, laboratories, and major research facilities",
+     "mentions": 7,
+     "lever": "R&D funding, public and private",
+     "instrument": "Facility or network built",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s91",
+     "name": "Seed industry and agricultural core technology innovation",
+     "mentions": 6,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s121",
+     "name": "Advancing bioengineering and infectious disease research",
+     "mentions": 6,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "Researchers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s242",
+     "name": "Advance biotechnology, advanced batteries, hydrogen, and medical technology innovation",
+     "mentions": 5,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s26",
+     "name": "Driving strategic core technology breakthroughs and commercialization",
+     "mentions": 4,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s30",
+     "name": "University research and innovation platform development",
+     "mentions": 4,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s29",
+     "name": "Opening science and technology cooperation internationally",
+     "mentions": 3,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Research network (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s188",
+     "name": "Advance artificial intelligence and quantum technology research",
+     "mentions": 3,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s199",
+     "name": "Developing brain-computer interfaces and neurotechnology applications",
+     "mentions": 3,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s117",
+     "name": "Developing high-end medical devices and precision medicine",
+     "mentions": 2,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Information system or platform (Information)",
+     "target": "Health sector",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     42
+    ],
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     17
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     15
+    ],
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     67
+    ],
+    [
+     "Demographic Shifts",
+     32
+    ],
+    [
+     "Shifts in Globalisation",
+     10
+    ],
+    [
+     "Resource and Energy Pressures",
+     8
+    ],
+    [
+     "Pandemics",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     64
+    ],
+    [
+     "Institutional reform (Organisation)",
+     10
+    ],
+    [
+     "Institutional reform (Authority)",
+     9
+    ],
+    [
+     "National strategy (Information)",
+     8
+    ],
+    [
+     "Facility or network built",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     74
+    ],
+    [
+     "Organisation",
+     18
+    ],
+    [
+     "Authority",
+     15
+    ],
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Research and innovation sector",
+     12
+    ],
+    [
+     "Agriculture sector",
+     6
+    ],
+    [
+     "Researchers",
+     6
+    ],
+    [
+     "Startups and innovators",
+     5
+    ],
+    [
+     "Health sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.32,
+    "2023": 0.33,
+    "2024": 0.47,
+    "2025": 0.6,
+    "2026": 0.63
+   },
+   "share": 0.11
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 61,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s1",
+     "name": "Upgrading the modern industrial system",
+     "mentions": 13,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s16",
+     "name": "Developing industrial software, machine tools, metrology, and major equipment",
+     "mentions": 8,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s15",
+     "name": "Developing advanced materials and core components",
+     "mentions": 6,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s19",
+     "name": "Upgrading producer services and service-manufacturing integration",
+     "mentions": 5,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Services sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s156",
+     "name": "Marine economy development and port-industry-city integration",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Cities",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s3",
+     "name": "Developing strategic emerging industries and demonstration scenarios",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Demonstration programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s62",
+     "name": "Developing integrated circuits and advanced semiconductors",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "Advanced manufacturing and electronics",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s243",
+     "name": "Develop aerospace launch systems, commercial space, and advanced aircraft",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "Advanced manufacturing and electronics",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s128",
+     "name": "Foreign trade upgrading and trade facilitation",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Trade facilitation reform (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s2",
+     "name": "Strengthening industrial foundations and key manufacturing chains",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s17",
+     "name": "Cultivating future industries and pioneer zones",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s18",
+     "name": "Developing commercial aerospace and civil aviation manufacturing",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s195",
+     "name": "Advancing biomanufacturing and advanced therapeutics",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s196",
+     "name": "Developing advanced battery materials, manufacturing, and applications",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s198",
+     "name": "Developing the green hydrogen industrial chain",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     31
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     18
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     29
+    ],
+    [
+     "Resource and Energy Pressures",
+     20
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Shifts in Globalisation",
+     5
+    ],
+    [
+     "Climate Change",
+     4
+    ],
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     26
+    ],
+    [
+     "Plan or strategy (Information)",
+     25
+    ],
+    [
+     "Demonstration programme (Organisation)",
+     4
+    ],
+    [
+     "Trade facilitation reform (Authority)",
+     3
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     51
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     15
+    ],
+    [
+     "Advanced manufacturing and electronics",
+     8
+    ],
+    [
+     "Services sector",
+     5
+    ],
+    [
+     "Cities",
+     5
+    ],
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.01
+   },
+   "share": 0.059
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s174",
+     "name": "Solid waste, hazardous waste, and urban waste infrastructure management",
+     "mentions": 11,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s172",
+     "name": "Water pollution control and aquatic ecosystem governance",
+     "mentions": 7,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s6",
+     "name": "Circular economy and resource recycling",
+     "mentions": 5,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s23",
+     "name": "Upgrade raw materials, petrochemicals, and light industry toward cleaner production",
+     "mentions": 3,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Standards (Authority)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s53",
+     "name": "Pollution prevention and environmental quality improvement",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s73",
+     "name": "Ecological and environmental governance system reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s138",
+     "name": "Improving air and water pollution control",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Pollution control regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s173",
+     "name": "Soil contamination and heavy metal remediation",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s189",
+     "name": "Agricultural pollution control and green farming transition",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Farmers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s232",
+     "name": "Emerging pollutants and environmental risk governance",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s192",
+     "name": "Advancing green development under the Beautiful China Initiative",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s259",
+     "name": "Green consumption, green manufacturing, and waste sorting promotion",
+     "mentions": 1,
+     "lever": "Campaigns, environmental education, labels and feedback",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     22
+    ],
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     16
+    ],
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     3
+    ],
+    [
+     "LV-089 Campaigns, environmental education, labels and feedback",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     39
+    ],
+    [
+     "Climate Change",
+     15
+    ],
+    [
+     "Resource and Energy Pressures",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     16
+    ],
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Standards (Authority)",
+     3
+    ],
+    [
+     "Pollution control regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     22
+    ],
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     11
+    ],
+    [
+     "Water sector",
+     7
+    ],
+    [
+     "Manufacturing sector",
+     3
+    ],
+    [
+     "Farmers",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.05,
+    "2023": 0.03,
+    "2024": 0.06,
+    "2025": 0.06,
+    "2026": 0.06
+   },
+   "share": 0.044
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s170",
+     "name": "Carbon governance and emissions management system",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Emissions management system (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s123",
+     "name": "Building a clean low-carbon energy system",
+     "mentions": 10,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s122",
+     "name": "Low-carbon energy and industrial transition",
+     "mentions": 6,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Incentives and constraints (Authority)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s231",
+     "name": "Low-carbon buildings, transport, and demonstration zones",
+     "mentions": 5,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Demonstration zone (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s126",
+     "name": "Construct large-scale renewable and nuclear power projects",
+     "mentions": 4,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s258",
+     "name": "Energy efficiency and low-carbon transition across industry, buildings, transport, and digital infrastructure",
+     "mentions": 4,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s132",
+     "name": "Green and low-carbon policy, finance, and standards reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s209",
+     "name": "Consumer goods upgrading, trade-in, and green consumption promotion",
+     "mentions": 2,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Standards (Authority)",
+     "target": "Consumers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     20
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     37
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ],
+    [
+     "Resource and Energy Pressures",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Emissions management system (Information)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     10
+    ],
+    [
+     "Incentives and constraints (Authority)",
+     6
+    ],
+    [
+     "Demonstration zone (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     21
+    ],
+    [
+     "Authority",
+     12
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     10
+    ],
+    [
+     "Manufacturing sector",
+     6
+    ],
+    [
+     "Consumers",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2025": 0.3,
+    "2026": 0.25
+   },
+   "share": 0.043
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 41,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s52",
+     "name": "Ecosystem protection and large-scale ecological restoration",
+     "mentions": 18,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s176",
+     "name": "Nature reserve and biodiversity conservation system",
+     "mentions": 6,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s51",
+     "name": "Marine ecological protection, restoration, and ocean risk monitoring",
+     "mentions": 3,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Ecosystem restoration programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s254",
+     "name": "River basin ecological protection and green development",
+     "mentions": 3,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation (Authority)",
+     "target": "River basins and deltas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s152",
+     "name": "Yangtze River Economic Belt ecological conservation and pollution control",
+     "mentions": 2,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Regions",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s224",
+     "name": "Ecological restoration in degraded and resource-exhausted areas",
+     "mentions": 2,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s233",
+     "name": "Ecological protection red lines, compensation, and natural resource rights reform",
+     "mentions": 2,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Ecosystems and natural resources",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s153",
+     "name": "Yellow River Basin ecological protection and water management",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "River basins and deltas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s175",
+     "name": "Forest, grassland, water, and mine ecological restoration",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Ecosystem restoration programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s193",
+     "name": "Restoring forests and biodiversity",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s217",
+     "name": "Grain security and high-standard cropland protection",
+     "mentions": 1,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Cropland protection regulation (Authority)",
+     "target": "Staple and food crops",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s246",
+     "name": "Protect and restore river, lake, and groundwater ecosystems",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Ecosystem restoration programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     27
+    ],
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     38
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     37
+    ],
+    [
+     "Biodiversity Loss",
+     37
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     20
+    ],
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Ecosystem restoration programme (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     26
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "River basins and deltas",
+     4
+    ],
+    [
+     "Regions",
+     2
+    ],
+    [
+     "Ecosystems and natural resources",
+     2
+    ],
+    [
+     "Staple and food crops",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.12,
+    "2023": 0.16,
+    "2024": 0.12,
+    "2025": 0.12,
+    "2026": 0.12
+   },
+   "share": 0.04
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 39,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s44",
+     "name": "Social assistance and targeted aid system strengthening",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s43",
+     "name": "Social insurance and social security system reform",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Health insurance (Money)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s250",
+     "name": "Boost consumption, employment, incomes, and social protection",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s47",
+     "name": "Redistribution, transfer payments, and income growth support",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Cash transfer",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s49",
+     "name": "Inclusive public services and social protection expansion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Social protection system (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s113",
+     "name": "Healthcare system and payment reform",
+     "mentions": 3,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Healthcare governance reform (Authority)",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s50",
+     "name": "Targeted poverty alleviation and rural poverty exit",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Rural households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     13
+    ],
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Technological Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     11
+    ],
+    [
+     "Health insurance (Money)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Cash transfer",
+     5
+    ],
+    [
+     "Social protection system (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     19
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     3
+    ],
+    [
+     "Rural households",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.19,
+    "2023": 0.16,
+    "2024": 0.05,
+    "2025": 0.05,
+    "2026": 1.25
+   },
+   "share": 0.038
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 37,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s82",
+     "name": "Build an integrated national transport network",
+     "mentions": 10,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s57",
+     "name": "Building digital networks and new-type infrastructure",
+     "mentions": 6,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s245",
+     "name": "Build strategic highways, ports, waterways, and airport clusters",
+     "mentions": 5,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s58",
+     "name": "Building national computing infrastructure and integrated computing networks",
+     "mentions": 3,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s86",
+     "name": "Cross-regional transport corridors and infrastructure connectivity",
+     "mentions": 3,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s87",
+     "name": "Metropolitan rail and expressway connectivity",
+     "mentions": 3,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Metropolitan areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s206",
+     "name": "Developing satellite internet, blockchain, and space information infrastructure",
+     "mentions": 2,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s244",
+     "name": "Build and modernize rail infrastructure and freight corridors",
+     "mentions": 2,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s247",
+     "name": "Build satellite internet, remote sensing, and secure data circulation infrastructure",
+     "mentions": 2,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s202",
+     "name": "Improving transport access in rural, western, and border areas",
+     "mentions": 1,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "Transport infrastructure upgrading (Organisation)",
+     "target": "Border areas",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     23
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     13
+    ],
+    [
+     "LV-125 Rural roads and last-mile access",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     11
+    ],
+    [
+     "Shifts in Globalisation",
+     10
+    ],
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     36
+    ],
+    [
+     "Transport infrastructure upgrading (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     36
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     3
+    ],
+    [
+     "Metropolitan areas",
+     3
+    ],
+    [
+     "Research and innovation sector",
+     2
+    ],
+    [
+     "Rail sector",
+     2
+    ],
+    [
+     "Border areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 37,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s114",
+     "name": "Inclusive childcare and maternal-child health service expansion",
+     "mentions": 9,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "Nutrition programme (Organisation)",
+     "target": "Children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s229",
+     "name": "Public health and hospital service capacity strengthening",
+     "mentions": 8,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Hospital service strengthening (Organisation)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s164",
+     "name": "National fitness and sports development",
+     "mentions": 6,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s119",
+     "name": "Medical service capacity expansion and hospital system reform",
+     "mentions": 4,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s163",
+     "name": "Traditional Chinese medicine service and innovation development",
+     "mentions": 4,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health service programme (Organisation)",
+     "target": "Health sector",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s116",
+     "name": "Public health services, disease prevention, and health promotion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Public healthcare service programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s118",
+     "name": "Tiered diagnosis, referral, and primary healthcare service integration",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Service integration reform (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s162",
+     "name": "Health system reform and universal health service improvement",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health service provision (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     20
+    ],
+    [
+     "LV-046 Maternal, newborn and child health programmes, including immunisation",
+     9
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Nutrition programme (Organisation)",
+     9
+    ],
+    [
+     "Hospital service strengthening (Organisation)",
+     8
+    ],
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     4
+    ],
+    [
+     "Public health service programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     37
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     12
+    ],
+    [
+     "Children",
+     9
+    ],
+    [
+     "General population",
+     6
+    ],
+    [
+     "Patients",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s80",
+     "name": "Institutional opening-up and service sector liberalization",
+     "mentions": 15,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "Service sector liberalisation (Authority)",
+     "target": "Services sector",
+     "risks": [
+      "Shifts in Globalisation",
+      "Climate Change",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s9",
+     "name": "Belt and Road opening-up and regional connectivity development",
+     "mentions": 8,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s145",
+     "name": "Belt and Road cooperation platforms and connectivity",
+     "mentions": 4,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Cooperation mechanism (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s84",
+     "name": "Develop low-altitude transport routes, infrastructure, and safety systems",
+     "mentions": 2,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Facility or network built",
+     "target": "Aviation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s85",
+     "name": "Border ports and international logistics corridor development",
+     "mentions": 2,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Border areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s146",
+     "name": "Belt and Road trade, financing, and people-to-people cooperation",
+     "mentions": 1,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "Trade promotion programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     16
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     14
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     23
+    ],
+    [
+     "Shifts in Globalisation",
+     19
+    ],
+    [
+     "Technological Change",
+     17
+    ],
+    [
+     "Pandemics",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Service sector liberalisation (Authority)",
+     15
+    ],
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Cooperation mechanism (Organisation)",
+     4
+    ],
+    [
+     "Trade promotion programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     15
+    ],
+    [
+     "Information",
+     8
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Services sector",
+     15
+    ],
+    [
+     "Aviation sector",
+     2
+    ],
+    [
+     "Border areas",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s142",
+     "name": "Unified national market and fair competition reform",
+     "mentions": 13,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s251",
+     "name": "Reform ownership structures, enterprise systems, and factor markets",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Institutional reform (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s212",
+     "name": "Private economy promotion and business environment reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s214",
+     "name": "Pricing, land, and state asset revitalization reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s5",
+     "name": "State-owned enterprise reform and state capital optimization",
+     "mentions": 1,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     13
+    ],
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     13
+    ],
+    [
+     "Demographic Shifts",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     17
+    ],
+    [
+     "Institutional reform (Authority)",
+     10
+    ],
+    [
+     "Law or regulation",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     27
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     26
+    ],
+    [
+     "State-owned enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s65",
+     "name": "Regional spatial planning and coordinated development",
+     "mentions": 6,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s99",
+     "name": "Metropolitan governance and coordinated urban development",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Metropolitan areas",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s100",
+     "name": "Urban renewal and city transformation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s101",
+     "name": "Strengthen county towns and differentiated small-town development",
+     "mentions": 2,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s149",
+     "name": "Beijing-Tianjin-Hebei coordinated metropolitan development",
+     "mentions": 2,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Coordinating body (Organisation)",
+     "target": "Metropolitan areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s166",
+     "name": "Real estate market regulation and quality housing development",
+     "mentions": 2,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s186",
+     "name": "Developing urban agglomerations and metropolitan areas",
+     "mentions": 2,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Metropolitan areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s255",
+     "name": "Urban safety, resilience, and low-carbon mobility improvement",
+     "mentions": 2,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s225",
+     "name": "Green, resilient, and digitally enabled urban governance",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Urban governance reform (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s227",
+     "name": "Old urban district and industrial area upgrading",
+     "mentions": 1,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     18
+    ],
+    [
+     "LV-137 Land-use and building regulation affecting housing supply",
+     2
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     8
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     13
+    ],
+    [
+     "Facility or network built (Organisation)",
+     8
+    ],
+    [
+     "Coordinating body (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation",
+     2
+    ],
+    [
+     "Urban governance reform (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ],
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Metropolitan areas",
+     9
+    ],
+    [
+     "Regions",
+     6
+    ],
+    [
+     "Cities",
+     6
+    ],
+    [
+     "Urban areas",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s38",
+     "name": "Public employment services and labor market governance",
+     "mentions": 12,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Public employment services (Organisation)",
+     "target": "Jobseekers and unemployed",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s66",
+     "name": "Income distribution and wage system reform",
+     "mentions": 6,
+     "lever": "Minimum wages",
+     "instrument": "Wage system reform (Authority)",
+     "target": "Workers",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s37",
+     "name": "Employment promotion and job stabilization",
+     "mentions": 3,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Employment programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s39",
+     "name": "Promoting employment, income growth, and middle-income expansion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Employment programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s238",
+     "name": "Promote employment and support vulnerable jobseekers",
+     "mentions": 1,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Employment assistance programme (Organisation)",
+     "target": "Jobseekers and unemployed",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     16
+    ],
+    [
+     "LV-158 Minimum wages",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     12
+    ],
+    [
+     "Increased Polarisation",
+     6
+    ],
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public employment services (Organisation)",
+     12
+    ],
+    [
+     "Wage system reform (Authority)",
+     6
+    ],
+    [
+     "Employment programme (Organisation)",
+     5
+    ],
+    [
+     "Employment assistance programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     18
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Jobseekers and unemployed",
+     13
+    ],
+    [
+     "Workers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.16,
+    "2023": 0.07,
+    "2024": 0.07,
+    "2026": 0.07
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s147",
+     "name": "Integrated urban-rural development and rural revitalization",
+     "mentions": 4,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Rural construction programme (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s148",
+     "name": "Poverty reduction consolidation and rural income growth",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s185",
+     "name": "Rural reform, infrastructure, and public service equalization",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s90",
+     "name": "Regional revitalization and strategic area development support",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Regional development programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s96",
+     "name": "Advance rural revitalization and agricultural and rural modernization",
+     "mentions": 2,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s223",
+     "name": "Targeted development support for old revolutionary, border, and minority areas",
+     "mentions": 2,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Subsidy (Money)",
+     "target": "Lagging regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s89",
+     "name": "Border prosperity, town capacity, and village service improvement",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Building and running services (Organisation)",
+     "target": "Border areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s150",
+     "name": "Yangtze River Delta integration and Shanghai growth pole development",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s182",
+     "name": "Accelerate development of the central region",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s221",
+     "name": "Western region development and ecological barrier construction",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built",
+     "target": "Lagging regions",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s222",
+     "name": "Northeast revitalization and infrastructure strengthening",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     5
+    ],
+    [
+     "Rural construction programme (Organisation)",
+     4
+    ],
+    [
+     "Cash transfer (Money)",
+     4
+    ],
+    [
+     "Regional development programme (Organisation)",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "Money",
+     6
+    ],
+    [
+     "Information",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     14
+    ],
+    [
+     "Regions",
+     3
+    ],
+    [
+     "Lagging regions",
+     3
+    ],
+    [
+     "Border areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.17,
+    "2023": 0.35,
+    "2024": 0.18,
+    "2025": 0.18,
+    "2026": 0.38
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s31",
+     "name": "Higher education expansion and university strengthening",
+     "mentions": 6,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Higher education provision (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s36",
+     "name": "Comprehensive education reform and student support",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Curriculum reform (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s161",
+     "name": "Basic education expansion and quality improvement",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Building and running schools (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s33",
+     "name": "Expand equitable access to early childhood and secondary education",
+     "mentions": 3,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Free secondary education (Money)",
+     "target": "Children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s35",
+     "name": "Developing strategic talent, mobility, and higher education discipline reform",
+     "mentions": 3,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Higher education reform (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s191",
+     "name": "Raising education attainment and workforce skills",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Education and training programme (Organisation)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     9
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ],
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Higher education provision (Organisation)",
+     6
+    ],
+    [
+     "Curriculum reform (Organisation)",
+     5
+    ],
+    [
+     "Building and running schools (Organisation)",
+     4
+    ],
+    [
+     "Free secondary education (Money)",
+     3
+    ],
+    [
+     "Higher education reform (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Universities and higher education institutions",
+     9
+    ],
+    [
+     "Students",
+     9
+    ],
+    [
+     "Children",
+     3
+    ],
+    [
+     "Workers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.17,
+    "2023": 0.3,
+    "2024": 0.28,
+    "2025": 0.25,
+    "2026": 0.19
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s124",
+     "name": "Energy reserves and domestic oil, gas, coal, and mineral security",
+     "mentions": 10,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "State-led industrial restructuring (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s24",
+     "name": "Strategic goods reserve and emergency supply security",
+     "mentions": 4,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Trade and commerce sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s92",
+     "name": "Food security reserves, grain circulation, and supply assurance",
+     "mentions": 3,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Food reserve system (Organisation)",
+     "target": "Staple and food crops",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s178",
+     "name": "Financial stability, debt risk control, and crisis management",
+     "mentions": 3,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Macroeconomic management (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     17
+    ],
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     14
+    ],
+    [
+     "Shifts in Globalisation",
+     6
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "State-led industrial restructuring (Organisation)",
+     10
+    ],
+    [
+     "Facility or network built (Organisation)",
+     4
+    ],
+    [
+     "Food reserve system (Organisation)",
+     3
+    ],
+    [
+     "Macroeconomic management (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Trade and commerce sector",
+     4
+    ],
+    [
+     "Staple and food crops",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.11,
+    "2023": 0.13,
+    "2024": 0.14,
+    "2025": 0.13,
+    "2026": 0.11
+   },
+   "share": 0.019
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s72",
+     "name": "Functional zoning and territorial space planning reform",
+     "mentions": 10,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Spatial plan (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s171",
+     "name": "Climate adaptation, carbon sinks, and climate risk response",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s46",
+     "name": "Disaster-avoidance relocation planning",
+     "mentions": 2,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s103",
+     "name": "Building national water networks, flood control, and disaster mitigation systems",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s203",
+     "name": "Strengthening international transport resilience and asset maintenance",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     12
+    ],
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ],
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Spatial plan (Information)",
+     10
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Facility or network built",
+     2
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     15
+    ],
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s40",
+     "name": "Population ageing response and elderly care system development",
+     "mentions": 11,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Social service system (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s165",
+     "name": "Age-friendly society and silver economy development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s160",
+     "name": "Population development strategy and demographic monitoring",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Social service system (Organisation)",
+     11
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s68",
+     "name": "National development planning system and implementation management",
+     "mentions": 15,
+     "lever": "",
+     "instrument": "Evaluation system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s201",
+     "name": "Coordinating infrastructure planning and investment",
+     "mentions": 1,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Infrastructure planning system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Evaluation system (Information)",
+     15
+    ],
+    [
+     "Infrastructure planning system (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     16
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s93",
+     "name": "Agricultural production structure and modern farming development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s94",
+     "name": "Animal and plant disease surveillance and control",
+     "mentions": 2,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Information system or platform (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s97",
+     "name": "Strengthen food security, farmland quality, seeds, mechanization, and agricultural resilience",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s98",
+     "name": "Diversified food supply and modern facility agriculture development",
+     "mentions": 2,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Facility agriculture programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s205",
+     "name": "Modernizing irrigation districts and agricultural water conservancy",
+     "mentions": 1,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s220",
+     "name": "Rural revitalization financing and grain producer support",
+     "mentions": 1,
+     "lever": "Input subsidies, credit and supply of seed and fertiliser",
+     "instrument": "Loan or guarantee",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     2
+    ],
+    [
+     "LV-N06 Farm production transition and diversification",
+     2
+    ],
+    [
+     "LV-151 Irrigation and on-farm water management",
+     1
+    ],
+    [
+     "LV-149 Input subsidies, credit and supply of seed and fertiliser",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ],
+    [
+     "Pandemics",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ],
+    [
+     "Facility agriculture programme (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ],
+    [
+     "Loan or guarantee",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ],
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     13
+    ],
+    [
+     "Farmers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s41",
+     "name": "Childbirth support and family cost reduction",
+     "mentions": 6,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Subsidy (Money)",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s42",
+     "name": "Inclusive childcare service expansion and parenting support",
+     "mentions": 6,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Childcare service system (Organisation)",
+     "target": "Parents",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s135",
+     "name": "Strengthen public safety governance and workplace accident prevention",
+     "mentions": 1,
+     "lever": "Workplace safety rules and inspection",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     12
+    ],
+    [
+     "LV-006 Workplace safety rules and inspection",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     6
+    ],
+    [
+     "Childcare service system (Organisation)",
+     6
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     6
+    ],
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Families",
+     6
+    ],
+    [
+     "Parents",
+     6
+    ],
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s81",
+     "name": "Free trade zones and high-level opening-up platforms",
+     "mentions": 7,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s95",
+     "name": "Modern agribusiness and rural collective economy development",
+     "mentions": 3,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Rural communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s22",
+     "name": "Promote regional industrial layout, clusters, and advanced manufacturing bases",
+     "mentions": 1,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "Industrial cluster development programme (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s151",
+     "name": "Yangtze River Delta eco-green demonstration zone development",
+     "mentions": 1,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     8
+    ],
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     3
+    ],
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Industrial cluster development programme (Organisation)",
+     1
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Rural communities",
+     3
+    ],
+    [
+     "Manufacturing sector",
+     1
+    ],
+    [
+     "Regions",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s32",
+     "name": "Vocational skills training and high-skilled talent development",
+     "mentions": 6,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s34",
+     "name": "Modern vocational education and school-enterprise training reform",
+     "mentions": 6,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "TVET learners and apprentices",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "TVET learners and apprentices",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.03,
+    "2024": 0.03
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s60",
+     "name": "Cyberspace, data, and artificial intelligence governance",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s249",
+     "name": "Strengthen AI safety, data governance, and digital regulation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Law or regulation",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s154",
+     "name": "People-centered urbanization and migrant integration",
+     "mentions": 5,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Migrants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s219",
+     "name": "Agriculture and rural institutional reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Institutional reform (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s64",
+     "name": "Fiscal, taxation, and transfer payment reform",
+     "mentions": 2,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Fiscal reform plan (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s226",
+     "name": "County urbanization and governance capacity enhancement",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Planning guidance (Information)",
+     "target": "Provinces and districts",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     5
+    ],
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     2
+    ],
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Institutional reform (Organisation)",
+     3
+    ],
+    [
+     "Fiscal reform plan (Information)",
+     2
+    ],
+    [
+     "Planning guidance (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Migrants",
+     5
+    ],
+    [
+     "Rural areas",
+     3
+    ],
+    [
+     "Provinces and districts",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 9.03,
+    "2023": 9.73,
+    "2024": 0.49,
+    "2025": 0.52,
+    "2026": 3.36
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s77",
+     "name": "Strategic public investment and major project implementation",
+     "mentions": 9,
+     "lever": "Public investment management",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s211",
+     "name": "Government investment management and special bond reform",
+     "mentions": 2,
+     "lever": "Public investment management",
+     "instrument": "Investment management reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-204 Public investment management",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     9
+    ],
+    [
+     "Investment management reform (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 0.64,
+    "2023": 0.68,
+    "2026": 0.76
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s12",
+     "name": "Upgrade foreign trade, foreign investment, and outbound investment systems",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Industrial guidelines (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s20",
+     "name": "Private investment participation and enterprise financing reform",
+     "mentions": 2,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s143",
+     "name": "Foreign investment attraction and supervision",
+     "mentions": 2,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Investment promotion policy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s88",
+     "name": "Greater Bay Area cross-border integration and innovation development",
+     "mentions": 1,
+     "lever": "Global and regional value chain participation and upgrading",
+     "instrument": "Cross-border coordination framework (Organisation)",
+     "target": "Metropolitan areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     4
+    ],
+    [
+     "LV-122 Global and regional value chain participation and upgrading",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     7
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Industrial guidelines (Information)",
+     5
+    ],
+    [
+     "Loan or guarantee (Money)",
+     2
+    ],
+    [
+     "Investment promotion policy (Information)",
+     2
+    ],
+    [
+     "Cross-border coordination framework (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "Money",
+     2
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Metropolitan areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s67",
+     "name": "Rule of law, legislation, justice, and legal services reform",
+     "mentions": 4,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s179",
+     "name": "Social order, crime control, and community security forces",
+     "mentions": 2,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "Public security system (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s261",
+     "name": "Strengthen social governance, dispute resolution, and community-level public security",
+     "mentions": 2,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Mediation mechanism (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s240",
+     "name": "Upgrade public security prevention, intelligence platforms, and law enforcement coordination",
+     "mentions": 1,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "Information system or platform",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     6
+    ],
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Public security system (Organisation)",
+     2
+    ],
+    [
+     "Mediation mechanism (Organisation)",
+     2
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Courts and justice sector",
+     4
+    ],
+    [
+     "Local communities",
+     2
+    ],
+    [
+     "Armed forces and security sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s104",
+     "name": "Housing system reform and affordable housing support",
+     "mentions": 6,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Low-rent housing (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s105",
+     "name": "Affordable housing and urban village renovation",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility renovation programme (Organisation)",
+     "target": "Informal settlements",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s253",
+     "name": "County education and health service strengthening in rural areas",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Low-rent housing (Organisation)",
+     6
+    ],
+    [
+     "Facility renovation programme (Organisation)",
+     2
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Informal settlements",
+     2
+    ],
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s115",
+     "name": "Public safety, food and drug regulation, and workplace safety",
+     "mentions": 8,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Law or regulation",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s139",
+     "name": "Improving disaster prevention and mitigation capacity",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Infrastructure upgrading (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s262",
+     "name": "Strengthen national emergency rescue and disaster early warning systems",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s184",
+     "name": "Emergency response and public safety system strengthening",
+     "mentions": 1,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Emergency response system (Organisation)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Infrastructure upgrading (Organisation)",
+     5
+    ],
+    [
+     "Emergency response system (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s168",
+     "name": "Child protection, welfare, and child-friendly development",
+     "mentions": 4,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s256",
+     "name": "Women, children, and youth development and protection services",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Protection services programme (Organisation)",
+     "target": "Women and children",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Protection services programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     4
+    ],
+    [
+     "Women and children",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s8",
+     "name": "Mass entrepreneurship and internet-enabled innovation ecosystem",
+     "mentions": 5,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Information platform (Information)",
+     "target": "Entrepreneurs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s14",
+     "name": "Supporting manufacturing enterprises, finance, and skills renewal",
+     "mentions": 1,
+     "lever": "Management training, business development services, consulting for firms",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s79",
+     "name": "Expanding science and technology finance and intellectual property protection",
+     "mentions": 1,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Fund (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     6
+    ],
+    [
+     "LV-141 Management training, business development services, consulting for firms",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Information platform (Information)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ],
+    [
+     "Fund (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     1
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Entrepreneurs",
+     5
+    ],
+    [
+     "Manufacturing sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s59",
+     "name": "Building data circulation, security, and public data governance systems",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "Statistical system",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Statistical system",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s61",
+     "name": "Digital-intelligent applications for public services and daily life",
+     "mentions": 5,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s63",
+     "name": "Digital government and AI-enabled public administration",
+     "mentions": 2,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     5
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s102",
+     "name": "Water conservancy, supply security, and basin management",
+     "mentions": 4,
+     "lever": "Reservoirs, irrigation storage, small water sources and distribution",
+     "instrument": "",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s177",
+     "name": "Resource conservation and water-use efficiency improvement",
+     "mentions": 2,
+     "lever": "Water pricing, allocation rules, conservation and efficiency measures",
+     "instrument": "Resource management measures (Authority)",
+     "target": "Water sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "china_ndp_2026-2030#s204",
+     "name": "Expanding strategic water diversion and allocation projects",
+     "mentions": 1,
+     "lever": "Reservoirs, irrigation storage, small water sources and distribution",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-083 Reservoirs, irrigation storage, small water sources and distribution",
+     5
+    ],
+    [
+     "LV-081 Water pricing, allocation rules, conservation and efficiency measures",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     7
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Resource management measures (Authority)",
+     2
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s252",
+     "name": "Strengthen macroeconomic governance, fiscal reform, and financial system development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 0.64,
+    "2023": 0.72,
+    "2024": 0.78,
+    "2025": 0.83,
+    "2026": 0.87
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s71",
+     "name": "Cross-regional coordination and industrial transfer mechanisms",
+     "mentions": 4,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Coordination mechanism (Organisation)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s130",
+     "name": "Guangdong-Hong Kong-Macao Greater Bay Area integration",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Regional development plan (Information)",
+     "target": "Metropolitan areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s187",
+     "name": "Ecological civilization coordination and green transformation",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Coordination mechanism (Organisation)",
+     4
+    ],
+    [
+     "Regional development plan (Information)",
+     1
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     4
+    ],
+    [
+     "Metropolitan areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s78",
+     "name": "Financial system modernization and capital market development",
+     "mentions": 2,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Risk management rules (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s181",
+     "name": "Financial market liberalization and capital market reform",
+     "mentions": 2,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Capital market platform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "china_ndp_2026-2030#s239",
+     "name": "Rural finance, agricultural credit guarantees, and insurance support",
+     "mentions": 2,
+     "lever": "Microcredit, credit scoring and access",
+     "instrument": "Loan or guarantee",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     4
+    ],
+    [
+     "LV-146 Microcredit, credit scoring and access",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Risk management rules (Authority)",
+     2
+    ],
+    [
+     "Capital market platform (Organisation)",
+     2
+    ],
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s127",
+     "name": "Culture-tourism integration and tourism quality upgrading",
+     "mentions": 3,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s7",
+     "name": "Develop tourism infrastructure, products, and service quality",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running facilities (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Tourism sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s69",
+     "name": "Strengthen anti-corruption enforcement, supervision, and disciplinary reform",
+     "mentions": 5,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Civil servants",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ],
+    [
+     "Increased Polarisation",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s106",
+     "name": "Civic morality, family education, and community civility",
+     "mentions": 2,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s111",
+     "name": "Rural cultural revitalization and social civility promotion",
+     "mentions": 2,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Rural communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s265",
+     "name": "Expand cross-strait social, cultural, and equal-treatment exchanges",
+     "mentions": 1,
+     "lever": "Structured contact and cooperation across groups",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Border areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     4
+    ],
+    [
+     "LV-229 Structured contact and cooperation across groups",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     2
+    ],
+    [
+     "Rural communities",
+     2
+    ],
+    [
+     "Border areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s120",
+     "name": "Public health preparedness and infectious disease control",
+     "mentions": 5,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     5
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "General population",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s125",
+     "name": "Expand cross-regional power transmission and smart grid infrastructure",
+     "mentions": 3,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s155",
+     "name": "Urban utility network modernization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s237",
+     "name": "Party leadership, planning implementation, and cadre performance management",
+     "mentions": 5,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Performance management system (Information)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Performance management system (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s167",
+     "name": "Women's rights protection and gender equality promotion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s230",
+     "name": "Youth development and participation support",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     2
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     2
+    ],
+    [
+     "Youth",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s169",
+     "name": "Disability inclusion, rehabilitation, and support services",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Building and running services (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s257",
+     "name": "Disability rehabilitation, care, and accessibility support",
+     "mentions": 1,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running services (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2024": 2.57,
+    "2025": 2.73
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s235",
+     "name": "Party-building and social organization management",
+     "mentions": 2,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Organisation reform (Organisation)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "china_ndp_2026-2030#s260",
+     "name": "Party building, social organization reform, and support for new employment groups",
+     "mentions": 1,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Organisation reform (Organisation)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Organisation reform (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s136",
+     "name": "Reforming rural land, collective property rights, and urban-rural integration",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Policy system reform (Authority)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Policy system reform (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-41",
+   "family": "Scenario and futures work",
+   "group": "Foresight and futures",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "china_ndp_2026-2030#s248",
+     "name": "Strengthen frontier technology foresight and strategic deployment",
+     "mentions": 1,
+     "lever": "Foresight, scenarios and long-term strategy units",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-177 Foresight, scenarios and long-term strategy units",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 40,
+   "mentions": 169,
+   "families": [
+    [
+     "Living natural capital",
+     10
+    ],
+    [
+     "Climate stabilisation and just transition",
+     6
+    ],
+    [
+     "Environmental quality",
+     5
+    ],
+    [
+     "Climate risk to assets and people",
+     3
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 8,
+   "mentions": 36,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Food security",
+     1
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 13,
+   "mentions": 51,
+   "families": [
+    [
+     "Living natural capital",
+     9
+    ],
+    [
+     "Urban systems",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 31,
+   "mentions": 136,
+   "families": [
+    [
+     "Environmental quality",
+     9
+    ],
+    [
+     "Living natural capital",
+     9
+    ],
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Surge, continuity and relief",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 26,
+   "mentions": 111,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     4
+    ],
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Water resources",
+     3
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 15,
+   "mentions": 76,
+   "families": [
+    [
+     "Not on a lever family",
+     4
+    ],
+    [
+     "Foreign capital, knowledge and networks",
+     2
+    ],
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Cost of reaching foreign markets",
+     2
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 41,
+   "mentions": 209,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     9
+    ],
+    [
+     "Not on a lever family",
+     8
+    ],
+    [
+     "Self-discovery and export upgrading",
+     6
+    ],
+    [
+     "Internal connectivity",
+     3
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 22,
+   "mentions": 127,
+   "families": [
+    [
+     "Knowledge: schooling and higher education",
+     3
+    ],
+    [
+     "Human and demographic capital",
+     3
+    ],
+    [
+     "Innovation system and appropriability",
+     3
+    ],
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     2
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 4,
+   "mentions": 21,
+   "families": [
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 2,
+   "mentions": 11,
+   "families": [
+    [
+     "Jobs and job matching",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "National research and innovation capacity",
+    "evidence": [
+     "Advancing AI theory, models, algorithms, and AI+ deployment",
+     "Strengthening the national innovation system and basic research",
+     "Building science and technology platforms, laboratories, and major research facilities"
+    ]
+   },
+   {
+    "advantage": "Large manufacturing and industrial base",
+    "evidence": [
+     "Upgrading the modern industrial system",
+     "Developing industrial software, machine tools, metrology, and major equipment",
+     "Developing advanced materials and core components"
+    ]
+   },
+   {
+    "advantage": "Major transport, port, and logistics networks",
+    "evidence": [
+     "Build an integrated national transport network",
+     "Build strategic highways, ports, waterways, and airport clusters",
+     "Border ports and international logistics corridor development"
+    ]
+   },
+   {
+    "advantage": "Large domestic market and consumption base",
+    "evidence": [
+     "Domestic demand and consumption expansion",
+     "Boost consumption, employment, incomes, and social protection"
+    ]
+   },
+   {
+    "advantage": "Marine and coastal economy platforms",
+    "evidence": [
+     "Marine economy development and port-industry-city integration",
+     "Marine ecological protection, restoration, and ocean risk monitoring"
+    ]
+   },
+   {
+    "advantage": "Strong state coordination and governance capacity",
+    "evidence": [
+     "Strengthening central leadership and governance modernization",
+     "Strengthening national security, public safety, and risk governance"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use frontier technology and industrial upgrading to raise productivity and move into higher-value sectors, through AI, semiconductors, industrial software, computing networks, and enterprise-led innovation.",
+    "evidence": [
+     "china_ndp_2026-2030#s140",
+     "china_ndp_2026-2030#s11",
+     "china_ndp_2026-2030#s16",
+     "china_ndp_2026-2030#s62",
+     "china_ndp_2026-2030#s58"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Rework external integration through service-sector opening, Belt and Road connectivity, logistics corridors, and technology transfer to keep access to markets and capabilities.",
+    "evidence": [
+     "china_ndp_2026-2030#s80",
+     "china_ndp_2026-2030#s9",
+     "china_ndp_2026-2030#s145",
+     "china_ndp_2026-2030#s85",
+     "china_ndp_2026-2030#s11"
+    ]
+   },
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Turn decarbonisation into an upgrading strategy through clean energy, large renewable and nuclear projects, efficiency, low-carbon transport and buildings, and green consumption.",
+    "evidence": [
+     "china_ndp_2026-2030#s123",
+     "china_ndp_2026-2030#s126",
+     "china_ndp_2026-2030#s258",
+     "china_ndp_2026-2030#s231",
+     "china_ndp_2026-2030#s209"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Use pressure on energy and materials to push cleaner industry, circular economy, seed technology, and domestic energy and mineral security.",
+    "evidence": [
+     "china_ndp_2026-2030#s1",
+     "china_ndp_2026-2030#s6",
+     "china_ndp_2026-2030#s91",
+     "china_ndp_2026-2030#s124"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Respond to ageing and labour-force pressures by raising productivity and human capital through AI deployment, education-talent integration, childcare, and social security reform.",
+    "evidence": [
+     "china_ndp_2026-2030#s140",
+     "china_ndp_2026-2030#s137",
+     "china_ndp_2026-2030#s114",
+     "china_ndp_2026-2030#s43"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Bet on frontier innovation",
+    "objective": "Growth",
+    "sentence": "Facing Technological Change, Demographic Shifts, and Shifts in Globalisation, and building on national research and innovation capacity, China works through mission-oriented innovation and university-industry links to Growth, using research funding, institutional reform, national strategies, and major research facilities for researchers, innovators, firms, agriculture, and health.",
+    "risks": [
+     "Technological Change",
+     "Demographic Shifts",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "National research and innovation capacity",
+    "families": [
+     "F-23"
+    ],
+    "levers": [
+     "LV-118",
+     "LV-117",
+     "LV-114",
+     "LV-119"
+    ],
+    "instruments": [
+     "research funding (Information)",
+     "institutional reform (Organisation)",
+     "institutional reform (Authority)",
+     "national strategy (Information)",
+     "major research facilities and platforms [Facility or network built]"
+    ],
+    "targets": [
+     "Research and innovation sector",
+     "Researchers",
+     "Startups and innovators",
+     "Agriculture sector",
+     "Health sector"
+    ],
+    "gap": "",
+    "card": "China bets on frontier innovation and AI to lift productivity, resilience, and strategic capability.",
+    "evidence": [
+     "china_ndp_2026-2030#s140",
+     "china_ndp_2026-2030#s25",
+     "china_ndp_2026-2030#s11",
+     "china_ndp_2026-2030#s27",
+     "china_ndp_2026-2030#s28"
+    ],
+    "mentions": 114,
+    "share": 0.11
+   },
+   {
+    "title": "Upgrade industry for resilience",
+    "objective": "Growth",
+    "sentence": "Facing Resource and Energy Pressures, Environmental Degradation and Pollution, Technological Change, and Shifts in Globalisation, and building on a large manufacturing and industrial base, China works through industrial upgrading and support for new sectors to Growth, using strategies, demonstration programmes, research funding, trade facilitation reform, and industrial facilities for manufacturing firms, advanced industry, services, and cities.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Technological Change",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Large manufacturing and industrial base",
+    "families": [
+     "F-22"
+    ],
+    "levers": [
+     "LV-112",
+     "LV-111"
+    ],
+    "instruments": [
+     "industrial plans and strategies (Information)",
+     "demonstration programmes (Organisation)",
+     "research funding (Information)",
+     "trade facilitation reform (Authority)",
+     "industrial facilities and networks [Facility or network built]"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Advanced manufacturing and electronics",
+     "Services sector",
+     "Cities",
+     "Firms and enterprises"
+    ],
+    "gap": "This family carries only a very small listed budget relative to its weight in the plan.",
+    "card": "China bets on moving industry up the value chain to sustain growth under energy, climate, and technology pressure.",
+    "evidence": [
+     "china_ndp_2026-2030#s1",
+     "china_ndp_2026-2030#s16",
+     "china_ndp_2026-2030#s15",
+     "china_ndp_2026-2030#s19",
+     "china_ndp_2026-2030#s3"
+    ],
+    "mentions": 61,
+    "share": 0.059
+   },
+   {
+    "title": "Secure growth through connectivity",
+    "objective": "Growth",
+    "sentence": "Facing Shifts in Globalisation and Technological Change, and building on major transport, port, and logistics networks, China works through internal and external connectivity to Growth, using transport and digital infrastructure, service-sector liberalisation, cooperation platforms, and logistics corridors for metropolitan areas, border areas, services, aviation, rail, and ICT sectors.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Major transport, port, and logistics networks",
+    "families": [
+     "F-25",
+     "F-20"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127",
+     "LV-125",
+     "LV-105",
+     "LV-102",
+     "LV-104"
+    ],
+    "instruments": [
+     "transport infrastructure upgrading (Organisation)",
+     "digital networks and computing infrastructure [Facility or network built]",
+     "service sector liberalisation (Authority)",
+     "cooperation mechanisms (Organisation)",
+     "trade promotion programmes (Organisation)"
+    ],
+    "targets": [
+     "Metropolitan areas",
+     "Border areas",
+     "Services sector",
+     "Aviation sector",
+     "Rail sector",
+     "Digital and ICT sector",
+     "Research and innovation sector"
+    ],
+    "gap": "Internal connectivity shows no listed budget despite its weight and infrastructure focus.",
+    "card": "China bets on transport, digital networks, and opening-up to keep markets, logistics, and scale working for growth.",
+    "evidence": [
+     "china_ndp_2026-2030#s82",
+     "china_ndp_2026-2030#s57",
+     "china_ndp_2026-2030#s80",
+     "china_ndp_2026-2030#s9",
+     "china_ndp_2026-2030#s85"
+    ],
+    "mentions": 69,
+    "share": 0.067
+   },
+   {
+    "title": "Clean transition with control",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change, Environmental Degradation and Pollution, and Resource and Energy Pressures, China works through clean energy deployment, emissions management, efficiency standards, pollution control, recycling, and ecological restoration to Wellbeing, using emissions systems, regulations, standards, infrastructure, and restoration programmes for energy, manufacturing, consumers, urban areas, water systems, and ecosystems.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-13",
+     "F-17",
+     "F-15"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-066",
+     "LV-085",
+     "LV-088",
+     "LV-087",
+     "LV-089",
+     "LV-079",
+     "LV-076"
+    ],
+    "instruments": [
+     "emissions management system (Information)",
+     "plans and strategies (Information)",
+     "incentives and constraints (Authority)",
+     "law or regulation (Authority)",
+     "standards (Authority)",
+     "pollution-control regulation (Authority)",
+     "waste and environmental infrastructure [Facility or network built]",
+     "ecosystem restoration programmes (Organisation)",
+     "public works programmes (Organisation)"
+    ],
+    "targets": [
+     "Energy sector",
+     "Manufacturing sector",
+     "Consumers",
+     "Urban areas",
+     "Water sector",
+     "Farmers",
+     "River basins and deltas",
+     "Regions",
+     "Ecosystems and natural resources"
+    ],
+    "gap": "",
+    "card": "China bets on a state-led clean transition to cut pollution, secure energy, and protect ecosystems.",
+    "evidence": [
+     "china_ndp_2026-2030#s123",
+     "china_ndp_2026-2030#s170",
+     "china_ndp_2026-2030#s174",
+     "china_ndp_2026-2030#s172",
+     "china_ndp_2026-2030#s52"
+    ],
+    "mentions": 131,
+    "share": 0.127
+   },
+   {
+    "title": "Protect households and health",
+    "objective": "Wellbeing",
+    "sentence": "Facing Demographic Shifts, Climate Change, Environmental Degradation and Pollution, and Technological Change, and building on a large domestic market and consumption base, China works through social protection, health coverage, childcare, hospitals, and public health services to Wellbeing, using cash transfers, health insurance, social protection systems, childcare expansion, and hospital strengthening for rural households, children, patients, providers, and the general population.",
+    "risks": [
+     "Demographic Shifts",
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Large domestic market and consumption base",
+    "families": [
+     "F-06",
+     "F-10"
+    ],
+    "levers": [
+     "LV-023",
+     "LV-042",
+     "LV-046",
+     "LV-047"
+    ],
+    "instruments": [
+     "cash transfers (Money)",
+     "health insurance (Money)",
+     "social protection system reform (Organisation)",
+     "plans and strategies (Information)",
+     "childcare and maternal-child health programmes (Organisation)",
+     "hospital service strengthening (Organisation)",
+     "public health service programmes (Organisation)"
+    ],
+    "targets": [
+     "Rural households",
+     "Health facilities and providers",
+     "Children",
+     "Patients",
+     "General population",
+     "Health sector"
+    ],
+    "gap": "",
+    "card": "China bets on stronger social protection and health services to cushion ageing, shocks, and inequality risks.",
+    "evidence": [
+     "china_ndp_2026-2030#s44",
+     "china_ndp_2026-2030#s43",
+     "china_ndp_2026-2030#s114",
+     "china_ndp_2026-2030#s229",
+     "china_ndp_2026-2030#s250"
+    ],
+    "mentions": 76,
+    "share": 0.074
+   },
+   {
+    "title": "Tighten state capacity and security",
+    "objective": "Governance",
+    "sentence": "Facing Resource and Energy Pressures, Shifts in Globalisation, Technological Change, and Democratic Backsliding, and building on strong state coordination and governance capacity, China works through central leadership, security governance, strategic reserves, and emergency supply systems to Governance, using laws, coordinating bodies, reserve systems, macro-financial management, and state-led restructuring for government agencies, trade, food systems, and security sectors.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Shifts in Globalisation",
+     "Technological Change",
+     "Democratic Backsliding"
+    ],
+    "pressures": "",
+    "advantage": "Strong state coordination and governance capacity",
+    "families": [
+     "off-tree",
+     "F-40"
+    ],
+    "levers": [
+     "LV-175",
+     "LV-174"
+    ],
+    "instruments": [
+     "laws and regulations (Authority)",
+     "agencies and coordinating bodies (Organisation)",
+     "food and strategic goods reserve systems (Organisation)",
+     "facility and storage networks [Facility or network built]",
+     "macroeconomic management (Information)",
+     "state-led industrial restructuring (Organisation)"
+    ],
+    "targets": [
+     "Government agencies",
+     "Armed forces and security sector",
+     "Trade and commerce sector",
+     "Staple and food crops"
+    ],
+    "gap": "Democratic Backsliding is named, but the response shown is security and control rather than broader institutional checks or participation measures.",
+    "card": "China bets on tighter state coordination, reserves, and security systems to manage external shocks and strategic risks.",
+    "evidence": [
+     "china_ndp_2026-2030#s54",
+     "china_ndp_2026-2030#s70",
+     "china_ndp_2026-2030#s124",
+     "china_ndp_2026-2030#s24",
+     "china_ndp_2026-2030#s178"
+    ],
+    "mentions": 174,
+    "share": 0.168
+   }
+  ],
+  "summary": "The plan bets on sustaining growth through frontier innovation, industrial upgrading, and dense transport-digital-market connectivity, while using strong state coordination to manage external shocks and strategic dependence. It pairs that growth strategy with a state-led clean transition, ecological repair, and broader social protection and health services to contain the social and environmental costs of demographic, climate, and pollution pressures.",
+  "to_check": [
+   "Does the 15th Five-Year Plan document state explicit quantitative targets for carbon emissions, energy intensity, or non-fossil energy shares for 2026-2030?",
+   "Does the plan specify a timetable or legal package for unified national market reform and state-owned enterprise reform beyond the strategy titles listed here?",
+   "Are there named financing channels or implementing agencies for the industrial upgrading and internal connectivity priorities whose listed family budgets are small or absent here?",
+   "Does the plan include explicit measures on housing affordability or migrant access to urban public services beyond the urban systems strategies shown here?",
+   "Are there plan commitments on pension sustainability or retirement-age reform linked to the demographic shift agenda?",
+   "Does the plan contain any response to Growing Populism, which is not covered in the input?"
+  ]
+ }
+}

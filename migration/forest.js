@@ -8,7 +8,7 @@ const Forest = (() => {
 const NS = "http://www.w3.org/2000/svg";
 const ORDER = ["SMG", "PFA", "MCH"], STAND = { SMG: "ECONOMY", PFA: "PEOPLE", MCH: "GOVERNANCE" };
 // one plant and one landscape per country. The Asia-Pacific entries are the mirror-forests page's; the others use the
-// same plants and scenes (outside Asia-Pacific from 18 November 2026; Japan, Korea, Taiwan and the rest from 2 December).
+// same plants and scenes (outside Asia-Pacific from 18 November 2026; Japan, Korea and the rest from 2 December).
 const C = {
   china: { plant: "bamboo", scene: "bamboo", line: "Bamboo: separate culms, one rhizome beneath them." },
   mongolia: { plant: "grass", scene: "steppe", line: "Feather grass on the open steppe." },
@@ -58,7 +58,6 @@ const C = {
   laos: { plant: "rice", scene: "karst", line: "Sticky rice in the paddies below the limestone hills." },
   japan: { plant: "conifer", var: "cypress", scene: "himalaya", line: "Hinoki cypress on the slopes below the snow peaks." },
   south_korea: { plant: "conifer", scene: "teak", line: "Red pines on the misted hills." },
-  taiwan: { plant: "bamboo", scene: "bamboo", line: "Bamboo on the mountain slopes." },
   saudi_arabia: { plant: "palm", var: "date", scene: "desert", line: "Date palms in a desert oasis." },
   uae: { plant: "palm", var: "date", scene: "desert", line: "Date palms between the dunes." },
   estonia: { plant: "conifer", scene: "teak", line: "Pine and spruce in the misted northern forest." },

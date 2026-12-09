@@ -1,0 +1,3114 @@
+{
+ "plan": "solomon_islands_ndp_2026-2030",
+ "country": "Solomon Islands",
+ "slug": "solomon_islands",
+ "title": "Medium Term Development Plan 2026-2030",
+ "region": "Pacific",
+ "period": "2026-2030",
+ "doc_type": "ndp",
+ "strategies": 95,
+ "mentions": 755,
+ "on_a_lever": 54,
+ "objectives": {
+  "Governance": 17,
+  "Not placed": 20,
+  "Wellbeing": 22,
+  "Growth": 36
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 156,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s25",
+     "name": "Airport upgrading and domestic aviation expansion",
+     "mentions": 34,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s41",
+     "name": "Police, correctional services, and national security strengthening",
+     "mentions": 26,
+     "lever": "",
+     "instrument": "Human resource development plan (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s3",
+     "name": "Government and provincial office, housing, and administrative facilities construction",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s54",
+     "name": "Tourism governance, product development, and destination infrastructure",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s50",
+     "name": "Geological mapping, geohazard assessment, and resource surveys",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Survey and assessment programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s40",
+     "name": "Broadcasting network expansion and media platform modernisation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Media and broadcasting sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s60",
+     "name": "Continental shelf claims and marine jurisdiction legislation",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s62",
+     "name": "Government property safety and staff retention improvements",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s67",
+     "name": "Environment ministry facilities and public service access improvement",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s58",
+     "name": "Community governance and indigenous stewardship reform",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s63",
+     "name": "Airspace management and airport feasibility planning",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Feasibility study (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s49",
+     "name": "Fisheries administration and operational facilities improvement",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s64",
+     "name": "Land, water, and harbour holding entity establishment",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s85",
+     "name": "Farmer, tourism enterprise, and labour mobility support",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Development programme (Organisation)",
+     "target": "Women and youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s47",
+     "name": "Postal addressing and postal network modernization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Telecommunications and postal sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     19
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Technological Change",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     88
+    ],
+    [
+     "Human resource development plan (Information)",
+     26
+    ],
+    [
+     "Survey and assessment programme (Organisation)",
+     9
+    ],
+    [
+     "Law or regulation",
+     9
+    ],
+    [
+     "Facility or network built (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     97
+    ],
+    [
+     "Information",
+     32
+    ],
+    [
+     "Organisation",
+     22
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     19
+    ],
+    [
+     "Media and broadcasting sector",
+     8
+    ],
+    [
+     "Civil servants",
+     6
+    ],
+    [
+     "Indigenous peoples",
+     4
+    ],
+    [
+     "Agriculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.207
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 68,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s36",
+     "name": "National transport infrastructure rehabilitation and expansion",
+     "mentions": 41,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s24",
+     "name": "National digital connectivity and transformation",
+     "mentions": 15,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s38",
+     "name": "E-commerce expansion and digital trade enablement",
+     "mentions": 11,
+     "lever": "E-commerce platforms, digital trade skills and delivery",
+     "instrument": "Development programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s70",
+     "name": "Rural roads, bridges, wharves, and transport access expansion",
+     "mentions": 1,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     41
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     15
+    ],
+    [
+     "LV-128 E-commerce platforms, digital trade skills and delivery",
+     11
+    ],
+    [
+     "LV-125 Rural roads and last-mile access",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     41
+    ],
+    [
+     "Technological Change",
+     15
+    ],
+    [
+     "Shifts in Globalisation",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     42
+    ],
+    [
+     "Information system or platform (Information)",
+     15
+    ],
+    [
+     "Development programme (Organisation)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     42
+    ],
+    [
+     "Information",
+     15
+    ],
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.09
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 55,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s1",
+     "name": "National development planning, budgeting, and results management",
+     "mentions": 54,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Procurement reform (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s71",
+     "name": "Deep decarbonisation and long-term emissions planning",
+     "mentions": 1,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     55
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     54
+    ]
+   ],
+   "instruments": [
+    [
+     "Procurement reform (Authority)",
+     54
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     54
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.073
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 50,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s37",
+     "name": "MSME development, business services, and enterprise financing support",
+     "mentions": 27,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s88",
+     "name": "MSME institutional and regulatory reform",
+     "mentions": 10,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s45",
+     "name": "Commerce and business regulatory strengthening",
+     "mentions": 7,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s55",
+     "name": "Tourism finance, grants, and investor support",
+     "mentions": 5,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s89",
+     "name": "MSME finance and credit support",
+     "mentions": 1,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Loan or guarantee",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     17
+    ],
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     5
+    ],
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     27
+    ],
+    [
+     "Law or regulation",
+     10
+    ],
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Loan or guarantee",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     27
+    ],
+    [
+     "unclassed",
+     11
+    ],
+    [
+     "Authority",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     38
+    ],
+    [
+     "Firms and enterprises",
+     7
+    ],
+    [
+     "Investors",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.04
+   },
+   "share": 0.066
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 42,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s34",
+     "name": "Education infrastructure expansion and school facility construction",
+     "mentions": 40,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s75",
+     "name": "Higher education and public administration training infrastructure",
+     "mentions": 2,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility or network built",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     40
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     42
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     42
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     40
+    ],
+    [
+     "Universities and higher education institutions",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 11923.25,
+    "2026": 0.08
+   },
+   "share": 0.056
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s10",
+     "name": "Economic growth centres and productive sector revitalization",
+     "mentions": 29,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     29
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     29
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     29
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 0.13
+   },
+   "share": 0.038
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s4",
+     "name": "Provincial government strengthening and subnational coordination",
+     "mentions": 12,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Strengthening programme (Organisation)",
+     "target": "Provinces and districts",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s6",
+     "name": "Public service workforce support and training infrastructure",
+     "mentions": 10,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Facility or network built",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s81",
+     "name": "Public sector audit and accounting capability development",
+     "mentions": 2,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s82",
+     "name": "Revenue administration office infrastructure",
+     "mentions": 2,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Facility or network built",
+     "target": "Revenue and customs agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s66",
+     "name": "Mining environmental and social safeguards enforcement",
+     "mentions": 1,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     12
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     12
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     2
+    ],
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Strengthening programme (Organisation)",
+     12
+    ],
+    [
+     "Facility or network built",
+     12
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Provinces and districts",
+     12
+    ],
+    [
+     "Public sector",
+     12
+    ],
+    [
+     "Revenue and customs agencies",
+     2
+    ],
+    [
+     "Mining and extractives sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.036
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s32",
+     "name": "Land reform, administration, and customary land recording",
+     "mentions": 19,
+     "lever": "Tenure security and land titling",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s53",
+     "name": "Customary land investment facilitation and investor-landowner partnerships",
+     "mentions": 5,
+     "lever": "Land registries, rental markets and transaction rules",
+     "instrument": "Information service (Information)",
+     "target": "Landowners and land users",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     19
+    ],
+    [
+     "LV-168 Land registries, rental markets and transaction rules",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     19
+    ],
+    [
+     "Information service (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     19
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Landowners and land users",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s27",
+     "name": "Aid coordination and development cooperation alignment",
+     "mentions": 14,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s2",
+     "name": "Fiscal discipline and public financial management reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Organisational reform programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-207 Aid coordination and use of country systems",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     14
+    ],
+    [
+     "Organisational reform programme (Organisation)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     14
+    ],
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 0.02
+   },
+   "share": 0.03
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s9",
+     "name": "Mining sector governance, geological development, and revenue reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s28",
+     "name": "Private sector enabling environment and investment reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s42",
+     "name": "State-owned enterprise recapitalisation and public-private partnership development",
+     "mentions": 3,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s11",
+     "name": "Mining and petroleum sector institutional strengthening",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Law or regulation (Authority)",
+     9
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "Authority",
+     9
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     9
+    ],
+    [
+     "State-owned enterprises",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s22",
+     "name": "Universal health care access and primary health facility upgrading",
+     "mentions": 15,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s7",
+     "name": "Justice, public order and policing infrastructure and service expansion",
+     "mentions": 4,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s23",
+     "name": "Health infrastructure rehabilitation, hospital upgrading, and referral facilities expansion",
+     "mentions": 3,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     22
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     22
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     22
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     15
+    ],
+    [
+     "Health facilities and providers",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.16
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s13",
+     "name": "Community and artisanal fisheries livelihood support",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Fishers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s48",
+     "name": "Fisher cooperative infrastructure and market linkage development",
+     "mentions": 5,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "Facility or network built",
+     "target": "Fishers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s68",
+     "name": "Export crop and plantation development support",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Standards (Authority)",
+     "target": "Plantation and industrial crops",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s69",
+     "name": "Rural marketing and producer support for poverty alleviation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Producer support programme (Organisation)",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s90",
+     "name": "Rural marketing infrastructure development",
+     "mentions": 1,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built",
+     "target": "Rural communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     5
+    ],
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     13
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Standards (Authority)",
+     2
+    ],
+    [
+     "Producer support programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Fishers",
+     18
+    ],
+    [
+     "Plantation and industrial crops",
+     2
+    ],
+    [
+     "Producers and suppliers",
+     1
+    ],
+    [
+     "Rural communities",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.02
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s59",
+     "name": "Forestry downstream processing and timber export value enhancement",
+     "mentions": 7,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Processing facilities (Organisation)",
+     "target": "Forestry sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s12",
+     "name": "Cocoa and coconut industry rehabilitation and value addition",
+     "mentions": 6,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Development programme (Organisation)",
+     "target": "Plantation and industrial crops",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s39",
+     "name": "Special economic zone institutional establishment and administration",
+     "mentions": 5,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s91",
+     "name": "Bina harbour governance entities and tuna processing development",
+     "mentions": 2,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s65",
+     "name": "Aquaculture hatchery development",
+     "mentions": 1,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     15
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Processing facilities (Organisation)",
+     7
+    ],
+    [
+     "Development programme (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Forestry sector",
+     7
+    ],
+    [
+     "Plantation and industrial crops",
+     6
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.11
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s18",
+     "name": "Renewable energy development and electricity access expansion",
+     "mentions": 11,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Rural electrification programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s52",
+     "name": "Geothermal and ocean energy policy and research development",
+     "mentions": 9,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s73",
+     "name": "Climate mitigation and green growth policy framework",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     21
+    ],
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Rural electrification programme (Organisation)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s15",
+     "name": "Forestry governance reform and sustainable forest management",
+     "mentions": 17,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Development programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s61",
+     "name": "Ocean governance and biodiversity market access management",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     19
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ],
+    [
+     "Climate Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Development programme (Organisation)",
+     17
+    ],
+    [
+     "Programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s26",
+     "name": "Urban development, township planning, and informal settlement upgrading",
+     "mentions": 13,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Grant (Money)",
+     "target": "Informal settlements",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s20",
+     "name": "Water sector development and rural water, sanitation, and hygiene services",
+     "mentions": 5,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s92",
+     "name": "Sustainable electrification and water supply for boarding schools",
+     "mentions": 1,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     13
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Grant (Money)",
+     13
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     13
+    ],
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Informal settlements",
+     13
+    ],
+    [
+     "Rural areas",
+     5
+    ],
+    [
+     "Schools",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s30",
+     "name": "Climate and disaster risk management system improvement",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Risk management programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s87",
+     "name": "Urban relocation, settlement upgrading and local planning",
+     "mentions": 5,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s16",
+     "name": "Climate adaptation mainstreaming and provincial resilience planning",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Provinces and districts",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s31",
+     "name": "Climate-resilient infrastructure and utilities upgrading",
+     "mentions": 4,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Utilities",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     5
+    ],
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Risk management programme (Organisation)",
+     5
+    ],
+    [
+     "Public works programme (Organisation)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     5
+    ],
+    [
+     "Provinces and districts",
+     4
+    ],
+    [
+     "Utilities",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s19",
+     "name": "Petroleum policy, legislation, regulation, and institutional framework development",
+     "mentions": 11,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s93",
+     "name": "Petroleum-biofuel refining policy and legislation",
+     "mentions": 4,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     15
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s79",
+     "name": "Correctional rehabilitation, reintegration, and prisoner case management",
+     "mentions": 7,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Rehabilitation programme (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s77",
+     "name": "Policing service delivery, public trust, and communications improvement",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Public service improvement programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s78",
+     "name": "Police training academy transformation and accreditation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Police and law enforcement",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Rehabilitation programme (Organisation)",
+     7
+    ],
+    [
+     "Public service improvement programme (Organisation)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     7
+    ],
+    [
+     "General population",
+     5
+    ],
+    [
+     "Police and law enforcement",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s57",
+     "name": "Justice sector legal reform, judicial independence, and court capacity strengthening",
+     "mentions": 7,
+     "lever": "Judicial independence and safeguards of checks and balances",
+     "instrument": "Facility rehabilitation programme (Organisation)",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s5",
+     "name": "Anti-corruption and governance integrity strengthening",
+     "mentions": 4,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Organisational reform programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-215 Judicial independence and safeguards of checks and balances",
+     7
+    ],
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility rehabilitation programme (Organisation)",
+     7
+    ],
+    [
+     "Organisational reform programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Courts and justice sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s21",
+     "name": "Climate-resilient water resources governance and disaster preparedness",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Water sector",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s33",
+     "name": "Hospital waste management and public health laboratory upgrading",
+     "mentions": 6,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Facility upgrade programme (Organisation)",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s94",
+     "name": "Geohazard assessment and geological laboratory development",
+     "mentions": 4,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Geohazard assessment programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s76",
+     "name": "Peace, conflict prevention, and early warning systems",
+     "mentions": 1,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Early warning system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     6
+    ],
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility upgrade programme (Organisation)",
+     6
+    ],
+    [
+     "Geohazard assessment programme (Organisation)",
+     4
+    ],
+    [
+     "Early warning system (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.015
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s35",
+     "name": "Youth skills development and sports participation promotion",
+     "mentions": 11,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s14",
+     "name": "Agricultural infrastructure and research capacity development",
+     "mentions": 6,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s74",
+     "name": "Forestry research, nurseries, and provincial operational support",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "solomon_islands_ndp_2026-2030#s17",
+     "name": "Herbarium, botanical garden and medicinal plants research facilities",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s46",
+     "name": "Cybersecurity governance and cyber safety capacity",
+     "mentions": 8,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s44",
+     "name": "Employment data and labour market planning",
+     "mentions": 7,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform (Information)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s8",
+     "name": "Disaster management office infrastructure and equipment",
+     "mentions": 5,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Facility or network built",
+     "target": "Emergency services",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Emergency services",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.3
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s29",
+     "name": "Agricultural production enhancement and diversification",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Development programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Development programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 3258.5,
+    "2026": 0.07
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s86",
+     "name": "Choiseul Bay township development and relocation",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Cities",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s43",
+     "name": "Public-private partnership and investment facilitation reform",
+     "mentions": 1,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Investors",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s84",
+     "name": "Rural development financing and constituency support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Fund (Money)",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "solomon_islands_ndp_2026-2030#s95",
+     "name": "Employment and equal pay promotion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 14,
+   "mentions": 184,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     4
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ],
+    [
+     "Development planning",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 3,
+   "mentions": 20,
+   "families": [
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 8,
+   "mentions": 48,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 4,
+   "mentions": 32,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     3
+    ],
+    [
+     "Water resources",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 60,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ],
+    [
+     "Internal connectivity",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 3,
+   "mentions": 31,
+   "families": [
+    [
+     "Internal connectivity",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 2,
+   "mentions": 26,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Statistics and data sharing",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 1,
+   "mentions": 4,
+   "families": [
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Marine and fisheries resources",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s13",
+     "solomon_islands_ndp_2026-2030#s48",
+     "solomon_islands_ndp_2026-2030#s91"
+    ]
+   },
+   {
+    "advantage": "Forestry resources",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s59",
+     "solomon_islands_ndp_2026-2030#s15"
+    ]
+   },
+   {
+    "advantage": "Cocoa and coconut production base",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s12"
+    ]
+   },
+   {
+    "advantage": "Customary land systems and landowner-investor partnerships",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s32",
+     "solomon_islands_ndp_2026-2030#s53"
+    ]
+   },
+   {
+    "advantage": "Renewable energy potential, including geothermal and ocean energy",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s18",
+     "solomon_islands_ndp_2026-2030#s52"
+    ]
+   },
+   {
+    "advantage": "Tourism assets and destinations",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s54",
+     "solomon_islands_ndp_2026-2030#s55"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate push to expand renewable energy access and green growth planning, and to climate-proof infrastructure and settlements.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s18",
+     "solomon_islands_ndp_2026-2030#s73",
+     "solomon_islands_ndp_2026-2030#s36",
+     "solomon_islands_ndp_2026-2030#s26"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Turn biodiversity stewardship into sustainable forestry and ocean governance, including biodiversity-linked market access.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s15",
+     "solomon_islands_ndp_2026-2030#s61"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use changing trade patterns to push e-commerce, growth centres, export upgrading, aid coordination, and value addition in crops.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s38",
+     "solomon_islands_ndp_2026-2030#s10",
+     "solomon_islands_ndp_2026-2030#s12",
+     "solomon_islands_ndp_2026-2030#s27"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital change to widen connectivity, modernise broadcasting, and enable online commerce.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s24",
+     "solomon_islands_ndp_2026-2030#s40",
+     "solomon_islands_ndp_2026-2030#s38"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Build links across islands",
+    "card": "The plan bets on transport and digital links to connect people and markets across dispersed islands.",
+    "objective": "Growth",
+    "sentence": "Facing Climate Change, Technological Change and Shifts in Globalisation, Solomon Islands works through internal connectivity to drive Growth, using transport rehabilitation, digital networks and e-commerce programmes for rural areas.",
+    "risks": [
+     "Climate Change",
+     "Technological Change",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-25"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127",
+     "LV-128",
+     "LV-125"
+    ],
+    "instruments": [
+     "transport infrastructure rehabilitation and expansion [Facility or network built]",
+     "digital connectivity and transformation [Information system or platform (Information)]",
+     "e-commerce expansion and digital trade enablement [Development programme (Organisation)]",
+     "rural roads, bridges, wharves, and transport access expansion [Facility or network built]"
+    ],
+    "targets": [
+     "Rural areas"
+    ],
+    "gap": "This is a heavy priority but the family shows a 2026 budget of 0.0.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s36",
+     "solomon_islands_ndp_2026-2030#s24",
+     "solomon_islands_ndp_2026-2030#s38",
+     "solomon_islands_ndp_2026-2030#s70"
+    ],
+    "mentions": 68,
+    "share": 0.09
+   },
+   {
+    "title": "Plan and coordinate investment",
+    "card": "The plan bets on stronger planning and budgeting to steer climate-exposed development and public investment.",
+    "objective": "Governance",
+    "sentence": "Facing Climate Change, Solomon Islands works through national development planning and investment coordination to strengthen Governance, using planning, budgeting, results management and procurement reform.",
+    "risks": [
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-42"
+    ],
+    "levers": [
+     "LV-178"
+    ],
+    "instruments": [
+     "national development planning, budgeting, and results management [Plan or strategy (Information)]",
+     "procurement reform [Procurement reform (Authority)]",
+     "long-term emissions planning [Plan or strategy (Information)]"
+    ],
+    "targets": [],
+    "gap": "No target group is named for this governance priority.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s1",
+     "solomon_islands_ndp_2026-2030#s71"
+    ],
+    "mentions": 55,
+    "share": 0.073
+   },
+   {
+    "title": "Back small business growth",
+    "card": "The plan bets on MSMEs to widen jobs and enterprise through simpler rules, services and finance.",
+    "objective": "Growth",
+    "sentence": "Building on tourism assets and destinations, Solomon Islands works through small-firm capability and business formalisation to drive Growth, using business services, regulatory reform, licensing simplification, grants support and credit for MSMEs, firms and investors.",
+    "risks": [],
+    "pressures": "",
+    "advantage": "Tourism assets and destinations",
+    "families": [
+     "F-30"
+    ],
+    "levers": [
+     "LV-144",
+     "LV-143",
+     "LV-142"
+    ],
+    "instruments": [
+     "MSME development and business services [Plan or strategy (Information)]",
+     "enterprise financing support [Loan or guarantee]",
+     "institutional and regulatory reform [Law or regulation]",
+     "commerce and business regulatory strengthening [Law or regulation (Authority)]",
+     "tourism finance, grants, and investor support [Loan or guarantee]"
+    ],
+    "targets": [
+     "MSMEs",
+     "Firms and enterprises",
+     "Investors"
+    ],
+    "gap": "Most instruments are plans and rules, while direct finance appears limited and the family budget is only 0.04 in 2026.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s37",
+     "solomon_islands_ndp_2026-2030#s88",
+     "solomon_islands_ndp_2026-2030#s45",
+     "solomon_islands_ndp_2026-2030#s55"
+    ],
+    "mentions": 50,
+    "share": 0.066
+   },
+   {
+    "title": "Expand schools and training",
+    "card": "The plan bets on building schools and training facilities to raise human development.",
+    "objective": "Wellbeing",
+    "sentence": "Facing domestic pressure for more education access, Solomon Islands works through schooling and higher education infrastructure to improve Wellbeing, using school construction and tertiary training facilities for schools and universities.",
+    "risks": [],
+    "pressures": "limited education infrastructure and access",
+    "advantage": "",
+    "families": [
+     "F-11"
+    ],
+    "levers": [
+     "LV-052",
+     "LV-058"
+    ],
+    "instruments": [
+     "education infrastructure expansion and school facility construction [Facility or network built]",
+     "higher education and public administration training infrastructure [Facility or network built]"
+    ],
+    "targets": [
+     "Schools",
+     "Universities and higher education institutions"
+    ],
+    "gap": "",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s34",
+     "solomon_islands_ndp_2026-2030#s75"
+    ],
+    "mentions": 42,
+    "share": 0.056
+   },
+   {
+    "title": "Grow from resource sectors",
+    "card": "The plan bets on fisheries, forestry and crops to lift exports through processing and growth centres.",
+    "objective": "Growth",
+    "sentence": "Facing Shifts in Globalisation, and building on marine and fisheries resources, forestry resources, and cocoa and coconut production base, Solomon Islands works through export upgrading and production linkages to drive Growth, using growth centres, processing facilities, special economic zone institutions and producer programmes for fisheries, forestry and crop sectors.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Marine and fisheries resources",
+    "families": [
+     "F-22",
+     "F-27",
+     "F-33"
+    ],
+    "levers": [
+     "LV-133",
+     "LV-135",
+     "LV-155",
+     "LV-154"
+    ],
+    "instruments": [
+     "economic growth centres and productive sector revitalization [Facility or network built (Organisation)]",
+     "forestry downstream processing [Processing facilities (Organisation)]",
+     "cocoa and coconut rehabilitation and value addition [Development programme (Organisation)]",
+     "special economic zone institutional establishment and administration [Agency or coordinating body (Organisation)]",
+     "fisher cooperative infrastructure and market linkages [Facility or network built (Organisation)]"
+    ],
+    "targets": [
+     "Fishers",
+     "Forestry sector",
+     "Plantation and industrial crops",
+     "Fisheries and aquaculture sector",
+     "Producers and suppliers",
+     "Rural communities"
+    ],
+    "gap": "The plan commits to several productive-sector pushes, but budgets are modest relative to breadth, especially for small producers.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s10",
+     "solomon_islands_ndp_2026-2030#s59",
+     "solomon_islands_ndp_2026-2030#s12",
+     "solomon_islands_ndp_2026-2030#s13",
+     "solomon_islands_ndp_2026-2030#s48"
+    ],
+    "mentions": 72,
+    "share": 0.095
+   },
+   {
+    "title": "Strengthen local state capacity",
+    "card": "The plan bets on provincial government and public service capacity to make delivery work outside the centre.",
+    "objective": "Governance",
+    "sentence": "Facing demographic pressure on services and administration, Solomon Islands works through decentralisation and public service strengthening to improve Governance, using provincial coordination, workforce support, training infrastructure, audit capability and revenue administration facilities for provinces, districts and the public sector.",
+    "risks": [],
+    "pressures": "pressure on provincial administration, staffing and service delivery",
+    "advantage": "",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-193",
+     "LV-192",
+     "LV-196",
+     "LV-195"
+    ],
+    "instruments": [
+     "provincial government strengthening and subnational coordination [Strengthening programme (Organisation)]",
+     "public service workforce support and training infrastructure [Facility or network built]",
+     "public sector audit and accounting capability development [Training programme (Organisation)]",
+     "revenue administration office infrastructure [Facility or network built]",
+     "mining safeguards enforcement [Inspection and enforcement (Authority)]"
+    ],
+    "targets": [
+     "Provinces and districts",
+     "Public sector",
+     "Revenue and customs agencies",
+     "Mining and extractives sector"
+    ],
+    "gap": "This delivery priority has only 0.01 budgeted in 2026.",
+    "evidence": [
+     "solomon_islands_ndp_2026-2030#s4",
+     "solomon_islands_ndp_2026-2030#s6",
+     "solomon_islands_ndp_2026-2030#s81",
+     "solomon_islands_ndp_2026-2030#s82"
+    ],
+    "mentions": 27,
+    "share": 0.036
+   }
+  ],
+  "summary": "The plan bets on connecting a dispersed island economy, strengthening state coordination, and using MSMEs and resource-based sectors to generate growth. It also commits to basic human development through school and health infrastructure, while responding most strongly to climate risk and, to a lesser extent, shifts in globalisation and technological change.",
+  "to_check": [
+   "What domestic problem statement in the plan explains the need for airport upgrading and domestic aviation expansion?",
+   "Does the plan specify how customary land recording and investor-landowner partnerships will protect landowner rights in practice?",
+   "Are there plan commitments outside this extract on pandemic preparedness, given that Pandemics show no strategies or mentions?",
+   "Does the plan contain any measures on democratic backsliding beyond the single policing and justice-related strategy?",
+   "What financing sources are expected for major connectivity priorities that show a 2026 budget of 0.0?",
+   "Does the plan identify expected employment outcomes from growth centres, special economic zones, and downstream processing?"
+  ]
+ }
+}
