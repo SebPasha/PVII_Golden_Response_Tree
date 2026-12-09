@@ -198,7 +198,8 @@ bud_by = defaultdict(list)
 for r in srcs["budget"][0]:
     if r.get("comparable") == "Y" and r.get("statement_type") != "overhead" and r.get("amount_base"):
         try:
-            bud_by[r["country"]].append((int(r["period_start"]), pillar(r)[0], float(r["amount_base"])))
+            # main placement only: a budget line's money is never split across its extra levers
+            bud_by[r["country"]].append((int(r["period_start"]), pillar(r)[0], float(r["amount_base"]), key_sub(r), key_grp(r)))
         except ValueError:
             pass
 ind_c = {}
@@ -209,9 +210,11 @@ for c in cty:
     u = [URG[r["stated_urgency"]] for r in rs if r["stated_urgency"] in URG]
     p0, p1 = int(latest[c]["period_start"]), int(latest[c]["period_end"])
     b = [x for x in bud_by.get(c, []) if p0 <= x[0] <= p1 and x[1]]
-    bt = Counter()
-    for _, pl, a in b:
+    bt, bs, bg, ls, lg = Counter(), Counter(), Counter(), Counter(), Counter()
+    for _, pl, a, sp, gp in b:
         bt[pl] += a
+        if sp: bs[sp] += a; ls[sp] += 1
+        if gp: bg[gp] += a; lg[gp] += 1
     tot = sum(bt.values())
     pri = prof[c]["pil"]
     aln = {k: math.log(pri[k] / (bt[k] / tot)) for k in PILLARS if tot and pri.get(k) and bt.get(k)} if tot else {}
@@ -230,8 +233,11 @@ for c in cty:
         if d:
             rise_risk = max(d, key=d.get)
             rise = d[rise_risk]
+    # the same ratio one and two levels down: subpillars and framework families, where both the plan and the budget have some
+    lvl = lambda ps, bb, ll: {k: [math.log(ps[k] / (bb[k] / tot)), bb[k] / tot, ll[k]] for k in bb if tot and ps.get(k) and bb[k] > 0}
     ind_c[c] = {"fot": statistics.mean(o) if o else None, "urg": statistics.mean(u) if u else None, "pri": pri,
-                "aln": aln, "aln_years": sorted({x[0] for x in b}), "pt": pt, "rise": rise, "rise_risk": rise_risk}
+                "aln": aln, "aln_years": sorted({x[0] for x in b}), "pt": pt, "rise": rise, "rise_risk": rise_risk,
+                "aln_sub": lvl(prof[c]["sub"], bs, ls) if len(aln) == 3 else {}, "aln_grp": lvl(prof[c]["grp"], bg, lg) if len(aln) == 3 else {}}
 
 
 def ind_mean(cs):
@@ -242,11 +248,18 @@ def ind_mean(cs):
             "pt": statistics.mean(f("pt")) if f("pt") else None, "rise": statistics.mean(f("rise")) if f("rise") else None,
             "rise_n": len(f("rise")),
             "pri": mean_of([ind_c[c]["pri"] for c in cs], PILLARS),
-            "aln": {k: statistics.mean(ind_c[c]["aln"][k] for c in al) for k in PILLARS} if al else {}, "aln_n": len(al), "n": len(cs)}
+            "aln": {k: statistics.mean(ind_c[c]["aln"][k] for c in al) for k in PILLARS} if al else {}, "aln_n": len(al), "n": len(cs),
+            # drill-down: mean log ratio over the countries where both sides have the item, the mean share of the money
+            # it holds across the countries with a comparable budget, how many countries and budget lines it rests on
+            **{f"aln_{lv}": {k: {"v": round(statistics.mean(ind_c[c][f"aln_{lv}"][k][0] for c in al if k in ind_c[c][f"aln_{lv}"]), 3),
+                                  "m": round(sum(ind_c[c][f"aln_{lv}"][k][1] for c in al if k in ind_c[c][f"aln_{lv}"]) / len(al), 4),
+                                  "n": sum(1 for c in al if k in ind_c[c][f"aln_{lv}"]),
+                                  "lines": sum(ind_c[c][f"aln_{lv}"][k][2] for c in al if k in ind_c[c][f"aln_{lv}"])}
+                              for k in {k for c in al for k in ind_c[c][f"aln_{lv}"]}} for lv in ("sub", "grp")}}
 
 
 out["indices"] = {"world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},
-                  "countries": {c: {k: v for k, v in ind_c[c].items() if k != "pri"} for c in cty}}
+                  "countries": {c: {k: v for k, v in ind_c[c].items() if k not in ("pri", "aln_sub", "aln_grp")} for c in cty}}
 
 # coverage and comparability, per country
 cov = []
