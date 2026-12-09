@@ -1,7 +1,7 @@
-// Offline cache for the page as a phone app. viewer.py writes the build's version in place of 5c5cc1624b, so a new
+// Offline cache for the page as a phone app. viewer.py writes the build's version in place of 1aecbbed49, so a new
 // build clears the old cache. The page itself is fetched fresh when there is a network (the cached copy otherwise);
 // the data files (rows_*.js, detail/*.js), icons and fonts are kept once read and refreshed in the background.
-const CACHE = "gt-5c5cc1624b";
+const CACHE = "gt-1aecbbed49";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "manifest.webmanifest", "icon-192.png"])).catch(() => {}));
   self.skipWaiting();
