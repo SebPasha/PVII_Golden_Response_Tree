@@ -202,9 +202,30 @@ for r in srcs["budget"][0]:
             bud_by[r["country"]].append((int(r["period_start"]), pillar(r)[0], float(r["amount_base"]), key_sub(r), key_grp(r)))
         except ValueError:
             pass
+# the re-score (rescore_run.py, 9 Dec 2026), where it was run: each response of the latest plan read again from its
+# passages on the note's four orientation levels and on five levels of how urgently the risk is described
+# (absent -2 ... crisis 2, halved onto the note's -1 to 1). Keyed by plan and the response's source key.
+RESCORE = {}
+_rp = os.path.join(HERE, "run", "rescore.csv")
+if os.path.exists(_rp):
+    for r in csv.DictReader(open(_rp, encoding="utf-8")):
+        RESCORE[(r["plan_id"], r["source_strategy_key"])] = r
+# the quote check: 400 paragraph-based responses read again from their quotes alone; the mean gap (quote minus
+# paragraph) says how much lower a country scored from quotes only reads
+QGAP = {}
+_qp = os.path.join(HERE, "run", "rescore_quote_check.csv")
+if os.path.exists(_qp):
+    _q = [(r, RESCORE.get((r["plan_id"], r["source_strategy_key"]))) for r in csv.DictReader(open(_qp, encoding="utf-8"))]
+    _q = [(a, b) for a, b in _q if b and b["basis"] == "paragraph"]
+    if _q:
+        QGAP = {"n": len(_q), "fot": round(statistics.mean(ORI[a["orientation"]] - ORI[b["orientation"]] for a, b in _q), 3),
+                "urg": round(statistics.mean((int(a["risk_urgency"]) - int(b["risk_urgency"])) / 2 for a, b in _q), 3)}
 ind_c = {}
 for c in cty:
     rs = by_plan[latest[c]["plan_id"]]
+    # a response with no paragraph and no quote was scored from its name alone: it is left out of the means
+    rr = [RESCORE[k] for r in rs for k in [(r["plan_id"], r["source_strategy_key"])]
+          if k in RESCORE and (RESCORE[k]["basis"] == "paragraph" or r["quote"])]
     o = [ORI.get(r["response_orientation"], ORI.get(r.get("bau_kind") or "", 1.5) if r["response_orientation"] == "BAU" else None) for r in rs]
     o = [x for x in o if x is not None]
     u = [URG[r["stated_urgency"]] for r in rs if r["stated_urgency"] in URG]
@@ -238,15 +259,30 @@ for c in cty:
     ind_c[c] = {"fot": statistics.mean(o) if o else None, "urg": statistics.mean(u) if u else None, "pri": pri,
                 "aln": aln, "aln_years": sorted({x[0] for x in b}), "pt": pt, "rise": rise, "rise_risk": rise_risk,
                 "aln_sub": lvl(prof[c]["sub"], bs, ls) if len(aln) == 3 else {}, "aln_grp": lvl(prof[c]["grp"], bg, lg) if len(aln) == 3 else {}}
+    hit = sum((r["plan_id"], r["source_strategy_key"]) in RESCORE for r in rs)
+    if hit >= 0.9 * len(rs) and rr:   # a country counts once nearly all its responses are re-scored
+        lv = Counter(r["orientation"] for r in rr)
+        ind_c[c].update(fot4=statistics.mean(ORI[r["orientation"]] for r in rr),
+                        urg5=statistics.mean(int(r["risk_urgency"]) for r in rr) / 2,
+                        lv={k: lv[k] / len(rr) for k in ORI},
+                        pressing=sum(int(r["risk_urgency"]) >= 1 for r in rr) / len(rr),
+                        quote_only=sum(r["basis"] == "quote" for r in rr) / len(rr))
 
 
 def ind_mean(cs):
     cs = [c for c in cs if c not in thin]
-    f = lambda k: [ind_c[c][k] for c in cs if ind_c[c][k] is not None]
+    f = lambda k: [ind_c[c][k] for c in cs if ind_c[c].get(k) is not None]
+    # the two re-scored indices average the countries read from paragraphs; one read from quotes alone runs lower
+    # (QGAP), so it keeps its own value on the page but stays out of the region's mean
+    sc = [c for c in cs if "lv" in ind_c[c] and ind_c[c]["quote_only"] < 0.5]
+    f4 = lambda k: [ind_c[c][k] for c in sc]
     al = [c for c in cs if len(ind_c[c]["aln"]) == 3]
     return {"fot": statistics.mean(f("fot")) if f("fot") else None, "urg": statistics.mean(f("urg")) if f("urg") else None,
             "pt": statistics.mean(f("pt")) if f("pt") else None, "rise": statistics.mean(f("rise")) if f("rise") else None,
             "rise_n": len(f("rise")),
+            "fot4": statistics.mean(f4("fot4")) if sc else None, "urg5": statistics.mean(f4("urg5")) if sc else None,
+            "pressing": statistics.mean(f4("pressing")) if sc else None, "rescored_n": len(sc),
+            "lv": mean_of([ind_c[c]["lv"] for c in sc], list(ORI)) if sc else {},
             "pri": mean_of([ind_c[c]["pri"] for c in cs], PILLARS),
             "aln": {k: statistics.mean(ind_c[c]["aln"][k] for c in al) for k in PILLARS} if al else {}, "aln_n": len(al), "n": len(cs),
             # drill-down: mean log ratio over the countries where both sides have the item, the mean share of the money
@@ -258,7 +294,7 @@ def ind_mean(cs):
                               for k in {k for c in al for k in ind_c[c][f"aln_{lv}"]}} for lv in ("sub", "grp")}}
 
 
-out["indices"] = {"world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},
+out["indices"] = {"quote_gap": QGAP, "world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},
                   "countries": {c: {k: v for k, v in ind_c[c].items() if k not in ("pri", "aln_sub", "aln_grp")} for c in cty}}
 
 # coverage and comparability, per country

@@ -2488,13 +2488,28 @@ function drawIndices() {
   // orientation and urgency as read on the data as extracted (9 Dec 2026): the 1-4 mean and the averaged urgency label
   // barely separate plans, so the cards show the proactive-or-transformative share and the sharpest rise in a risk
   const cs = Object.values(I.countries || {});
-  const rng = k => { const v = cs.map(c => c[k]).filter(z => z != null).sort((p, q) => p - q); return v.length ? [v[Math.floor(v.length * 0.1)], v[Math.ceil(v.length * 0.9) - 1]] : [0, 1]; };
+  const rng = (k, among) => { const v = (among || cs).map(c => c[k]).filter(z => z != null).sort((p, q) => p - q); return v.length ? [v[Math.floor(v.length * 0.1)], v[Math.ceil(v.length * 0.9) - 1]] : [0, 1]; };
   const [p0, p1] = rng("pt"), [r0, r1] = rng("rise"), rmax = Math.max(0.2, r1 * 1.4), rmin = Math.min(0, r0 * 1.4), sg = v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1);
-  const fot = x.pt != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${rgPct(x.pt)}%</span><small class="mev">${cI && cI.pt != null ? cS(rgPct(cI.pt) + "%") : ""}</small>${scale(x.pt, w.pt, 0, 0.6, [[0, "0%"], [0.3, "30%"], [0.6, "60%"]], cI && cI.pt != null ? Math.min(0.6, cI.pt) : null)}
+  const sgn = (v, d) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d);
+  let fot, urg;
+  if (x.fot4 != null) {   // the latest plans re-read on the note's own levels (rescore_run.py)
+    // the bars show the stretch the countries span (1.5 to 3.5 of 1 to 4; −0.5 to +0.25 of −1 to +1), so they can be told apart
+    // a country read from quotes alone runs lower (I.quote_gap): it keeps its own marker, flagged, and stays out of the means
+    const pr = k => rng(k, cs.filter(c => c.quote_only < 0.5)), G = I.quote_gap || {};
+    const [f0, f1] = pr("fot4"), [u0, u1] = pr("urg5"), L = x.lv || {}, cl = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    const qo = cI && cI.quote_only >= 0.5, of = x.rescored_n < x.n ? ` ${x.rescored_n} of ${x.n} countries.` : "";
+    const qn = (k, d) => qo && G[k] != null ? ` <span class="me">${esc(cn)}: read from quotes only, about ${Math.abs(G[k]).toFixed(d)} low.</span>` : "";
+    fot = `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${x.fot4.toFixed(2)}</span><small class="mev">${cI && cI.fot4 != null ? cS(cI.fot4.toFixed(2)) : ""}</small>${scale(cl(x.fot4, 1.5, 3.5), w.fot4, 1.5, 3.5, [[1.5, "1.5"], [2, "2 reactive"], [3, "3 proactive"], [3.5, "3.5"]], cI && cI.fot4 != null ? cl(cI.fot4, 1.5, 3.5) : null)}
+    <p>Mean on the note's 1 to 4 scale: inactive ${rgPct(L.inactive || 0)}%, reactive ${rgPct(L.reactive || 0)}%, proactive ${rgPct(L.proactive || 0)}%, transformative ${rgPct(L.transformative || 0)}%. Most countries ${f0.toFixed(2)} to ${f1.toFixed(2)}.${of}${qn("fot", 1)}</p></div>`;
+    urg = `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sgn(x.urg5, 2)}</span><small class="mev">${cI && cI.urg5 != null ? cS(sgn(cI.urg5, 2)) : ""}</small>${scale(cl(x.urg5, -0.5, 0.25), w.urg5, -0.5, 0.25, [[-0.5, "−0.5"], [-0.25, "−0.25"], [0, "0 noted"], [0.25, "+0.25"]], cI && cI.urg5 != null ? cl(cI.urg5, -0.5, 0.25) : null)}
+    <p>How urgently plans describe the risk each response meets, −1 (none named) to +1 (crisis). ${rgPct(x.pressing || 0)}% pressing or crisis. Most countries ${sgn(u0, 2)} to ${sgn(u1, 2)}.${qn("urg", 1)}${x.rise != null ? ` Sharpest rise in a risk since the previous plan: ${sg(x.rise)} points.` : ""}</p></div>`;
+  } else {
+    fot = x.pt != null ? `<div class="ind"><h4>Future-oriented thinking</h4><span class="big">${rgPct(x.pt)}%</span><small class="mev">${cI && cI.pt != null ? cS(rgPct(cI.pt) + "%") : ""}</small>${scale(x.pt, w.pt, 0, 0.6, [[0, "0%"], [0.3, "30%"], [0.6, "60%"]], cI && cI.pt != null ? Math.min(0.6, cI.pt) : null)}
     <p>Share of responses that are proactive or transformative (average ${rgPct(w.pt)}%; most countries ${rgPct(p0)}% to ${rgPct(p1)}%). The note's 1 to 4 mean (here ${x.fot != null ? x.fot.toFixed(2) : "–"}) waits on inactive and reactive being told apart.</p></div>` : "";
-  const urg = x.rise != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sg(x.rise)}</span><small class="mev">${cI && cI.rise != null ? cS(sg(cI.rise)) : ""}</small>${scale(x.rise, w.rise, rmin, rmax, [[0, "0"], [rmax / 2, "+" + (rmax * 50).toFixed(0)], [rmax, "+" + (rmax * 100).toFixed(0) + " points"]], cI && cI.rise != null ? Math.max(rmin, Math.min(rmax, cI.rise)) : null)}
+    urg = x.rise != null ? `<div class="ind"><h4>Perception of urgency</h4><span class="big">${sg(x.rise)}</span><small class="mev">${cI && cI.rise != null ? cS(sg(cI.rise)) : ""}</small>${scale(x.rise, w.rise, rmin, rmax, [[0, "0"], [rmax / 2, "+" + (rmax * 50).toFixed(0)], [rmax, "+" + (rmax * 100).toFixed(0) + " points"]], cI && cI.rise != null ? Math.max(rmin, Math.min(rmax, cI.rise)) : null)}
     <p>Sharpest rise in any risk's share of responses since the previous plan, in points (average ${sg(w.rise)}; most countries ${sg(r0)} to ${sg(r1)}); ${x.rise_n} of ${x.n} countries have an earlier plan. The tone of how risks are described, the note's other test, is not scored yet.</p></div>`
     : `<div class="ind"><h4>Perception of urgency</h4><p>No country in ${esc(r)} has an earlier national plan to compare with.</p></div>`;
+  }
   const mx = Math.max(...Object.values(x.pri || {}), ...Object.values(w.pri), 0.01);
   // prioritisation drills down: pillar, then its subpillars, then their framework families (which open on the mother tree)
   const pd = RGS.pd || [], sub = RGN.sub, grp = RGN.grp;
