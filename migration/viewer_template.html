@@ -791,13 +791,43 @@ sup.bg { color: var(--economy); font-weight: 600 }
   #aud-tl-lab { display: block; position: sticky; left: 0; z-index: 1; flex: none; box-shadow: 3px 0 6px -3px rgba(0,0,0,.18) }
   #aud-tl { flex: none }
 }
+/* header: the title in the centre with the tree icon, the tabs behind a menu icon (phones keep the bottom tab bar) */
+header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px 16px; padding: 6px 0 4px }
+header .brand { grid-column: 2; grid-row: 1; display: flex; align-items: center; gap: 14px }
+header .brand-ico { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 3px 8px rgba(28,42,33,.25)) }
+header h1 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.01em }
+.menu-btn { grid-column: 1; grid-row: 1; justify-self: start; display: inline-flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 7px 14px 7px 10px; font: 500 13.5px var(--body); color: var(--ink); cursor: pointer }
+.menu-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round }
+.menu-btn:hover, .menu-btn[aria-expanded="true"] { border-color: var(--gold) }
+header details.how { grid-column: 3; grid-row: 1; justify-self: end; margin: 0 }
+header #install { grid-column: 3; grid-row: 1; justify-self: end }
+@media (min-width: 701px) {
+  header .modes { position: absolute; left: 0; top: calc(100% + 4px); z-index: 70; display: none; flex-direction: column; flex-wrap: nowrap; min-width: 240px; padding: 6px; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.18) }
+  header.menu-open .modes { display: flex }
+  header .modes .mode { display: flex; align-items: center; gap: 10px; text-align: left; padding: 9px 12px; font-size: 14px }
+  header .modes .mode .ico { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+  header .modes .mode .sh { display: none }
+  header .modes .mode:hover { background: var(--gold-soft); color: var(--ink) }
+  header .modes .mode[aria-selected="true"] .ico { stroke: var(--gold) }
+}
+@media (max-width: 700px) {
+  .menu-btn { display: none }
+  header { grid-template-columns: 1fr }
+  header .brand { grid-column: 1; justify-self: center; gap: 10px }
+  header .brand-ico { width: 36px; height: 36px }
+  header h1 { font-size: 21px; white-space: nowrap }
+  header details.how, header #install { grid-column: 1; grid-row: auto; justify-self: center }
+  .rg-pick { grid-template-columns: 1fr }
+  .rg-pick .fsel { min-width: 0 }
+}
 </style>
 
 <div class="wrap">
   <div class="banner" id="banner" hidden></div>
   <header>
-    <h1>The Golden Response Tree</h1>
-    <div class="modes" role="tablist" aria-label="View">
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="modes" aria-label="Tabs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="menu-cur">Regional messages</span></button>
+    <div class="brand"><svg class="brand-ico" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#1c2a21"/><g fill="#e2b84a"><circle cx="256" cy="196" r="96"/><circle cx="166" cy="246" r="68"/><circle cx="346" cy="246" r="68"/></g><g fill="#f3e6bf"><circle cx="210" cy="170" r="11"/><circle cx="300" cy="150" r="11"/><circle cx="150" cy="240" r="11"/><circle cx="360" cy="236" r="11"/><circle cx="262" cy="230" r="11"/></g><path d="M256 214v186M256 318l-54-46M256 292l50-40" fill="none" stroke="#6a5140" stroke-width="24" stroke-linecap="round"/><path d="M168 408h176" stroke="#cdd6cb" stroke-width="14" stroke-linecap="round"/></svg><h1>The Golden Response Tree</h1></div>
+    <div class="modes" id="modes" role="tablist" aria-label="View">
       <button type="button" class="mode" id="m-reg" role="tab" aria-selected="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="lg">Regional messages</span><span class="sh" aria-hidden="true">Regions</span></button>
       <button type="button" class="mode" id="m-world" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><circle cx="6.5" cy="11.5" r="3.2"/><circle cx="17.5" cy="11.5" r="3.2"/><path d="M12 13v8M9 21h6"/></svg><span class="lg">Mother tree</span><span class="sh" aria-hidden="true">Tree</span></button>
       <button type="button" class="mode" id="m-ctry" role="tab" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-7M12 14c-4 0-6-3-6-7 3 0 6 2 6 7zM12 12c0-4 2.5-6.5 6-6.5 0 3.8-2 6.5-6 6.5z"/></svg><span class="lg">Country explorer</span><span class="sh" aria-hidden="true">Country</span></button>
@@ -879,7 +909,6 @@ sup.bg { color: var(--economy); font-weight: 600 }
       <p class="muted rg-foot" id="rg-foot"></p>
       <div class="rg-lead" id="rg-lead"></div></div>
     <div class="rg-ind"><span class="eyebrow" id="rg-ind-h"></span><div class="rg-ind4" id="rg-ind"></div></div>
-    <details class="more-txt"><summary>How the regions are compared</summary><p id="rg-p" class="muted"></p></details>
     <h3 id="rg-kh">Key messages</h3>
     <div class="km-wrap" id="rg-chains"></div>
     <details class="more-txt"><summary>How a key message is built</summary><p class="muted rg-note" id="rg-kn"></p></details>
@@ -890,9 +919,6 @@ sup.bg { color: var(--economy); font-weight: 600 }
     <h3>Every framework family, by region</h3>
     <p class="muted rg-note">Share of each region's latest-plan responses, in %. Gold: above the average; blue: below; the stronger the colour, the larger the gap (full at 4 points). Select a region heading to read it above.</p>
     <div class="ct-scroll"><table id="rg-heat"></table></div>
-    <h3>How comparable is this?</h3>
-    <ul class="rg-comp" id="rg-comp"></ul>
-    <details><summary>Coverage by country</summary><div class="ct-scroll"><table id="rg-cov"></table></div></details>
   </section>
 
   <section class="outline" id="compare" hidden>
@@ -2484,14 +2510,13 @@ $("#rg-lead").addEventListener("click", e => {
   RGS.ld = RGS.ld === b.dataset.ld ? null : b.dataset.ld; drawLeaders();
 });
 function drawRegional() {
-  if (!RGN) { $("#rg-p").textContent = "Regional messages are not built for this page."; return; }
+  if (!RGN) { $("#rg-foot").textContent = "Regional messages are not built for this page."; return; }
   const M = RGN.messages || {}, C = RGN.checks;
   if (RGS.r === null || !RGN.regions.includes(RGS.r)) RGS.r = RGN.regions[0];
   const isG = r => !!(RGN.subs || {})[r];
   const opt = r => `<option value="${esc(r)}"${r === RGS.r ? " selected" : ""}>${isG(r) ? `All ${esc(r === "Comparators" ? "comparator regions" : r)}` : esc(r)} (${rgCountries(r).filter(x => !x.thin).length})</option>`;
   $("#rg-sel").innerHTML = Object.keys(RGN.subs || {}).map(g => `<optgroup label="${esc(g === "Comparators" ? "Comparators, for context" : g)}">${opt(g)}${RGN.subs[g].map(opt).join("")}</optgroup>`).join("");
   $("#rg-metric").innerHTML = RG_METRICS.map(([k, l]) => `<option value="${k}"${k === RGS.m ? " selected" : ""}>${esc(l)}</option>`).join("");
-  $("#rg-p").textContent = `The key messages are about Asia-Pacific (South-East Asia, South Asia, East Asia and the Pacific, ${RGN.blocs ? RGN.blocs.n["Asia-Pacific"] : ""} countries); the other four regions (${RGN.blocs ? RGN.blocs.n.Comparators : ""} countries) are there as comparators for context. Each country is read through its latest national plan (the one that starts last, with at least ${C.min_n_rule} responses), as shares of that plan's responses, and every country counts the same inside its region. So a long plan does not outweigh a short one, and a country with five editions counts once. "Average" is the mean over all ${C.countries - C.thin.length} countries read.`;
   { const x = RGS.x !== null && (M.cross || [])[RGS.x]; $("#rg-xdet").innerHTML = x ? `<h4>${esc(x.h)}</h4>${esc(x.t)}` : ""; }
   $("#rg-cross").innerHTML = (M.cross || []).map((m, i) => `<button type="button" class="rg-card" data-xc="${i}" aria-expanded="${RGS.x === i}">
     ${m.k ? `<span class="big">${esc(m.k)}</span>` : ""}<h3>${esc(m.h)}</h3>${m.kl ? `<span class="kl">${esc(m.kl)}</span>` : ""}
@@ -2533,18 +2558,6 @@ function drawRegional() {
       const v = grp.reg[x][k] || 0, d = v - grp.world[k], a = Math.min(1, Math.abs(d) / 0.04);
       return `<td style="background:color-mix(in srgb, ${d > 0 ? "var(--gold)" : "var(--storm)"} ${Math.round(a * 55)}%, transparent)" title="${esc(x)}: ${rgPct(v, 1)}% (average ${rgPct(grp.world[k], 1)}%)">${rgPct(v, 1)}</td>`;
     }).join("")}</tr>`).join("") + `</tbody>`;
-  // comparability: what still differs between countries, and the coverage table
-  const thinTxt = C.thin.join(", ");
-  $("#rg-comp").innerHTML = [
-    `<b>Uneven sources.</b> ${C.all_four} of ${C.countries} countries have all four sources (national plans, sector plans, UNGA statements, budgets). ${C.outside_ap_no_sector_unga} of the ${C.outside_ap} countries outside Asia-Pacific have no sector plans or UNGA statements, and ${C.national_only} have national plans only. So only national plans compare across all regions, and this tab uses them alone.`,
-    `<b>Counts follow document length.</b> An edition yields from ${C.min_n} to ${C.max_n} responses, and the count rises with the pages read (rank correlation ${C.rho_pages}). Raw counts mostly measure how long a plan is, so this tab compares shares.`,
-    `<b>Different kinds of plan.</b> ${C.one_edition} countries have one edition only, and for ${C.vision_latest} the latest is a long-term vision rather than a medium-term plan. Visions place less often on a lever (${rgPct(C.vision_lever)}% against ${rgPct(C.ndp_lever)}%). The latest plan read starts as early as ${RGN.coverage.reduce((a, x) => Math.min(a, x.start), 9999)} for some countries and as late as ${RGN.coverage.reduce((a, x) => Math.max(a, x.start), 0)} for others, and ${C.stale.join(", ")}'s latest plan ended in 2020.`,
-    `<b>Repeated responses.</b> ${rgPct(C.repeat_rows)}% of national rows are a response that the earlier run found in more than one edition and that is counted in each. Change between editions is therefore understated.`,
-    `<b>Placement differs by country.</b> The share of a country's responses that reaches a lever runs from ${rgPct(C.lever_min)}% (${esc(C.lever_min_c)}) to ${rgPct(C.lever_max)}% (${esc(C.lever_max_c)}). Where it is low, more sits on a family or on a standard branch, which flattens that country's profile.`,
-    `<b>Thin or odd documents.</b> ${esc(thinTxt)} yield fewer than ${C.min_n_rule} responses and are left out of the averages. Kazakhstan's file has no page count, and Mongolia's 2024–2028 action plan gives 138 responses from 32 pages. Both are worth a look.`
-  ].map(t => `<li>${t}</li>`).join("");
-  $("#rg-cov").innerHTML = `<thead><tr><th>Country</th><th>Region</th><th>Latest plan read</th><th>Period</th><th>Editions</th><th>Responses</th><th>Per 100 pages</th><th>On a lever</th><th>Sector</th><th>UNGA</th><th>Budget</th></tr></thead><tbody>` +
-    (RGN.base_regions || RGN.regions).flatMap(x => rgCountries(x)).map(x => `<tr class="${x.thin ? "thin" : ""}"><td>${esc(x.c)}</td><td>${esc(x.region)}</td><td>${esc(x.latest)}${x.doc_type === "vision" ? " <small>(vision)</small>" : ""}</td><td>${x.start}–${x.end}</td><td>${x.editions}</td><td>${x.n}</td><td>${x.per100 ?? "–"}</td><td>${rgPct(x.lever)}%</td><td>${x.sector || "–"}</td><td>${x.unga || "–"}</td><td>${x.budget || "–"}</td></tr>`).join("") + `</tbody>`;
 }
 $("#regional").addEventListener("click", e => {
   const xc = e.target.closest("[data-xc]"); if (xc) { const i = +xc.dataset.xc; RGS.x = RGS.x === i ? null : i; drawRegional(); return; }
@@ -3029,4 +3042,14 @@ $("#ct").addEventListener("click", e => {
 phoneLayout();
 // "#regional" and "#audit" are also section ids: keep the browser from scrolling past the tabs to them on load
 addEventListener("load", () => { if (["#regional", "#audit"].includes(location.hash)) scrollTo(0, 0); });
+
+// the tab menu: the menu icon opens the tabs, the button names the open tab
+{ const hd = $("header"), mb = $("#menu-btn"), cur = $("#menu-cur");
+  const show = o => { hd.classList.toggle("menu-open", o); mb.setAttribute("aria-expanded", o); };
+  const name = () => { const m = $(".modes .mode[aria-selected='true'] .lg"); if (m) cur.textContent = m.textContent; };
+  mb.addEventListener("click", e => { e.stopPropagation(); show(!hd.classList.contains("menu-open")); });
+  $(".modes").addEventListener("click", e => { if (e.target.closest(".mode")) show(false); });
+  document.addEventListener("click", e => { if (!e.target.closest("#modes, #menu-btn")) show(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") show(false); });
+  new MutationObserver(name).observe($(".modes"), { subtree: true, attributes: true, attributeFilter: ["aria-selected"] }); name(); }
 </script>
