@@ -43,5 +43,100 @@
   "cost": 4.758322,
   "cache_hits": 0,
   "dry_run": false
- }
+ },
+ "later_runs": [
+  {
+   "responses": 233,
+   "scored": 233,
+   "saved": 6475,
+   "errors": 0,
+   "guards": {},
+   "orientation": {
+    "proactive": 1364,
+    "transformative": 2520,
+    "inactive": 978,
+    "reactive": 1613
+   },
+   "risk_urgency": {
+    "0": 4074,
+    "-2": 1312,
+    "1": 811,
+    "-1": 125,
+    "2": 153
+   },
+   "basis": {
+    "paragraph": 5674,
+    "quote": 801
+   },
+   "model": "gpt-5.4",
+   "ledger": {
+    "stages": {
+     "R": {
+      "calls": 20,
+      "cache_hits": 0,
+      "in": 87538,
+      "out": 6149,
+      "cost": 0.1709125,
+      "errors": 0,
+      "est_in": 0,
+      "est_out": 0,
+      "est_cost": 0.0,
+      "seconds": 16.4,
+      "p95_seconds": 8.7
+     }
+    },
+    "calls": 20,
+    "cost": 0.170912,
+    "cache_hits": 0,
+    "dry_run": false
+   },
+   "what": "Afghanistan,India"
+  },
+  {
+   "responses": 400,
+   "scored": 400,
+   "saved": 400,
+   "errors": 0,
+   "guards": {},
+   "orientation": {
+    "transformative": 135,
+    "inactive": 71,
+    "proactive": 88,
+    "reactive": 106
+   },
+   "risk_urgency": {
+    "0": 249,
+    "-2": 92,
+    "1": 46,
+    "2": 7,
+    "-1": 6
+   },
+   "basis": {
+    "quote": 400
+   },
+   "model": "gpt-5.4",
+   "ledger": {
+    "stages": {
+     "R": {
+      "calls": 34,
+      "cache_hits": 0,
+      "in": 125782,
+      "out": 10541,
+      "cost": 0.26263749999999997,
+      "errors": 0,
+      "est_in": 0,
+      "est_out": 0,
+      "est_cost": 0.0,
+      "seconds": 25.4,
+      "p95_seconds": 7.7
+     }
+    },
+    "calls": 34,
+    "cost": 0.262637,
+    "cache_hits": 0,
+    "dry_run": false
+   },
+   "what": "quote check"
+  }
+ ]
 }

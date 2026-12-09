@@ -1,52 +1,4 @@
 plan_id,source_strategy_key,country,orientation,orientation_evidence,risk_urgency,basis
-afghanistan_ndp_2026-2030,"afghanistan|urban development, housing, land administration, and municipal reform",Afghanistan,transformative,creation of a unified vision and a national urban development policy,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|public administration reform, anti-corruption, and service delivery modernization",Afghanistan,transformative,digital governance is considered a key principle,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|civil service professionalization, government implementation capacity, and performance management",Afghanistan,inactive,,-2,quote
-afghanistan_ndp_2026-2030,"afghanistan|national development planning, coordination, and implementation management",Afghanistan,inactive,,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|national statistics, census and poverty data systems",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|citizen participation, local governance, and community accountability",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|justice sector reform and rule of law strengthening,Afghanistan,transformative,improve the judicial and legal system,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|macroeconomic management, fiscal policy, and monetary stability",Afghanistan,transformative,promoting Islamic banking,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|private sector development and investment climate reform,Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|industrial development, industrial parks, and special economic zones",Afghanistan,proactive,Creation of special economic zones,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|mining governance, licensing, and resource corridor integration",Afghanistan,transformative,creating an information management system for mines and minerals,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|agricultural modernization, production, and market access",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|agricultural infrastructure, irrigation, and natural resource management",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|forestry, pasture management, and climate-resilient agriculture",Afghanistan,proactive,drought-resistant crops,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|electricity generation, transmission and regional energy integration",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|regional energy corridors and competitive energy market reform,Afghanistan,transformative,a competitive energy market will be established,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|disaster risk management and natural hazard preparedness,Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|transport infrastructure and public transport development,Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,afghanistan|technical and vocational skills development,Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|education system strengthening, curriculum reform, and school access",Afghanistan,transformative,Reforming the national educational curriculum,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|health system strengthening and healthcare service expansion,Afghanistan,proactive,underserved and remote areas,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|social assistance, targeting, and support for vulnerable groups",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|refugee, returnee, and internally displaced persons support and reintegration",Afghanistan,proactive,returnees and migrants,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|protect, restore, and promote cultural heritage and living culture",Afghanistan,reactive,,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|develop sports participation, institutions, and facilities",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|regional security cooperation and border diplomacy,Afghanistan,proactive,prevent conflicts,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|foreign policy, diplomatic relations, and international cooperation",Afghanistan,inactive,,-2,paragraph
-afghanistan_ndp_2026-2030,afghanistan|digital government and public sector information systems,Afghanistan,transformative,digital governance is considered a key principle,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|public financial management, budgeting, procurement, and audit",Afghanistan,transformative,development and implementation of electronic public finance systems,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|banking sector development and financial inclusion,Afghanistan,reactive,,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|trade promotion, export development, and commercial diplomacy",Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,afghanistan|customs modernization and trade facilitation,Afghanistan,transformative,modernization of customs infrastructure,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|environmental protection, pollution control, and climate resilience",Afghanistan,proactive,preventive measures to reduce the adverse effects of natural disasters,2,paragraph
-afghanistan_ndp_2026-2030,afghanistan|regional transport and connectivity cooperation,Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|telecommunications, digital connectivity, and ict sector development",Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|employment promotion, labor-intensive programs, and poverty reduction",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|government monitoring, evaluation, and results reporting",Afghanistan,transformative,a clearly established monitoring and evaluation framework,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|legislative drafting, legal harmonization, and public legal awareness",Afghanistan,transformative,reforming legislative documents,-2,paragraph
-afghanistan_ndp_2026-2030,afghanistan|national security and defense capability strengthening,Afghanistan,transformative,restructuring and reform of the security and defense sector,1,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|police, public security, and peace enforcement",Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,afghanistan|border security and landmine clearance,Afghanistan,inactive,,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|security sector governance, oversight, and anti-corruption",Afghanistan,transformative,reforming and updating security and judicial laws and regulations,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|transit trade agreements and cross-border market access,Afghanistan,inactive,,-2,paragraph
-afghanistan_ndp_2026-2030,afghanistan|mining sector development and mineral value addition,Afghanistan,transformative,creating an information management system for mines and minerals,0,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|water resources, water infrastructure, and flood risk management",Afghanistan,reactive,,0,paragraph
-afghanistan_ndp_2026-2030,afghanistan|public health quality control and psychosocial support services,Afghanistan,reactive,,1,paragraph
-afghanistan_ndp_2026-2030,afghanistan|child and family support services,Afghanistan,inactive,,-2,paragraph
-afghanistan_ndp_2026-2030,"afghanistan|national infrastructure planning, governance, and project preparation",Afghanistan,inactive,,-2,quote
 bangladesh_ndp_2026-2031,bangladesh|urban water supply and sanitation service expansion,Bangladesh,proactive,Climate-proof 5 most vulnerable urban water treatment plants,0,paragraph
 bangladesh_ndp_2026-2031,bangladesh|national social security expansion and reform,Bangladesh,transformative,"Develop the Dynamic Social Registry; link beneficiary data with NID, programme MISs, civil registration, and local validation",0,paragraph
 bangladesh_ndp_2026-2031,bangladesh|national digital connectivity and telecommunications infrastructure expansion,Bangladesh,proactive,managed public and community Wi-Fi at selected rural service points,0,paragraph
@@ -2013,60 +1965,6 @@ ghana_ndp_2022-2025,"ghana|anti-corruption, civic values and citizen participati
 ghana_ndp_2022-2025,ghana|disaster risk reduction and resilient city planning,Ghana,proactive,Earthquake early warning systems installed,0,paragraph
 ghana_ndp_2022-2025,ghana|health emergency preparedness and surveillance strengthening,Ghana,transformative,Passage of the Health bill which includes the emergency preparedness and response plan into law,0,paragraph
 ghana_ndp_2022-2025,ghana|cybersecurity and counter-terrorism coordination,Ghana,proactive,Strengthen National Preparedness against cybercrime and terrorism,0,paragraph
-india_vision_2024-2047,india|financial inclusion and small-credit access,India,proactive,bridge the gap in terms of financial inclusion,1,paragraph
-india_vision_2024-2047,india|investment climate and business regulatory reform,India,transformative,investor friendly economic reform,-2,paragraph
-india_vision_2024-2047,"india|industrial innovation, entrepreneurship and technology commercialisation support",India,inactive,,0,paragraph
-india_vision_2024-2047,india|manufacturing competitiveness and technology upgrading,India,inactive,,1,paragraph
-india_vision_2024-2047,"india|msme finance, entrepreneurship and growth support",India,reactive,,0,paragraph
-india_vision_2024-2047,india|production incentives and startup-led industrial growth,India,transformative,transitioning from being a product market to emerging as a product nation,0,paragraph
-india_vision_2024-2047,"india|mainstream disaster risk reduction, early warning and preparedness",India,proactive,training on climate-induced disasters and assessing risks for the same,1,paragraph
-india_vision_2024-2047,india|digital literacy and multilingual e-government inclusion,India,proactive,particularly in underserved areas,1,paragraph
-india_vision_2024-2047,india|multimodal freight and logistics integration,India,transformative,providing multi modal connectivity infrastructure to various economic zones,0,paragraph
-india_vision_2024-2047,india|smart city area-based development and municipal finance,India,proactive,Tier 2 and 3 cities,1,paragraph
-india_vision_2024-2047,india|unified agricultural marketing reform and e-market expansion,India,transformative,streamlining the national agricultural market,0,paragraph
-india_vision_2024-2047,india|small-scale water harvesting and farm-level water conservation,India,inactive,,0,paragraph
-india_vision_2024-2047,"india|tourism infrastructure, circuits and destination development",India,proactive,benefits both remote resorts,0,paragraph
-india_vision_2024-2047,india|food processing value chains and agro-processing infrastructure,India,transformative,integrating prosperous farmers into the food processing value chain,0,paragraph
-india_vision_2024-2047,"india|land records, titling and digital scheme fund tracking",India,transformative,digitization of land records through tamper-proof technologies like blockchain,1,paragraph
-india_vision_2024-2047,india|school education quality and secondary education reform,India,transformative,Reimagining our education system to extend beyond physical institutions,0,paragraph
-india_vision_2024-2047,india|national skill development and non-farm employment promotion,India,proactive,44% of workers' skills need to be updated for them to keep their jobs,1,paragraph
-india_vision_2024-2047,india|vocational training and iti expansion through public-private partnership,India,inactive,,0,paragraph
-india_vision_2024-2047,india|health workforce education and training expansion,India,reactive,,1,paragraph
-india_vision_2024-2047,india|infrastructure investment mobilisation and financing,India,reactive,,0,paragraph
-india_vision_2024-2047,"india|expand digital public infrastructure for governance, identity and knowledge networks",India,proactive,bridge gaps in physical infrastructure through digital connectivity,0,paragraph
-india_vision_2024-2047,india|labour code consolidation and compliance simplification,India,transformative,Subsuming 29 central labour laws into 4 comprehensive labour codes,0,paragraph
-india_vision_2024-2047,india|urban public transport and non-motorized mobility,India,reactive,,1,paragraph
-india_vision_2024-2047,india|higher education excellence and expansion,India,proactive,smaller institutions may be set up across the country,0,paragraph
-india_vision_2024-2047,"india|teacher recruitment, standards and professional development reform",India,reactive,,0,paragraph
-india_vision_2024-2047,india|administrative and justice system reform,India,transformative,Advanced case management systems and e-courts should become the backbone of the legal infrastructure,0,paragraph
-india_vision_2024-2047,"india|reform civil services recruitment, specialization, performance management, and training",India,transformative,Reform civil service,0,paragraph
-india_vision_2024-2047,"india|digitize administrative processes, records, and grievance redress systems across government",India,transformative,adoption of the 'Whole of Government approach',0,paragraph
-india_vision_2024-2047,india|green hydrogen and clean energy technology scale-up,India,proactive,get ahead of the curve,0,paragraph
-india_vision_2024-2047,india|sustainable consumption and climate leadership promotion,India,inactive,,0,paragraph
-india_vision_2024-2047,india|data analytics capability for digital economy growth,India,inactive,,0,paragraph
-india_vision_2024-2047,india|banking sector resolution and recapitalisation reform,India,transformative,"Insolvency and Bankruptcy Code, 2016 (IBC, 2016)",0,paragraph
-india_vision_2024-2047,india|road safety enforcement and legal modernisation,India,transformative,an evolving legal framework,1,paragraph
-india_vision_2024-2047,india|legal aid outreach and inclusive justice access,India,proactive,to the remotest areas,0,paragraph
-india_vision_2024-2047,india|legal education and digital learning strengthening,India,proactive,accessible across rural and urban divisions,0,paragraph
-india_vision_2024-2047,india|family support and childcare for women's economic participation,India,inactive,,0,paragraph
-india_vision_2024-2047,india|sports infrastructure and major event preparation,India,proactive,hosting prestigious events like the World Athletics Championship and the Olympic Games in 2036,0,paragraph
-india_vision_2024-2047,india|sports coaching and sports science workforce development,India,reactive,,1,paragraph
-india_vision_2024-2047,india|girls' participation and inclusion in sports,India,reactive,,1,paragraph
-india_vision_2024-2047,india|sports governance and federation professionalisation,India,transformative,A centralized model is needed,1,paragraph
-india_vision_2024-2047,"india|sports awareness, media reach and public engagement",India,reactive,,1,paragraph
-india_vision_2024-2047,"india|industrial standards, connectivity and business support services",India,reactive,,0,paragraph
-india_vision_2024-2047,india|women's agricultural livelihoods and producer collectives,India,transformative,innovative models across nutrition and gender-responsive interventions,0,paragraph
-india_vision_2024-2047,india|sustainable tourism and green hospitality development,India,reactive,,0,paragraph
-india_vision_2024-2047,india|integrated social registry and targeted welfare delivery,India,transformative,a common database as a repository of potential beneficiaries which shall act as a single source of truth for all scheme delivery systems,1,paragraph
-india_vision_2024-2047,india|data governance and legal safeguards for welfare repositories,India,reactive,,1,paragraph
-india_vision_2024-2047,india|digital learning infrastructure and edtech adoption,India,proactive,Anticipating the demands of the future job market,0,paragraph
-india_vision_2024-2047,"india|farmer income, productivity and risk management support",India,reactive,,0,paragraph
-india_vision_2024-2047,"india|agricultural delivery, monitoring and farmer participation systems",India,reactive,,0,paragraph
-india_vision_2024-2047,india|women's political representation reform,India,transformative,reservation of 33% of seats in Lok Sabha and State assemblies for women,1,paragraph
-india_vision_2024-2047,india|fiscal and bond market strengthening,India,reactive,,0,paragraph
-india_vision_2024-2047,india|national space capability expansion,India,inactive,,-2,paragraph
-india_vision_2024-2047,"india|food safety, quality assurance and certification compliance",India,reactive,,1,paragraph
-india_vision_2024-2047,india|citizen persona-based service design,India,inactive,,-2,paragraph
 indonesia_ndp_2025-2029,indonesia|bureaucratic and civil service reform,Indonesia,transformative,Penerapan Sistem Manajemen Kinerja ASN,0,paragraph
 indonesia_ndp_2025-2029,indonesia|justice system reform and legal services,Indonesia,transformative,penerapan sistem peradilan pidana terpadu berbasis teknologi informasi dan implementasi keadilan restoratif,1,paragraph
 indonesia_ndp_2025-2029,indonesia|development financing coordination and stakeholder mobilization,Indonesia,transformative,Reformasi tata kelola fiskal,0,paragraph
@@ -6343,3 +6241,236 @@ vietnam_ndp_2016-2020,"vietnam|medicines, medical supplies, food safety and popu
 vietnam_ndp_2016-2020,"vietnam|natural resources, land and water governance reform",Viet Nam,transformative,Improving the system of policies and legislation regarding land usage,1,paragraph
 vietnam_ndp_2016-2020,vietnam|market economy institutions and administrative procedure modernization,Viet Nam,transformative,Separating the functions of policymaking and public administration with the functions of market governance and regulation,0,paragraph
 vietnam_ndp_2016-2020,vietnam|socio-economic development plan implementation and monitoring,Viet Nam,inactive,,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|urban development, housing, land administration, and municipal reform",Afghanistan,transformative,reform urban development,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|civil service professionalization, government implementation capacity, and performance management",Afghanistan,transformative,Establish a professional civil service through systematic training and capacity building programs and transparent recruitment procedures,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|counter-narcotics, anti-money laundering, and illicit trade control",Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|national development planning, coordination, and implementation management",Afghanistan,transformative,Core state functions will be reformed systematically,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|regional economic cooperation on trade, transit, power, and labor mobility",Afghanistan,transformative,Transform the emerging consensus on regional connectivity into focused programs of regional integration,-2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|public sector capacity development and inter-ministerial coordination,Afghanistan,transformative,building systems and programs,-1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|justice sector reform and rule of law strengthening,Afghanistan,transformative,reform our courts,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|private sector development and investment climate reform,Afghanistan,transformative,licensing and registration requirements for private enterprises streamlined,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|industrial development, industrial parks, and special economic zones",Afghanistan,reactive,,2,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|mining governance, licensing, and resource corridor integration",Afghanistan,transformative,Institutional Reform and Development,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|private infrastructure investment and public-private partnership framework,Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|agricultural modernization, production, and market access",Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|agricultural infrastructure, irrigation, and natural resource management",Afghanistan,proactive,building resilience among poorer households in rural areas,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|forestry, pasture management, and climate-resilient agriculture",Afghanistan,proactive,future projections of temperature and precipitation levels,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|agriculture sector institutional reform,Afghanistan,transformative,agriculture & mineral sector reforms,-2,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|agricultural value chains, storage, and agri-processing for exports",Afghanistan,proactive,build potential export markets,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|electricity generation, transmission and regional energy integration",Afghanistan,reactive,,2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|transport infrastructure and public transport development,Afghanistan,proactive,improve access in remote communities,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|higher education quality, autonomy, and university capacity expansion",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|technical and vocational skills development,Afghanistan,transformative,reforming the TVET management system,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|education system strengthening, curriculum reform, and school access",Afghanistan,transformative,Approved the regulation of distance education,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|health system strengthening and healthcare service expansion,Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|primary health, immunization, reproductive health, and disease eradication services",Afghanistan,proactive,Cover the chronically missed children in inaccessible areas,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|communicable disease surveillance, outbreak prevention, and emergency health preparedness",Afghanistan,reactive,,2,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|social assistance, targeting, and support for vulnerable groups",Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|reintegration and resilience support for displaced and rural households,Afghanistan,proactive,in the longer term,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|alternative livelihoods and job creation for vulnerable and conflict-affected populations,Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|child protection and elimination of child labor,Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|urban housing, settlement upgrading, and neighborhood improvement",Afghanistan,transformative,Upgrading informal settlements to integrate into the city fabric,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|land administration and tenure security,Afghanistan,proactive,extended to informal urban settlements,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|foreign policy, diplomatic relations, and international cooperation",Afghanistan,transformative,streamlining the aid expenditure,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|digital government and public sector information systems,Afghanistan,transformative,A major effort at digitization of governance is underway,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|community-driven local development and minimum service standards,Afghanistan,proactive,The outreach of the charter extended to ### communities by 2025,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|public financial management, budgeting, procurement, and audit",Afghanistan,transformative,We reformed our national budget to become a more effective planning and implementation tool,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|trade promotion, export development, and commercial diplomacy",Afghanistan,inactive,,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|customs modernization and trade facilitation,Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|telecommunications, digital connectivity, and ict sector development",Afghanistan,reactive,,-2,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|employment promotion, labor-intensive programs, and poverty reduction",Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|anti-corruption and public accountability reform,Afghanistan,transformative,Core state functions will be reformed systematically,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|subnational governance and municipal strengthening,Afghanistan,transformative,legal and structural reforms,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|women's economic empowerment and participation,Afghanistan,proactive,women ... are underrepresented,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|peace negotiation, dialogue, and consensus-building support",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|defense force capability, support, and institutional efficiency",Afghanistan,proactive,"prevent violence, terrorism and crime",0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|police professionalization, prison reform, and law enforcement strengthening",Afghanistan,transformative,accelerated reforms,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|justice access, legal awareness, and formal justice expansion",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|human capital development across education, health, and skills",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|aid effectiveness, donor alignment, and use of country systems",Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|migration, labor mobility, and overseas employment support",Afghanistan,inactive,,-2,quote
+afghanistan_ndp_2021-2025,afghanistan|cabinet and inter-ministerial policy coordination for national priority programmes,Afghanistan,inactive,,-2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|security sector capability and territorial control,Afghanistan,inactive,,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|electoral and participatory peace process support,Afghanistan,proactive,"inclusive of all segments of Afghan society, particularly women, youth, minorities, differently-abled persons and families of Martyrs, Afghan diaspora, Kuchis, civil society, and the private sector",0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|climate mitigation policy,Afghanistan,reactive,,-2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|essential goods supply chain coordination,Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|covid-19 relief, recovery and emergency assistance",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|pandemic-related programme restructuring and fiscal reprioritization,Afghanistan,reactive,,2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|agriculture and social protection resilience coordination,Afghanistan,proactive,improving the resilience of farmers against natural hazards,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|wage and income protection measures,Afghanistan,reactive,,2,paragraph
+afghanistan_ndp_2021-2025,afghanistan|population policy and demographic transition management,Afghanistan,proactive,address the challenge of rapid population growth,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|climate adaptation planning and environmental action planning,Afghanistan,proactive,"enhance the adaptive capacity and resilience of Afghanistan's agriculture, environment, and population to climate change",0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|environmental finance, research, and implementation capacity",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|women’s green skills, recycling, and renewable energy access",Afghanistan,reactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|reintegration and resettlement of former fighters, returnees, and displaced people",Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|justice system integration, transitional justice, and local dispute resolution",Afghanistan,transformative,integrate them within the formal justice sector,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|civilian protection and humanitarian law compliance in security operations,Afghanistan,proactive,before their deployment to the battlefield,1,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|national infrastructure planning, governance, and project preparation",Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|infrastructure transparency, data disclosure, and fiscal accountability",Afghanistan,inactive,,-2,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|mineral exploration, extraction, and export-oriented resource development",Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|natural resource protection, control, and governance reform",Afghanistan,transformative,Improving national legislations and regulations,0,paragraph
+afghanistan_ndp_2021-2025,"afghanistan|civil society, media, and vulnerable group support through external financing",Afghanistan,inactive,,0,paragraph
+afghanistan_ndp_2021-2025,afghanistan|national reforestation and tree planting,Afghanistan,reactive,,1,paragraph
+afghanistan_ndp_2021-2025,afghanistan|plan and manage rural infrastructure and safeguards,Afghanistan,inactive,,-2,quote
+india_ndp_2018-2022,india|financial inclusion and small-credit access,India,proactive,universal access to bank accounts,0,paragraph
+india_ndp_2018-2022,india|investment climate and business regulatory reform,India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|industrial innovation, entrepreneurship and technology commercialisation support",India,transformative,create a National Technology Data Bank,1,paragraph
+india_ndp_2018-2022,india|manufacturing competitiveness and technology upgrading,India,reactive,,1,paragraph
+india_ndp_2018-2022,india|production incentives and startup-led industrial growth,India,reactive,,-2,paragraph
+india_ndp_2018-2022,india|strengthen panchayati raj institutions and local body capacity,India,proactive,"by 2050, close to 50 per cent of India's population would be residing in urban areas",0,paragraph
+india_ndp_2018-2022,india|digital public service delivery and broadband access,India,proactive,"55,619 villages with no mobile coverage",0,paragraph
+india_ndp_2018-2022,india|digital literacy and multilingual e-government inclusion,India,proactive,making all government's online services available in all 22 official languages,0,paragraph
+india_ndp_2018-2022,india|water governance law and groundwater regulation,India,transformative,The National Water Mission should be re-designed,-1,paragraph
+india_ndp_2018-2022,"india|water resource efficiency, conservation and groundwater recharge",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|watershed restoration and water body rehabilitation,India,reactive,,1,paragraph
+india_ndp_2018-2022,india|power distribution financial restructuring and market reform,India,transformative,made truly independent,0,paragraph
+india_ndp_2018-2022,india|energy efficiency and conservation,India,transformative,Old and inefficient plants consuming more than the threshold energy should be retired in a phased manner,0,paragraph
+india_ndp_2018-2022,india|solid and hazardous waste management enforcement and remediation,India,reactive,,1,paragraph
+india_ndp_2018-2022,"india|railway governance, pricing and capital investment reform",India,transformative,"integrated, transparent and dynamic pricing mechanism for the railways",0,paragraph
+india_ndp_2018-2022,india|ports modernization and sagarmala implementation,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|multimodal freight and logistics integration,India,transformative,An IT-enabled platform would be developed for integrating different modes of transport,0,paragraph
+india_ndp_2018-2022,"india|rail freight corridors, terminals and open access reform",India,transformative,framework for non-discriminatory open access to the dedicated freight corridors,1,paragraph
+india_ndp_2018-2022,india|smart city area-based development and municipal finance,India,inactive,,-1,paragraph
+india_ndp_2018-2022,"india|reform land use, leasing, consolidation, and tenure for productive and inclusive agriculture",India,transformative,Legalise and ease land leasing,-2,paragraph
+india_ndp_2018-2022,india|agricultural productivity enhancement through technology and value addition,India,transformative,necessary modernization of our agriculture,0,paragraph
+india_ndp_2018-2022,india|agricultural biotechnology and climate-resilient farm technology development,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|unified agricultural marketing reform and e-market expansion,India,transformative,replacing the Agricultural Produce Marketing Committee (APMC) Act with the Agricultural Produce and Livestock Marketing (APLM) Act,1,paragraph
+india_ndp_2018-2022,"india|tourism infrastructure, circuits and destination development",India,proactive,connecting lesser-known sites to core circuits,-2,paragraph
+india_ndp_2018-2022,india|affordable housing for rural and urban households,India,proactive,safer and disaster resilient affordable housing,0,paragraph
+india_ndp_2018-2022,"india|urban land-use, housing access and slum tenure reform",India,reactive,,1,paragraph
+india_ndp_2018-2022,india|industrial pollution control and wastewater treatment,India,transformative,technological upgradation of kilns,0,paragraph
+india_ndp_2018-2022,india|food processing value chains and agro-processing infrastructure,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|foreign investment liberalisation and investor confidence restoration,India,transformative,liberalization of regulations,0,paragraph
+india_ndp_2018-2022,india|programme evaluation and review strengthening,India,inactive,,-2,quote
+india_ndp_2018-2022,"india|digital identity, cash transfers and payment system reform",India,transformative,'development state' in place of the 'soft state',0,paragraph
+india_ndp_2018-2022,"india|land records, titling and digital scheme fund tracking",India,transformative,location agnostic online registration of land records,1,paragraph
+india_ndp_2018-2022,india|national skill development and non-farm employment promotion,India,proactive,include women,0,paragraph
+india_ndp_2018-2022,india|primary health care expansion and universal health coverage,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|health workforce education and training expansion,India,reactive,,1,paragraph
+india_ndp_2018-2022,"india|drinking water, sanitation and public health service expansion",India,proactive,arsenic and fluo- ride affected areas,0,paragraph
+india_ndp_2018-2022,india|telecommunications access and spectrum management,India,inactive,,0,paragraph
+india_ndp_2018-2022,india|renewable energy and clean energy technology expansion,India,reactive,,-2,paragraph
+india_ndp_2018-2022,india|national highway expansion and road connectivity,India,proactive,building last mile connectivity,0,paragraph
+india_ndp_2018-2022,"india|railway capacity expansion, freight corridors and modernisation",India,reactive,,1,paragraph
+india_ndp_2018-2022,"india|airport development, modernisation and regional air connectivity",India,reactive,,-2,paragraph
+india_ndp_2018-2022,india|inland waterways and multimodal transport connectivity,India,transformative,Categorizing inland vessels as infrastructure equipment,0,paragraph
+india_ndp_2018-2022,india|urban infrastructure and metro rail private participation,India,transformative,A dedicated Metropolitan Urban Transport Authority in each city,1,paragraph
+india_ndp_2018-2022,india|wind power expansion and grid integration,India,proactive,achieve the intended nationally determined contribution (INDC) target of 2030,0,paragraph
+india_ndp_2018-2022,"india|forest restoration, afforestation and green india implementation",India,reactive,,1,paragraph
+india_ndp_2018-2022,india|environmental governance and regulatory system reform,India,transformative,Environmental Audit Scheme based on third party certification,0,paragraph
+india_ndp_2018-2022,india|science and technology system reform and r&d financing expansion,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|accelerate transport and connectivity infrastructure in the north-east,India,proactive,connect Guwahati to ASEAN capitals,1,paragraph
+india_ndp_2018-2022,"india|data systems, analytics and monitoring for government performance",India,transformative,revamp its data systems and analysis,0,paragraph
+india_ndp_2018-2022,india|labour code consolidation and compliance simplification,India,transformative,rationalize 38 central labour laws into four codes,1,paragraph
+india_ndp_2018-2022,india|urban public transport and non-motorized mobility,India,inactive,,-2,quote
+india_ndp_2018-2022,india|irrigation efficiency and agricultural water management,India,transformative,Introduce public-private partnerships in the water sector,0,paragraph
+india_ndp_2018-2022,"india|teacher recruitment, standards and professional development reform",India,transformative,professional development programmes should be redesigned,1,paragraph
+india_ndp_2018-2022,india|administrative and justice system reform,India,transformative,Implementing the recommendations of the Second Administrative Reforms Commission,0,paragraph
+india_ndp_2018-2022,"india|reform civil services recruitment, specialization, performance management, and training",India,transformative,"a reformed system of recruitment, training and performance evaluation of the civil service",0,paragraph
+india_ndp_2018-2022,"india|digitize administrative processes, records, and grievance redress systems across government",India,transformative,brings together independent functions and systems under a single framework,0,paragraph
+india_ndp_2018-2022,"india|urban governance, land management and municipal finance reform",India,inactive,,-2,quote
+india_ndp_2018-2022,india|north-east cross-border connectivity and trade access,India,proactive,in the North-East region,0,paragraph
+india_ndp_2018-2022,india|participatory and technology-enabled policy implementation,India,inactive,,0,paragraph
+india_ndp_2018-2022,india|regional mainstreaming and balanced territorial development,India,proactive,"mainstreaming of regions such as the North East, hilly states and the 115 Aspirational Districts",0,paragraph
+india_ndp_2018-2022,india|natural farming and sustainable soil fertility management,India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|innovation ecosystem development through tinkering labs, incubation and challenge funds",India,transformative,creation of a new innovation ecosystem at the ground level,-2,paragraph
+india_ndp_2018-2022,india|macroeconomic growth and investment acceleration,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|tax administration and revenue mobilization reform,India,transformative,eliminate direct interface between taxpayers and tax officials using technology,2,paragraph
+india_ndp_2018-2022,india|public sector enterprise disinvestment and bank governance reform,India,transformative,establishment of independent and commercially driven bank boards,1,paragraph
+india_ndp_2018-2022,india|fiscal framework and exchange rate management reform,India,transformative,"Capital expenditure incurred for the health and education sectors, which in effect builds human capital, should be excluded from estimates of revenue expenditure",0,paragraph
+india_ndp_2018-2022,"india|industrial competitiveness through tariffs, infrastructure and regulatory easing",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|export promotion institution reform and regional economic integration,India,transformative,could be closed down or re-structured,-1,paragraph
+india_ndp_2018-2022,india|inclusive labour protections for women and domestic workers,India,proactive,implementation of these legislations in the informal sector,1,paragraph
+india_ndp_2018-2022,india|labour dispute resolution and workplace compliance strengthening,India,transformative,putting in place a standardized and clear mechanism,0,paragraph
+india_ndp_2018-2022,india|wage protection and occupational safety for workers,India,proactive,cover all jobs,0,paragraph
+india_ndp_2018-2022,india|strategic public procurement for domestic industry and startups,India,transformative,international competitive bidding for both products and services should be resorted to only when Indian manufacturers are unable to supply,-2,paragraph
+india_ndp_2018-2022,"india|single-window approvals, land banks and compliance digitization for industry",India,transformative,"making all approvals electronic in a transparent, time bound manner",0,paragraph
+india_ndp_2018-2022,india|industry skills alignment and engineering education reform,India,transformative,thorough review of standards of engineering education and its linkages with industry,1,paragraph
+india_ndp_2018-2022,india|quality standards and benchmarking for export competitiveness,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|seed systems modernization and climate-resilient crop varieties,India,proactive,resilient to climate stress,0,paragraph
+india_ndp_2018-2022,"india|agricultural extension, farmer advisory and skills systems",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|horticulture diversification and regional production belts,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|organic products and spice branding for agricultural exports,India,inactive,,0,paragraph
+india_ndp_2018-2022,india|agricultural waste recycling and circular bioeconomy,India,inactive,,-2,paragraph
+india_ndp_2018-2022,india|livestock breeding and dairy value chain development,India,proactive,greater resilience to climate change,0,paragraph
+india_ndp_2018-2022,india|fisheries and aquaculture cluster development,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|agricultural export policy and export logistics,India,reactive,,1,paragraph
+india_ndp_2018-2022,india|agricultural legal and institutional reform,India,inactive,,-1,paragraph
+india_ndp_2018-2022,india|crop insurance and climate risk protection for farmers,India,proactive,Increase non-loanee farmers' insurance coverage,0,paragraph
+india_ndp_2018-2022,india|farmer producer organizations and collective market access,India,proactive,channelize small growers into the value chain,0,paragraph
+india_ndp_2018-2022,"india|rural infrastructure for roads, electrification and farm services",India,transformative,Agriculture connections and electricity supply feeders should be separated from domestic rural electricity supply,0,paragraph
+india_ndp_2018-2022,india|financial literacy and banking correspondent capability strengthening,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|paperless banking and digital credit infrastructure,India,transformative,Create a new data-sharing framework,-2,paragraph
+india_ndp_2018-2022,india|national cyber security and secure digital finance regulation,India,inactive,,-2,paragraph
+india_ndp_2018-2022,india|e-visa and visitor facilitation for tourism and medical travel,India,proactive,"attract clientele from the meetings, incentives, conferences and exhibitions (MICE) market",-2,paragraph
+india_ndp_2018-2022,india|tourism connectivity and visitor access enhancement,India,inactive,,0,paragraph
+india_ndp_2018-2022,india|marine and coastal tourism development,India,transformative,issuing national boating guidelines to regulate the industry,-2,paragraph
+india_ndp_2018-2022,"india|tourism livelihoods, skills and local enterprise development",India,proactive,Connect local communities to tourism,0,paragraph
+india_ndp_2018-2022,"india|tourism marketing, handicrafts promotion and international outreach",India,proactive,linking them with global markets,-2,paragraph
+india_ndp_2018-2022,india|digital visitor services for heritage and tourism sites,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|mineral exploration and mining sector reform,India,transformative,revamping the minerals exploration and licensing policy,0,paragraph
+india_ndp_2018-2022,india|compensatory afforestation for mining and industrial land use,India,proactive,on degraded government forestland,0,paragraph
+india_ndp_2018-2022,"india|energy market pricing, taxation and subsidy reform",India,transformative,brought under GST,-2,paragraph
+india_ndp_2018-2022,india|gas infrastructure and downstream market development,India,transformative,common carrier and open access to gas pipelines,0,paragraph
+india_ndp_2018-2022,india|oil and gas production enhancement and strategic reserves,India,proactive,Create strategic reserves,0,paragraph
+india_ndp_2018-2022,india|biofuels and biogas scale-up,India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|road asset maintenance, land acquisition and tolling modernization",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|road safety enforcement and safer driving systems,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|road construction skills and transport research capacity,India,transformative,institutional strengthening,0,paragraph
+india_ndp_2018-2022,india|rail safety and station modernization,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|rail technology absorption and workforce development,India,inactive,,-2,paragraph
+india_ndp_2018-2022,"india|aviation market, tariff and regulatory reform",India,transformative,create a single-window system,-2,paragraph
+india_ndp_2018-2022,"india|aviation maintenance, cargo and logistics ecosystem development",India,inactive,,-2,paragraph
+india_ndp_2018-2022,"india|aviation skills, university training and technology research",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|shipping and shipbuilding reform,India,transformative,"replace the Merchant Shipping Act, 1958",1,paragraph
+india_ndp_2018-2022,india|fisheries landing and processing infrastructure,India,reactive,,-2,paragraph
+india_ndp_2018-2022,"india|digital governance platforms, cybersecurity and e-service performance management",India,transformative,evolve a comprehensive cyber security framework,0,paragraph
+india_ndp_2018-2022,india|integrated urban mobility and green transport planning,India,transformative,An integrated institutional architecture for planning and coordinating the regulation of mobility,0,paragraph
+india_ndp_2018-2022,"india|urban digital transformation, data systems and command centres",India,transformative,Municipal acts need to provide for a digital transformation roadmap for ULBs as a mandatory policy document,0,paragraph
+india_ndp_2018-2022,india|urban poor service access and inclusion,India,proactive,"urban poor, slum dwellers, migrants and other underprivileged citizens",0,paragraph
+india_ndp_2018-2022,india|open defecation elimination and toilet access expansion,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|sanitation behaviour change and institutional swachhata,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|solid and liquid waste management and faecal sludge systems,India,transformative,encourage the use of bio-digester technology,0,paragraph
+india_ndp_2018-2022,india|rural sanitation sustainability and waste service financing,India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|river basin management, river rejuvenation and flood management",India,transformative,integrated river basin management approach,1,paragraph
+india_ndp_2018-2022,india|clean cooking fuel access expansion,India,proactive,coverage of all households with LPG for cooking,1,paragraph
+india_ndp_2018-2022,india|crop residue management and stubble burning reduction,India,reactive,,0,paragraph
+india_ndp_2018-2022,india|forest policy reform and climate mission review,India,transformative,The new National Forest Policy,0,paragraph
+india_ndp_2018-2022,"india|school learning assessment, tracking and remediation reform",India,transformative,Develop a system of awarding credits for every subject and grade passed,0,paragraph
+india_ndp_2018-2022,india|school vocational education and curriculum modernization,India,transformative,skill/competency-based continuum,0,paragraph
+india_ndp_2018-2022,"india|school mental health, counselling and inclusion support",India,reactive,,1,paragraph
+india_ndp_2018-2022,"india|higher education access, equity and state system strengthening",India,inactive,,0,paragraph
+india_ndp_2018-2022,india|higher education quality assurance and accreditation reform,India,transformative,Adopt accreditation as a mandatory quality assurance framework,1,paragraph
+india_ndp_2018-2022,"india|higher education research, innovation and excellence promotion",India,inactive,,0,paragraph
+india_ndp_2018-2022,"india|higher education employability, skills and internationalization",India,proactive,provide access to quality education beyond geographical boundaries,0,paragraph
+india_ndp_2018-2022,india|higher education governance and regulatory restructuring,India,transformative,A three- tiered graded autonomy regulatory system has been initiated,0,paragraph
+india_ndp_2018-2022,india|higher education faculty recruitment and performance management,India,transformative,Develop stringent norms for faculty recruitment,0,paragraph
+india_ndp_2018-2022,"india|national skilling standards, curriculum and certification reform",India,transformative,Reform skilling standards,0,paragraph
+india_ndp_2018-2022,"india|apprenticeship, work-based learning and recognition of prior learning expansion",India,reactive,,0,paragraph
+india_ndp_2018-2022,india|international and industry-linked skills and employment pathways,India,transformative,set up at the national level under the Ministry of External Affairs,-2,paragraph
+india_ndp_2018-2022,india|public health prevention and healthy behaviour promotion,India,transformative,revamp radically the public and preventive health system,0,paragraph
+india_ndp_2018-2022,"india|immunization, communicable disease control and ayush service expansion",India,reactive,,1,paragraph
+india_ndp_2018-2022,india|public health cadre and agency strengthening,India,transformative,create a Directorate of Public Health,0,paragraph
+india_ndp_2018-2022,india|disease surveillance and public health emergency preparedness,India,transformative,Create a designated and autonomous focal agency,-1,paragraph
+india_ndp_2018-2022,india|publicly financed health insurance and strategic purchasing,India,proactive,rural/supply deficit areas,-2,paragraph
+india_ndp_2018-2022,india|affordable medicines access and jan aushadhi expansion,India,transformative,Institute a new Drug Price Control Order (DPCO),0,paragraph
+india_ndp_2018-2022,india|pharmaceutical and medical device policy and manufacturing reform,India,transformative,a clearly defined and comprehensive regulatory framework is required,0,paragraph
+india_ndp_2018-2022,"india|strengthen public health research, diagnostics, and medical training capacity",India,proactive,Cover the entire country,1,paragraph
+india_ndp_2018-2022,india|integrate traditional and modern medicine research,India,transformative,facilitate collaborative research with modern systems of medicine,-2,paragraph
+india_ndp_2018-2022,india|implement and converge nutrition actions under a strengthened poshan approach,India,transformative,Establish a state-level convergence mechanism for nutrition,2,paragraph
+india_ndp_2018-2022,"india|establish nutrition monitoring, audit, and accountability systems",India,transformative,Establish accountability with defined responsibilities at all levels,0,paragraph
+india_ndp_2018-2022,india|reform food fortification and anaemia control for improved nutrition outcomes,India,inactive,,0,paragraph
+india_ndp_2018-2022,"india|reform laws, workplace norms, and monitoring systems for gender equality",India,transformative,Establish a set of norms,0,paragraph
+india_ndp_2018-2022,"india|expand women's economic participation, entrepreneurship, and productive asset access",India,inactive,,-2,paragraph
+india_ndp_2018-2022,india|improve girls' education access and urban mobility and housing conditions for women,India,inactive,,0,paragraph
+india_ndp_2018-2022,"india|strengthen justice, policing, and survivor support for violence against women",India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|strengthen policy, care services, and social protection for older persons",India,transformative,revise the National Policy for Older Persons,1,paragraph
+india_ndp_2018-2022,"india|build inclusive education, rehabilitation, and accessibility systems for persons with disabilities",India,inactive,,0,paragraph
+india_ndp_2018-2022,"india|provide identity, education, skills, housing, and institutional support for transgender inclusion",India,proactive,accommodate at least 50 per cent of transgender persons,-2,paragraph
+india_ndp_2018-2022,"india|expand targeted inclusion, education, finance, and rights protections for tribal and other socially excluded communities",India,proactive,"covering STs, OBCs, DNTs, NTs and SNTs",1,paragraph
+india_ndp_2018-2022,"india|expand minority education, women's empowerment, skills, and financial inclusion programmes",India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|accelerate development planning, convergence, and performance management in aspirational districts",India,proactive,"uplifting 115 districts, currently below the national average",0,paragraph
+india_ndp_2018-2022,"india|modernize police governance, staffing, training, and citizen-facing systems",India,transformative,Integrate the Lokpal and Prevention of Corruption Acts into police reforms,2,paragraph
+india_ndp_2018-2022,india|build cybercrime response and integrated criminal justice information systems,India,reactive,,0,paragraph
+india_ndp_2018-2022,"india|strengthen forest rights, land demarcation, and customary tenure governance",India,proactive,"forest dwellers, tribal populations and local communities",0,paragraph
+india_ndp_2018-2022,"india|promote agroforestry, farm tree cultivation, and land restoration",India,transformative,Current restrictions on inter-state and inter- district movement of wood should also be removed,0,paragraph
