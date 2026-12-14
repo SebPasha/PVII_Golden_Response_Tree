@@ -215,10 +215,6 @@ function tree(svg, sts, o = {}) {
 }
 
 // ---------- shared visuals (each returns HTML; clicks are read from data- attributes, see the end of the file) ----------
-function factsHtml(o) {
-  return `<div class="top"><div class="head"><span class="eyebrow">${esc(o.eyebrow)}</span><h2>${esc(o.head)}</h2>${o.sub ? `<p class="muted">${esc(o.sub)}</p>` : ""}</div>
-    <div class="facts">${o.facts.map(f => `<div class="fact"><b class="num">${esc(f.v)}${f.u ? `<small>${esc(f.u)}</small>` : ""}</b><span>${esc(f.l)}</span>${f.n ? `<i>${esc(f.n)}</i>` : ""}</div>`).join("")}</div></div>`;
-}
 // risk or opportunity: a row a storm, grouped by the three clusters. Length: how much the plans talk about the storm (the
 // share of their responses that answer it, each country counted once), scaled to the most talked-about storm. Side and
 // colour: the net framing, the share of plans that also see an opportunity in it minus the share that name it as a risk
@@ -234,12 +230,13 @@ function framingHtml(sts, groups, own, what) {
   const attOf = (ss, i) => ss.length === 1 ? ss[0].storms[i] : gmean(ss, s => s.storms[i]) || 0;
   const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined;
     return { i, name: RISKS[i], ...f, att: own ? own.storms[i] : attOf(sts, i), net: own ? (ow === "risk" ? -1 : ow === "opp" ? 0 : null) : netOf(f), own: ow, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) }; };
-  const all = RISKS.map((_, i) => row(i)), mx = Math.max(...all.map(r => r.att), 1e-9), anyK = all.some(r => r.N || r.own);
+  const all = RISKS.map((_, i) => row(i)), anyK = all.some(r => r.N || r.own);
+  const mx = Math.max(1e-9, ...all.map(r => r.att), ...groups.flatMap(g => g.sts.length ? RISKS.map((_, i) => attOf(g.sts, i)) : []));
   const lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
   const line = r => { const v = r.net;
     const dots = groups.map(g => { const f = frameCount(g.sts, r.i), n = netOf(f), a = attOf(g.sts, r.i); if (!g.sts.length) return "";
       const side = n == null ? 0 : n <= 0 ? -1 : 1;
-      return `<i class="dot" style="left:${50 + side * 50 * Math.min(1, a / mx)}%;background:${g.col}" data-tip="${esc(g.name)}: ${pct(a)} of responses${f.N ? ` · ${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity (net ${sgn(n)})` : ""}"></i>`; }).join("");
+      return `<i class="dot${g.region ? " go" : ""}" style="left:${50 + side * 50 * Math.min(1, a / mx)}%;background:${g.col}" ${g.region ? `data-region="${esc(g.region)}" data-rs="${r.i}"` : ""} data-tip="${esc(g.name)}: ${pct(a)} of responses${f.N ? ` · ${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity (net ${sgn(n)})` : ""}${g.region ? ". Click to filter the page to it." : ""}"></i>`; }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-storm="${r.i}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
@@ -290,7 +287,10 @@ function budgetHtml(sts, own) {
       <div class="db-t"><span class="ln" style="left:${l(Math.min(a, b))}%;width:${Math.abs(l(a) - l(b))}%"></span><span class="a" style="left:${l(a)}%;border-color:${r.col}" data-tip="Plan: ${pct(a)} of responses"></span><span class="b" style="left:${l(b)}%;background:${r.col}" data-tip="Budget: ${pct(b)} of the money"></span></div>
       <div class="db-g ${b - a >= 0 ? "up" : "dn"}">${ptsf(b - a)}</div></div>`; }).join("");
   const yrs = own ? bud.years.join(", ") : "";
-  return `<div class="db"><div class="db-row h"><div>${S.sub ? "Subpillar" : "Pillar"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
+  const gaps = rows.map(r => { const v = slugs.map(s => val(s, r)).filter(x => x[0] != null && x[1] != null); return v.length ? { name: r.name, d: mean(v.map(x => x[1])) - mean(v.map(x => x[0])) } : null; }).filter(Boolean).sort((a, b) => b.d - a.d);
+  const over = gaps[0], under = gaps[gaps.length - 1];
+  const overall = gaps.length > 1 && (over.d > 0.02 || under.d < -0.02) ? `<p class="overall"><b>Overall:</b> ${over.d > 0.02 ? `the money leans to ${esc(over.name)} (${ptsf(over.d)} more of the budget than of the plan)` : ""}${over.d > 0.02 && under.d < -0.02 ? ", while " : ""}${under.d < -0.02 ? `${esc(under.name)} gets less money than the plan gives it (${ptsf(under.d)})` : ""}.</p>` : "";
+  return overall + `<div class="db"><div class="db-row h"><div>${S.sub ? "Subpillar" : "Pillar"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
     <p class="note">${own ? `Budget years ${yrs}, programme lines only.` : `${B.length} of ${sts.length} countries in view have budget years that add up to their stated totals; each counted once.`} Budget lines carry no storm ${S.fw === "sdg" ? "or SDG tags, so this band stays on the RHDR pillars and" : "tags, so this band"} does not follow the storm filter.</p>`;
 }
 // a heat table: countries down, the framework's boughs across, each cell a share of the plan
@@ -335,7 +335,7 @@ function linesSvg(o) {
   [...new Set(xs)].sort().forEach((v, i, a) => { if (a.length <= 8 || i % Math.ceil(a.length / 8) === 0) g += `<text class="axl" x="${X(v)}" y="${H - 8}" text-anchor="middle">${o.xfmt ? o.xfmt(v) : v}</text>`; });
   const ends = [];
   o.series.forEach(s => { if (!s.pts.length) return; g += `<polyline fill="none" stroke="${s.col}" stroke-width="${s.bold ? 3 : 2}" ${s.dash ? 'stroke-dasharray="5 4"' : ""} points="${s.pts.map(p => X(p[0]).toFixed(1) + "," + Y(p[1]).toFixed(1)).join(" ")}"/>`
-    + s.pts.map(p => `<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="3.5" fill="${s.col}" data-tip="${esc(s.name)}, ${o.xfmt ? o.xfmt(p[0]) : p[0]}: ${pct(p[1])}${p[2] ? " · " + esc(p[2]) : ""}"/>`).join("");
+    + s.pts.map(p => `<circle class="${o.drill ? "drill" : ""}" cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="${o.drill ? 5 : 3.5}" fill="${s.col}" ${o.drill ? `data-drill="${s.k || ""}|${p[3] || p[0]}"` : ""} data-tip="${esc(s.name)}, ${o.xfmt ? o.xfmt(p[0]) : p[0]}: ${pct(p[1])}${p[2] ? " · " + esc(p[2]) : ""}${o.drill ? ". Click for its policies." : ""}"/>`).join("");
     const e = s.pts[s.pts.length - 1]; ends.push({ y: Y(e[1]), s }); });
   ends.sort((a, b) => a.y - b.y).forEach((e, i, a) => { if (i && e.y - a[i - 1].y < 13) e.y = a[i - 1].y + 13; g += `<text class="axt" x="${W - R + 8}" y="${e.y + 4}" fill="${e.s.col}" style="fill:${e.s.col}">${esc(e.s.name.length > 20 ? e.s.name.slice(0, 19) + "…" : e.s.name)}</text>`; });
   return `<div class="chart${o.W ? " wide" : ""}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || "Shares over time")}">${g}</svg></div>`;
@@ -461,6 +461,7 @@ let MOPEN = null;
 const MSETS = { inc: () => Object.entries(INC), hd: () => ["Very high", "High", "Medium", "Low"].map(x => [x, x]), src: () => SET.sources.map(s => [s.k, s.label]) };
 
 // ---------- one place for clicks ----------
+function goPolicies() { setTimeout(() => { const t = $(`#${S.tab === "country" ? "ct" : "rg"}-pol .ptools`) || $(`#${S.tab === "country" ? "ct" : "rg"}-polf`); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }, 40); }
 document.addEventListener("click", e => {
   const t = e.target, q = s => t.closest && t.closest(s);
   let m;
@@ -471,10 +472,14 @@ document.addEventListener("click", e => {
   if ((m = q("[data-star]"))) { const s = STARS[+m.dataset.star]; pop(`<span class="eyebrow">${esc(s.e || "Key message")}</span><h3>${esc(s.t)}</h3>${s.h}`); return; }
   if ((m = q("[data-find-lever]"))) { $("#pop").close(); S.tab = "regional"; S.region = "All"; S.lever = m.dataset.findLever; S.sel = null; S.storm = null; S.open.add("pol"); S.page = 0; redraw(); setTimeout(() => $("#rg-pol").scrollIntoView(), 50); return; }
   if ((m = q("[data-go]"))) { if ($("#pop").open) $("#pop").close(); openCountry(m.dataset.go, m.dataset.plan || null); return; }
+  if ((m = q("[data-region]"))) { S.region = m.dataset.region; S.storm = +m.dataset.rs; S.page = 0; redraw(); setTimeout(() => { const t = $("#rg-tg"); t && t.scrollIntoView({ behavior: "smooth", block: "center" }); }, 30); return; }
+  if ((m = q("[data-drill]"))) { const [k, x] = m.dataset.drill.split("|");
+    if (S.tab === "country") S.plan = x; else S.year = +x;
+    if (k) S.sel = { fw: S.fw, t: "g", k }; S.lever = null; S.page = 0; S.open.add("pol"); redraw(); goPolicies(); return; }
   if ((m = q("[data-storm]"))) { pickStorm(m.dataset.storm); return; }
   if ((m = q("[data-sel]"))) { pickSel(m.dataset.sel); return; }
   if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
-  if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; redraw(); return; }
+  if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; if (S.lever) S.open.add("pol"); redraw(); if (S.lever) goPolicies(); return; }
   if ((m = q("[data-sort]"))) { const k = m.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = 1; } S.page = 0; redraw(); return; }
   if ((m = q("[data-page]"))) { S.page += +m.dataset.page; redraw(); return; }
   if ((m = q("[data-csv]"))) { csv(POL[m.dataset.csv] || []); return; }

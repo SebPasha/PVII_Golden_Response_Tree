@@ -1,6 +1,6 @@
-// The platform page, part 2: the three tabs. Regional overview and Country explorer share one order (filters; headline
-// and three facts; risk or opportunity; the tree; orientation and urgency; plans and budgets; then Compare, Policies and
-// History one click away). Every band is drawn again from the one selection state whenever anything changes; only the
+// The platform page, part 2: the three tabs. Regional overview and Country explorer share one order (filters; risk or
+// opportunity; the tree; orientation and urgency; plans and budgets; then Compare, Policies and History one click away;
+// key messages as stars on the right). Every band is drawn again from the one selection state whenever anything changes; only the
 // plan-year filter leaves History alone.
 const YEARS = [2010, 2015, 2020, 2025];
 const selOn = () => S.storm != null || !!S.sel || !!S.q;
@@ -13,28 +13,6 @@ const topGroup = st => { const g = groupShares(st.comp); return Object.keys(g).s
 const INCCOL = { HIC: "var(--gov)", UMIC: "var(--people)", LMIC: "var(--economy)", LIC: "var(--g-people)" };
 const regCol = r => REGCOL[r] || (r === "Asia-Pacific" ? "var(--gold)" : r === "Comparators" ? "var(--storm)" : "var(--muted)");
 
-// ---------- headline and three facts: the strongest finding, then scale, difference and change ----------
-function factsFor(o) {   // own, ref, prev: lists of plan stats; refLabel, prevLabel, who: words for them
-  const A = mcomp(o.own), B = o.ref.length ? mcomp(o.ref) : {}, C = o.prev && o.prev.length ? mcomp(o.prev) : null;
-  const leaves = FW[S.fw].leaves.filter(l => !l.std);
-  let best = null; leaves.forEach(l => { const d = (A[l.k] || 0) - (B[l.k] || 0); if (!best || Math.abs(d) > Math.abs(best.d)) best = { k: l.k, d }; });
-  const top = leaves.reduce((a, l) => ((A[l.k] || 0) > (A[a.k] || 0) ? l : a), leaves[0]);
-  let head, facts;
-  if (selOn()) {
-    const a = matt(o.own), b = o.ref.length ? matt(o.ref) : null, c = C ? matt(o.prev) : null;
-    head = `${pct(a)} of ${o.who} answers ${selText()}`;
-    facts = [{ v: pct(a), l: "of the responses answer it", n: selText() },
-      { v: b == null ? "–" : ptsf(a - b), l: "against " + o.refLabel, n: b == null ? "" : pct(b) + " there" },
-      { v: c == null ? "–" : ptsf(a - c), l: "since " + o.prevLabel, n: c == null ? "no earlier plan" : pct(c) + " then" }];
-  } else {
-    head = `${cap(o.whoShort)} ${o.own.length === 1 ? "gives" : "give"} ${leafName(best.k)} ${ptsf(best.d)} against ${o.refLabel}`;
-    facts = [{ v: pct(A[top.k]), l: "on " + leafName(top.k), n: "the largest " + FW[S.fw].leaf },
-      { v: ptsf(best.d), l: leafName(best.k) + " against " + o.refLabel, n: `${pct(A[best.k])} against ${pct(B[best.k])}` },
-      { v: C ? ptsf((A[best.k] || 0) - (C[best.k] || 0)) : "–", l: leafName(best.k) + " since " + o.prevLabel, n: C ? pct(C[best.k]) + " then" : "no earlier plan" }];
-  }
-  return factsHtml({ eyebrow: o.eyebrow, head, sub: o.sub, facts });
-}
-
 // ---------- filter bars ----------
 function fbar(kind) {
   const f = [], sel = (id, label, opts, on) => `<label class="fl${on ? " on" : ""}"><span>${label}</span><select data-f="${id}">${opts}</select></label>`;
@@ -45,7 +23,7 @@ function fbar(kind) {
     const byR = {}; CTY.filter(c => c.plans.some(p => isNat(p) && natRows(p).length)).forEach(c => (byR[c.region] = byR[c.region] || []).push(c));
     f.push(sel("country", "Country", `<option value="">Pick a country</option>` + Object.entries(byR).map(([r, cs]) => `<optgroup label="${esc(r)}">${cs.map(c => `<option value="${c.slug}" ${S.c === c.slug ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</optgroup>`).join(""), !!S.c));
     if (S.c) { const c = SLUG[S.c], cur = curPlan(c);
-      f.push(sel("plan", "Plan", editions(c).slice().reverse().map(p => `<option value="${p.id}" ${cur && cur.id === p.id ? "selected" : ""}>${p.start}–${p.end} ${esc(p.title.length > 40 ? p.title.slice(0, 39) + "…" : p.title)}${LATEST(c) === p ? " (latest)" : ""}</option>`).join(""), !!S.plan));
+      f.push(sel("plan", "Plan year", editions(c).slice().reverse().map(p => `<option value="${p.id}" ${cur && cur.id === p.id ? "selected" : ""}>${p.start}–${p.end} ${esc(p.title.length > 40 ? p.title.slice(0, 39) + "…" : p.title)}${LATEST(c) === p ? " (latest)" : ""}</option>`).join(""), !!S.plan));
       f.push(sel("peers", "Compare with", Object.entries(PEERS).map(([k, v]) => `<option value="${k}" ${S.peers === k ? "selected" : ""}>${v}</option>`).join(""), S.peers !== "dev")); }
   }
   const allSrc = MSETS.src().map(o => o[0]);
@@ -68,54 +46,33 @@ function oakCard(x, i) {
   return `<${tag} ${x.go ? `type="button" data-go="${x.go}" data-plan="${x.plan || ""}"` : ""} class="oakc${x.me ? " me" : ""}"><b>${esc(x.label)}</b><svg data-mini="${i}" aria-hidden="true"></svg>
     <div class="stack">${FW[S.fw].groups.map(gr => `<i style="width:${100 * (g[gr.k] || 0) / tot}%;background:${gr.col}" title="${esc(gr.name)} ${pct((g[gr.k] || 0) / tot)}"></i>`).join("")}</div><small>${esc(x.sub)}</small></${tag}>`;
 }
-function groupLines(points, label) {   // points: [x, sts, note]; a line a group, and the selection's share when there is one
-  const series = FW[S.fw].groups.map(gr => ({ name: gr.name, col: gr.col, pts: points.filter(p => p[1].length).map(p => [p[0], groupShares(mcomp(p[1]))[gr.k] || 0, p[2]]) }));
-  if (selOn()) series.push({ name: selText(), col: "var(--gold)", bold: true, dash: true, pts: points.filter(p => p[1].length).map(p => [p[0], matt(p[1]), p[2]]) });
-  return linesSvg({ series, label });
+function groupLines(points, label) {   // points: [x, sts, note, plan id]; a line a group, and the selection's share when there is one
+  const series = FW[S.fw].groups.map(gr => ({ k: gr.k, name: gr.name, col: gr.col, pts: points.filter(p => p[1].length).map(p => [p[0], groupShares(mcomp(p[1]))[gr.k] || 0, p[2], p[3]]) }));
+  if (selOn()) series.push({ k: "", name: selText(), col: "var(--gold)", bold: true, dash: true, pts: points.filter(p => p[1].length).map(p => [p[0], matt(p[1]), p[2], p[3]]) });
+  return linesSvg({ series, label, drill: true });
 }
 
 // ---------- the compact table beside the tree: opens when a bough or a cloud is picked ----------
 function side(id, html) { const a = $("#" + id + "-side"), on = !!html; a.hidden = !on; $("#" + id + "-tg").classList.toggle("open", on); a.innerHTML = html || ""; }
 const sideHead = sub => `<button type="button" class="x" data-clear="pick" aria-label="Close">×</button><div><span class="eyebrow">${esc(S.storm != null && !S.sel ? "Storm" : S.sel ? FW[S.sel.fw].name + " " + (S.sel.t === "g" ? FW[S.sel.fw].group : FW[S.sel.fw].leaf) : "")}</span><h3>${esc(selText())}</h3><p class="muted">${sub}</p></div>`;
-const sideLevers = sts => { const r = leverRank(sts).slice(0, 5); return r.length ? `<span class="eyebrow">Levers used most</span><div class="lv">${r.map(a => `<button type="button" class="lev" data-lever="${a.k}" aria-pressed="${S.lever === a.k}"><span>${esc(LVR[a.k].lever)}</span><small>${a.n} ${a.n === 1 ? "country" : "countries"}</small></button>`).join("")}</div>` : ""; };
+const sideLevers = (sts, n = 6) => { const r = leverRank(sts).slice(0, n); if (!r.length) return "";
+  const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.n || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
+  return `<span class="eyebrow">Levers used most · click one for its policies</span><div class="lv">${r.map(a => { const w = who(a.k);
+    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}"><span>${esc(LVR[a.k].lever)}</span><small>${sts.length > 1 ? `${a.n} ${a.n === 1 ? "country" : "countries"}` : pct(w[0] ? w[0].v : 0)}</small>${sts.length > 1 ? `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4}` : ""}</em>` : ""}</button>`; }).join("")}</div>`; };
 function sideRegional(sts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
-  const L = live(sts).sort((a, b) => b.att - a.att), mx = Math.max(0.01, ...L.map(s => s.att)), top = L.slice(0, 10);
+  const top = live(sts).sort((a, b) => b.att - a.att);
   let fr = ""; if (S.storm != null) { const f = frameCount(sts, S.storm); if (f.N) fr = `<p>${f.risk} of ${f.N} plans name it as a risk; ${f.o} also see an opportunity.</p>`; }
-  return sideHead(`${pct(gmean(sts, s => s.att))} of the average plan`) + fr + `<span class="eyebrow">Share of each plan</span><table>${top.map(s => `<tr data-go="${s.c.slug}"><td>${esc(s.c.name)}</td><td class="num">${pct(s.att)}</td><td class="b"><span class="mbar" style="width:${100 * s.att / mx}%"></span></td></tr>`).join("")}</table>`
-    + (L.length > 10 ? `<p class="note">and ${L.length - 10} more; all are in Compare, below.</p>` : "") + sideLevers(sts);
+  return sideHead(`${pct(gmean(sts, s => s.att))} of the average plan · most in ${top.slice(0, 3).map(s => esc(s.c.name)).join(", ")}`) + fr + sideLevers(sts, 8);
 }
 function sideCountry(c, own, peers, psts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
   const rows = [own, ...live(psts)].sort((a, b) => b.att - a.att), mx = Math.max(0.01, ...rows.map(s => s.att));
   POL.side = own.M.slice(0, 6);
   let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? "also sees an opportunity in it" : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
-  return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr
+  return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr + sideLevers([own], 5)
     + `<span class="eyebrow">Against its peers</span><table>${rows.map(s => `<tr class="${s === own ? "me" : ""}" data-go="${s.c.slug}"${s.p !== LATEST(s.c) ? ` data-plan="${s.p.id}"` : ""}><td>${esc(s.c.name)}</td><td class="num">${pct(s.att)}</td><td class="b"><span class="mbar" style="width:${100 * s.att / mx}%"></span></td></tr>`).join("")}</table>`
-    + (POL.side.length ? `<span class="eyebrow">In the plan (${own.M.length})</span><table>${POL.side.map((r, i) => `<tr data-row="side:${i}"><td>${esc(r[1])}</td></tr>`).join("")}</table>` : "") + sideLevers([own]);
-}
-
-// ---------- timelines: plans as bars on a year axis ----------
-const TL0 = 2000, TL1 = 2040, tx = y => 100 * (Math.max(TL0, Math.min(TL1, y)) - TL0) / (TL1 - TL0);
-function tlAxis(nowLine) {
-  let h = ""; for (let y = TL0; y <= TL1; y += 5) h += `<span class="tk${y === TL1 ? " end" : ""}${(y - TL0) % 10 ? " o" : ""}" style="left:${tx(y)}%">${y}</span>`;
-  return `<div class="tl-r tl-ax"><div></div><div class="tr">${h}${nowLine != null ? `<i class="now" style="left:${tx(nowLine)}%"></i>` : ""}</div></div>`;
-}
-function lanes(ps) { const rows = []; ps.forEach(p => { let r = rows.find(r => r[r.length - 1].end < p.start); if (!r) rows.push(r = []); r.push(p); }); return rows; }
-const tlBar = (p, cls, tip, label, go, bg) => `<button type="button" class="tlb ${cls}" style="${bg ? "background:" + bg + ";" : ""}left:${tx(p.start)}%;width:${Math.max(0.9, tx(p.end + 1) - tx(p.start))}%" data-go="${go}" data-plan="${p.id}" data-tip="${esc(tip)}">${esc(label)}</button>`;
-function countryTimeline(c, cur) {
-  const nat = editions(c), sel = selOn(), lab = { sector: "Sector plans", unga: "UN General Assembly", budget: "Budget years" };
-  const natRowsHtml = lanes(nat).map((ln, i) => `<div class="tl-r"><div class="tl-l">${i ? "" : "National plans"}</div><div class="tr">${ln.map(p => { const st = stat(p);
-    return tlBar(p, (p === cur ? "me" : "") + (st.thin ? " thin" : ""), `${p.title}, ${p.start}–${p.end}: ${st.nat} responses${sel ? `; ${pct(st.att)} on ${selText()}` : ""}${p.doc_type === "vision" ? " (long-term vision)" : ""}`, `${p.start}–${String(p.end).slice(2)}${sel ? " · " + pct(st.att, 0) : ""}`, c.slug); }).join("")}</div></div>`).join("");
-  const other = ["sector", "unga", "budget"].map(t => { const ps = c.plans.filter(p => p.doc_type === t && (BYPLAN.get(p.i) || p.n)); if (!ps.length) return "";
-    return `<div class="tl-r"><div class="tl-l">${lab[t]}</div><div class="tr">${ps.map(p => `<i class="tld ${t}" style="left:${tx(p.start)}%;width:${Math.max(0.5, tx(p.end + 1) - tx(p.start))}%" data-tip="${esc(p.title)}, ${p.start}–${p.end}: ${p.n} entries"></i>`).join("")}</div></div>`; }).join("");
-  return `<div class="tl">${tlAxis(2026)}${natRowsHtml}${other}</div>`;
-}
-function regionalTimeline(sts) {
-  const L = [...sts].sort((a, b) => (a.c.region > b.c.region ? 1 : a.c.region < b.c.region ? -1 : a.c.name.localeCompare(b.c.name))), sel = selOn();
-  const mx = sel ? Math.max(0.01, ...L.map(s => s.att)) : 1;
-  return `<div class="tl">${tlAxis(S.year || null)}${L.map(s => `<div class="tl-r"><div class="tl-l"><button type="button" data-go="${s.c.slug}">${esc(s.c.name)}</button></div><div class="tr">${editions(s.c).map(p => { const q = stat(p), on = p === s.p;
-    return tlBar(p, (on ? "in" : "") + (q.thin ? " thin" : "") + (p.doc_type === "vision" ? " vis" : ""), `${s.c.name}: ${p.title}, ${p.start}–${p.end}${sel ? `; ${pct(q.att)} on ${selText()}` : ""}`, "", s.c.slug, sel ? mixTo("var(--gold)", q.att / mx) : ""); }).join("")}</div></div>`).join("")}</div>`;
+    + (POL.side.length ? `<span class="eyebrow">In the plan (${own.M.length})</span><table>${POL.side.map((r, i) => `<tr data-row="side:${i}"><td>${esc(r[1])}</td></tr>`).join("")}</table>` : "");
 }
 
 // ---------- Regional overview ----------
@@ -138,8 +95,8 @@ function renderRegional(el) {
   $("#rg-top").innerHTML = "";
   // risk or opportunity, a dot a sub-region (or income group inside a sub-region)
   const subs = S.region === "All" ? ["Asia-Pacific", "Comparators"] : P.subs[S.region];
-  const groups = subs ? subs.map(g => ({ name: g, sts: sts.filter(s => inRegion(s.c, g)), col: regCol(g) })) : Object.keys(INC).map(k => ({ name: INC[k], sts: sts.filter(s => s.c.inc === k), col: INCCOL[k] })).filter(g => g.sts.length);
-  $("#rg-fr").innerHTML = framingHtml(sts, groups, null, name) + `<div class="key">${groups.map(g => `<span><i style="background:${g.col}"></i>${esc(g.name)}</span>`).join("")}<span>Length: share of responses on the storm. Side and colour: plans that also see an opportunity minus plans that name it as a risk. Dots: the same by sub-group.</span></div>`;
+  const groups = subs ? subs.map(g => ({ name: g, sts: sts.filter(s => inRegion(s.c, g)), col: regCol(g), region: P.regions.includes(g) ? g : null })) : Object.keys(INC).map(k => ({ name: INC[k], sts: sts.filter(s => s.c.inc === k), col: INCCOL[k] })).filter(g => g.sts.length);
+  $("#rg-fr").innerHTML = framingHtml(sts, groups, null, name) + `<div class="key">${groups.map(g => `<span><i style="background:${g.col}"></i>${esc(g.name)}</span>`).join("")}<span>Length: share of responses on the storm. Side and colour: plans that also see an opportunity minus plans that name it as a risk. Dots: the same by sub-group; click one to filter the page to it.</span></div>`;
   // the tree
   $("#rg-th").textContent = selOn() ? "The tree: " + selText() : "The tree";
   $("#rg-tp").textContent = `${FW[S.fw].name} · foliage is the share of the average plan, each country counted once`;
@@ -157,13 +114,12 @@ function renderRegional(el) {
   const hs = YEARS.map(y => [y, regionalPool(y)]);
   if (S.same) { const keep = new Set(hs.map(h => new Set(h[1].map(s => s.c.slug))).reduce((a, b) => new Set([...a].filter(x => b.has(x))))); hs.forEach(h => (h[1] = h[1].filter(s => keep.has(s.c.slug)))); }
   const g0 = groupShares(mcomp(hs[0][1])), g1 = groupShares(mcomp(hs[3][1])), grow = FW[S.fw].groups.map(g => [g, (g1[g.k] || 0) - (g0[g.k] || 0)]).sort((a, b) => b[1] - a[1])[0];
-  fold("rg-his", "his", "History and timeline", hs[0][1].length && hs[3][1].length ? `${esc(grow[0].name)} grew most since 2010, ${ptsf(grow[1])}` : "Plans in force in 2010, 2015, 2020 and 2025", () => {
+  fold("rg-his", "his", "History", hs[0][1].length && hs[3][1].length ? `${esc(grow[0].name)} grew most since 2010, ${ptsf(grow[1])}` : "Plans in force in 2010, 2015, 2020 and 2025", () => {
     const list = hs.map(([y, s]) => ({ label: String(y), sts: live(s).length ? s : [], sub: `${live(s).length} countries` }));
     setTimeout(() => minis($("#rg-his"), list));
     return `<div class="sub"><div class="bh"><h3>The tree in plans in force each year</h3><div class="seg sm"><button type="button" data-set="same=false" aria-pressed="${!S.same}">All countries</button><button type="button" data-set="same=true" aria-pressed="${S.same}">Same countries each year</button></div></div>
       <div class="oaks">${list.map(oakCard).join("")}</div></div>
-      <div class="sub"><div class="bh"><h3>Share of the average plan</h3><p>The plan-year filter does not move this chart.</p></div>${groupLines(hs.map(([y, s]) => [y, s, live(s).length + " countries"]), "Shares by year")}</div>
-      <div class="sub"><div class="bh"><h3>Every country's national plans</h3><p>${selOn() ? "Darker: more of the plan on " + esc(selText()) + ". " : ""}Outlined: the plan read above. Click one to open it.</p></div>${regionalTimeline(sts)}</div>`;
+      <div class="sub"><div class="bh"><h3>Share of the average plan</h3><p>Click a point for the policies behind it. The plan-year filter does not move this chart.</p></div>${groupLines(hs.map(([y, s]) => [y, s, live(s).length + " countries"]), "Shares by year")}</div>`;
   });
   stars(regionalStars());
 }
@@ -232,8 +188,8 @@ function peersOf(c) {
 function renderCountry(el) {
   if (!el.dataset.built) {
     el.dataset.built = 1;
-    el.innerHTML = `<div class="fbar" id="ct-f"></div><div id="ct-pick"></div><div id="ct-body" class="wrap" style="padding-right:0"><div id="ct-top"></div>
-      <div class="band"><div class="bh"><h2>Timeline</h2><p id="ct-tlp">Every plan we read. Click a national plan to read it.</p></div><div id="ct-tl"></div></div>
+    el.innerHTML = `<div class="fbar" id="ct-f"></div><details class="fold" id="ct-pick"></details><div id="ct-body" class="wrap" style="padding-right:0">
+      <div class="band"><div class="bh"><h2>The tree, plan by plan</h2><p>Each national plan as it grew. Click one to read it.</p></div><div id="ct-tl"></div></div>
       <div class="band"><div class="bh"><h2>Risk or opportunity</h2><p id="ct-frp"></p></div><div id="ct-fr"></div></div>
       <div class="band"><div class="bh"><h2 id="ct-th">The tree</h2><p id="ct-tp"></p></div><div class="treegrid" id="ct-tg"><div class="treebox"><svg id="ct-tree" role="img" aria-label="The plan's tree"></svg></div><aside class="side" id="ct-side" hidden></aside></div><p class="note" id="ct-tn"></p>
         <div class="sub"><div class="bh"><h3>Plan by plan</h3><p id="ct-tbp"></p></div><div id="ct-tab"></div></div></div>
@@ -245,16 +201,16 @@ function renderCountry(el) {
   $("#ct-body").hidden = !p;
   if (!p) {   // no country is picked for the reader
     const byR = {}; CTY.filter(x => editions(x).length).forEach(x => (byR[x.region] = byR[x.region] || []).push(x));
-    $("#ct-pick").innerHTML = `<div class="band"><div class="bh"><h2>Pick a country</h2><p>${CTY.filter(x => editions(x).length).length} countries with a national plan</p></div>
-      ${Object.entries(byR).map(([r, cs]) => `<div class="sub"><span class="eyebrow">${esc(r)}</span><div class="peers">${cs.map(x => `<button type="button" class="peer" data-go="${x.slug}"><b>${esc(x.name)}</b><span>${esc(INC[x.inc] || "")}</span></button>`).join("")}</div></div>`).join("")}</div>`;
+    $("#ct-pick").hidden = false;
+    fold("ct-pick", "pick", "Pick a country", `Use the Country filter above, or browse all ${CTY.filter(x => editions(x).length).length} here`, () =>
+      Object.entries(byR).map(([r, cs]) => `<div class="sub"><span class="eyebrow">${esc(r)}</span><div class="peers">${cs.map(x => `<button type="button" class="peer" data-go="${x.slug}"><b>${esc(x.name)}</b><span>${esc(INC[x.inc] || "")}</span></button>`).join("")}</div></div>`).join(""));
     stars([]); return;
   }
-  $("#ct-pick").innerHTML = "";
+  $("#ct-pick").hidden = true;
   const own = stat(p), peers = peersOf(c), psts = peers.map(x => stat(x.p)), eds = editions(c), pi = eds.indexOf(p), prevP = pi > 0 ? eds[pi - 1] : null;
-  let sub = ""; if (S.storm != null) { const f = framing(own, S.storm); sub = f === "opp" ? `The plan also sees an opportunity in ${RISKS[S.storm].toLowerCase()}: ${oppText(own, S.storm)}` : f === "risk" ? `The plan names ${RISKS[S.storm].toLowerCase()} only as a risk.` : f === "none" ? `The plan does not name ${RISKS[S.storm].toLowerCase()}.` : ""; }
-  $("#ct-top").innerHTML = factsFor({ own: [own], ref: live(psts), refLabel: "its peers", prev: prevP ? [stat(prevP)] : [], prevLabel: prevP ? `the ${prevP.start}–${prevP.end} plan` : "the last plan",
-    who: c.name + "'s plan", whoShort: c.name, eyebrow: `${c.name} · ${p.title} · ${p.start}–${p.end}${own.thin ? " · thin plan" : ""}`, sub });
-  $("#ct-tl").innerHTML = countryTimeline(c, p);
+  const tl = eds.slice(-6).map(q => ({ label: `${q.start}–${q.end}`, sts: [stat(q)], sub: q.title.length > 34 ? q.title.slice(0, 33) + "…" : q.title, go: c.slug, plan: q.id, me: q === p }));
+  $("#ct-tl").innerHTML = `<div class="oaks">${tl.map(oakCard).join("")}</div>` + (eds.length > 6 ? `<p class="note">The last 6 of ${eds.length} national plans; all are in the Plan year filter.</p>` : "");
+  minis($("#ct-tl"), tl);
   // risk or opportunity: the plan's own reading, the peers' bars and the peers' and region's balance as dots
   const reg = pool(c.region, null).map(q => stat(q));
   $("#ct-frp").textContent = `${c.name}'s reading of each storm, against its peers.`;
@@ -277,12 +233,8 @@ function renderCountry(el) {
   fold("ct-cmp", "cmp", "Compare", `${peers.length} peers: ${esc(peers.slice(0, 4).map(x => x.c.name).join(", "))}${peers.length > 4 ? "…" : ""}${g0 ? ` · widest gap ${esc(g0.name)} ${ptsf(g0.d)}` : ""}`, () => countryCompare(c, own, peers, psts, gaps));
   const rank = leverRank([own]);
   fold("ct-polf", "pol", "Policies", `${own.M.length.toLocaleString()} responses${rank[0] ? " · most used lever: " + esc(LVR[rank[0].k].lever) : ""}`, () => `<div id="ct-pol">${policiesHtml([own], "ct")}</div>`);
-  fold("ct-his", "his", "History", `${eds.length} national plan${eds.length === 1 ? "" : "s"}, ${eds[0].start}–${eds[eds.length - 1].end}`, () => {
-    const list = eds.slice(-6).map(q => ({ label: `${q.start}–${q.end}`, sts: [stat(q)], sub: q.title.length > 34 ? q.title.slice(0, 33) + "…" : q.title, go: c.slug, plan: q.id, me: q === p }));
-    setTimeout(() => minis($("#ct-his"), list));
-    return `<div class="sub"><div class="bh"><h3>The tree, plan by plan</h3><p>Click one to read it.</p></div><div class="oaks">${list.map(oakCard).join("")}</div></div>
-      <div class="sub"><div class="bh"><h3>Share of each plan</h3></div>${groupLines(eds.map(q => [q.start, [stat(q)], q.title]), "Shares by plan")}</div>`;
-  });
+  fold("ct-his", "his", "History", `${eds.length} national plan${eds.length === 1 ? "" : "s"}, ${eds[0].start}–${eds[eds.length - 1].end}`, () =>
+    `<div class="sub"><div class="bh"><h3>Share of each plan</h3><p>Click a point for the policies behind it.</p></div>${groupLines(eds.map(q => [q.start, [stat(q)], q.title, q.id]), "Shares by plan")}</div>`);
   const K = D.kmsg[c.slug];
   stars(K && K.plan === p.id ? K.messages.map(m => ({ e: `${c.name} · key message`, t: m.title, h: `<p>${esc(m.sentence || "")}</p>${m.card ? `<p>${esc(m.card)}</p>` : ""}${m.gap ? `<p class="muted"><b>Gap.</b> ${esc(m.gap)}</p>` : ""}${(m.evidence || []).length ? `<ul>${m.evidence.slice(0, 5).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="note">Written by the model from this plan's responses; advantages are read from the plan, not from outside data.</p>` })) : []);
 }
