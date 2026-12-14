@@ -50,5 +50,5 @@ python3 regional.py "$OUT"
 echo "== 6f. country comparison over the whole database (case studies, strengths, peers; no model calls)"
 python3 compare.py "$OUT"
 echo "== 7. the page"
-python3 viewer.py "$OUT" "$OUT/page/index.html"
+python3 platform_page.py "$OUT" "$OUT/page/index.html"   # the platform page; it runs viewer.py for workbench.html
 echo "done: open $OUT/page/index.html (keep rows_*.js and detail/ beside it when you publish it)"
