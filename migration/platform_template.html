@@ -271,6 +271,19 @@ details.fold > summary h2 { display: inline }
 .card dl { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 3px 12px; margin: 0 } .card dt { color: var(--muted); font-size: 12px } .card dd { margin: 0 }
 .pager { display: flex; gap: 10px; align-items: center; justify-content: flex-end; font-size: 12.5px }
 
+/* timelines */
+.tl { display: grid; gap: 2px; font-size: 12px }
+.tl-r { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px; align-items: center; min-height: 22px }
+.tl-l { color: var(--muted); font: 500 10.5px var(--mono); letter-spacing: .05em; text-transform: uppercase; overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.tl-l button { border: 0; background: none; padding: 0; cursor: pointer; font: 500 12px var(--body); text-transform: none; letter-spacing: 0; color: var(--ink) } .tl-l button:hover { text-decoration: underline }
+.tr { position: relative; height: 20px; background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat }
+.tl-ax .tr { background: none; height: 16px } .tl-ax .tk { position: absolute; transform: translateX(-50%); font: 500 10.5px var(--mono); color: var(--muted) }
+.tl-ax .tk.end { transform: translateX(-100%) }
+.tlb.vis { top: 11px; height: 8px; padding: 0 } .tl-ax .now { position: absolute; top: 14px; height: 9999px; border-left: 1.5px dashed var(--gold); pointer-events: none; z-index: 1 }
+.tl { overflow: hidden }
+.tlb { position: absolute; top: 1px; height: 18px; border-radius: 4px; border: 1px solid var(--line); background: color-mix(in oklab, var(--gov) 30%, var(--surface)); font: 500 10.5px var(--mono); color: var(--ink); overflow: hidden; white-space: nowrap; padding: 0 5px; cursor: pointer; text-align: left }
+.tlb:hover { border-color: var(--gold) } .tlb.me { background: var(--gold); color: var(--bg); border-color: var(--gold) } .tlb.in { border: 2px solid var(--ink) } .tlb.thin { opacity: .5 }
+.tld { position: absolute; top: 6px; height: 8px; border-radius: 2px; opacity: .75 } .tld.sector { background: var(--people) } .tld.unga { background: var(--storm) } .tld.budget { background: var(--gold) }
 /* history */
 .oaks { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px }
 .oakc { display: grid; gap: 4px; text-align: center; border: 1px solid transparent; border-radius: 8px; padding: 4px; background: none; cursor: default }
