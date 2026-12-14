@@ -182,7 +182,8 @@ function framing(st, i) {
 }
 const oppText = (st, i) => { const K = D.kmsg[st.c.slug], o = K && K.plan === st.p.id && K.opp.find(x => x.m === RISKS[i]); return o ? o.o : ""; };
 function frameCount(sts, i) {   // N: plans read by step K; risk: those that name the storm; o: those that also see an opportunity in it
-  const L = live(sts).filter(s => framing(s, i)), N = L.length, o = L.filter(s => framing(s, i) === "opp").length, k = L.filter(s => framing(s, i) === "risk").length;
+  // step K read latest plans only: under a plan year the few plans that happen to be latest would stand for the year
+  const L = S.year && S.tab === "regional" ? [] : live(sts).filter(s => framing(s, i)), N = L.length, o = L.filter(s => framing(s, i) === "opp").length, k = L.filter(s => framing(s, i) === "risk").length;
   return { N, o, k, none: N - o - k, risk: L.filter(s => stat(s.p, NOF).stormN[i] > 0).length };
 }
 // the storms in the concept note's three clusters of risk; the nature and resource storms sit with the existential threats
@@ -215,34 +216,33 @@ function tree(svg, sts, o = {}) {
 }
 
 // ---------- shared visuals (each returns HTML; clicks are read from data- attributes, see the end of the file) ----------
-// risk or opportunity: a row a storm, grouped by the three clusters. Length: how much the plans talk about the storm (the
-// share of their responses that answer it, each country counted once), scaled to the most talked-about storm. Side and
-// colour: the net framing, the share of plans that also see an opportunity in it minus the share that name it as a risk
-// (step K reads latest plans only; other plan years show length alone, in grey). A dot a sub-group, read the same way.
+// risk or opportunity: a row a storm, grouped by the three clusters, with a risk bar to the left and an opportunity bar to
+// the right. Each bar is how much the plans talk about the storm (the share of their responses that answer it, each
+// country counted once) times the share of plans that read it that way, so a storm that is talked about a lot and mostly
+// as a risk has a long risk bar and a short opportunity bar. Step K reads latest plans only; other plan years show the
+// talk alone, in grey. A pair of dots a sub-group (hollow: risk, filled: opportunity); a click on one sets the region.
 const netOf = f => f.N ? (f.o - f.risk) / f.N : null;
 const sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
-function frBar(len, net, cls) {   // len: 0..1 of a half; net: -1..1 or null
-  if (net == null || Math.abs(net) < 0.05) return `<span class="mid ${cls || ""}" style="left:${50 - 25 * len}%;width:${50 * len}%"></span>`;
-  const t = Math.round(35 + 65 * Math.min(1, Math.abs(net) * 1.5));
-  return `<span class="${net < 0 ? "neg" : "pos"} ${cls || ""}" style="width:${50 * len}%;background:color-mix(in oklab, var(${net < 0 ? "--storm" : "--gold"}) ${t}%, var(--muted))"></span>`;
-}
 function framingHtml(sts, groups, own, what) {
   const attOf = (ss, i) => ss.length === 1 ? ss[0].storms[i] : gmean(ss, s => s.storms[i]) || 0;
-  const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined;
-    return { i, name: RISKS[i], ...f, att: own ? own.storms[i] : attOf(sts, i), net: own ? (ow === "risk" ? -1 : ow === "opp" ? 0 : null) : netOf(f), own: ow, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) }; };
+  const sides = (ss, i, f) => { const a = attOf(ss, i); return f.N ? [a * f.risk / f.N, a * f.o / f.N] : [a, null]; };
+  const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined, att = own ? own.storms[i] : attOf(sts, i);
+    const [rv, ov] = own ? (ow ? [ow === "none" ? 0 : att, ow === "opp" ? att : 0] : [att, null]) : sides(sts, i, f);
+    return { i, name: RISKS[i], ...f, att, rv, ov, net: own ? null : netOf(f), own: ow, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) }; };
   const all = RISKS.map((_, i) => row(i)), anyK = all.some(r => r.N || r.own);
-  const mx = Math.max(1e-9, ...all.map(r => r.att), ...groups.flatMap(g => g.sts.length ? RISKS.map((_, i) => attOf(g.sts, i)) : []));
-  const lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
-  const line = r => { const v = r.net;
-    const dots = groups.map(g => { const f = frameCount(g.sts, r.i), n = netOf(f), a = attOf(g.sts, r.i); if (!g.sts.length) return "";
-      const side = n == null ? 0 : n <= 0 ? -1 : 1;
-      return `<i class="dot${g.region ? " go" : ""}" style="left:${50 + side * 50 * Math.min(1, a / mx)}%;background:${g.col}" ${g.region ? `data-region="${esc(g.region)}" data-rs="${r.i}"` : ""} data-tip="${esc(g.name)}: ${pct(a)} of responses${f.N ? ` · ${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity (net ${sgn(n)})` : ""}${g.region ? ". Click to filter the page to it." : ""}"></i>`; }).join("");
+  const gv = groups.filter(g => g.sts.length).map(g => ({ g, v: RISKS.map((_, i) => { const f = frameCount(g.sts, i); return { f, sd: sides(g.sts, i, f) }; }) }));
+  const mx = Math.max(1e-9, ...all.flatMap(r => [r.rv, r.ov || 0]), ...gv.flatMap(x => x.v.flatMap(y => [y.sd[0], y.sd[1] || 0])));
+  const w = v => 50 * Math.min(1, v / mx), lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
+  const line = r => {
+    const dots = gv.map(({ g, v }) => { const { f, sd } = v[r.i], at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
+      return `<i class="dot hol${go}" style="left:${50 - w(sd[0])}%;border-color:${g.col}"${at} data-tip="${esc(g.name)}: ${pct(attOf(g.sts, r.i))} of responses${f.N ? `; ${f.risk} of ${f.N} plans name it as a risk` : ""}.${cl}"></i>`
+        + (sd[1] != null ? `<i class="dot${go}" style="left:${50 + w(sd[1])}%;background:${g.col}"${at} data-tip="${esc(g.name)}: ${f.o} of ${f.N} plans also see an opportunity in it.${cl}"></i>` : ""); }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-storm="${r.i}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
-      <div class="fr-bar">${frBar(r.att / mx, v)}${dots}</div>
-      <div class="fr-n" data-tip="${esc(tip)}"><b>${pct(r.att, 0)}</b>${r.N && !own ? ` · <b class="${v < -0.05 ? "nr" : v > 0.05 ? "no" : ""}">net ${sgn(v)}</b> · ${r.risk} risk · ${r.o} opp.` : ""}${r.press != null ? ` · ${pct(r.press, 0)} pressing` : ""}</div></button>`; };
-  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← net risk</span><span>length: how much plans talk about it</span><span>net opportunity →</span></div><div>${esc(what)}</div></div>`
+      <div class="fr-bar"><span class="neg${r.ov == null ? " grey" : ""}" style="width:${w(r.rv)}%"></span>${r.ov ? `<span class="pos" style="width:${w(r.ov)}%"></span>` : ""}${dots}</div>
+      <div class="fr-n" data-tip="${esc(tip)}"><b>${pct(r.att, 0)}</b>${r.N && !own ? ` · ${r.risk} risk · ${r.o} opp. · <b class="${r.net < -0.05 ? "nr" : r.net > 0.05 ? "no" : ""}">net ${sgn(r.net)}</b>` : ""}${r.press != null ? ` · ${pct(r.press, 0)} pressing` : ""}</div></button>`; };
+  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← risk</span><span>opportunity →</span></div><div>${esc(what)}: share of responses · plans · net</div></div>`
     + RGRP.map(([g, names]) => `<div class="fr-g">${esc(g)}</div>` + names.map(n => all[RISKS.indexOf(n)]).filter(Boolean).sort((a, b) => b.att - a.att).map(line).join("")).join("")
     + (anyK ? "" : `<p class="note">Risk or opportunity is read for each country's latest plan only, so ${S.year ? "plans in force in " + S.year : "this plan edition"} show how much they talk about each storm, in grey.</p>`) + `</div>`;
 }

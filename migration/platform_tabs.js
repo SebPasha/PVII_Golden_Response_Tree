@@ -96,7 +96,7 @@ function renderRegional(el) {
   // risk or opportunity, a dot a sub-region (or income group inside a sub-region)
   const subs = S.region === "All" ? ["Asia-Pacific", "Comparators"] : P.subs[S.region];
   const groups = subs ? subs.map(g => ({ name: g, sts: sts.filter(s => inRegion(s.c, g)), col: regCol(g), region: P.regions.includes(g) ? g : null })) : Object.keys(INC).map(k => ({ name: INC[k], sts: sts.filter(s => s.c.inc === k), col: INCCOL[k] })).filter(g => g.sts.length);
-  $("#rg-fr").innerHTML = framingHtml(sts, groups, null, name) + `<div class="key">${groups.map(g => `<span><i style="background:${g.col}"></i>${esc(g.name)}</span>`).join("")}<span>Length: share of responses on the storm. Side and colour: plans that also see an opportunity minus plans that name it as a risk. Dots: the same by sub-group; click one to filter the page to it.</span></div>`;
+  $("#rg-fr").innerHTML = framingHtml(sts, groups, null, name) + `<div class="key">${groups.map(g => `<span><i style="background:${g.col}"></i>${esc(g.name)}</span>`).join("")}<span>Each bar: how much plans talk about the storm × the share of plans that read it as a risk (left) or also as an opportunity (right). Dots: the same by sub-group (hollow risk, filled opportunity); click one to filter the page to it.</span></div>`;
   // the tree
   $("#rg-th").textContent = selOn() ? "The tree: " + selText() : "The tree";
   $("#rg-tp").textContent = `${FW[S.fw].name} · foliage is the share of the average plan, each country counted once`;
@@ -215,7 +215,7 @@ function renderCountry(el) {
   const reg = pool(c.region, null).map(q => stat(q));
   $("#ct-frp").textContent = `${c.name}'s reading of each storm, against its peers.`;
   $("#ct-fr").innerHTML = framingHtml(psts, [{ name: "Peers", sts: psts, col: "var(--gov)" }, { name: c.region, sts: reg, col: regCol(c.region) }], own, "peers")
-    + `<div class="key"><span><i style="background:var(--gov)"></i>Peers</span><span><i style="background:${regCol(c.region)}"></i>${esc(c.region)}</span><span>Bar: this plan. Length: share of its responses on the storm; left if it names it only as a risk, centred if it also sees an opportunity. Dots: the same for peers and region.</span></div>`;
+    + `<div class="key"><span><i style="background:var(--gov)"></i>Peers</span><span><i style="background:${regCol(c.region)}"></i>${esc(c.region)}</span><span>Bars: this plan's share of responses on the storm, on the risk side if it names it and on the opportunity side if it also sees one. Dots: the same for peers and region (hollow risk, filled opportunity).</span></div>`;
   $("#ct-th").textContent = selOn() ? "The tree: " + selText() : "The tree";
   $("#ct-tp").textContent = `${FW[S.fw].name} · foliage is the share of this plan's responses`;
   tree($("#ct-tree"), [own]);
