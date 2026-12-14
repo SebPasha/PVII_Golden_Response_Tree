@@ -104,7 +104,7 @@ header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center
 
 /* risk or opportunity: one row a storm, zero in the middle */
 .fr { display: grid; gap: 3px }
-.fr-row { display: grid; grid-template-columns: 250px minmax(0, 1fr) 190px; gap: 10px; align-items: center; padding: 2px 6px; border-radius: 6px; cursor: pointer; border: 0; background: none; text-align: left; width: 100% }
+.fr-row { display: grid; grid-template-columns: 250px minmax(0, 1fr) 225px; gap: 10px; align-items: center; padding: 2px 6px; border-radius: 6px; cursor: pointer; border: 0; background: none; text-align: left; width: 100% }
 .fr-row:hover { background: color-mix(in oklab, var(--gold-soft) 60%, transparent) }
 .fr-row.sel { background: var(--gold-soft) }
 .fr-row.off { opacity: .45 }
@@ -114,12 +114,27 @@ header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center
 .fr-bar { position: relative; height: 18px; background: linear-gradient(to right, transparent calc(50% - .5px), var(--muted) calc(50% - .5px), var(--muted) calc(50% + .5px), transparent calc(50% + .5px)) }
 .fr-bar .neg, .fr-bar .pos { position: absolute; top: 3px; height: 12px; border-radius: 2px }
 .fr-bar .neg { right: 50%; background: var(--storm) } .fr-bar .pos { left: 50%; background: var(--gold) }
+.fr-g { font: 500 10.5px var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding: 8px 6px 2px; border-top: 1px solid var(--line); margin-top: 4px }
+.fr-bar .dot.hol { background: var(--surface); border: 2px solid } 
 .fr-bar .dot { position: absolute; top: 4px; width: 10px; height: 10px; border-radius: 50%; margin-left: -5px; border: 2px solid var(--surface); box-sizing: content-box; margin-top: -2px }
 .fr-n { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.fr-ax { display: grid; grid-template-columns: 250px minmax(0, 1fr) 190px; gap: 10px; font: 500 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 6px }
+.fr-ax { display: grid; grid-template-columns: 250px minmax(0, 1fr) 225px; gap: 10px; font: 500 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 6px }
 .fr-ax div:nth-child(2) { display: flex; justify-content: space-between }
 
-/* the tree */
+/* the tree, and the compact table that opens beside it on a click */
+.treegrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start }
+.treegrid.open { grid-template-columns: minmax(0, 1.75fr) minmax(270px, 1fr) }
+.side { border-left: 1px solid var(--line); padding-left: 16px; display: grid; gap: 10px; position: sticky; top: 64px; font-size: 12.5px }
+.side .x { justify-self: end; border: 0; background: none; cursor: pointer; font-size: 18px; color: var(--muted); margin: -4px 0 -10px }
+.side h3 { font: 650 17px var(--display) }
+.side table { width: 100%; border-collapse: collapse }
+.side td { padding: 3px 4px; border-bottom: 1px solid var(--line); vertical-align: middle }
+.side td.num { text-align: right; white-space: nowrap; width: 48px }
+.side td.b { width: 34% }
+.side tr[data-go], .side tr[data-row] { cursor: pointer } .side tr[data-go]:hover, .side tr[data-row]:hover { background: var(--gold-soft) }
+.side tr.me td { font-weight: 600; color: var(--gold) }
+.mbar { display: block; height: 8px; border-radius: 2px; background: var(--gold) }
+.side .lv { display: grid; gap: 2px } .side .lv .lev { padding: 3px 4px }
 .treebox { position: relative }
 .treebox svg { width: 100%; height: auto; display: block; max-height: 86vh }
 .storm { cursor: pointer } .storm:focus { outline: none }
@@ -302,7 +317,8 @@ footer { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; g
 .tip { position: fixed; z-index: 60; background: var(--ink); color: var(--bg); padding: 5px 9px; border-radius: 6px; font-size: 12.5px; pointer-events: none; max-width: 300px }
 
 @media (max-width: 1000px) {
-  .top, .two, .cols, .pol { grid-template-columns: minmax(0, 1fr) }
+  .top, .two, .cols, .pol, .treegrid.open { grid-template-columns: minmax(0, 1fr) }
+  .side { position: static; border-left: 0; padding-left: 0 }
   .docs { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .fr-row, .fr-ax { grid-template-columns: 150px minmax(0, 1fr) 0 } .fr-n, .fr-ax div:last-child { display: none }
   .db-row { grid-template-columns: 140px minmax(0, 1fr) 70px }

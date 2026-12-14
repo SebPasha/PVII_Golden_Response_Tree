@@ -181,7 +181,15 @@ function framing(st, i) {
   return opp ? "opp" : named ? "risk" : "none";
 }
 const oppText = (st, i) => { const K = D.kmsg[st.c.slug], o = K && K.plan === st.p.id && K.opp.find(x => x.m === RISKS[i]); return o ? o.o : ""; };
-function frameCount(sts, i) { const fr = live(sts).map(s => framing(s, i)).filter(Boolean), N = fr.length; const o = fr.filter(x => x === "opp").length, k = fr.filter(x => x === "risk").length; return { N, o, k, none: N - o - k }; }
+function frameCount(sts, i) {   // N: plans read by step K; risk: those that name the storm; o: those that also see an opportunity in it
+  const L = live(sts).filter(s => framing(s, i)), N = L.length, o = L.filter(s => framing(s, i) === "opp").length, k = L.filter(s => framing(s, i) === "risk").length;
+  return { N, o, k, none: N - o - k, risk: L.filter(s => stat(s.p, NOF).stormN[i] > 0).length };
+}
+// the storms in the concept note's three clusters of risk; the nature and resource storms sit with the existential threats
+const RGRP = [["Existential threats", ["Climate Change", "Pandemics", "Biodiversity Loss", "Environmental Degradation and Pollution", "Resource and Energy Pressures"]],
+  ["Headwinds to growth and jobs", ["Shifts in Globalisation", "Technological Change", "Demographic Shifts"]], ["Governance risks", ["Democratic Backsliding", "Growing Populism", "Increased Polarisation"]]];
+// how urgently a plan describes the storm: the share of its re-scored responses on the storm read as pressing or crisis
+function pressing(st, i) { let n = 0, h = 0; for (const r of natRows(st.p)) if (r[17] != null && r[9].includes(i)) { n++; if (r[17] >= 1) h++; } return n >= 3 ? h / n : null; }
 
 // ---------- the tree ----------
 const BASE = {};
@@ -211,21 +219,23 @@ function factsHtml(o) {
   return `<div class="top"><div class="head"><span class="eyebrow">${esc(o.eyebrow)}</span><h2>${esc(o.head)}</h2>${o.sub ? `<p class="muted">${esc(o.sub)}</p>` : ""}</div>
     <div class="facts">${o.facts.map(f => `<div class="fact"><b class="num">${esc(f.v)}${f.u ? `<small>${esc(f.u)}</small>` : ""}</b><span>${esc(f.l)}</span>${f.n ? `<i>${esc(f.n)}</i>` : ""}</div>`).join("")}</div></div>`;
 }
-// risk or opportunity: a row a storm, zero in the middle. Left: plans that name it only as a risk. Right: plans that
-// also see an opportunity in it. A dot a sub-group at its net position. own: the country in the Country explorer.
+// risk or opportunity: a row a storm, grouped by the three clusters. Left: the share of plans that name it as a risk.
+// Right: the share that also see an opportunity in it. The two overlap: a plan can do both. A dot a sub-group on each side.
+// The last column says how urgently the plans describe it. own: the plan in the Country explorer.
 function framingHtml(sts, groups, own, what) {
-  const rows = RISKS.map((name, i) => ({ i, name, ...frameCount(sts, i), own: own ? framing(own, i) : undefined, share: own ? own.storms[i] : gmean(sts, s => s.storms[i]) || 0 }));
-  if (!rows.some(r => r.N) && !(own && rows.some(r => r.own)))
+  const row = i => ({ i, name: RISKS[i], ...frameCount(sts, i), own: own ? framing(own, i) : undefined, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) });
+  const all = RISKS.map((_, i) => row(i));
+  if (!all.some(r => r.N) && !(own && all.some(r => r.own)))
     return `<p class="note">Risk or opportunity is read for each country's latest plan only, so there is nothing to show for ${S.year ? "plans in force in " + S.year : "this plan edition"}.</p>`;
-  rows.sort((a, b) => (b.o + b.k) / (b.N || 1) - (a.o + a.k) / (a.N || 1) || b.share - a.share);
-  const lab = { opp: "opportunity", risk: "risk only", none: "not named" };
-  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← risk only</span><span>0</span><span>also an opportunity →</span></div><div>${esc(what)}</div></div>` + rows.map(r => {
-    const N = r.N || 1, dots = groups.map(g => { const f = frameCount(g.sts, r.i); return f.N ? `<i class="dot" style="left:${50 + 50 * (f.o - f.k) / f.N}%;background:${g.col}" data-tip="${esc(g.name)}: ${f.o} of ${f.N} see an opportunity, ${f.k} risk only"></i>` : ""; }).join("");
+  const lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
+  const line = r => { const N = r.N || 1;
+    const dots = groups.map(g => { const f = frameCount(g.sts, r.i); return f.N ? `<i class="dot hol" style="left:${50 - 50 * f.risk / f.N}%;border-color:${g.col}" data-tip="${esc(g.name)}: ${f.risk} of ${f.N} name it as a risk"></i><i class="dot" style="left:${50 + 50 * f.o / f.N}%;background:${g.col}" data-tip="${esc(g.name)}: ${f.o} of ${f.N} also see an opportunity"></i>` : ""; }).join("");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-storm="${r.i}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
-      <div class="fr-bar"><span class="neg" style="width:${50 * r.k / N}%"></span><span class="pos" style="width:${50 * r.o / N}%"></span>${dots}</div>
-      <div class="fr-n" ${r.N ? `data-tip="${r.o} see an opportunity, ${r.k} name it only as a risk, ${r.none} do not name it"` : ""}>${r.N ? `${r.o} opportunity · ${r.k} risk` : ""}</div></button>`;
-  }).join("") + `</div>`;
+      <div class="fr-bar"><span class="neg" style="width:${50 * r.risk / N}%"></span><span class="pos" style="width:${50 * r.o / N}%"></span>${dots}</div>
+      <div class="fr-n" ${r.N ? `data-tip="Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it. Pressing: share of its responses described as pressing or a crisis."` : ""}>${r.N ? `${r.risk} risk · ${r.o} opp.` : ""}${r.press != null ? ` · <b>${pct(r.press, 0)}</b> pressing` : ""}</div></button>`; };
+  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← named as a risk</span><span>0</span><span>also an opportunity →</span></div><div>${esc(what)}</div></div>`
+    + RGRP.map(([g, names]) => `<div class="fr-g">${esc(g)}</div>` + names.map(n => all[RISKS.indexOf(n)]).filter(Boolean).sort((a, b) => b.risk / (b.N || 1) - a.risk / (a.N || 1) || b.o - a.o).map(line).join("")).join("") + `</div>`;
 }
 // a dot strip: one dot a country on a fixed scale
 function stripHtml(o) {
@@ -425,7 +435,7 @@ $("#pop").addEventListener("click", e => { if (e.target === e.currentTarget || e
 // ---------- filter controls ----------
 const selChip = () => (S.storm != null ? `<span class="selchip">${esc(RISKS[S.storm])}<button type="button" data-storm="${S.storm}" aria-label="Clear the storm">×</button></span>` : "")
   + (S.sel ? `<span class="selchip">${esc(selName(S.sel))}${S.sel.fw !== S.fw ? ` <span class="muted">(${FW[S.sel.fw].name})</span>` : ""}<button type="button" data-clear="sel" aria-label="Clear the branch">×</button></span>` : "");
-const stormOpts = () => `<option value="">All storms</option>` + RISKS.map((r, i) => `<option value="${i}" ${S.storm === i ? "selected" : ""}>${esc(r)}</option>`).join("");
+const stormOpts = () => `<option value="">All storms</option>` + RGRP.map(([g, ns]) => `<optgroup label="${esc(g)}">${ns.map(r => { const i = RISKS.indexOf(r); return i < 0 ? "" : `<option value="${i}" ${S.storm === i ? "selected" : ""}>${esc(r)}</option>`; }).join("")}</optgroup>`).join("");
 const branchOpts = () => { const fw = FW[S.fw], cur = S.sel && S.sel.fw === S.fw ? S.sel.k : ""; return `<option value="">All of the tree</option>` + fw.groups.map(g =>
   `<option value="${g.k}" ${cur === g.k ? "selected" : ""}>${esc(g.name)} (all)</option>` + fw.leaves.filter(l => l.g === g.k).map(l => `<option value="${l.k}" ${cur === l.k ? "selected" : ""}>  ${esc(l.short || l.name)}</option>`).join("")).join(""); };
 function mselHtml(id, label, opts, set) {   // a dropdown of ticks with "Select all" first; null means everything
@@ -449,7 +459,7 @@ document.addEventListener("click", e => {
   if ((m = q("[data-go]"))) { if ($("#pop").open) $("#pop").close(); openCountry(m.dataset.go, m.dataset.plan || null); return; }
   if ((m = q("[data-storm]"))) { pickStorm(m.dataset.storm); return; }
   if ((m = q("[data-sel]"))) { pickSel(m.dataset.sel); return; }
-  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
+  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
   if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; redraw(); return; }
   if ((m = q("[data-sort]"))) { const k = m.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = 1; } S.page = 0; redraw(); return; }
   if ((m = q("[data-page]"))) { S.page += +m.dataset.page; redraw(); return; }
