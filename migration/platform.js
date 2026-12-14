@@ -219,30 +219,44 @@ function factsHtml(o) {
   return `<div class="top"><div class="head"><span class="eyebrow">${esc(o.eyebrow)}</span><h2>${esc(o.head)}</h2>${o.sub ? `<p class="muted">${esc(o.sub)}</p>` : ""}</div>
     <div class="facts">${o.facts.map(f => `<div class="fact"><b class="num">${esc(f.v)}${f.u ? `<small>${esc(f.u)}</small>` : ""}</b><span>${esc(f.l)}</span>${f.n ? `<i>${esc(f.n)}</i>` : ""}</div>`).join("")}</div></div>`;
 }
-// risk or opportunity: a row a storm, grouped by the three clusters. Left: the share of plans that name it as a risk.
-// Right: the share that also see an opportunity in it. The two overlap: a plan can do both. A dot a sub-group on each side.
-// The last column says how urgently the plans describe it. own: the plan in the Country explorer.
+// risk or opportunity: a row a storm, grouped by the three clusters. Length: how much the plans talk about the storm (the
+// share of their responses that answer it, each country counted once), scaled to the most talked-about storm. Side and
+// colour: the net framing, the share of plans that also see an opportunity in it minus the share that name it as a risk
+// (step K reads latest plans only; other plan years show length alone, in grey). A dot a sub-group, read the same way.
+const netOf = f => f.N ? (f.o - f.risk) / f.N : null;
+const sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+function frBar(len, net, cls) {   // len: 0..1 of a half; net: -1..1 or null
+  if (net == null || Math.abs(net) < 0.05) return `<span class="mid ${cls || ""}" style="left:${50 - 25 * len}%;width:${50 * len}%"></span>`;
+  const t = Math.round(35 + 65 * Math.min(1, Math.abs(net) * 1.5));
+  return `<span class="${net < 0 ? "neg" : "pos"} ${cls || ""}" style="width:${50 * len}%;background:color-mix(in oklab, var(${net < 0 ? "--storm" : "--gold"}) ${t}%, var(--muted))"></span>`;
+}
 function framingHtml(sts, groups, own, what) {
-  const row = i => ({ i, name: RISKS[i], ...frameCount(sts, i), own: own ? framing(own, i) : undefined, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) });
-  const all = RISKS.map((_, i) => row(i));
-  if (!all.some(r => r.N) && !(own && all.some(r => r.own)))
-    return `<p class="note">Risk or opportunity is read for each country's latest plan only, so there is nothing to show for ${S.year ? "plans in force in " + S.year : "this plan edition"}.</p>`;
+  const attOf = (ss, i) => ss.length === 1 ? ss[0].storms[i] : gmean(ss, s => s.storms[i]) || 0;
+  const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined;
+    return { i, name: RISKS[i], ...f, att: own ? own.storms[i] : attOf(sts, i), net: own ? (ow === "risk" ? -1 : ow === "opp" ? 0 : null) : netOf(f), own: ow, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) }; };
+  const all = RISKS.map((_, i) => row(i)), mx = Math.max(...all.map(r => r.att), 1e-9), anyK = all.some(r => r.N || r.own);
   const lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
-  const line = r => { const N = r.N || 1;
-    const dots = groups.map(g => { const f = frameCount(g.sts, r.i); return f.N ? `<i class="dot hol" style="left:${50 - 50 * f.risk / f.N}%;border-color:${g.col}" data-tip="${esc(g.name)}: ${f.risk} of ${f.N} name it as a risk"></i><i class="dot" style="left:${50 + 50 * f.o / f.N}%;background:${g.col}" data-tip="${esc(g.name)}: ${f.o} of ${f.N} also see an opportunity"></i>` : ""; }).join("");
+  const line = r => { const v = r.net;
+    const dots = groups.map(g => { const f = frameCount(g.sts, r.i), n = netOf(f), a = attOf(g.sts, r.i); if (!g.sts.length) return "";
+      const side = n == null ? 0 : n <= 0 ? -1 : 1;
+      return `<i class="dot" style="left:${50 + side * 50 * Math.min(1, a / mx)}%;background:${g.col}" data-tip="${esc(g.name)}: ${pct(a)} of responses${f.N ? ` · ${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity (net ${sgn(n)})` : ""}"></i>`; }).join("");
+    const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-storm="${r.i}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
-      <div class="fr-bar"><span class="neg" style="width:${50 * r.risk / N}%"></span><span class="pos" style="width:${50 * r.o / N}%"></span>${dots}</div>
-      <div class="fr-n" ${r.N ? `data-tip="Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it. Pressing: share of its responses described as pressing or a crisis."` : ""}>${r.N ? `${r.risk} risk · ${r.o} opp.` : ""}${r.press != null ? ` · <b>${pct(r.press, 0)}</b> pressing` : ""}</div></button>`; };
-  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← named as a risk</span><span>0</span><span>also an opportunity →</span></div><div>${esc(what)}</div></div>`
-    + RGRP.map(([g, names]) => `<div class="fr-g">${esc(g)}</div>` + names.map(n => all[RISKS.indexOf(n)]).filter(Boolean).sort((a, b) => b.risk / (b.N || 1) - a.risk / (a.N || 1) || b.o - a.o).map(line).join("")).join("") + `</div>`;
+      <div class="fr-bar">${frBar(r.att / mx, v)}${dots}</div>
+      <div class="fr-n" data-tip="${esc(tip)}"><b>${pct(r.att, 0)}</b>${r.N && !own ? ` · <b class="${v < -0.05 ? "nr" : v > 0.05 ? "no" : ""}">net ${sgn(v)}</b> · ${r.risk} risk · ${r.o} opp.` : ""}${r.press != null ? ` · ${pct(r.press, 0)} pressing` : ""}</div></button>`; };
+  return `<div class="fr"><div class="fr-ax"><div></div><div><span>← net risk</span><span>length: how much plans talk about it</span><span>net opportunity →</span></div><div>${esc(what)}</div></div>`
+    + RGRP.map(([g, names]) => `<div class="fr-g">${esc(g)}</div>` + names.map(n => all[RISKS.indexOf(n)]).filter(Boolean).sort((a, b) => b.att - a.att).map(line).join("")).join("")
+    + (anyK ? "" : `<p class="note">Risk or opportunity is read for each country's latest plan only, so ${S.year ? "plans in force in " + S.year : "this plan edition"} show how much they talk about each storm, in grey.</p>`) + `</div>`;
 }
 // a dot strip: one dot a country on a fixed scale
 function stripHtml(o) {
   const x = v => Math.max(0, Math.min(100, 100 * (v - o.lo) / (o.hi - o.lo))), bins = {};
   const dots = o.dots.filter(d => d.v != null).sort((a, b) => a.v - b.v).map(d => { const l = x(d.v), b = Math.round(l / 1.7), k = bins[b] = (bins[b] || 0) + 1;
     return `<button type="button" class="d ${d.cls || ""}" style="left:${l}%;bottom:${18 + k * 10}px" data-go="${d.slug}" data-tip="${esc(d.name)}: ${o.fmt(d.v)}${d.note ? " · " + esc(d.note) : ""}"></button>`; }).join("");
-  const marks = o.marks.filter(m => m.v != null).map(m => `<div class="mk ${m.cls || ""}${x(m.v) > 70 ? " l" : ""}" style="left:${x(m.v)}%"><span>${esc(m.label)} ${o.fmt(m.v)}</span></div>`).join("");
+  // two averages: the lower one labelled to the left of its line, the higher one to the right, so the labels never overlap
+  const ms = o.marks.filter(m => m.v != null), lo = ms.length === 2 ? (ms[0].v <= ms[1].v ? ms[0] : ms[1]) : null;
+  const marks = ms.map(m => { const left = lo ? m === lo : x(m.v) > 70; return `<div class="mk ${m.cls || ""}${left ? " l" : ""}" style="left:${x(m.v)}%"><span>${esc(m.label)} ${o.fmt(m.v)}</span></div>`; }).join("");
   return `<div class="strip"><div class="ax"></div>${o.ticks.map(([v, t]) => `<div class="tk" style="left:${x(v)}%">${esc(t)}</div>`).join("")}${marks}${dots}</div>`;
 }
 function indexStrips(sts, ref, me, peerSet) {   // sts: the dots; ref: what the bold marker averages, with its label
@@ -294,12 +308,12 @@ function heatHtml(sts, it, o = {}) {
 }
 // a scatter of countries
 function scatterSvg(o) {
-  const W = 620, H = 360, L = 52, R = 14, T = 12, B = 44, pts = o.pts.filter(p => p.x != null && p.y != null && (!o.logx || p.x > 0));
+  const W = o.W || 620, H = o.H || 360, L = 52, R = 14, T = 12, B = 44, pts = o.pts.filter(p => p.x != null && p.y != null && (!o.logx || p.x > 0));
   if (pts.length < 3) return `<p class="note">Too few countries have both values to draw this.</p>`;
   const fx = o.logx ? Math.log : v => v, xs = pts.map(p => fx(p.x)), x0 = Math.min(...xs), x1 = Math.max(...xs), y1 = Math.max(0.01, ...pts.map(p => p.y)) * 1.08;
   const X = v => L + (W - L - R) * (fx(v) - x0) / ((x1 - x0) || 1), Y = v => H - B - (H - T - B) * v / y1;
   let g = ""; for (let i = 0; i <= 4; i++) { const v = y1 * i / 4; g += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="axl" x="${L - 6}" y="${Y(v) + 3}" text-anchor="end">${o.fmty(v)}</text>`; }
-  for (let i = 0; i <= 4; i++) { const t = x0 + (x1 - x0) * i / 4, v = o.logx ? Math.exp(t) : t; g += `<text class="axl" x="${L + (W - L - R) * i / 4}" y="${H - B + 14}" text-anchor="middle">${o.fmtx(v)}</text>`; }
+  for (let i = 0; i <= 4; i++) { const t = x0 + (x1 - x0) * i / 4, v = o.logx ? Math.exp(t) : t; g += `<text class="axl" x="${L + (W - L - R) * i / 4}" y="${H - B + 17}" text-anchor="middle">${o.fmtx(v)}</text>`; }
   // a least-squares line, to show the direction only
   const n = pts.length, mx = mean(xs), my = mean(pts.map(p => p.y)), sxx = sum(xs.map(x => (x - mx) ** 2)), sxy = sum(pts.map((p, i) => (xs[i] - mx) * (p.y - my))), b = sxx ? sxy / sxx : 0;
   const syy = sum(pts.map(p => (p.y - my) ** 2)), rr = sxx && syy ? sxy / Math.sqrt(sxx * syy) : 0;
@@ -307,9 +321,9 @@ function scatterSvg(o) {
   g += `<line x1="${L}" x2="${W - R}" y1="${Y(yy(x0))}" y2="${Y(yy(x1))}" stroke="var(--muted)" stroke-dasharray="4 4"/>`;
   const lab = new Set([...pts].sort((a, b) => b.y - a.y).slice(0, 4).concat([...pts].sort((a, b) => fx(b.x) - fx(a.x)).slice(0, 2), [...pts].sort((a, b) => fx(a.x) - fx(b.x)).slice(0, 2), pts.filter(p => p.me)).map(p => p.slug));
   g += pts.map(p => `<circle class="pt" cx="${X(p.x).toFixed(1)}" cy="${Y(p.y).toFixed(1)}" r="${p.me ? 7 : 5}" fill="${p.col}" ${p.me ? 'stroke="var(--ink)" stroke-width="2"' : ""} opacity="${p.dim ? 0.35 : 1}" data-go="${p.slug}" data-tip="${esc(p.name)}: ${o.fmtx(p.x)}, ${o.fmty(p.y)}"/>`
-    + (lab.has(p.slug) ? `<text class="ptl" x="${(X(p.x) + 8).toFixed(1)}" y="${(Y(p.y) + 3).toFixed(1)}">${esc(p.name)}</text>` : "")).join("");
+    + (lab.has(p.slug) ? `<text class="ptl" x="${(X(p.x) + (X(p.x) > W - 120 ? -8 : 8)).toFixed(1)}" y="${(Y(p.y) + 3).toFixed(1)}"${X(p.x) > W - 120 ? ' text-anchor="end"' : ""}>${esc(p.name)}</text>` : "")).join("");
   g += `<text class="axt" x="${(L + W - R) / 2}" y="${H - 6}" text-anchor="middle">${esc(o.xl)}</text><text class="axt" x="12" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 12 ${(T + H - B) / 2})">${esc(o.yl)}</text>`;
-  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.xl)} against ${esc(o.yl)}">${g}</svg></div><p class="note">${esc(o.note || "")} The dashed line shows the direction only (r = ${rr.toFixed(2)}, ${n} countries); it is a description, not a cause.</p>`;
+  return `<div class="chart${o.W ? " wide" : ""}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.xl)} against ${esc(o.yl)}">${g}</svg></div><p class="note">${esc(o.note || "")} The dashed line shows the direction only (r = ${rr.toFixed(2)}, ${n} countries); it is a description, not a cause.</p>`;
 }
 // lines over time
 function linesSvg(o) {
@@ -324,7 +338,7 @@ function linesSvg(o) {
     + s.pts.map(p => `<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="3.5" fill="${s.col}" data-tip="${esc(s.name)}, ${o.xfmt ? o.xfmt(p[0]) : p[0]}: ${pct(p[1])}${p[2] ? " · " + esc(p[2]) : ""}"/>`).join("");
     const e = s.pts[s.pts.length - 1]; ends.push({ y: Y(e[1]), s }); });
   ends.sort((a, b) => a.y - b.y).forEach((e, i, a) => { if (i && e.y - a[i - 1].y < 13) e.y = a[i - 1].y + 13; g += `<text class="axt" x="${W - R + 8}" y="${e.y + 4}" fill="${e.s.col}" style="fill:${e.s.col}">${esc(e.s.name.length > 20 ? e.s.name.slice(0, 19) + "…" : e.s.name)}</text>`; });
-  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || "Shares over time")}">${g}</svg></div>`;
+  return `<div class="chart${o.W ? " wide" : ""}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || "Shares over time")}">${g}</svg></div>`;
 }
 // the world map, zoomed to the countries in view; layer buttons sit on the map
 const MAPZ = { k: null, box: null };
