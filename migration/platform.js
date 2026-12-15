@@ -72,6 +72,11 @@ const BL = new Map(); (SET.blinks || []).forEach(b => { const k = b[0] + "|" + b
 const ORI4 = ["", "inactive", "reactive", "proactive", "transformative"];
 const oriOf = r => r[16] ? ORI4[r[16]] : r[8] === "BAU" ? "business as usual" : r[8];
 
+// Inside another site's page (an iframe, or ?embed=1) the page drops its own title and tabs: the host's menu
+// switches tabs, and every change of view is posted to the host as the hash, so it can keep its address in step.
+const EMBED = self !== top || /[?&]embed=1\b/.test(location.search);
+if (EMBED) document.documentElement.classList.add("embed");
+
 // ---------- the selection: one state, read by every visual ----------
 const S = { tab: "regional", fw: "rhdr", region: "Asia-Pacific", inc: null, hd: null, src: new Set(["plans"]), storm: null, sel: null, year: null, q: "",
   c: null, plan: null, peers: "dev", custom: [], layer: "lead", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr" };
@@ -93,6 +98,7 @@ function writeHash() {
   if (S.storm != null) h.set("storm", S.storm); if (S.sel) h.set("sel", [S.sel.fw, S.sel.t, S.sel.k].join(".")); if (S.q) h.set("q", S.q);
   if (S.open.size) h.set("open", [...S.open].join(","));
   history.replaceState(null, "", "#" + h.toString());
+  if (EMBED && parent !== self) parent.postMessage({ goldenTree: location.hash }, "*");
 }
 const selName = s => !s ? "" : s.t === "g" ? GRP[s.fw][s.k].name : LEAF[s.fw][s.k].name;
 function pickSel(k, fw) {   // a bough, a group name, a heat column, a branch in the filter: the same key twice clears it
