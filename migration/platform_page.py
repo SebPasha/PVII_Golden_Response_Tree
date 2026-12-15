@@ -4,7 +4,7 @@
 
 It runs viewer.py first, on the same data, and keeps that five-tab page beside this one as workbench.html (the team's
 working page: Comparator, Timeline, country plants, the lever fan). Both pages read the same rows_*.js and detail/.
-The page is platform_template.html with platform.js, platform_tabs.js and oak.js (the oak and its sky) put in.
+The page is platform_template.html with platform.js, platform_charts.js, platform_tabs.js and oak.js (the oak and its sky) put in.
 No model calls. Plan: https://claude.ai/artifact/5w6wuDeW1UrivfCEHGTmho (14 December 2026).
 """
 import csv
@@ -120,7 +120,7 @@ data["plat"] = {
 
 html = open(os.path.join(HERE, "platform_template.html"), encoding="utf-8").read()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-for mark, fn in (("/*OAK*/", "oak.js"), ("/*PLATFORM_JS*/", "platform.js"), ("/*PLATFORM_TABS*/", "platform_tabs.js")):
+for mark, fn in (("/*OAK*/", "oak.js"), ("/*PLATFORM_JS*/", "platform.js"), ("/*PLATFORM_CHARTS*/", "platform_charts.js"), ("/*PLATFORM_TABS*/", "platform_tabs.js")):
     html = html.replace(mark, open(os.path.join(HERE, fn), encoding="utf-8").read())
 html = html.replace("/*PLATFORM_DATA*/null", blob)
 with open(OUT, "w", encoding="utf-8") as f:
