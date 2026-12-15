@@ -79,7 +79,7 @@ if (EMBED) document.documentElement.classList.add("embed");
 
 // ---------- the selection: one state, read by every visual ----------
 const S = { tab: "regional", fw: "rhdr", region: "Asia-Pacific", inc: null, hd: null, src: new Set(["plans"]), storm: null, sel: null, year: null, q: "",
-  c: null, plan: null, peers: "dev", custom: [], layer: "lead", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr" };
+  c: null, plan: null, peers: "dev", custom: [], layer: "lead", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr", doc: "all" };
 try { const f = localStorage.getItem("gt-fw"); if (f === "sdg" || f === "rhdr") S.fw = f; const t = localStorage.getItem("gt-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
@@ -87,12 +87,13 @@ function readHash() {
   if (h.get("c") && SLUG[h.get("c")]) S.c = h.get("c"); if (h.get("plan") && PID[h.get("plan")]) S.plan = h.get("plan");
   if (h.get("storm") != null && RISKS[+h.get("storm")]) S.storm = +h.get("storm"); if (h.get("year")) S.year = +h.get("year");
   if (h.get("sel")) { const [fw, t, k] = h.get("sel").split("."); if (FW[fw] && (LEAF[fw][k] || GRP[fw][k])) S.sel = { fw, t, k }; }
+  if (["ndp", "vision"].includes(h.get("doc"))) S.doc = h.get("doc");
   if (h.get("q")) S.q = h.get("q"); if (h.get("peers")) S.peers = h.get("peers"); if (h.get("custom")) S.custom = h.get("custom").split(",").filter(x => SLUG[x]);
   if (h.get("open")) S.open = new Set(h.get("open").split(","));
   if (h.get("inc")) S.inc = new Set(h.get("inc").split(",")); if (h.get("hd")) S.hd = new Set(h.get("hd").split(","));
 }
 function writeHash() {
-  const h = new URLSearchParams(); h.set("tab", S.tab); if (S.fw !== "rhdr") h.set("fw", S.fw);
+  const h = new URLSearchParams(); h.set("tab", S.tab); if (S.fw !== "rhdr") h.set("fw", S.fw); if (S.doc !== "all") h.set("doc", S.doc);
   if (S.tab === "regional") { h.set("region", S.region); if (S.year) h.set("year", S.year); if (S.inc) h.set("inc", [...S.inc].join(",")); if (S.hd) h.set("hd", [...S.hd].join(",")); }
   if (S.tab === "country" && S.c) { h.set("c", S.c); if (S.plan) h.set("plan", S.plan); if (S.peers !== "dev") h.set("peers", S.peers); if (S.peers === "custom" && S.custom.length) h.set("custom", S.custom.join(",")); }
   if (S.storm != null) h.set("storm", S.storm); if (S.sel) h.set("sel", [S.sel.fw, S.sel.t, S.sel.k].join(".")); if (S.q) h.set("q", S.q);
@@ -109,11 +110,16 @@ function pickStorm(i) { i = +i; S.storm = S.storm === i ? null : i; S.page = 0; 
 function openCountry(slug, plan) { S.tab = "country"; S.c = slug; S.plan = plan || null; S.page = 0; S.lever = null; redraw(); scrollTo(0, 0); }
 
 // ---------- which rows a country is read from ----------
-const LATEST = c => PID[P.latest[c.slug]] || null;
+// development plans (ndp) and long-term visions are both national strategies; the Documents filter can keep to one kind.
+// A country is read from its latest development plan, or from its vision when it has no development plan to read.
 const natRows = p => BYPLAN.get(p.i) || [];
+const docOK = p => S.doc === "all" || p.doc_type === S.doc;
+const LATEST = c => { const b = PID[P.latest[c.slug]] || null; if (!b || docOK(b)) return b;
+  const ps = c.plans.filter(p => isNat(p) && docOK(p) && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end), ok = ps.filter(p => natRows(p).length >= P.min_n);
+  return (ok.length ? ok : ps).pop() || null; };
 function planIn(c, year) {
-  const ps = c.plans.filter(p => isNat(p) && p.start <= year && year <= p.end && natRows(p).length)
-    .sort((a, b) => a.start - b.start || (a.doc_type === "ndp") - (b.doc_type === "ndp") || a.end - b.end);
+  let ps = c.plans.filter(p => isNat(p) && docOK(p) && p.start <= year && year <= p.end && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end);
+  const nd = ps.filter(p => p.doc_type === "ndp" && natRows(p).length >= P.min_n); if (nd.length) ps = nd;   // a development plan in force wins over a vision
   const ok = ps.filter(p => natRows(p).length >= P.min_n);
   return (ok.length ? ok : ps).pop() || null;
 }
@@ -254,8 +260,10 @@ function framingHtml(sts, groups, own, what) {
 }
 // a dot strip: one dot a country on a fixed scale
 function stripHtml(o) {
-  const x = v => Math.max(0, Math.min(100, 100 * (v - o.lo) / (o.hi - o.lo))), bins = {};
-  const dots = o.dots.filter(d => d.v != null).sort((a, b) => a.v - b.v).map(d => { const l = x(d.v), b = Math.round(l / 1.7), k = bins[b] = (bins[b] || 0) + 1;
+  // a dot plot: each dot takes the lowest row where it does not touch a dot already placed, so none hides another
+  const x = v => Math.max(0, Math.min(100, 100 * (v - o.lo) / (o.hi - o.lo))), rows = [];
+  const dots = o.dots.filter(d => d.v != null).sort((a, b) => a.v - b.v).map(d => { const l = x(d.v);
+    let k = 1; while ((rows[k] || []).some(p => Math.abs(p - l) < 1.9)) k++; (rows[k] = rows[k] || []).push(l);
     return `<button type="button" class="d ${d.cls || ""}" style="left:${l}%;bottom:${18 + k * 10}px" data-go="${d.slug}" data-tip="${esc(d.name)}: ${o.fmt(d.v)}${d.note ? " · " + esc(d.note) : ""}"></button>`; }).join("");
   // two averages: the lower one labelled to the left of its line, the higher one to the right, so the labels never overlap
   const ms = o.marks.filter(m => m.v != null), lo = ms.length === 2 ? (ms[0].v <= ms[1].v ? ms[0] : ms[1]) : null;
@@ -272,13 +280,14 @@ function indexStrips(sts, ref, me, peerSet) {   // sts: the dots; ref: what the 
   const note = S.year && S.tab === "regional" ? " The re-score covers latest plans only, so a plan year leaves these empty." : "";
   return `<div class="two"><div class="band"><div class="bh"><h2>Future orientation</h2><p>1 inactive · 2 reactive · 3 proactive · 4 transformative</p></div>
       ${stripHtml({ lo: 1.8, hi: 3.6, ticks: [[2, "2 reactive"], [2.5, "2.5"], [3, "3 proactive"], [3.5, "3.5"]], dots: dots(s => s.fot), marks: mk(s => s.fot), fmt: v => v.toFixed(2) })}
-      <p class="note">Mean over the responses in view, each read again from its passages. ${n} countries.${note}</p></div>
+      <p class="note">Mean over the responses in view, each read again from its passages. ${n} countries, one dot each.${note}</p></div>
     <div class="band"><div class="bh"><h2>Perception of urgency</h2><p>−1 no urgency · 0 routine · +1 crisis</p></div>
       ${stripHtml({ lo: -0.7, hi: 0.5, ticks: [[-0.5, "−0.5"], [-0.25, "−0.25"], [0, "0 routine"], [0.25, "+0.25"]], dots: dots(s => s.urg), marks: mk(s => s.urg), fmt: v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2) })}
-      <p class="note">How urgently each response describes the risk it answers. Hollow dots are thin plans or plans read from quotes only.</p></div></div>`;
+      <p class="note">How urgently each response describes the risk it answers. ${sts.filter(s => s.urg != null).length} countries, one dot each; hollow dots are thin plans or plans read from quotes only.</p></div></div>`;
 }
 // plans against budgets: share of the plan's responses and share of the budget's money, a pillar a row
 function budgetHtml(sts, own) {
+  if (S.fw === "sdg") return budgetSdg(sts, own);
   const B = sts.filter(s => P.budget[s.c.slug] && S.src.has("plans")), bud = own ? P.budget[own.c.slug] : null;
   if (own ? !bud : !B.length) return `<p class="note">${own ? esc(own.c.name) + " has no budget years that add up to their stated totals inside this plan's period, so plan and budget cannot be set side by side yet." : "No country in view has comparable budget years."}</p>`;
   const rows = S.sub ? FW.rhdr.leaves.map(l => ({ k: l.k, name: l.name, col: leafCol("rhdr", l.k), key: l.std ? cap(l.name) : l.name, sub: true })) : FW.rhdr.groups.map(g => ({ k: g.k, name: g.name, col: g.col, key: g.name }));
@@ -295,9 +304,30 @@ function budgetHtml(sts, own) {
   const yrs = own ? bud.years.join(", ") : "";
   const gaps = rows.map(r => { const v = slugs.map(s => val(s, r)).filter(x => x[0] != null && x[1] != null); return v.length ? { name: r.name, d: mean(v.map(x => x[1])) - mean(v.map(x => x[0])) } : null; }).filter(Boolean).sort((a, b) => b.d - a.d);
   const over = gaps[0], under = gaps[gaps.length - 1];
-  const overall = gaps.length > 1 && (over.d > 0.02 || under.d < -0.02) ? `<p class="overall"><b>Overall:</b> ${over.d > 0.02 ? `the money leans to ${esc(over.name)} (${ptsf(over.d)} more of the budget than of the plan)` : ""}${over.d > 0.02 && under.d < -0.02 ? ", while " : ""}${under.d < -0.02 ? `${esc(under.name)} gets less money than the plan gives it (${ptsf(under.d)})` : ""}.</p>` : "";
+  // the plan side is a pillar's share of the plan's responses (its attention), the budget side its share of the money
+  const overall = gaps.length > 1 && (over.d > 0.02 || under.d < -0.02) ? `<p class="overall"><b>Overall:</b> ${over.d > 0.02 ? `${esc(over.name)} takes a bigger share of the budget's money than of the plan's responses (${ptsf(over.d)})` : ""}${over.d > 0.02 && under.d < -0.02 ? "; " : ""}${under.d < -0.02 ? `${esc(under.name)} takes a smaller share of the money than of the plan's responses (${ptsf(under.d)})` : ""}. Plans carry no money: this compares where a plan puts its attention with where the budget puts its money.</p>` : "";
   return overall + `<div class="db"><div class="db-row h"><div>${S.sub ? "Subpillar" : "Pillar"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
     <p class="note">${own ? `Budget years ${yrs}, programme lines only.` : `${B.length} of ${sts.length} countries in view have budget years that add up to their stated totals; each counted once.`} Budget lines carry no storm ${S.fw === "sdg" ? "or SDG tags, so this band stays on the RHDR pillars and" : "tags, so this band"} does not follow the storm filter.</p>`;
+}
+// the same band on the SDG: budget lines carry no SDG tags, so a line on a framework family takes the goal mix of the
+// national responses on that family (platform_page.py); lines on general branches are left out of this reading
+function budgetSdg(sts, own) {
+  const ok = s => P.budget[s.c.slug] && P.budget[s.c.slug].sdg && S.src.has("plans"), B = own ? (ok(own) ? [own] : []) : sts.filter(ok);
+  if (!B.length) return `<p class="note">${own ? esc(own.c.name) + " has no budget years that add up to their stated totals inside this plan's period, so plan and budget cannot be set side by side yet." : "No country in view has comparable budget years."}</p>`;
+  const fw = FW.sdg, rows = S.sub ? fw.leaves.map(l => ({ ks: [l.k], name: l.short, col: leafCol("sdg", l.k) })) : fw.groups.map(g => ({ ks: fw.leaves.filter(l => l.g === g.k).map(l => l.k), name: g.name + " (" + g.sub + ")", col: g.col }));
+  // the plan side: the plan's responses by goal, as read here (no storm or branch applied), so the two sides share one basis
+  const planSh = B.map(s => { const st = stat(LATEST(s.c) || s.p, NOF), tot = sum(fw.leaves.map(l => st.comp[l.k] || 0)) || 1; return k => (st.comp[k] || 0) / tot; });
+  const vals = r => B.map((s, i) => [sum(r.ks.map(planSh[i])), sum(r.ks.map(k => P.budget[s.c.slug].sdg[k] || 0))]);
+  const cov = mean(B.map(s => P.budget[s.c.slug].sdg_cov)), mx = S.sub ? 0.4 : 0.7;
+  const gaps = rows.map(r => { const v = vals(r); return { r, a: mean(v.map(x => x[0])), b: mean(v.map(x => x[1])) }; }).filter(x => x.a > 0.005 || x.b > 0.005);
+  const body = gaps.map(({ r, a, b }) => { const l = x => Math.min(100, 100 * x / mx);
+    return `<div class="db-row"><div class="db-l"><i style="background:${r.col}"></i><span>${esc(r.name)}</span></div>
+      <div class="db-t"><span class="ln" style="left:${l(Math.min(a, b))}%;width:${Math.abs(l(a) - l(b))}%"></span><span class="a" style="left:${l(a)}%;border-color:${r.col}" data-tip="Plan: ${pct(a)} of responses"></span><span class="b" style="left:${l(b)}%;background:${r.col}" data-tip="Budget: ${pct(b)} of the money read"></span></div>
+      <div class="db-g ${b - a >= 0 ? "up" : "dn"}">${ptsf(b - a)}</div></div>`; }).join("");
+  const srt = gaps.map(x => ({ name: x.r.name, d: x.b - x.a })).sort((a, b) => b.d - a.d), over = srt[0], under = srt[srt.length - 1];
+  const overall = srt.length > 1 && (over.d > 0.02 || under.d < -0.02) ? `<p class="overall"><b>Overall:</b> ${over.d > 0.02 ? `${esc(over.name)} takes a bigger share of the budget's money than of the plan's responses (${ptsf(over.d)})` : ""}${over.d > 0.02 && under.d < -0.02 ? "; " : ""}${under.d < -0.02 ? `${esc(under.name)} takes a smaller share of the money than of the plan's responses (${ptsf(under.d)})` : ""}. Plans carry no money: this compares where a plan puts its attention with where the budget puts its money.</p>` : "";
+  return overall + `<div class="db"><div class="db-row h"><div>${S.sub ? "Goal" : "SDG group"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
+    <p class="note">${own ? `Budget years ${P.budget[own.c.slug].years.join(", ")}, programme lines only.` : `${B.length} of ${sts.length} countries in view have budget years that add up to their stated totals; each counted once.`} Budget lines carry no SDG tags: a line placed on a framework family takes the goal mix of the plan responses on that family, and lines on general branches are left out, so this reads ${pct(cov, 0)} of the money${own ? "" : " on average"}. It does not follow the storm filter.</p>`;
 }
 // a heat table: countries down, the framework's boughs across, each cell a share of the plan
 function heatHtml(sts, it, o = {}) {
@@ -390,15 +420,18 @@ function policiesHtml(sts, id, o = {}) {
   POL[id] = rows;
   const per = 12, pages = Math.max(1, Math.ceil(rows.length / per)); S.page = Math.min(S.page, pages - 1);
   const th = (k, t) => `<th data-sort="${k}">${t}${S.sort === k ? (S.dir > 0 ? " ↑" : " ↓") : ""}</th>`;
-  const byG = {}; rank.slice(0, 40).forEach(a => { const g = G[F[LVR[a.k].family_id].group_id]; (byG[g.group_id] = byG[g.group_id] || { g, sh: 0, a: [] }).a.push(a); byG[g.group_id].sh += a.sh; });
-  const list = Object.values(byG).sort((a, b) => b.sh - a.sh).map(x => `<h4>${esc(x.g.group)}</h4>` + x.a.map(a =>
+  // on the RHDR by framework family; on the SDG by the goal most of a lever's responses name
+  const byG = {}; rank.slice(0, 40).forEach(a => { let k, name;
+    if (S.fw === "sdg") { const w = leverWhere(a.k); if (!w) return; k = w[1]; name = LEAF.sdg[k].short; } else { const g = G[F[LVR[a.k].family_id].group_id]; k = g.group_id; name = g.group; }
+    (byG[k] = byG[k] || { name, sh: 0, a: [] }).a.push(a); byG[k].sh += a.sh; });
+  const list = Object.values(byG).sort((a, b) => b.sh - a.sh).map(x => `<h4>${esc(x.name)}</h4>` + x.a.map(a =>
     `<button type="button" class="lev" data-lever="${a.k}" aria-pressed="${lev === a.k}" data-tip="${esc(LVR[a.k].lever_full || LVR[a.k].lever)}"><span>${esc(LVR[a.k].lever)}</span><small>${pct(a.sh)} · ${a.n} ${a.n === 1 ? "country" : "countries"}</small></button>`).join("")).join("");
-  return `<div class="pol"><div class="sub"><div class="bh"><h3>Levers used most</h3></div><p class="note">By framework family. Share of a plan's responses, each country counted once.</p><div class="levlist">${list || `<p class="note">No response in the selection sits on a lever.</p>`}</div></div>
+  return `<div class="pol"><div class="sub"><div class="bh"><h3>Levers used most</h3></div><p class="note">${S.fw === "sdg" ? "By the goal most of a lever's responses name" : "By framework family"}. Share of a plan's responses, each country counted once.</p><div class="levlist">${list || `<p class="note">No response in the selection sits on a lever.</p>`}</div></div>
     <div class="sub"><div class="ptools"><span><b class="num">${rows.length.toLocaleString()}</b> responses${lev ? ` on <span class="selchip">${esc(LVR[lev].lever)}<button type="button" data-lever="${lev}" aria-label="Clear the lever">×</button></span>` : ""}</span>
       <button type="button" class="btn" data-csv="${id}">Download as CSV</button></div>
     <table class="ptab"><thead><tr>${th("n", "Response")}${th("c", "Country · plan")}${th("l", "Lever")}<th>Storms</th>${th("o", "Orientation")}${th("e", "Evidence")}</tr></thead><tbody>
     ${rows.slice(S.page * per, S.page * per + per).map((r, i) => { const p = PLN[r[0]]; return `<tr class="r" data-row="${id}:${S.page * per + i}"><td><b>${esc(r[1])}</b></td><td>${esc(CTY[p.c].name)}<br><span class="muted small">${esc(p.doc_type === "ndp" || p.doc_type === "vision" ? "" : SRC_LABEL[r.src] + " · ")}${p.start}–${p.end}</span></td>
-      <td>${esc(LVR[r[5]] ? LVR[r[5]].lever : F[r[4]] ? F[r[4]].family + " (family)" : r.rl && HNAME[r.rl] ? LEAF.rhdr[r.rl].name : "not placed")}</td><td>${r[9].map(i => `<span class="chip st">${esc(RISKS[i])}</span>`).join("")}</td><td>${esc(oriOf(r))}</td><td>${evidenceChips(r)}</td></tr>`; }).join("")}
+      <td>${esc(LVR[r[5]] ? LVR[r[5]].lever : F[r[4]] ? F[r[4]].family + " (family)" : r.rl && HNAME[r.rl] ? LEAF.rhdr[r.rl].name : "not placed")}${S.fw === "sdg" ? `<br><span class="muted small">${r.gl.length ? "SDG " + [...r.gl].sort((a, b) => a - b).join(", ") : "no SDG named"}</span>` : ""}</td><td>${r[9].map(i => `<span class="chip st">${esc(RISKS[i])}</span>`).join("")}</td><td>${esc(oriOf(r))}</td><td>${evidenceChips(r)}</td></tr>`; }).join("")}
     </tbody></table>
     <div class="pager"><button type="button" class="btn" data-page="-1" ${S.page ? "" : "disabled"}>‹</button><span class="num">${S.page + 1} of ${pages}</span><button type="button" class="btn" data-page="1" ${S.page < pages - 1 ? "" : "disabled"}>›</button></div></div></div>`;
 }
@@ -484,7 +517,7 @@ document.addEventListener("click", e => {
     if (k) S.sel = { fw: S.fw, t: "g", k }; S.lever = null; S.page = 0; S.open.add("pol"); redraw(); goPolicies(); return; }
   if ((m = q("[data-storm]"))) { pickStorm(m.dataset.storm); return; }
   if ((m = q("[data-sel]"))) { pickSel(m.dataset.sel); return; }
-  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
+  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; S.doc = "all"; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
   if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; if (S.lever) S.open.add("pol"); redraw(); if (S.lever) goPolicies(); return; }
   if ((m = q("[data-sort]"))) { const k = m.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = 1; } S.page = 0; redraw(); return; }
   if ((m = q("[data-page]"))) { S.page += +m.dataset.page; redraw(); return; }
@@ -504,6 +537,7 @@ document.addEventListener("change", e => {
   else if (t.dataset.f === "branch") { if (t.value) { S.sel = { fw: S.fw, t: GRP[S.fw][t.value] ? "g" : "l", k: t.value }; } else S.sel = null; S.lever = null; S.page = 0; redraw(); }
   else if (t.dataset.f === "region") { S.region = t.value; redraw(); }
   else if (t.dataset.f === "year") { S.year = t.value ? +t.value : null; redraw(); }
+  else if (t.dataset.f === "doc") { S.doc = t.value; S.plan = null; S.page = 0; redraw(); }
   else if (t.dataset.f === "country") { S.c = t.value || null; S.plan = null; S.page = 0; S.lever = null; redraw(); }
   else if (t.dataset.f === "plan") { S.plan = t.value || null; S.page = 0; redraw(); }
   else if (t.dataset.f === "peers") { S.peers = t.value; redraw(); }

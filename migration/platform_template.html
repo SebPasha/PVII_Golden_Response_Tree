@@ -136,6 +136,12 @@ html.embed .brand, html.embed .tabs { display: none } html.embed header { grid-t
 .side tr.me td { font-weight: 600; color: var(--gold) }
 .mbar { display: block; height: 8px; border-radius: 2px; background: var(--gold) }
 .side .lv { display: grid; gap: 2px } .side .lv .lev { padding: 3px 4px }
+.lvg { display: grid; gap: 4px } .lvg details > summary { list-style: none; cursor: pointer; display: flex; gap: 8px; align-items: baseline; padding: 4px 4px; border-radius: 6px }
+.lvg details > summary::-webkit-details-marker { display: none } .lvg details > summary:hover { background: var(--gold-soft) }
+.lvg details > summary::before { content: "+"; font: 600 13px var(--mono); color: var(--gold); width: 10px; flex: none } .lvg details[open] > summary::before { content: "–" }
+.lvg summary small { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap }
+.lvg .lp > summary i { width: 9px; height: 9px; border-radius: 2px; flex: none; align-self: center } .lvg .lp > summary b { font-weight: 600 }
+.lvg .ls { margin-left: 14px } .lvg .ls > summary { font-weight: 500 } .lvg .ls .lv { margin-left: 14px }
 .treebox { position: relative }
 .treebox svg { width: 100%; height: auto; display: block; max-height: 86vh }
 .storm { cursor: pointer } .storm:focus { outline: none }
@@ -276,7 +282,7 @@ details.fold > summary h2 { display: inline }
 .lev2 { grid-template-columns: minmax(0, 1fr) auto } .lev2 em { grid-column: 1 / -1; font-style: normal; font-size: 11.5px; color: var(--muted); font-weight: 400 }
 .fr-bar .dot.go { cursor: pointer; z-index: 2 } .fr-bar .dot.go:hover { outline: 2px solid var(--ink); outline-offset: 1px }
 circle.drill { cursor: pointer } circle.drill:hover { stroke: var(--ink); stroke-width: 2 }
-.overall { font-size: 13.5px; margin-bottom: 4px } #ct-tl .oaks { grid-template-columns: repeat(auto-fill, minmax(170px, 230px)) }
+.overall { font-size: 13.5px; margin-bottom: 4px } .oakc .psh { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 10px; font-size: 12px } .oakc .psh b { font-variant-numeric: tabular-nums } .oakc .psh em { font-style: normal; font-size: 10.5px; margin-left: 2px } .oakc .psh em.up { color: var(--people) } .oakc .psh em.dn { color: var(--economy) } #ct-tl .oaks { grid-template-columns: repeat(auto-fill, minmax(210px, 260px)) }
 /* timelines */
 .tl { display: grid; gap: 2px; font-size: 12px }
 .tl-r { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px; align-items: center; min-height: 22px }

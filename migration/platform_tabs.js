@@ -23,15 +23,17 @@ function fbar(kind) {
     const byR = {}; CTY.filter(c => c.plans.some(p => isNat(p) && natRows(p).length)).forEach(c => (byR[c.region] = byR[c.region] || []).push(c));
     f.push(sel("country", "Country", `<option value="">Pick a country</option>` + Object.entries(byR).map(([r, cs]) => `<optgroup label="${esc(r)}">${cs.map(c => `<option value="${c.slug}" ${S.c === c.slug ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</optgroup>`).join(""), !!S.c));
     if (S.c) { const c = SLUG[S.c], cur = curPlan(c);
-      f.push(sel("plan", "Plan year", editions(c).slice().reverse().map(p => `<option value="${p.id}" ${cur && cur.id === p.id ? "selected" : ""}>${p.start}–${p.end} ${esc(p.title.length > 40 ? p.title.slice(0, 39) + "…" : p.title)}${LATEST(c) === p ? " (latest)" : ""}</option>`).join(""), !!S.plan));
+      const opt = p => `<option value="${p.id}" ${cur && cur.id === p.id ? "selected" : ""}>${p.start}–${p.end} ${esc(p.title.length > 40 ? p.title.slice(0, 39) + "…" : p.title)}${LATEST(c) === p ? " (latest)" : ""}</option>`, eds = editions(c).slice().reverse();
+      f.push(sel("plan", "Plan year", [["ndp", "Development plans"], ["vision", "Long-term visions"]].map(([k, t]) => { const xs = eds.filter(p => p.doc_type === k); return xs.length ? `<optgroup label="${t}">${xs.map(opt).join("")}</optgroup>` : ""; }).join(""), !!S.plan));
       f.push(sel("peers", "Compare with", Object.entries(PEERS).map(([k, v]) => `<option value="${k}" ${S.peers === k ? "selected" : ""}>${v}</option>`).join(""), S.peers !== "dev")); }
   }
+  f.push(sel("doc", "Documents", [["all", "Plans and visions"], ["ndp", "Development plans"], ["vision", "Long-term visions"]].map(([k, t]) => `<option value="${k}" ${S.doc === k ? "selected" : ""}>${t}</option>`).join(""), S.doc !== "all"));
   const allSrc = MSETS.src().map(o => o[0]);
   f.push(mselHtml("src", "Sources", MSETS.src(), S.src.size === allSrc.length ? null : S.src));
   f.push(sel("storm", "Storm", stormOpts(), S.storm != null), sel("branch", "Branch", branchOpts(), !!(S.sel && S.sel.fw === S.fw)));
   if (kind === "regional") f.push(sel("year", "Plan year", `<option value="">Latest plans</option>` + YEARS.slice().reverse().map(y => `<option value="${y}" ${S.year === y ? "selected" : ""}>In force in ${y}</option>`).join(""), !!S.year));
   f.push(`<label class="fl${S.q ? " on" : ""}"><span>Search</span><input type="search" value="${esc(S.q)}" placeholder="pension, care, skills"></label>`);
-  const any = selOn() || S.inc || S.hd || S.year || S.lever;
+  const any = selOn() || S.inc || S.hd || S.year || S.lever || S.doc !== "all";
   return f.join("") + selChip() + (any ? `<button type="button" class="clear" data-clear="all">Clear all</button>` : "");
 }
 
@@ -41,10 +43,14 @@ function fold(id, key, title, tease, body) {
   d.innerHTML = `<summary><h2>${title}</h2><span class="tease">${tease}</span></summary>` + (d.open ? `<div class="fb">${body()}</div>` : "");
 }
 function minis(root, list) { $$("svg[data-mini]", root).forEach(svg => { const x = list[+svg.dataset.mini]; if (x && x.sts.length) tree(svg, x.sts, { mini: true }); }); }
-function oakCard(x, i) {
-  const g = groupShares(mcomp(x.sts)), tot = sum(Object.values(g)) || 1, tag = x.go ? "button" : "div";
-  return `<${tag} ${x.go ? `type="button" data-go="${x.go}" data-plan="${x.plan || ""}"` : ""} class="oakc${x.me ? " me" : ""}"><b>${esc(x.label)}</b><svg data-mini="${i}" aria-hidden="true"></svg>
-    <div class="stack">${FW[S.fw].groups.map(gr => `<i style="width:${100 * (g[gr.k] || 0) / tot}%;background:${gr.col}" title="${esc(gr.name)} ${pct((g[gr.k] || 0) / tot)}"></i>`).join("")}</div><small>${esc(x.sub)}</small></${tag}>`;
+// an oak snapshot: under it each pillar's share of the plan (each country counted once), and the change since the one before
+function oakCard(x, i, arr) {
+  const sh = y => { const g = groupShares(mcomp(y.sts)), t = sum(Object.values(g)) || 1; const o = {}; for (const k in g) o[k] = g[k] / t; return o; };
+  const g = sh(x), prev = i > 0 && arr && arr[i - 1].sts.length ? sh(arr[i - 1]) : null, tag = x.go ? "button" : "div";
+  return `<${tag} ${x.go ? `type="button" data-go="${x.go}" data-plan="${x.plan || ""}"` : ""} class="oakc${x.me ? " me" : ""}" title="${esc(x.sub)}"><b>${esc(x.label)}</b><svg data-mini="${i}" aria-hidden="true"></svg>
+    <div class="stack">${FW[S.fw].groups.map(gr => `<i style="width:${100 * (g[gr.k] || 0)}%;background:${gr.col}" title="${esc(gr.name)} ${pct(g[gr.k] || 0)}"></i>`).join("")}</div>
+    ${x.sts.length ? `<div class="psh">${FW[S.fw].groups.map(gr => { const v = g[gr.k] || 0, d = prev ? v - (prev[gr.k] || 0) : null;
+      return `<span style="color:${gr.col}" title="${esc(gr.name)}">${esc(S.fw === "rhdr" ? cap(gr.sub) : gr.name)} <b>${pct(v, 0)}</b>${d != null && Math.abs(d) >= 0.005 ? `<em class="${d > 0 ? "up" : "dn"}">${d > 0 ? "▲" : "▼"}${Math.abs(100 * d).toFixed(0)}</em>` : ""}</span>`; }).join("")}</div>` : `<small>no plans in force</small>`}</${tag}>`;
 }
 function groupLines(points, label) {   // points: [x, sts, note, plan id]; a line a group, and the selection's share when there is one
   const series = FW[S.fw].groups.map(gr => ({ k: gr.k, name: gr.name, col: gr.col, pts: points.filter(p => p[1].length).map(p => [p[0], groupShares(mcomp(p[1]))[gr.k] || 0, p[2], p[3]]) }));
@@ -55,22 +61,54 @@ function groupLines(points, label) {   // points: [x, sts, note, plan id]; a lin
 // ---------- the compact table beside the tree: opens when a bough or a cloud is picked ----------
 function side(id, html) { const a = $("#" + id + "-side"), on = !!html; a.hidden = !on; $("#" + id + "-tg").classList.toggle("open", on); a.innerHTML = html || ""; }
 const sideHead = sub => `<button type="button" class="x" data-clear="pick" aria-label="Close">×</button><div><span class="eyebrow">${esc(S.storm != null && !S.sel ? "Storm" : S.sel ? FW[S.sel.fw].name + " " + (S.sel.t === "g" ? FW[S.sel.fw].group : FW[S.sel.fw].leaf) : "")}</span><h3>${esc(selText())}</h3><p class="muted">${sub}</p></div>`;
-const sideLevers = (sts, n = 6) => { const r = leverRank(sts).slice(0, n); if (!r.length) return "";
+// levers used most, grouped by the branch they sit on, so it is clear where on the tree each one grows: on the RHDR its
+// pillar and subpillar; on the SDG its group and the goal most of its responses name (levers carry no goal of their
+// own). A group and a branch open and close, and stay as the reader left them while the page redraws
+const LVO = { set: null };
+let LGOAL = null;
+function leverGoal(k) {
+  if (!LGOAL) { const m = {}; SET.rows.forEach(r => { if (!r[5] || !r.gl.length) return; const o = m[r[5]] = m[r[5]] || {}; r.gl.forEach(g => (o[g] = (o[g] || 0) + 1 / r.gl.length)); });
+    LGOAL = {}; for (const l in m) LGOAL[l] = +Object.entries(m[l]).sort((a, b) => b[1] - a[1])[0][0]; }
+  return LGOAL[k] || null;
+}
+function leverWhere(k) {   // [group key, branch key] of a lever on the framework in view
+  if (S.fw === "sdg") { const g = leverGoal(k); return g ? [GOALP[g], "g" + g] : null; }
+  const fam = F[LVR[k].family_id], sp = fam && fam.subpillar_code; return sp && LEAF.rhdr[sp] ? [LEAF.rhdr[sp].g, sp] : null;
+}
+function sideLevers(sts, per = 5) {
+  const rank = leverRank(sts); if (!rank.length) return "";
   const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.n || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
-  return `<span class="eyebrow">Levers used most · click one for its policies</span><div class="lv">${r.map(a => { const w = who(a.k);
-    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}"><span>${esc(LVR[a.k].lever)}</span><small>${sts.length > 1 ? `${a.n} ${a.n === 1 ? "country" : "countries"}` : pct(w[0] ? w[0].v : 0)}</small>${sts.length > 1 ? `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4}` : ""}</em>` : ""}</button>`; }).join("")}</div>`; };
+  const tree_ = {};
+  rank.forEach(a => { const w = leverWhere(a.k); if (!w) return; const [g, sp] = w, lf = LEAF[S.fw][sp];
+    const P_ = tree_[g] = tree_[g] || { g, sh: 0, subs: {} }, Q = P_.subs[sp] = P_.subs[sp] || { k: sp, name: S.fw === "sdg" ? lf.short : lf.name, sh: 0, lv: [] };
+    P_.sh += a.sh; Q.sh += a.sh; Q.lv.push(a); });
+  const ps = Object.values(tree_).sort((a, b) => b.sh - a.sh), one = sts.length === 1;
+  if (!LVO.set) LVO.set = new Set();
+  // nothing opened yet in this view: open the biggest group and its biggest branch
+  const dflt = ps.some(P_ => LVO.set.has("p:" + P_.g)) || !ps[0] ? new Set() : new Set(["p:" + ps[0].g, "s:" + Object.values(ps[0].subs).sort((a, b) => b.sh - a.sh)[0].k]);
+  const cur = S.lever && LVR[S.lever] ? leverWhere(S.lever) : null;
+  const isOpen = k => LVO.set.has(k) || dflt.has(k) || (cur && (k === "p:" + cur[0] || k === "s:" + cur[1]));
+  const lev = a => { const w = who(a.k), fam = F[LVR[a.k].family_id];
+    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}" data-tip="${esc(fam ? G[fam.group_id].group + " › " + fam.family : "")}"><span>${esc(LVR[a.k].lever)}</span><small>${one ? pct(w[0] ? w[0].v : 0) : `${a.n} ${a.n === 1 ? "country" : "countries"}`}</small>${one ? "" : `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4}` : ""}</em>`}</button>`; };
+  return `<span class="eyebrow">Levers used most, by branch · click a lever for its policies</span><div class="lvg">${ps.map(P_ => { const gr = GRP[S.fw][P_.g] || {};
+    return `<details class="lp" data-lvo="p:${P_.g}" ${isOpen("p:" + P_.g) ? "open" : ""}><summary><i style="background:${gr.col}"></i><b>${esc(S.fw === "sdg" ? gr.name + " (" + gr.sub + ")" : PNAME[P_.g].name)}</b><small>${pct(P_.sh)}</small></summary>
+      ${Object.values(P_.subs).sort((a, b) => b.sh - a.sh).map(Q => `<details class="ls" data-lvo="s:${Q.k}" ${isOpen("s:" + Q.k) ? "open" : ""}><summary>${esc(Q.name)}<small>${pct(Q.sh)} · ${Q.lv.length} lever${Q.lv.length === 1 ? "" : "s"}</small></summary>
+        <div class="lv">${Q.lv.slice(0, per).map(lev).join("")}${Q.lv.length > per ? `<p class="note">+${Q.lv.length - per} more in Policies, below.</p>` : ""}</div></details>`).join("")}</details>`; }).join("")}</div>
+    <p class="note">Shares: of the responses in view on each branch's levers${one ? "" : ", each country counted once"}.${S.fw === "sdg" ? " A lever sits under the goal most of its responses name." : ""}</p>`;
+}
+document.addEventListener("toggle", e => { const d = e.target; if (!d.dataset || !d.dataset.lvo) return; if (!LVO.set) LVO.set = new Set(); d.open ? LVO.set.add(d.dataset.lvo) : LVO.set.delete(d.dataset.lvo); }, true);
 function sideRegional(sts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
   const top = live(sts).sort((a, b) => b.att - a.att);
   let fr = ""; if (S.storm != null) { const f = frameCount(sts, S.storm); if (f.N) fr = `<p>${f.risk} of ${f.N} plans name it as a risk; ${f.o} also see an opportunity.</p>`; }
-  return sideHead(`${pct(gmean(sts, s => s.att))} of the average plan · most in ${top.slice(0, 3).map(s => esc(s.c.name)).join(", ")}`) + fr + sideLevers(sts, 8);
+  return sideHead(`${pct(gmean(sts, s => s.att))} of the average plan · most in ${top.slice(0, 3).map(s => esc(s.c.name)).join(", ")}`) + fr + sideLevers(sts);
 }
 function sideCountry(c, own, peers, psts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
   const rows = [own, ...live(psts)].sort((a, b) => b.att - a.att), mx = Math.max(0.01, ...rows.map(s => s.att));
   POL.side = own.M.slice(0, 6);
   let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? "also sees an opportunity in it" : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
-  return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr + sideLevers([own], 5)
+  return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr + sideLevers([own])
     + `<span class="eyebrow">Against its peers</span><table>${rows.map(s => `<tr class="${s === own ? "me" : ""}" data-go="${s.c.slug}"${s.p !== LATEST(s.c) ? ` data-plan="${s.p.id}"` : ""}><td>${esc(s.c.name)}</td><td class="num">${pct(s.att)}</td><td class="b"><span class="mbar" style="width:${100 * s.att / mx}%"></span></td></tr>`).join("")}</table>`
     + (POL.side.length ? `<span class="eyebrow">In the plan (${own.M.length})</span><table>${POL.side.map((r, i) => `<tr data-row="side:${i}"><td>${esc(r[1])}</td></tr>`).join("")}</table>` : "");
 }
@@ -103,7 +141,8 @@ function renderRegional(el) {
   tree($("#rg-tree"), sts);
   side("rg", sideRegional(sts));
   const thin = sts.filter(s => s.thin).length;
-  $("#rg-tn").textContent = `${L.length} countries${thin ? `; ${thin} thin plans (under ${P.min_n} responses) left out of the means` : ""}. Click a bough or a cloud for its table; click it again to clear.`;
+  const nv = L.filter(s => s.p.doc_type === "vision").length;
+  $("#rg-tn").textContent = `${L.length} countries${nv ? ` (${nv} read from a long-term vision, their ${S.year ? "national strategy in force" : "latest national strategy"}; Documents can leave them out)` : ""}${thin ? `; ${thin} thin plans (under ${P.min_n} responses) left out of the means` : ""}. Click a bough or a cloud for its table; click it again to clear.`;
   $("#rg-ind").innerHTML = indexStrips(sts, { sts, label: S.region === "All" ? "Mean" : S.region });
   $("#rg-bud").innerHTML = budgetBand(sts);
   // one click away
@@ -124,7 +163,7 @@ function renderRegional(el) {
   stars(regionalStars());
 }
 function budgetBand(sts, own) {
-  return `<div class="bh"><h2>Plans and budgets</h2><div class="seg sm"><button type="button" data-set="sub=false" aria-pressed="${!S.sub}">Pillars</button><button type="button" data-set="sub=true" aria-pressed="${S.sub}">Subpillars</button></div></div>` + budgetHtml(sts, own);
+  return `<div class="bh"><h2>Plans and budgets</h2><div class="seg sm"><button type="button" data-set="sub=false" aria-pressed="${!S.sub}">${S.fw === "sdg" ? "Groups" : "Pillars"}</button><button type="button" data-set="sub=true" aria-pressed="${S.sub}">${S.fw === "sdg" ? "Goals" : "Subpillars"}</button></div></div>` + budgetHtml(sts, own);
 }
 function regionalCompare(sts) {
   const L = live(sts), sel = selOn(), maxA = Math.max(0.01, ...L.map(s => s.att)), mf = gmean(sts, s => s.fot), mu = gmean(sts, s => s.urg);
@@ -162,7 +201,9 @@ function regionalStars() {
 
 // ---------- Country explorer ----------
 const PEERS = { dev: "Similar development level", region: "Same sub-region", income: "Same income group", stage: "Same income level, earlier plans", custom: "My own pick" };
-const editions = c => c.plans.filter(p => isNat(p) && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end);
+const editions = c => c.plans.filter(p => isNat(p) && docOK(p) && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end);
+// a timeline keeps to one kind of document: development plans where the country has any, else its visions
+const lineEds = c => { const e = editions(c), n = e.filter(p => p.doc_type === "ndp"); return n.length ? n : e; };
 function curPlan(c) { const p = S.plan && PID[S.plan]; if (p && CTY[p.c] === c) return p; const e = editions(c); return LATEST(c) || e[e.length - 1] || null; }
 function devDist(a, b) {   // development level: the RHDR value and income per person, on comparable scales
   const ga = gdpOf(a), gb = gdpOf(b); if (a.hd == null || b.hd == null || !ga || !gb) return Infinity;
@@ -208,9 +249,11 @@ function renderCountry(el) {
   }
   $("#ct-pick").hidden = true;
   const own = stat(p), peers = peersOf(c), psts = peers.map(x => stat(x.p)), eds = editions(c), pi = eds.indexOf(p), prevP = pi > 0 ? eds[pi - 1] : null;
-  const tl = eds.slice(-6).map(q => ({ label: `${q.start}–${q.end}`, sts: [stat(q)], sub: q.title.length > 34 ? q.title.slice(0, 33) + "…" : q.title, go: c.slug, plan: q.id, me: q === p }));
-  $("#ct-tl").innerHTML = `<div class="oaks">${tl.map(oakCard).join("")}</div>` + (eds.length > 6 ? `<p class="note">The last 6 of ${eds.length} national plans; all are in the Plan year filter.</p>` : "");
-  minis($("#ct-tl"), tl);
+  const card = q => ({ label: `${q.start}–${q.end}`, sts: [stat(q)], sub: q.title, go: c.slug, plan: q.id, me: q === p });
+  const nd = eds.filter(q => q.doc_type === "ndp"), vi = eds.filter(q => q.doc_type === "vision"), tl = nd.slice(-6).map(card), tv = vi.map(card);
+  $("#ct-tl").innerHTML = (tl.length ? `${tv.length ? `<span class="eyebrow">Development plans</span>` : ""}<div class="oaks">${tl.map(oakCard).join("")}</div>` + (nd.length > 6 ? `<p class="note">The last 6 of ${nd.length} development plans; all are in the Plan year filter.</p>` : "") : "")
+    + (tv.length ? `<span class="eyebrow">Long-term visions${tl.length ? ", shown apart so they do not mix up the plan timeline" : ""}</span><div class="oaks vis">${tv.map((x, i) => oakCard(x, tl.length + i, null)).join("")}</div>` : "");
+  minis($("#ct-tl"), tl.concat(tv));
   // risk or opportunity: the plan's own reading, the peers' bars and the peers' and region's balance as dots
   const reg = pool(c.region, null).map(q => stat(q));
   $("#ct-frp").textContent = `${c.name}'s reading of each storm, against its peers.`;
@@ -234,7 +277,7 @@ function renderCountry(el) {
   const rank = leverRank([own]);
   fold("ct-polf", "pol", "Policies", `${own.M.length.toLocaleString()} responses${rank[0] ? " · most used lever: " + esc(LVR[rank[0].k].lever) : ""}`, () => `<div id="ct-pol">${policiesHtml([own], "ct")}</div>`);
   fold("ct-his", "his", "History", `${eds.length} national plan${eds.length === 1 ? "" : "s"}, ${eds[0].start}–${eds[eds.length - 1].end}`, () =>
-    `<div class="sub"><div class="bh"><h3>Share of each plan</h3><p>Click a point for the policies behind it.</p></div>${groupLines(eds.map(q => [q.start, [stat(q)], q.title, q.id]), "Shares by plan")}</div>`);
+    `<div class="sub"><div class="bh"><h3>Share of each plan</h3><p>Click a point for the policies behind it.</p></div>${groupLines(lineEds(c).map(q => [q.start, [stat(q)], q.title, q.id]), "Shares by plan")}</div>${lineEds(c).length < eds.length ? `<p class="note">Development plans only; long-term visions are left out so the line does not mix the two. Pick Long-term visions under Documents to see them.</p>` : ""}`);
   const K = D.kmsg[c.slug];
   stars(K && K.plan === p.id ? K.messages.map(m => ({ e: `${c.name} · key message`, t: m.title, h: `<p>${esc(m.sentence || "")}</p>${m.card ? `<p>${esc(m.card)}</p>` : ""}${m.gap ? `<p class="muted"><b>Gap.</b> ${esc(m.gap)}</p>` : ""}${(m.evidence || []).length ? `<ul>${m.evidence.slice(0, 5).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="note">Written by the model from this plan's responses; advantages are read from the plan, not from outside data.</p>` })) : []);
 }
