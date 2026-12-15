@@ -268,7 +268,9 @@ function stripHtml(o) {
     return `<button type="button" class="d ${d.cls || ""}" style="left:${l}%;bottom:${18 + k * 10}px" data-go="${d.slug}" data-tip="${esc(d.name)}: ${o.fmt(d.v)}${d.note ? " · " + esc(d.note) : ""}"></button>`; }).join("");
   // two averages: the lower one labelled to the left of its line, the higher one to the right, so the labels never overlap
   const ms = o.marks.filter(m => m.v != null), lo = ms.length === 2 ? (ms[0].v <= ms[1].v ? ms[0] : ms[1]) : null;
-  const marks = ms.map(m => { const left = lo ? m === lo : x(m.v) > 70; return `<div class="mk ${m.cls || ""}${left ? " l" : ""}" style="left:${x(m.v)}%"><span>${esc(m.label)} ${o.fmt(m.v)}</span></div>`; }).join("");
+  // near the right edge both go to the left, the lower one a line higher, so neither runs off the card
+  const edge = lo && x(Math.max(ms[0].v, ms[1].v)) > 70;
+  const marks = ms.map(m => { const left = lo ? (edge || m === lo) : x(m.v) > 70; return `<div class="mk ${m.cls || ""}${left ? " l" : ""}${edge && m === lo ? " up" : ""}" style="left:${x(m.v)}%"><span>${esc(m.label)} ${o.fmt(m.v)}</span></div>`; }).join("");
   return `<div class="strip"><div class="ax"></div>${o.ticks.map(([v, t]) => `<div class="tk" style="left:${x(v)}%">${esc(t)}</div>`).join("")}${marks}${dots}</div>`;
 }
 function indexStrips(sts, ref, me, peerSet) {   // sts: the dots; ref: what the bold marker averages, with its label
@@ -357,8 +359,13 @@ function scatterSvg(o) {
   const yy = t => Math.max(0, Math.min(y1, my + b * (t - mx)));
   g += `<line x1="${L}" x2="${W - R}" y1="${Y(yy(x0))}" y2="${Y(yy(x1))}" stroke="var(--muted)" stroke-dasharray="4 4"/>`;
   const lab = new Set([...pts].sort((a, b) => b.y - a.y).slice(0, 4).concat([...pts].sort((a, b) => fx(b.x) - fx(a.x)).slice(0, 2), [...pts].sort((a, b) => fx(a.x) - fx(b.x)).slice(0, 2), pts.filter(p => p.me)).map(p => p.slug));
+  // a name is written only where it does not run into one already written (the country's own first, then the highest)
+  const box = p => { const w = 6.4 * p.name.length, x = X(p.x), end = x > W - 120; return [end ? x - 8 - w : x + 8, Y(p.y) - 8, end ? x - 8 : x + 8 + w, Y(p.y) + 5]; };
+  const placed = [], show = new Set();
+  [...pts].filter(p => lab.has(p.slug)).sort((a, b) => (b.me ? 1 : 0) - (a.me ? 1 : 0) || b.y - a.y).forEach(p => { const q = box(p);
+    if (!placed.some(r => q[0] < r[2] && r[0] < q[2] && q[1] < r[3] && r[1] < q[3])) { placed.push(q); show.add(p.slug); } });
   g += pts.map(p => `<circle class="pt" cx="${X(p.x).toFixed(1)}" cy="${Y(p.y).toFixed(1)}" r="${p.me ? 7 : 5}" fill="${p.col}" ${p.me ? 'stroke="var(--ink)" stroke-width="2"' : ""} opacity="${p.dim ? 0.35 : 1}" data-go="${p.slug}" data-tip="${esc(p.name)}: ${o.fmtx(p.x)}, ${o.fmty(p.y)}"/>`
-    + (lab.has(p.slug) ? `<text class="ptl" x="${(X(p.x) + (X(p.x) > W - 120 ? -8 : 8)).toFixed(1)}" y="${(Y(p.y) + 3).toFixed(1)}"${X(p.x) > W - 120 ? ' text-anchor="end"' : ""}>${esc(p.name)}</text>` : "")).join("");
+    + (show.has(p.slug) ? `<text class="ptl" x="${(X(p.x) + (X(p.x) > W - 120 ? -8 : 8)).toFixed(1)}" y="${(Y(p.y) + 3).toFixed(1)}"${X(p.x) > W - 120 ? ' text-anchor="end"' : ""}>${esc(p.name)}</text>` : "")).join("");
   g += `<text class="axt" x="${(L + W - R) / 2}" y="${H - 6}" text-anchor="middle">${esc(o.xl)}</text><text class="axt" x="12" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 12 ${(T + H - B) / 2})">${esc(o.yl)}</text>`;
   return `<div class="chart${o.W ? " wide" : ""}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.xl)} against ${esc(o.yl)}">${g}</svg></div><p class="note">${esc(o.note || "")} The dashed line shows the direction only (r = ${rr.toFixed(2)}, ${n} countries); it is a description, not a cause.</p>`;
 }

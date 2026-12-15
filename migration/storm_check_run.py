@@ -128,6 +128,8 @@ def main():
     ap.add_argument("--max-cost", type=float, default=10.0)
     ap.add_argument("--concurrency", type=int, default=6)
     ap.add_argument("--countries", default="", help="comma-separated country names, for a first look")
+    ap.add_argument("--retry", action="store_true",
+                    help="ask again only for responses with no answer in run/storm_check.csv, 6 a call; keeps the rest")
     ap.add_argument("--paragraphs", default="", help="another data folder to look for llm/<slug>/ workbooks in")
     a = ap.parse_args()
     csv.field_size_limit(10 ** 9)
@@ -166,7 +168,13 @@ def main():
         head = "%s%s | storms tagged: %s" % (clean(r["name"]), " | aim: " + clean(r["objective"]) if r["objective"] else "",
                                              ", ".join(tags))
         items.append((r, tags, " ".join(shown), head + "\n" + "\n".join(lines)))
-    batches = [items[i:i + BATCH] for i in range(0, len(items), BATCH)]
+    have = []
+    if a.retry and os.path.exists(OUT_CSV):
+        have = list(csv.DictReader(open(OUT_CSV, encoding="utf-8")))
+        done = {(r["plan_id"], r["source_strategy_key"]) for r in have}
+        items = [x for x in items if (x[0]["plan_id"], x[0]["source_strategy_key"]) not in done]
+    size = 6 if a.retry else BATCH   # smaller calls, which also miss the cache of the first run's batches
+    batches = [items[i:i + size] for i in range(0, len(items), size)]
     print("%d tagged responses (%d tags) in %d national plans and visions, %d calls" % (
         len(items), sum(len(x[1]) for x in items), len({x[0]["plan_id"] for x in items}), len(batches)), flush=True)
 
@@ -211,7 +219,9 @@ def main():
                                 storm=t, keep=int(ok), evidence=ev if ok else ""))
             guards["storms named that were not tagged (ignored)"] += len(set(keep) - set(tags))
     new = len(out)
-    if only and os.path.exists(OUT_CSV):   # a partial run keeps the other countries' answers already saved
+    if a.retry:   # the first run's answers stay; the retried responses are added
+        out = have + out
+    elif only and os.path.exists(OUT_CSV):   # a partial run keeps the other countries' answers already saved
         done = {r["plan_id"] for r in out}
         out = [r for r in csv.DictReader(open(OUT_CSV, encoding="utf-8")) if r["plan_id"] not in done] + out
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
@@ -226,7 +236,12 @@ def main():
                "kept_share": round(sum(int(r["keep"]) for r in out) / max(1, len(out)), 3),
                "by_storm": {k: {"tags": v[0], "kept": v[1]} for k, v in sorted(by.items())},
                "errors": len(errors), "guards": dict(guards), "model": config.MODEL_LARGE, "ledger": ledger.as_dict()}
-    with open(os.path.join(HERE, "run", "storm_check_run.json"), "w", encoding="utf-8") as f:
+    sp = os.path.join(HERE, "run", "storm_check_run.json")
+    if a.retry and os.path.exists(sp):   # the retry is added to the full run's record
+        full = json.load(open(sp, encoding="utf-8"))
+        full.setdefault("later_runs", []).append(dict(summary, what="retry of responses with no answer"))
+        summary = full
+    with open(sp, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=1)
     print(json.dumps({k: v for k, v in summary.items() if k != "ledger"}, indent=1))
     if answered < 0.9 * len(items):

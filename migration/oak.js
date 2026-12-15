@@ -258,6 +258,7 @@ function makeOak(svg, opt = {}) {
       c.lines = cut < w.length ? [w.slice(0, cut).join(" "), w.slice(cut).join(" ")] : [w.join(" ")]; });
     const tot = clouds.reduce((a, c) => a + c.n, 0) || 1;
     const L = skyLayout(clouds.map(c => Math.max(0.012, c.n / tot)));   // a storm with nothing in view keeps a small cloud
+    const labs = [];
     clouds.forEach((c, i) => {
       const ps = L[i] || [], dim = o.sel && o.sel !== c.k;
       const g = el("g", { class: "storm" + (c.n ? "" : " calm") + (dim ? " back" : "") + (o.sel === c.k ? " on" : ""), "data-k": c.k,
@@ -277,6 +278,15 @@ function makeOak(svg, opt = {}) {
       const half = Math.max(...c.lines.map(l => l.length)) * 4.2 + 8;   // keep the name inside the frame
       const cx = Math.max(-54 + half, Math.min(1454 - half, ps.reduce((a, p) => a + p.x, 0) / ps.length));
       const cy = ps.reduce((a, p) => a + p.y, 0) / ps.length;
+      labs.push({ g, c, cx, cy, half });
+    });
+    // names last, the picked storm and then the largest first; a small cloud whose name would run into one already
+    // written keeps its cloud and tooltip but no name
+    const put = [];
+    labs.sort((a, b) => (b.c.k === o.sel) - (a.c.k === o.sel) || b.c.n - a.c.n).forEach(({ g, c, cx, cy, half }) => {
+      const bx = [cx - half + 8, cy - 8, cx + half - 8, cy + 4 + 13 * c.lines.length];
+      if (put.some(q => bx[0] < q[2] && q[0] < bx[2] && bx[1] < q[3] && q[1] < bx[3])) return;
+      put.push(bx);
       const t = el("text", { x: cx, y: cy + 4, "text-anchor": "middle" }, g);
       c.lines.forEach((l, i) => (el("tspan", { x: cx, dy: i ? 13 : 0 }, t).textContent = l));
     });
