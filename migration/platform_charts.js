@@ -35,7 +35,7 @@ function headIndex(f, kind, me, sts, all) {   // me: the country's own value, or
   if (v == null) return hl("–", "Not read for this selection", "The re-score covers the latest plans, and needs at least five responses.");
   const than = me === undefined ? "all countries" : "its peers", d = cmp == null ? 0 : v - cmp, self = me === undefined && S.region === "All" && !S.inc && !S.hd;
   if (kind === "fot") return hl(v.toFixed(2), `${who} ${be} closest to ${ORIW(v)}`, self || cmp == null ? "On a scale of 1 to 4." : Math.abs(d) < 0.02 ? `On a scale of 1 to 4; level with ${than}.` : `On a scale of 1 to 4; ${d > 0 ? "more" : "less"} future-oriented than ${than} (${cmp.toFixed(2)}).`);
-  const w = v < -0.25 ? "treat the risks as far from urgent" : v < 0.1 ? "treat the risks as routine" : "describe the risks as pressing", s2 = x => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(2);
+  const w = v < -0.25 ? "treat the risks as far from urgent" : v < 0.25 ? "treat the risks as routine" : "describe the risks as pressing", s2 = x => (x > -0.005 ? "+" : "−") + Math.abs(x).toFixed(2);
   return hl(s2(v), `${who} ${me === undefined ? w : w.replace("treat", "treats").replace("describe", "describes")}`, self || cmp == null ? "On a scale of −1 to +1." : Math.abs(d) < 0.02 ? `On a scale of −1 to +1; level with ${than}.` : `On a scale of −1 to +1; ${d > 0 ? "more" : "less"} urgent than ${than} (${s2(cmp)}).`);
 }
 // rows: {k, name, col, a: share of the plan's responses, b: share of the budget's money}
