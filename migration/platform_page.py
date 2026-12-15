@@ -68,6 +68,44 @@ for name, v in (rg.get("indices", {}).get("countries") or {}).items():
     if name in slug_of and v.get("aln"):
         ind[slug_of[name]] = {"aln": v["aln"], "pri": v["pri"], "years": v.get("aln_years", []),
                               "sub": {k: x[1] for k, x in (v.get("aln_sub") or {}).items()}}
+
+# budget money by SDG goal. Budget lines carry no SDG tags, so a line placed on a framework family takes the goal mix of
+# all national responses on that family (a response naming several goals gives each an equal part); lines on no family
+# (general branches) are left out, and the page says what share of the money that reading covers.
+csv.field_size_limit(10 ** 9)
+fam_goal = {}
+for r in csv.DictReader(open(os.path.join(SRC, "strategies.csv"), encoding="utf-8")):
+    gs = {int(t.split(".")[0]) for t in json.loads(r["sdg_targets"] or "[]") if t.split(".")[0].isdigit()} & set(range(1, 18))
+    if r["family_id"] and gs:
+        m = fam_goal.setdefault(r["family_id"], {})
+        for g in gs:
+            m[g] = m.get(g, 0) + 1 / len(gs)
+_bp = os.path.join(SRC, "budget", "strategies.csv")
+if os.path.exists(_bp):
+    bmoney = {}
+    for r in csv.DictReader(open(_bp, encoding="utf-8")):
+        s = r["slug"]
+        if s not in ind or r.get("comparable") != "Y" or r.get("statement_type") == "overhead" or not r.get("amount_base"):
+            continue
+        try:
+            yr, a = int(r["period_start"]), float(r["amount_base"])
+        except ValueError:
+            continue
+        if yr not in ind[s]["years"]:
+            continue
+        b = bmoney.setdefault(s, [0.0, {}])
+        b[0] += a
+        m = fam_goal.get(r["family_id"])   # main placement only, as on the RHDR side
+        if m:
+            t = sum(m.values())
+            for g, w in m.items():
+                b[1][g] = b[1].get(g, 0) + a * w / t
+    for s, (tot, gm) in bmoney.items():
+        on = sum(gm.values())
+        if tot and on:
+            ind[s]["sdg"] = {"g%d" % g: round(v / on, 4) for g, v in gm.items()}
+            ind[s]["sdg_cov"] = round(on / tot, 3)
+
 data["plat"] = {
     # the plan each country is read from (regional.py: its latest national edition with at least 30 responses)
     "latest": {v["slug"]: v["plan_id"] for v in (rg.get("countries") or {}).values()},
