@@ -326,4 +326,4 @@ S.xk = "storm";
 readHash();
 $("#foot").textContent = `Built ${D.built || ""}. ${CTY.length} countries, ${PLN.filter(isNat).length} national plans. Shares, not counts: each country counts once.`;
 redraw();
-if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+if (!EMBED && "serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

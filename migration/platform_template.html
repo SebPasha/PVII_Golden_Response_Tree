@@ -56,6 +56,7 @@ a { color: inherit }
 header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px 18px }
 .brand { grid-column: 2; display: flex; align-items: center; gap: 12px; justify-content: center }
 .brand svg { width: 42px; height: 42px; flex: none }
+html.embed .brand, html.embed .tabs { display: none } html.embed header { grid-template-columns: 1fr auto } html.embed .hd-r { grid-column: 2 }
 .brand p { color: var(--muted); font-size: 12.5px }
 .hd-r { grid-column: 3; justify-self: end; display: flex; gap: 8px; align-items: center }
 .tabs { grid-column: 1 / -1; display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; border-bottom: 1px solid var(--line) }
