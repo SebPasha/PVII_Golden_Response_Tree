@@ -72,9 +72,10 @@ const BL = new Map(); (SET.blinks || []).forEach(b => { const k = b[0] + "|" + b
 const ORI4 = ["", "inactive", "reactive", "proactive", "transformative"];
 const oriOf = r => r[16] ? ORI4[r[16]] : r[8] === "BAU" ? "business as usual" : r[8];
 
-// Inside another site's page (an iframe, or ?embed=1) the page drops its own title and tabs: the host's menu
-// switches tabs, and every change of view is posted to the host as the hash, so it can keep its address in step.
-const EMBED = self !== top || /[?&]embed=1\b/.test(location.search);
+// Inside another site's page (asked for with ?embed=1 in the frame's address) the page drops its own title and tabs:
+// the host's menu switches tabs, and every change of view is posted to the host as the hash, so it can keep its
+// address in step. Being in a frame is not enough: the claude.ai artifact viewer is a frame too, and needs the tabs.
+const EMBED = /[?&]embed=1\b/.test(location.search);
 if (EMBED) document.documentElement.classList.add("embed");
 
 // ---------- the selection: one state, read by every visual ----------
