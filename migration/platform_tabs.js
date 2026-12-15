@@ -121,7 +121,7 @@ function renderRegional(el) {
     el.innerHTML = `<div class="fbar" id="rg-f"></div><div id="rg-top"></div>
       <div class="band"><div class="bh"><h2>Risk or opportunity</h2><p>How each plan reads a storm. Pick one to filter the page.</p></div><div id="rg-fr"></div></div>
       <div class="band"><div class="bh"><h2 id="rg-th">The tree</h2><p id="rg-tp"></p></div><div class="treegrid" id="rg-tg"><div class="treebox"><svg id="rg-tree" role="img" aria-label="The response tree"></svg></div><aside class="side" id="rg-side" hidden></aside></div><p class="note" id="rg-tn"></p></div>
-      <div id="rg-ind"></div><div class="band" id="rg-bud"></div>
+      <div class="band" id="rg-bud"></div><div id="rg-ind"></div>
       <details class="fold" id="rg-cmp"></details><details class="fold" id="rg-polf"></details><details class="fold" id="rg-his"></details>`;
   }
   $("#rg-f").innerHTML = fbar("regional");
@@ -234,7 +234,7 @@ function renderCountry(el) {
       <div class="band"><div class="bh"><h2>Risk or opportunity</h2><p id="ct-frp"></p></div><div id="ct-fr"></div></div>
       <div class="band"><div class="bh"><h2 id="ct-th">The tree</h2><p id="ct-tp"></p></div><div class="treegrid" id="ct-tg"><div class="treebox"><svg id="ct-tree" role="img" aria-label="The plan's tree"></svg></div><aside class="side" id="ct-side" hidden></aside></div><p class="note" id="ct-tn"></p>
         <div class="sub"><div class="bh"><h3>Plan by plan</h3><p id="ct-tbp"></p></div><div id="ct-tab"></div></div></div>
-      <div id="ct-ind"></div><div class="band" id="ct-bud"></div>
+      <div class="band" id="ct-bud"></div><div id="ct-ind"></div>
       <details class="fold" id="ct-cmp"></details><details class="fold" id="ct-polf"></details><details class="fold" id="ct-his"></details></div>`;
   }
   $("#ct-f").innerHTML = fbar("country");
