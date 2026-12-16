@@ -250,11 +250,17 @@ const sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
 const FRCTX = {};
 // a map of the same countries, each shaded by how its plan frames the storm (the page map's zoom is kept as it was)
 function frMap(sts, i) {
-  const FRC = { opp: ["var(--gold)", "also sees an opportunity"], risk: ["var(--storm)", "names it only as a risk"], none: ["color-mix(in oklab, var(--muted) 30%, var(--surface))", "does not name it"] };
+  // one colour a country, on a gradient: gold where the plan names the storm only as a risk, dark green where it also
+  // sees an opportunity, deeper the larger the share of the plan on it (his ask, 16 Dec); grey where it does not name it
+  const GO = "var(--gold)", GR = "#1f5c3d", PALE = "color-mix(in oklab, var(--gold) 12%, var(--surface))", NONE = "color-mix(in oklab, var(--muted) 30%, var(--surface))";
+  const sc = s => { const f = framing(s, i); return f === "opp" ? s.storms[i] : f === "risk" ? -s.storms[i] : null; };
+  const mx = Math.max(0.001, ...sts.map(s => Math.abs(sc(s) || 0)));
+  const col = s => { const v = sc(s); if (v == null) return NONE; const t = Math.round(100 * Math.min(1, Math.sqrt(Math.abs(v) / mx))); return `color-mix(in oklab, ${v >= 0 ? GR : GO} ${t}%, ${PALE})`; };
   const keep = { k: MAPZ.k, box: MAPZ.box }; MAPZ.k = null;
-  const svg = mapSvg(sts, { fill: s => (FRC[framing(s, i)] || FRC.none)[0], tip: s => (FRC[framing(s, i)] || [0, "not read"])[1] + ` · ${pct(s.storms[i], 0)} of its plan` + (s.thin ? " (thin plan)" : "") });
+  const svg = mapSvg(sts, { fill: col, tip: s => { const f = framing(s, i); return (f === "opp" ? "also sees an opportunity" : f === "risk" ? "names it only as a risk" : "does not name it") + ` · ${pct(s.storms[i], 0)} of its plan` + (s.thin ? " (thin plan)" : ""); } });
   MAPZ.k = keep.k; MAPZ.box = keep.box;
-  return svg ? `<div class="frmap">${svg.replace(" data-map", "")}<div class="key">${["opp", "risk", "none"].map(k => `<span><i style="background:${FRC[k][0]}"></i>${FRC[k][1]}</span>`).join("")}</div></div>` : "";
+  return svg ? `<div class="frmap">${svg.replace(" data-map", "")}<div class="frgrad"><span>Risk only</span><i style="background:linear-gradient(90deg, ${GO}, ${PALE} 50%, ${GR})"></i><span>Also an opportunity</span><span class="nn"><i style="background:${NONE}"></i>does not name it</span></div>
+    <p class="note">Deeper colour: a larger share of the plan on ${esc(RISKS[i])}${mx >= 0.001 ? ` (darkest at ${pct(mx, 0)})` : ""}.</p></div>` : "";
 }
 function framePop(i, ctx) {
   // the five plans that lean most towards the storm as an opportunity and the five most set on it as a risk: a plan that
@@ -286,9 +292,13 @@ function framingHtml(sts, groups, own, what) {
   const w = v => 50 * Math.min(1, v / mx), lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
   const line = r => {
     // one dot a sub-region (or peer group): its net, the opportunity bar less the risk bar, so it sits on the side that wins
-    const dots = gv.map(({ g, v }) => { const { f, sd } = v[r.i]; if (sd[1] == null) return "";
-      const net = sd[1] - sd[0], at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
-      return `<i class="dot${go}" style="left:${net >= 0 ? 50 + w(net) : 50 - w(-net)}%;background:${g.col}"${at} data-tip="${esc(g.name)}: net ${net >= 0 ? "opportunity" : "risk"} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
+    // dots at the same net (East Asia and the Pacific can both sit at 0) are set side by side, so none hides another
+    const ds = gv.map(({ g, v }) => { const { f, sd } = v[r.i]; if (sd[1] == null) return null; const net = sd[1] - sd[0]; return { g, f, net, x: net >= 0 ? 50 + w(net) : 50 - w(-net) }; }).filter(Boolean).sort((a, b) => a.x - b.x);
+    const cl_ = []; ds.forEach(d => { const c = cl_[cl_.length - 1]; if (c && d.x - c[c.length - 1].x < 1.2) c.push(d); else cl_.push([d]); });
+    cl_.forEach(c => c.forEach((d, j) => (d.dx = (j - (c.length - 1) / 2) * 12)));
+    const dots = ds.map(({ g, f, net, x, dx }) => { const at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
+      const side = net > 0.0005 ? "net opportunity" : net < -0.0005 ? "net risk" : "balanced";
+      return `<i class="dot${go}" style="left:${x}%;margin-left:${dx - 5}px;background:${g.col}"${at} data-tip="${esc(g.name)}: ${side} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-frpop="${r.i}|${own ? "ct" : "rg"}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
