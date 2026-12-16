@@ -1889,7 +1889,9 @@ function gapLevers(own, psts, rest) {
   const mine = new Set(own.M.map(r => r[5]).filter(Boolean)), use = sts => { const acc = {};
     live(sts).forEach(s => { const seen = {}; s.M.forEach(r => { if (r[5] && LVR[r[5]] && on(r)) (seen[r[5]] = seen[r[5]] || []).push(r); });
       for (const k in seen) { const a = acc[k] = acc[k] || { k, n: 0, sh: 0, rows: [], has: mine.has(k) }; a.n++; a.sh += seen[k].length / (s.n || 1) / live(sts).length; a.rows.push(...seen[k].slice(0, 2)); } });
-    return Object.values(acc).sort((a, b) => b.n - a.n || b.sh - a.sh); };
+    // a lever counts only when at least 2 of the countries, or a quarter of them if more, use it, so one-offs drop out
+    const min = Math.max(2, Math.ceil(live(sts).length / 4));
+    return Object.values(acc).filter(a => a.n >= min).sort((a, b) => b.n - a.n || b.sh - a.sh); };
   let list = use(psts).slice(0, 12), N = live(psts).length, who = "peers";
   if (list.length < 6) { const r = live(rest()), x = use(r).slice(0, 12); if (x.length > list.length) { list = x; N = r.length; who = "other countries"; } }   // a narrow selection: look beyond the peers
   // covered another way: no response on the lever, but one on another lever of the same family (or on the family with
@@ -2433,7 +2435,7 @@ function countryCompare(c, own, peers, psts, gaps) {
   // the levers the peers use most, and which of them this plan has; with few peers' levers in a narrow selection, the
   // other countries' instead
   const g = gapLevers(own, psts, () => pool("All", null).map(q => stat(q)).filter(s => s.c !== c && !peers.some(x => x.c === s.c))), miss = g.list.filter(a => !a.has);
-  const gap = !g.list.length ? `<p class="note">No lever is used in this selection.</p>` : `<div class="gapgrid"><div class="gapn"><div class="key"><span><i style="background:var(--gold)"></i>in this plan</span><span><i style="background:color-mix(in oklab, var(--gold) 40%, var(--surface));border:1.5px solid var(--gold)"></i>covered another way</span><span><i style="border:1.5px dashed var(--muted)"></i>not in this plan</span></div></div>${gapBranch(g)}</div><p class="note">Covered another way: the plan has no response on the lever, but has one on another lever of the same family of the tree (or on that family with no lever) that answers the same storms. This is read from the tree's structure only, with no model judgement; click to read the response.</p>`;
+  const gap = !g.list.length ? `<p class="note">No lever is used in this selection.</p>` : `<div class="gapgrid"><div class="gapn"><div class="key"><span><i style="background:var(--gold)"></i>in this plan</span><span><i style="background:color-mix(in oklab, var(--gold) 40%, var(--surface));border:1.5px solid var(--gold)"></i>covered another way</span><span><i style="border:1.5px dashed var(--muted)"></i>not in this plan</span></div></div>${gapBranch(g)}</div><p class="note">Covered another way: the plan has no response on the lever, but has one on another lever of the same family of the tree (or on that family with no lever) that answers the same storms. This is read from the tree's structure only, with no model judgement; click to read the response. A lever shows when at least 2 of the ${esc(g.who)}, or a quarter of them if more, use it.</p>`;
   const w = gaps.filter(x => x.k).sort((a, b) => Math.abs(b.d) - Math.abs(a.d))[0];
   return (w && (w.a || w.b) ? hl(say(w.name)) : "") + `<div class="sub"><div class="bh"><h3>Compared with</h3><p>${esc(PEERS[S.peers])}. Change it in the filter bar, or leave a country out.</p></div>${chips}</div>
     <div class="sub"><div class="bh"><h3>Where the plan differs</h3><p>Share of the plan${selOn() ? " on " + esc(selText()) : ""}.</p></div>${bars}</div>
