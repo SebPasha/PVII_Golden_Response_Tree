@@ -33,7 +33,7 @@ function fbar(kind) {
   f.push(sel("storm", "Storm", stormOpts(), S.storm != null), sel("branch", "Branch", branchOpts(), !!(S.sel && S.sel.fw === S.fw)));
   if (kind === "regional") f.push(sel("year", "Plan year", `<option value="">Latest plans</option>` + [...new Set([...YEARS, S.year].filter(Boolean))].sort((a, b) => b - a).map(y => `<option value="${y}" ${S.year === y ? "selected" : ""}>In force in ${y}</option>`).join(""), !!S.year));
   f.push(`<label class="fl${S.q ? " on" : ""}"><span>Search</span><input type="search" value="${esc(S.q)}" placeholder="pension, care, skills"></label>`);
-  const any = selOn() || S.inc || S.hd || S.year || S.lever || S.doc !== "all";
+  const any = selOn() || S.inc || S.hd || S.year || S.lever || S.doc !== "all" || (kind === "country" && !!S.c) || S.src.size !== 1 || !S.src.has("plans");   // on the Country explorer it is always there once a country is open
   return f.join("") + selChip() + (any ? `<button type="button" class="clear" data-clear="all">Clear all</button>` : "");
 }
 
@@ -48,7 +48,6 @@ function oakCard(x, i, arr) {
   const sh = y => { const g = groupShares(mcomp(y.sts)), t = sum(Object.values(g)) || 1; const o = {}; for (const k in g) o[k] = g[k] / t; return o; };
   const g = sh(x), prev = i > 0 && arr && arr[i - 1].sts.length ? sh(arr[i - 1]) : null, tag = x.go ? "button" : "div";
   return `<${tag} ${x.go ? `type="button" data-go="${x.go}" data-plan="${x.plan || ""}"` : ""} class="oakc${x.me ? " me" : ""}" title="${esc(x.sub)}"><b>${esc(x.label)}</b><svg data-mini="${i}" aria-hidden="true"></svg>
-    <div class="stack">${FW[S.fw].groups.map(gr => `<i style="width:${100 * (g[gr.k] || 0)}%;background:${gr.col}" title="${esc(gr.name)} ${pct(g[gr.k] || 0)}"></i>`).join("")}</div>
     ${x.sts.length ? `<div class="psh">${FW[S.fw].groups.map(gr => { const v = g[gr.k] || 0, d = prev ? v - (prev[gr.k] || 0) : null;
       return `<span style="color:${gr.col}" title="${esc(gr.name)}">${esc(S.fw === "rhdr" ? cap(gr.sub) : gr.name)} <b>${pct(v, 0)}</b>${d != null && Math.abs(d) >= 0.005 ? `<em class="${d > 0 ? "up" : "dn"}">${d > 0 ? "▲" : "▼"}${Math.abs(100 * d).toFixed(0)}</em>` : ""}</span>`; }).join("")}</div>` : `<small>no plans in force</small>`}</${tag}>`;
 }
@@ -114,9 +113,9 @@ function renderRegional(el) {
     el.dataset.built = 1;
     el.innerHTML = `<div class="fbar" id="rg-f"></div><div id="rg-top"></div>
       <div class="band"><div class="bh"><h2>Risk or opportunity</h2><p>How each plan reads a storm. Pick one to filter the page.</p></div><div id="rg-fr"></div></div>
-      <div class="band"><div class="bh"><h2 id="rg-th">The tree</h2><p id="rg-tp"></p></div><div id="rg-thl"></div><div class="treegrid" id="rg-tg"><div class="treebox"><div class="snames" id="rg-tree-sn"></div><svg id="rg-tree" role="img" aria-label="The response tree"></svg></div><aside class="side" id="rg-side" hidden></aside></div><p class="note" id="rg-tn"></p></div>
+      <div class="band"><div class="bh"><h2 id="rg-th">The tree</h2><p id="rg-tp"></p></div><div id="rg-thl"></div><div class="treegrid" id="rg-tg"><div class="treebox"><svg id="rg-tree" role="img" aria-label="The response tree"></svg></div><aside class="side" id="rg-side" hidden></aside></div><p class="note" id="rg-tn"></p></div>
       <div class="band" id="rg-bud"></div><div id="rg-ind"></div>
-      <details class="fold" id="rg-cmp"></details><details class="fold" id="rg-polf"></details><details class="fold" id="rg-his"></details>`;
+      <details class="fold" id="rg-cmp"></details><details class="fold" id="rg-his"></details><details class="fold" id="rg-polf"></details>`;
   }
   $("#rg-f").innerHTML = fbar("regional");
   const sts = regionalPool(S.year), L = live(sts), name = S.region === "All" ? "all countries" : S.region;
@@ -160,7 +159,7 @@ function renderRegional(el) {
   stars(regionalStars());
 }
 function budgetBand(sts, own) {
-  return `<div class="bh"><h2>Plans and budgets</h2><div class="seg sm"><button type="button" data-set="sub=false" aria-pressed="${!S.sub}">${S.fw === "sdg" ? "Groups" : "Pillars"}</button><button type="button" data-set="sub=true" aria-pressed="${S.sub}">${S.fw === "sdg" ? "Goals" : "Subpillars"}</button></div></div>` + budgetHtml(sts, own);
+  return `<div class="bh bh-b"><div class="seg sm"><button type="button" data-set="sub=false" aria-pressed="${!S.sub}">${S.fw === "sdg" ? "Groups" : "Pillars"}</button><button type="button" data-set="sub=true" aria-pressed="${S.sub}">${S.fw === "sdg" ? "Goals" : "Subpillars"}</button></div></div>` + budgetHtml(sts, own);
 }
 function regionalCompare(sts) {
   const L = live(sts), sel = selOn(), maxA = Math.max(0.01, ...L.map(s => s.att)), mf = gmean(sts, s => s.fot), mu = gmean(sts, s => s.urg);
@@ -229,10 +228,10 @@ function renderCountry(el) {
     el.innerHTML = `<div class="fbar" id="ct-f"></div><details class="fold" id="ct-pick"></details><div id="ct-body" class="wrap" style="padding-right:0">
       <div class="band"><div class="bh"><h2>The tree, plan by plan</h2><p>Each national plan as it grew. Click one to read it.</p></div><div id="ct-tl"></div></div>
       <div class="band"><div class="bh"><h2>Risk or opportunity</h2><p id="ct-frp"></p></div><div id="ct-fr"></div></div>
-      <div class="band"><div class="bh"><h2 id="ct-th">The tree</h2><p id="ct-tp"></p><div class="seg sm" id="ct-cmpsw"></div></div><div id="ct-thl"></div><div class="treegrid" id="ct-tg"><div class="treebox"><div class="snames" id="ct-tree-sn"></div><svg id="ct-tree" role="img" aria-label="The plan's tree"></svg></div><aside class="side" id="ct-side" hidden></aside></div><div id="ct-cmpo"></div><p class="note" id="ct-tn"></p>
+      <div class="band"><div class="bh"><h2 id="ct-th">The tree</h2><p id="ct-tp"></p><div class="seg sm" id="ct-vsw"></div><div class="seg sm" id="ct-cmpsw"></div></div><div id="ct-thl"></div><div class="treegrid" id="ct-tg"><div class="treebox" id="ct-pbox"><div class="forest"><p class="pline" id="ct-pline"></p><svg id="ct-plant" role="img"></svg></div></div><div class="treebox" id="ct-obox"><svg id="ct-tree" role="img" aria-label="The plan's tree"></svg></div><aside class="side" id="ct-side" hidden></aside></div><div id="ct-cmpo"></div><p class="note" id="ct-tn"></p>
         <div class="sub"><div class="bh"><h3>Plan by plan</h3><p id="ct-tbp"></p></div><div id="ct-tab"></div></div></div>
       <div class="band" id="ct-bud"></div><div id="ct-ind"></div>
-      <details class="fold" id="ct-cmp"></details><details class="fold" id="ct-polf"></details><details class="fold" id="ct-his"></details></div>`;
+      <details class="fold" id="ct-cmp"></details><details class="fold" id="ct-his"></details><details class="fold" id="ct-polf"></details></div>`;
   }
   $("#ct-f").innerHTML = fbar("country");
   const c = S.c && SLUG[S.c], p = c && curPlan(c);
@@ -257,17 +256,26 @@ function renderCountry(el) {
   $("#ct-fr").innerHTML = (S.storm == null ? headRisk(psts, own) : `<div class="cloudbox"><div>${headRisk(psts, own)}<p class="note">One dot a response of the plan; lit ones answer ${esc(RISKS[S.storm])}${S.sel ? " and sit on " + esc(selName(S.sel)) : ""}, coloured by their place on the tree. Click a dot to read it.</p></div><div>${dotCloud("dots", viewRows(p), r => own.M.includes(r))}</div></div>`) + framingHtml(psts, [{ name: "Peers", sts: psts, col: "var(--gov)" }, { name: c.region, sts: reg, col: regCol(c.region) }], own, "peers")
     + `<div class="key"><span><i style="background:var(--gov)"></i>Peers</span><span><i style="background:${regCol(c.region)}"></i>${esc(c.region)}</span><span>Bars: this plan's share of responses on the storm, on the risk side if it names it and on the opportunity side if it also sees one. Dots: the same for peers and region (hollow risk, filled opportunity).</span></div>`;
   $("#ct-th").textContent = selOn() ? "The tree: " + selText() : "The tree";
-  $("#ct-tp").textContent = `${FW[S.fw].name} · foliage is the share of this plan's responses`;
-  const cmp = S.cmp && live(psts).length ? oakCompare(own, psts) : null;
+  // the country's own plant (its stems the RHDR families) by default; our oak on the toggle, and always under the SDG
+  const plant = S.tv !== "oak" && S.fw === "rhdr";
+  $("#ct-vsw").innerHTML = `<button type="button" data-set="tv=plant" aria-pressed="${plant}"${S.fw === "sdg" ? ` disabled title="The country plants grow on the RHDR tree; switch to RHDR to see them"` : ""}>${esc(c.name)}'s plant</button><button type="button" data-set="tv=oak" aria-pressed="${!plant}">Our oak</button>`;
+  const cmp = !plant && S.cmp && live(psts).length ? oakCompare(own, psts) : null;
+  $("#ct-cmpsw").hidden = plant;
   $("#ct-cmpsw").innerHTML = `<button type="button" data-set="cmp=false" aria-pressed="${!cmp}">This plan</button><button type="button" data-set="cmp=true" aria-pressed="${!!cmp}">Compare with peers</button>`;
+  $("#ct-tp").textContent = plant ? "One stem a framework family, one leaf a response of this plan; gold where it sits on a lever" : `${FW[S.fw].name} · foliage is the share of this plan's responses`;
   $("#ct-thl").innerHTML = headTree(psts, own, psts);
-  tree($("#ct-tree"), [own], { cmp });
+  $("#ct-pbox").hidden = !plant; $("#ct-obox").hidden = plant;
+  if (plant) { const k = Forest.draw($("#ct-plant"), c.slug, c.name, own.M, D, o => {
+      if (o.v) { S.lever = S.lever === o.v ? null : o.v; S.page = 0; if (S.lever) S.open.add("pol"); redraw(); if (S.lever) goPolicies(); }
+      else pickSel(o.h || (F[o.f] && F[o.f].subpillar_code), "rhdr"); });
+    $("#ct-pline").textContent = k.line; }
+  else tree($("#ct-tree"), [own], { cmp });
   $("#ct-cmpo").innerHTML = cmp ? oakCompareHtml(c, own, cmp) : "";
   side("ct", sideCountry(c, own, peers, psts));
-  $("#ct-tn").textContent = `A bough is full where the plan gives it at least the all-country share; dots mark the rest. Click a bough or a cloud for its table.`;
+  $("#ct-tn").textContent = plant ? "Stems stand in three stands (economy, people, governance) and ten clumps (the subpillars); the undergrowth is each pillar's standard branch. Click a stem for its table, a node for that lever's policies." : `A bough is full where the plan gives it at least the all-country share; dots mark the rest. Click a bough or a cloud for its table.`;
   const it = items(), est = eds.map(q => stat(q));
-  $("#ct-tbp").textContent = `Share of each national plan by ${it.level}.`;
-  $("#ct-tab").innerHTML = heatHtml(est, it, { plan: true, mePlan: p.id, avg: [{ label: "Peers", sts: psts }] });
+  $("#ct-tbp").textContent = `Share of each of ${c.name}'s plans${S.storm != null ? " that answers " + RISKS[S.storm] : ""}, with its peers' average. Click a row to open the branches under it.`;
+  $("#ct-tab").innerHTML = planTable(c, est.filter(s => s.nat), p, psts);
   const all = pool("All", null).map(q => stat(q)).map(s => (s.c === c ? own : s));
   if (!all.includes(own)) all.push(own);
   $("#ct-ind").innerHTML = indexStrips(all, { sts: psts, label: "Peers" }, c.slug, new Set(peers.map(x => x.c.slug)));
@@ -282,10 +290,33 @@ function renderCountry(el) {
   const K = D.kmsg[c.slug];
   stars(K && K.plan === p.id ? K.messages.map(m => ({ e: `${c.name} · key message`, t: m.title, h: `<p>${esc(m.sentence || "")}</p>${m.card ? `<p>${esc(m.card)}</p>` : ""}${m.gap ? `<p class="muted"><b>Gap.</b> ${esc(m.gap)}</p>` : ""}${(m.evidence || []).length ? `<ul>${m.evidence.slice(0, 5).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="note">Written by the model from this plan's responses; advantages are read from the plan, not from outside data.</p>` })) : []);
 }
+const andJoin = a => a.length < 2 ? (a[0] || "") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+// the plan-by-plan table: the country's plans across, the framework down (pillar, subpillar, framework family; SDG
+// group, goal), each level opening the one under it; the last column is the peers' average, named as such
+const PTO = { set: null };
+function planTable(c, est, cur, psts) {
+  if (!PTO.set) PTO.set = new Set(FW[S.fw].groups.map(g => "g:" + g.k));
+  const fw = FW[S.fw], lv = { w: fw.w, den: "cw" }, fams = S.fw === "rhdr" ? { w: r => r.rl && G[r[6]] ? [[r[6], 1]] : [], den: "cw" } : null;
+  const cols = est.map(s => ({ s, sh: shares(s, lv), fm: fams ? shares(s, fams) : {} }));
+  const peer = { sh: meanMap(psts, s => shares(s, lv)), fm: fams ? meanMap(psts, s => shares(s, fams)) : {} };
+  const rows = [];
+  fw.groups.forEach(g => { const ls = fw.leaves.filter(l => l.g === g.k), gs = x => sum(ls.map(l => x.sh[l.k] || 0));
+    rows.push({ key: "g:" + g.k, lvl: 0, name: g.name, col: g.col, v: x => gs(x), kids: ls.length });
+    if (!PTO.set.has("g:" + g.k)) return;
+    ls.forEach(l => { const fs = fams && !l.std ? D.groups.filter(x => x.subpillar_code === l.k) : [];
+      rows.push({ key: "l:" + l.k, lvl: 1, name: l.short || l.name, col: g.col, v: x => x.sh[l.k] || 0, kids: fs.length });
+      if (PTO.set.has("l:" + l.k)) fs.forEach(f => rows.push({ key: "f:" + f.group_id, lvl: 2, name: f.group, col: g.col, v: x => x.fm[f.group_id] || 0, kids: 0 })); }); });
+  const mx = [0, 1, 2].map(k => Math.max(0.02, ...rows.filter(r => r.lvl === k).flatMap(r => cols.map(x => r.v(x)))));
+  const cell = (r, v, thin) => `<td class="${thin ? "thin" : ""}" style="background:color-mix(in oklab, ${r.col} ${Math.round(Math.min(1, v / mx[r.lvl]) * 70)}%, var(--surface))">${v ? (100 * v).toFixed(v < 0.0995 ? 1 : 0) : "·"}</td>`;
+  return `<div class="heat ptab2"><table><thead><tr><th class="eyebrow">% of the plan</th>${cols.map(x => `<th class="${x.s.p === cur ? "me" : ""}"><button type="button" data-go="${c.slug}" data-plan="${x.s.p.id}">${x.s.p.start}–${x.s.p.end}</button><small>${x.s.p.doc_type === "vision" ? "vision" : "plan"}${x.s.thin ? " · thin" : ""}</small></th>`).join("")}<th class="avg">Peers' average<small>${live(psts).length} latest plans</small></th></tr></thead><tbody>
+    ${rows.map(r => `<tr class="lv${r.lvl}${r.kids ? " can" : ""}"${r.kids ? ` data-pto="${r.key}"` : ""}><th style="--c:${r.col}">${r.kids ? `<span class="tog">${PTO.set.has(r.key) ? "−" : "+"}</span>` : ""}${esc(r.name)}</th>${cols.map(x => cell(r, r.v(x), x.s.thin)).join("")}${cell(r, r.v(peer), false).replace("<td", '<td data-avg="1"')}</tr>`).join("")}
+    </tbody></table></div>`;
+}
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-pto]"); if (!t) return; if (!PTO.set) PTO.set = new Set(); const k = t.dataset.pto; PTO.set.has(k) ? PTO.set.delete(k) : PTO.set.add(k); redraw(); });
 function headEditions(c, eds) {   // what changed most between the last two plans of one kind
   const ok = eds.filter(q => natRows(q).length >= P.min_n); if (ok.length < 2) return hl(eds.length, `national plan${eds.length === 1 ? "" : "s"} of ${esc(c.name)} read so far`, ok.length === 1 ? "A second plan is needed before there is a change to show." : "");
   const [a, b] = ok.slice(-2), v = q => { const m = S.storm != null ? stat(q).part : stat(q).comp; return m; }, A = v(a), B = v(b), same = S.sel && S.sel.fw === S.fw ? S.sel : null;
-  const g = FW[S.fw].leaves.filter(l => !same || l.k === same.k || l.g === same.k).map(l => ({ l, d: (B[l.k] || 0) - (A[l.k] || 0) })).sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
+  const g = FW[S.fw].leaves.filter(l => !l.std && (!same || l.k === same.k || l.g === same.k)).map(l => ({ l, d: (B[l.k] || 0) - (A[l.k] || 0) })).sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
   return hl(sgnPts(g.d), `${say(leafName(g.l.k))} ${g.d >= 0 ? "grew" : "shrank"} most between ${esc(c.name)}'s last two plans`, `From ${pct(A[g.l.k] || 0)} of the ${a.start}–${a.end} plan to ${pct(B[g.l.k] || 0)} of the ${b.start}–${b.end} plan${S.storm != null ? ", counting only responses that answer " + esc(RISKS[S.storm]) : ""}.`);
 }
 function gapRows(own, psts, it) {
@@ -304,12 +335,12 @@ function countryCompare(c, own, peers, psts, gaps) {
   // the levers the peers use most, and which of them this plan has; with few peers' levers in a narrow selection, the
   // other countries' instead
   const g = gapLevers(own, psts, () => pool("All", null).map(q => stat(q)).filter(s => s.c !== c && !peers.some(x => x.c === s.c))), miss = g.list.filter(a => !a.has);
-  const gap = !g.list.length ? `<p class="note">No lever is used in this selection.</p>` : `<div class="gapgrid"><div class="gapn"><b class="big num">${g.has} <small>/ ${g.list.length}</small></b><p class="hl-s">${esc(c.name)} uses ${g.has === g.list.length ? "all" : g.has ? g.has : "none"} of the ${g.list.length} levers its ${g.who === "peers" ? "peers" : "counterparts"} use most${selOn() ? " on " + esc(selText()) : ""}</p>
+  const gap = !g.list.length ? `<p class="note">No lever is used in this selection.</p>` : `<div class="gapgrid"><div class="gapn"><b class="big num">${g.has} <small>/ ${g.list.length}</small></b><p class="hl-s">${esc(c.name)} uses ${g.has === g.list.length ? "all" : g.has ? g.has : "none"} of the ${g.list.length} levers its ${g.who === "peers" ? "peers" : "counterparts"} use most against ${g.risks.length ? "the risks its plan names most: " + esc(andJoin(g.risks)) : esc(selText() || "these risks")}</p>
       ${miss.length ? `<p class="muted small">The most common one it leaves out: ${esc(LVR[miss[0].k].lever)}, in ${miss[0].n} of ${g.N} ${g.who === "peers" ? "peers' plans" : "other countries' plans"}.</p>` : ""}<div class="key"><span><i style="background:var(--gold)"></i>in this plan</span><span><i style="border:1.5px dashed var(--muted)"></i>not in this plan</span></div></div>${gapBranch(g)}</div>`;
   const w = gaps.filter(x => x.k).sort((a, b) => Math.abs(b.d) - Math.abs(a.d))[0];
   return (w && (w.a || w.b) ? hl(sgnPts(w.d), `${esc(c.name)} gives ${w.d >= 0 ? "more" : "less"} to ${say(w.name)} than its peers`, `${pct(w.a)} of its plan against ${pct(w.b)}: the widest gap of the ${gaps.length} in view.`) : "") + `<div class="sub"><div class="bh"><h3>Compared with</h3><p>${esc(PEERS[S.peers])}. Change it in the filter bar, or leave a country out.</p></div>${chips}</div>
     <div class="sub"><div class="bh"><h3>Where the plan differs</h3><p>Share of the plan${selOn() ? " on " + esc(selText()) : ""}.</p></div>${bars}</div>
-    <div class="sub"><div class="bh"><h3>What peers do that this plan does not</h3><p>The levers ${g.who} use most${selOn() ? " for this selection" : ""}. Click a gold leaf for this plan's policies, a crossed one for examples from elsewhere.</p></div>${gap}</div>`;
+    <div class="sub"><div class="bh"><h3>What peers do that this plan does not</h3><p>The levers ${g.who} use most against ${g.risks.length ? "the three risks " + esc(c.name) + "'s plan names most" : "the storm picked"}; pick a storm above to see that one. Click a gold leaf for this plan's policies, a crossed one for examples from elsewhere.</p></div>${gap}</div>`;
 }
 
 // ---------- Methodology: six steps, Thailand's latest national plan as the example, ending on the mother tree ----------
@@ -342,7 +373,7 @@ function renderMethod(el) {
         <div class="part"><span class="eyebrow">On the tree</span><p>${esc([PNAME[LEAF.rhdr[one.rl].g].name, LEAF.rhdr[one.rl].name, fam ? G[fam.group_id].group : "", fam ? fam.family : "", lv ? lv.lever : ""].filter(Boolean).join(" › "))}</p></div>
         <div class="part"><span class="eyebrow">Read as</span><p>${esc(oriOf(one))}${one[9].length ? "; answers " + esc(one[9].map(i => RISKS[i]).join(", ")) : ""}${one.gl.length ? "; SDG " + one.gl.join(", ") : ""}</p></div></div>` : ""}</div></div>
     <div class="step"><h2>The mother tree</h2><div class="sb"><div id="me-hl"></div><p class="muted small">Every country's latest national plan, each counted once. Click a bough or a storm to open the Regional overview on it.</p>
-      <div class="treebox"><div class="snames" id="me-tree-sn"></div><svg id="me-tree" role="img" aria-label="The mother tree"></svg></div></div></div>
+      <div class="treebox"><svg id="me-tree" role="img" aria-label="The mother tree"></svg></div></div></div>
   </div>`;
   const all = CTY.map(LATEST).filter(p => p && natRows(p).length >= P.min_n).map(p => stat(p, NOF));
   const mm = meanMap(all, s => s.comp), mk = FW[S.fw].leaves.map(l => l.k).sort((a, b) => (mm[b] || 0) - (mm[a] || 0))[0];

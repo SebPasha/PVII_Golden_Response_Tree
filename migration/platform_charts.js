@@ -43,8 +43,10 @@ function headBudget(rows, own) {
   if (!rows.length) return "";
   const s = S.sel && S.sel.fw === S.fw ? S.sel : null, g = (s && rows.find(r => r.k === s.k || (s.t === "l" && r.k === LEAF[s.fw][s.k].g))) || [...rows].sort((a, b) => Math.abs(b.b - b.a) - Math.abs(a.b - a.a))[0], d = g.b - g.a;
   const who = own ? esc(own.c.name) + "'s plan talks" : "Plans talk", what = say(g.name), bud = own ? "the budget doesn't follow" : "budgets don't follow";
-  const line = d < -0.02 ? `${who} about ${what}; ${bud}` : d > 0.02 ? `${what} gets more of the money than of the plan${own ? "" : "s"}` : `${what} gets the same weight in plan${own ? "" : "s"} and budget${own ? "" : "s"}`;
-  return hl(sgnPts(d), line, "Budget share minus plan share. Plans carry no money: this sets where a plan puts its attention beside where the budget puts its money.", twoBars(g.a, g.b, g.col, "share of responses", "share of budget"));
+  // no big number: the section opens on one sentence that names the branch where plan and budget part most
+  const pp = pct(g.a, 0) + " of responses", mm = pct(g.b, 0) + " of the money";
+  const line = d < -0.02 ? `${who} about ${what} (${pp}); ${bud} (${mm})` : d > 0.02 ? `${own ? "The budget puts" : "Budgets put"} ${mm} into ${what}; ${own ? "the plan gives" : "plans give"} it ${pp}` : `Plan${own ? "" : "s"} and budget${own ? "" : "s"} give ${what} the same weight (${pp}, ${mm})`;
+  return `<h2 class="callout">${line}</h2><p class="muted small">Plans carry no money: this sets where a plan puts its attention beside where the budget puts its money.</p>`;
 }
 function headCompare(sts) {
   const L = live(sts); if (L.length < 2) return "";
@@ -109,14 +111,18 @@ function oakCompareHtml(c, own, cmp) {
 }
 
 // ---------- the gap branch: the levers the peers use most, gold where this plan has them too ----------
+// with no storm picked, the levers are those the peers use against the risks this plan names most (its top three
+// storms); with a storm picked, those against that storm (s.M already keeps only its responses)
+function gapRisks(own) { return S.storm != null ? [] : RISKS.map((r, i) => [i, own.storms[i] || 0]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]); }
 function gapLevers(own, psts, rest) {
+  const top = gapRisks(own), on = r => !top.length || r[9].some(i => top.includes(i));
   const mine = new Set(own.M.map(r => r[5]).filter(Boolean)), use = sts => { const acc = {};
-    live(sts).forEach(s => { const seen = {}; s.M.forEach(r => { if (r[5] && LVR[r[5]]) (seen[r[5]] = seen[r[5]] || []).push(r); });
+    live(sts).forEach(s => { const seen = {}; s.M.forEach(r => { if (r[5] && LVR[r[5]] && on(r)) (seen[r[5]] = seen[r[5]] || []).push(r); });
       for (const k in seen) { const a = acc[k] = acc[k] || { k, n: 0, sh: 0, rows: [], has: mine.has(k) }; a.n++; a.sh += seen[k].length / (s.n || 1) / live(sts).length; a.rows.push(...seen[k].slice(0, 2)); } });
     return Object.values(acc).sort((a, b) => b.n - a.n || b.sh - a.sh); };
   let list = use(psts).slice(0, 12), N = live(psts).length, who = "peers";
   if (list.length < 6) { const r = live(rest()), x = use(r).slice(0, 12); if (x.length > list.length) { list = x; N = r.length; who = "other countries"; } }   // a narrow selection: look beyond the peers
-  return { list, N, who, has: list.filter(a => a.has).length };
+  return { list, N, who, has: list.filter(a => a.has).length, risks: top.map(i => RISKS[i]) };
 }
 let GAPS = [];
 function gapBranch(g) {
@@ -156,7 +162,7 @@ function hLines(lv) {
   const fw = FW[S.fw];
   if (lv === "s") return RISKS.map((r, i) => ({ k: "s" + i, name: r, col: HSTORM[i] }));
   if (lv === "g") return fw.groups.map(g => ({ k: g.k, name: g.name, col: g.col }));
-  if (lv === "l") return fw.leaves.map(l => ({ k: l.k, name: l.short || (l.std ? cap(l.name) : l.name), col: GRP[S.fw][l.g].col, g: l.g }));
+  if (lv === "l") return fw.leaves.filter(l => !l.std).map(l => ({ k: l.k, name: l.short || (l.std ? cap(l.name) : l.name), col: GRP[S.fw][l.g].col, g: l.g }));
   const s = S.sel && S.sel.fw === "rhdr" ? S.sel : null;
   return D.groups.filter(g => !s || (s.t === "l" ? g.subpillar_code === s.k : LEAF.rhdr[g.subpillar_code].g === s.k)).map(g => ({ k: g.group_id, name: g.group, col: leafCol("rhdr", g.subpillar_code), g: LEAF.rhdr[g.subpillar_code].g, leaf: g.subpillar_code }));
 }

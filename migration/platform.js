@@ -80,7 +80,7 @@ if (EMBED) document.documentElement.classList.add("embed");
 
 // ---------- the selection: one state, read by every visual ----------
 const S = { tab: "regional", fw: "rhdr", region: "Asia-Pacific", inc: null, hd: null, src: new Set(["plans"]), storm: null, sel: null, year: null, q: "",
-  c: null, plan: null, peers: "dev", custom: [], layer: "lead", hl: "l", hv: "one", hx: "cal", hy: "share", cmp: false, lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr", doc: "all" };
+  c: null, plan: null, peers: "dev", custom: [], layer: "lead", hl: "l", hv: "one", hx: "cal", hy: "share", cmp: false, tv: "plant", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr", doc: "all" };
 try { const f = localStorage.getItem("gt-fw"); if (f === "sdg" || f === "rhdr") S.fw = f; const t = localStorage.getItem("gt-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
@@ -91,7 +91,7 @@ function readHash() {
   if (["ndp", "vision"].includes(h.get("doc"))) S.doc = h.get("doc");
   if (h.get("q")) S.q = h.get("q"); if (h.get("peers")) S.peers = h.get("peers"); if (h.get("custom")) S.custom = h.get("custom").split(",").filter(x => SLUG[x]);
   if (h.get("open")) S.open = new Set(h.get("open").split(","));
-  if (h.get("his")) [S.hl, S.hv, S.hx, S.hy] = h.get("his").split("."); S.cmp = h.get("cmp") === "1";
+  if (h.get("his")) [S.hl, S.hv, S.hx, S.hy] = h.get("his").split("."); S.cmp = h.get("cmp") === "1"; S.tv = h.get("tv") === "oak" ? "oak" : "plant";
   if (h.get("inc")) S.inc = new Set(h.get("inc").split(",")); if (h.get("hd")) S.hd = new Set(h.get("hd").split(","));
 }
 function writeHash() {
@@ -100,7 +100,7 @@ function writeHash() {
   if (S.tab === "country" && S.c) { h.set("c", S.c); if (S.plan) h.set("plan", S.plan); if (S.peers !== "dev") h.set("peers", S.peers); if (S.peers === "custom" && S.custom.length) h.set("custom", S.custom.join(",")); }
   if (S.storm != null) h.set("storm", S.storm); if (S.sel) h.set("sel", [S.sel.fw, S.sel.t, S.sel.k].join(".")); if (S.q) h.set("q", S.q);
   const his = [S.hl, S.hv, S.hx, S.hy].join("."); if (his !== "l.one.cal.share") h.set("his", his);
-  if (S.cmp && S.tab === "country") h.set("cmp", "1");
+  if (S.cmp && S.tab === "country") h.set("cmp", "1"); if (S.tv === "oak" && S.tab === "country") h.set("tv", "oak");
   if (S.open.size) h.set("open", [...S.open].join(","));
   history.replaceState(null, "", "#" + h.toString());
   if (EMBED && parent !== self) parent.postMessage({ goldenTree: location.hash }, "*");
@@ -512,7 +512,7 @@ document.addEventListener("click", e => {
   if ((m = q("[data-gap]"))) { gapPop(+m.dataset.gap); return; }
   if ((m = q("[data-storm]"))) { pickStorm(m.dataset.storm); return; }
   if ((m = q("[data-sel]"))) { pickSel(m.dataset.sel); return; }
-  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; S.doc = "all"; $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
+  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; S.doc = "all"; S.plan = null; S.peers = "dev"; S.custom = []; S.cmp = false; S.src = new Set(["plans"]); $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
   if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; if (S.lever) S.open.add("pol"); redraw(); if (S.lever) goPolicies(); return; }
   if ((m = q("[data-sort]"))) { const k = m.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = 1; } S.page = 0; redraw(); return; }
   if ((m = q("[data-page]"))) { S.page += +m.dataset.page; redraw(); return; }
