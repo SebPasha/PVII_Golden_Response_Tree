@@ -359,7 +359,7 @@ dialog::backdrop { background: rgba(0,0,0,.4) }
 dialog h3 { font: 650 20px var(--display); margin-bottom: 8px }
 dialog .x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 20px; cursor: pointer }
 dialog ul, dialog ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px }
-.frmap { margin: 10px 0 6px } .frgrad { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 6px } .frgrad > i { width: 180px; height: 10px; border-radius: 5px } .frgrad .nn { display: inline-flex; gap: 5px; align-items: center; margin-left: 12px } .frgrad .nn i { width: 10px; height: 10px; border-radius: 2px } .frmap svg { width: 100%; max-height: 320px; display: block } .frmap .cty { stroke: var(--surface); stroke-width: .6 }
+.gpc { display: grid; gap: 14px; margin: 10px 0; max-height: 60vh; overflow-y: auto } .gpg { display: grid; gap: 6px } .gpalt { display: grid; gap: 6px; margin: 8px 0; padding: 8px; border-left: 3px solid var(--gold); background: var(--gold-soft) } .frmap { margin: 10px 0 6px } .frgrad { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 6px } .frgrad > i { width: 180px; height: 10px; border-radius: 5px } .frgrad .nn { display: inline-flex; gap: 5px; align-items: center; margin-left: 12px } .frgrad .nn i { width: 10px; height: 10px; border-radius: 2px } .frmap svg { width: 100%; max-height: 320px; display: block } .frmap .cty { stroke: var(--surface); stroke-width: .6 }
 details.sfold { border-top: 1px solid var(--line); padding-top: 10px } details.sfold > summary { list-style: none; cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap }
 details.sfold > summary::-webkit-details-marker { display: none } details.sfold > summary::before { content: "+"; font: 600 16px var(--mono); color: var(--gold); width: 12px }
 details.sfold[open] > summary::before { content: "–" } details.sfold > summary p { color: var(--muted); font-size: 12.5px } details.sfold > .sub { margin-top: 10px }
@@ -1888,7 +1888,7 @@ function gapLevers(own, psts, rest) {
   const top = gapRisks(own), on = r => !top.length || r[9].some(i => top.includes(i));
   const mine = new Set(own.M.map(r => r[5]).filter(Boolean)), use = sts => { const acc = {};
     live(sts).forEach(s => { const seen = {}; s.M.forEach(r => { if (r[5] && LVR[r[5]] && on(r)) (seen[r[5]] = seen[r[5]] || []).push(r); });
-      for (const k in seen) { const a = acc[k] = acc[k] || { k, n: 0, sh: 0, rows: [], has: mine.has(k) }; a.n++; a.sh += seen[k].length / (s.n || 1) / live(sts).length; a.rows.push(...seen[k].slice(0, 2)); } });
+      for (const k in seen) { const a = acc[k] = acc[k] || { k, n: 0, sh: 0, rows: [], has: mine.has(k) }; a.n++; a.sh += seen[k].length / (s.n || 1) / live(sts).length; a.rows.push(...seen[k]); } });
     // a lever counts only when at least 2 of the countries, or a quarter of them if more, use it, so one-offs drop out
     const min = Math.max(2, Math.ceil(live(sts).length / 4));
     return Object.values(acc).filter(a => a.n >= min).sort((a, b) => b.n - a.n || b.sh - a.sh); };
@@ -1912,8 +1912,8 @@ function gapBranch(g) {
     const wig = v => x0 + (two ? 7 : 3) * Math.sin(v / 46), L = [], R = [];
     for (let v = 4; v <= H; v += 8) { const w = (two ? 2 : 1.5) + (two ? 7 : 4) * v / H; L.push(`${(wig(v) - w).toFixed(1)},${v}`); R.push(`${(wig(v) + w).toFixed(1)},${v}`); }
     const t = it.map((x, i) => { const r = two ? i >> 1 : i, d = two && i % 2 === 0 ? -1 : 1, yy = ys[r], xb = wig(yy + 22), xe = x0 + d * tw, has = x.a.has, alt = !has && x.a.alt, tx = xe + d * (leaf * 2 + 14), n = x.ls.length, na = x.al.length, ty = yy - ((n + na) * 16 + 14) / 2 + 12;
-      const tip = `${x.a.n} of ${g.N} ${g.who} use it, ${pct(x.a.sh)} of their plans on average. ${has ? "Click for this plan's policies on it." : alt ? "This plan has no response on it, but one on another lever of the same family that answers the same storms. Click to read it." : "This plan does not. Click for examples."}`;
-      return `<g class="twig${has ? " has" : alt ? " alt" : ""}" tabindex="0" role="button" ${has ? `data-lever="${x.a.k}"` : alt ? `data-row="gapalt:${i}"` : `data-gap="${i}"`} aria-label="${esc(LVR[x.a.k].lever)}: ${has ? "in this plan" : alt ? "covered another way" : "not in this plan"}" data-tip="${esc(tip)}">
+      const tip = `${x.a.n} of ${g.N} ${g.who} use it, ${pct(x.a.sh)} of their plans on average. ${has ? "Click for this plan's policies on it." : alt ? "This plan has no response on it, but one on another lever of the same family that answers the same storms. Click for the peers' strategies on it." : "This plan does not. Click for examples."}`;
+      return `<g class="twig${has ? " has" : alt ? " alt" : ""}" tabindex="0" role="button" ${has ? `data-lever="${x.a.k}"` : `data-gap="${i}"`} aria-label="${esc(LVR[x.a.k].lever)}: ${has ? "in this plan" : alt ? "covered another way" : "not in this plan"}" data-tip="${esc(tip)}">
         <rect x="${d < 0 ? 0 : x0}" y="${(yy - hgt(r) / 2 + 2).toFixed(1)}" width="${side - (two ? 8 : 14)}" height="${hgt(r) - 4}" rx="8" class="hit"/>
         <path class="tw" d="M${xb.toFixed(1)},${(yy + 22).toFixed(1)} Q${(x0 + d * tw * 0.45).toFixed(1)},${(yy + 10).toFixed(1)} ${xe.toFixed(1)},${yy.toFixed(1)}"/>
         <path class="lf" d="M0,0C5,-11 19,-12 26,0C19,12 5,11 0,0Z" transform="translate(${xe.toFixed(1)} ${yy.toFixed(1)}) rotate(${d < 0 ? 180 : 0})"/>
@@ -1922,12 +1922,15 @@ function gapBranch(g) {
     el.innerHTML = `<svg width="${W}" height="${H}" role="group" aria-label="Levers the ${g.who} use most">${`<path class="stem" d="M${L.join("L")}L${R.reverse().join("L")}Z"/>`}${t}</svg>`;
   }, "gapb");
 }
-function gapPop(i) {   // a lever the plan lacks: how the peers word it
-  const a = GAPS[i]; POL.gap = a.rows.slice(0, 3);
-  pop(`<span class="eyebrow">A lever this plan does not use${selOn() ? " on " + esc(selText()) : ""}</span><h3>${esc(LVR[a.k].lever)}</h3><div class="ex">${POL.gap.map((r, j) => { const q = PLN[r[0]], t = String(r[15][1] || ""); return `<button type="button" class="btn" style="text-align:left" data-row="gap:${j}"><b>${esc(r[1])}</b>${t ? `<blockquote>${esc(t.slice(0, 260))}${t.length > 260 ? "…" : ""}</blockquote>` : ""}<cite>${esc(CTY[q.c].name)} · ${esc(q.title)} ${q.start}–${q.end}</cite></button>`; }).join("")}
-    <div><button type="button" class="btn" data-find-lever="${a.k}">All policies on this lever, every country</button></div></div>`);
+function gapPop(i) {   // a lever the plan lacks: the peers' strategies on it, country by country, each opening its own card
+  const a = GAPS[i]; POL.gap = a.rows; const by = new Map();
+  a.rows.forEach((r, j) => { const c = CTY[PLN[r[0]].c]; if (!by.has(c)) by.set(c, []); by.get(c).push([r, j]); });
+  const alt = a.alt ? `<div class="gpalt"><span class="eyebrow">This plan covers it another way</span><button type="button" class="btn" style="text-align:left" data-row="gapalt:${i}"><b>${esc(a.alt[1])}</b><cite>${esc(LVR[a.alt[5]] ? LVR[a.alt[5]].lever : F[a.alt[4]] ? F[a.alt[4]].family : "")}</cite></button></div>` : "";
+  pop(`<span class="eyebrow">${a.alt ? "A lever this plan covers another way" : "A lever this plan does not use"}${selOn() ? " · " + esc(selText()) : ""}</span><h3>${esc(LVR[a.k].lever)}</h3>${alt}
+    <p class="muted small">The ${esc(String(by.size))} ${by.size === 1 ? "country" : "countries"} that use it here, with each one's strategies. Click a strategy to read it.</p>
+    <div class="gpc">${[...by].sort((x, y) => y[1].length - x[1].length).map(([c, rs]) => `<div class="gpg"><span class="eyebrow">${esc(c.name)} · ${rs.length} ${rs.length === 1 ? "strategy" : "strategies"}</span>${rs.map(([r, j]) => { const q = PLN[r[0]], t = String(r[15][1] || ""); return `<button type="button" class="btn" style="text-align:left" data-row="gap:${j}"><b>${esc(r[1])}</b>${t ? `<blockquote>${esc(t.slice(0, 200))}${t.length > 200 ? "…" : ""}</blockquote>` : ""}<cite>${esc(q.title)} ${q.start}–${q.end}</cite></button>`; }).join("")}</div>`).join("")}</div>
+    <div><button type="button" class="btn" data-find-lever="${a.k}">All policies on this lever, every country</button></div>`);
 }
-
 // ---------- history ----------
 // What the lines are (pillars, subpillars, framework families or storms; SDG groups, goals or storms), over calendar
 // years or plan after plan, as a share of the plan or as the change since the first one. One chart colours up to three
