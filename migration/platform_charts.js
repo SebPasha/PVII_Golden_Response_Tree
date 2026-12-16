@@ -118,7 +118,9 @@ function gapLevers(own, psts, rest) {
   const mine = new Set(own.M.map(r => r[5]).filter(Boolean)), use = sts => { const acc = {};
     live(sts).forEach(s => { const seen = {}; s.M.forEach(r => { if (r[5] && LVR[r[5]] && on(r)) (seen[r[5]] = seen[r[5]] || []).push(r); });
       for (const k in seen) { const a = acc[k] = acc[k] || { k, n: 0, sh: 0, rows: [], has: mine.has(k) }; a.n++; a.sh += seen[k].length / (s.n || 1) / live(sts).length; a.rows.push(...seen[k].slice(0, 2)); } });
-    return Object.values(acc).sort((a, b) => b.n - a.n || b.sh - a.sh); };
+    // a lever counts only when at least 2 of the countries, or a quarter of them if more, use it, so one-offs drop out
+    const min = Math.max(2, Math.ceil(live(sts).length / 4));
+    return Object.values(acc).filter(a => a.n >= min).sort((a, b) => b.n - a.n || b.sh - a.sh); };
   let list = use(psts).slice(0, 12), N = live(psts).length, who = "peers";
   if (list.length < 6) { const r = live(rest()), x = use(r).slice(0, 12); if (x.length > list.length) { list = x; N = r.length; who = "other countries"; } }   // a narrow selection: look beyond the peers
   // covered another way: no response on the lever, but one on another lever of the same family (or on the family with
