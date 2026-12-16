@@ -4,7 +4,7 @@
 
 It runs viewer.py first, on the same data, and keeps that five-tab page beside this one as workbench.html (the team's
 working page: Comparator, Timeline, country plants, the lever fan). Both pages read the same rows_*.js and detail/.
-The page is platform_template.html with platform.js, platform_tabs.js and oak.js (the oak and its sky) put in.
+The page is platform_template.html with platform.js, platform_charts.js, platform_tabs.js and oak.js (the oak and its sky) put in.
 No model calls. Plan: https://claude.ai/artifact/5w6wuDeW1UrivfCEHGTmho (14 December 2026).
 """
 import csv
@@ -106,7 +106,34 @@ if os.path.exists(_bp):
             ind[s]["sdg"] = {"g%d" % g: round(v / on, 4) for g, v in gm.items()}
             ind[s]["sdg_cov"] = round(on / tot, 3)
 
+# budget money by country, year and place on the tree (main placement only, programme lines of comparable years), so
+# the plans-and-budgets band can follow the page's country, plan-year, framework and branch filters. key: "leaf|family"
+# where leaf is the RHDR subpillar or standard (general) branch, "" when the line sits on no branch
+bm = {}
+if os.path.exists(_bp):
+    _fam_sp = {f["family_id"]: f.get("subpillar_code") for f in data["families"]}
+    _lev_fam = {l["lever_id"]: l.get("family_id") for l in data["levers"]}
+    _grp_sp = {g["group_id"]: g.get("subpillar_code") for g in data["groups"]}
+    _hold = {h["id"] for h in data["holding"]} - {"H-GOAL"}
+    for r in csv.DictReader(open(_bp, encoding="utf-8")):
+        if r.get("comparable") != "Y" or r.get("statement_type") == "overhead" or not r.get("amount_base"):
+            continue
+        try:
+            yr, a = int(r["period_start"]), float(r["amount_base"])
+        except ValueError:
+            continue
+        fam = r["family_id"] or _lev_fam.get(r["lever_id"]) or ""
+        leaf = _fam_sp.get(fam) or (r["node_id"] if r["node_id"] in _hold else _grp_sp.get(r.get("group_id") or "")) or ""
+        k = leaf + "|" + (fam if fam in fam_goal else "")
+        d = bm.setdefault(r["slug"], {}).setdefault(str(yr), {})
+        d[k] = d.get(k, 0) + a
+    for s_ in bm.values():
+        for y, d in s_.items():
+            t = sum(d.values()) or 1
+            s_[y] = {k: round(v / t, 5) for k, v in d.items() if v / t >= 1e-5}
+
 data["plat"] = {
+    "bm": bm, "famgoal": {f: {str(g): round(w / sum(m.values()), 4) for g, w in m.items()} for f, m in fam_goal.items() if m},
     # the plan each country is read from (regional.py: its latest national edition with at least 30 responses)
     "latest": {v["slug"]: v["plan_id"] for v in (rg.get("countries") or {}).values()},
     "min_n": (rg.get("checks") or {}).get("min_n_rule", 30),
@@ -120,7 +147,7 @@ data["plat"] = {
 
 html = open(os.path.join(HERE, "platform_template.html"), encoding="utf-8").read()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-for mark, fn in (("/*OAK*/", "oak.js"), ("/*PLATFORM_JS*/", "platform.js"), ("/*PLATFORM_TABS*/", "platform_tabs.js")):
+for mark, fn in (("/*OAK*/", "oak.js"), ("/*FOREST*/", "forest.js"), ("/*PLATFORM_JS*/", "platform.js"), ("/*PLATFORM_CHARTS*/", "platform_charts.js"), ("/*PLATFORM_TABS*/", "platform_tabs.js")):
     html = html.replace(mark, open(os.path.join(HERE, fn), encoding="utf-8").read())
 html = html.replace("/*PLATFORM_DATA*/null", blob)
 with open(OUT, "w", encoding="utf-8") as f:

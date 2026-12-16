@@ -199,7 +199,8 @@ function makeOak(svg, opt = {}) {
   gSky.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fire(e, pickStorm); } });
 
   // n: weight in view by bough. o.part: the part of each bough that carries the storm picked (lit), o.dim: boughs set
-  // back, o.sel: the bough picked, o.onPick(key): a click on a bough or a group name
+  // back, o.sel: the bough picked, o.tint: a colour a bough in place of its group's, o.diff: the number written
+  // on a bough in place of its share, as a difference; o.onPick(key): a click on a bough or a group name
   function draw(L, n, o = {}) {
     gOakL.innerHTML = ""; gFol.innerHTML = ""; gFolT.innerHTML = ""; gPil.innerHTML = ""; pick = o.onPick || null;
     const cells = Object.values(L.cells), nt = cells.reduce((a, c) => a + (n[c.k] || 0), 0) || 1, G = L.groups.length;
@@ -225,7 +226,7 @@ function makeOak(svg, opt = {}) {
     cells.forEach(c => {
       const nk = n[c.k] || 0, sh = nk / nt, all = c.T / L.tot, k = nk ? Math.max(1, Math.round(c.pts.length * Math.min(1, sh / all))) : 0;
       const np = o.part ? (o.part[c.k] || 0) : nk, lit = o.part ? Math.round(k * Math.min(1, np / (nk || 1))) : k, dim = o.dim && o.dim.has(c.k);
-      const g = el("g", { class: `bough${c.std ? " std" : ""}${dim ? " back" : ""}`, style: `--pc:${c.std ? `color-mix(in oklab, ${col[c.g]} 42%, var(--muted))` : col[c.g]}`, tabindex: mini ? -1 : 0, role: "button", "data-k": c.k, "aria-label": c.name }, gFol);
+      const g = el("g", { class: `bough${c.std ? " std" : ""}${dim ? " back" : ""}`, style: `--pc:${o.tint && o.tint[c.k] ? o.tint[c.k] : c.std ? `color-mix(in oklab, ${col[c.g]} 42%, var(--muted))` : col[c.g]}`, tabindex: mini ? -1 : 0, role: "button", "data-k": c.k, "aria-label": c.name }, gFol);
       el("title", {}, g).textContent = `${c.name}: ${Math.round(100 * sh)}% of responses in view (all countries ${Math.round(100 * all)}%)`
         + (o.part ? `. ${Math.round(100 * np / (nk || 1))}% of them answer ${o.partName}.` : sh < all * 0.995 ? ". Thinner than the all-country tree." : "");
       let h = "";
@@ -248,8 +249,16 @@ function makeOak(svg, opt = {}) {
       const small = c.pts.length < 60, ls = oakWrap(c.short && small ? c.short : c.name, 16);
       const t = el("text", { x: c.cx, y: c.cy - (ls.length - 1) * 9 - 5, class: "blab" + (small ? " sm" : "") + (o.sel === c.k ? " sel" : "") + (dim ? " back" : "") }, gFolT);
       ls.forEach((l, i) => { el("tspan", { x: c.cx, dy: i ? (small ? 14 : 18) : 0 }, t).textContent = l; });
-      el("tspan", { x: c.cx, dy: small ? 16 : 22, class: "pc" }, t).textContent = Math.round(100 * (o.part ? np / (nk || 1) : sh)) + "%";
+      el("tspan", { x: c.cx, dy: small ? 16 : 22, class: "pc" }, t).textContent = o.diff ? ptsf(o.diff[c.k] || 0) : Math.round(100 * (o.part ? np / (nk || 1) : sh)) + "%";
     });
+    // names that run into each other are moved apart, each by half the overlap, the shorter way
+    const tx = [...gFolT.children].map(t => { const b = t.getBBox(); return { t, b, x: 0, y: 0 }; });
+    for (let it = 0, hit = true; hit && it < 40; it++) { hit = false;
+      for (let i = 0; i < tx.length; i++) for (let j = i + 1; j < tx.length; j++) { const a = tx[i], b = tx[j];
+        const ox = Math.min(a.b.x + a.x + a.b.width, b.b.x + b.x + b.b.width) - Math.max(a.b.x + a.x, b.b.x + b.x) + 4, oy = Math.min(a.b.y + a.y + a.b.height, b.b.y + b.y + b.b.height) - Math.max(a.b.y + a.y, b.b.y + b.y) + 1;
+        if (ox <= 0 || oy <= 0) continue; hit = true;
+        if (ox < oy) { const d = (a.b.x + a.x + a.b.width / 2 < b.b.x + b.x + b.b.width / 2 ? 1 : -1) * ox / 2; a.x -= d; b.x += d; } else { const d = (a.b.y + a.y + a.b.height / 2 < b.b.y + b.y + b.b.height / 2 ? 1 : -1) * oy / 2; a.y -= d; b.y += d; } } }
+    tx.forEach(o => { if (o.x || o.y) o.t.setAttribute("transform", `translate(${f1(o.x)} ${f1(o.y)})`); });
   }
   // the sky: clouds = [{k, name, n}] with n the weight of each storm in view; o.sel the storm picked
   function sky(clouds, o = {}) {
@@ -282,12 +291,12 @@ function makeOak(svg, opt = {}) {
     });
     // names last, the picked storm and then the largest first; a small cloud whose name would run into one already
     // written keeps its cloud and tooltip but no name
-    const put = [];
+    const put = [], gLab = el("g", { "pointer-events": "none" }, gSky);   // above every cloud, so no puff covers a name
     labs.sort((a, b) => (b.c.k === o.sel) - (a.c.k === o.sel) || b.c.n - a.c.n).forEach(({ g, c, cx, cy, half }) => {
       const bx = [cx - half + 8, cy - 8, cx + half - 8, cy + 4 + 13 * c.lines.length];
       if (put.some(q => bx[0] < q[2] && q[0] < bx[2] && bx[1] < q[3] && q[1] < bx[3])) return;
       put.push(bx);
-      const t = el("text", { x: cx, y: cy + 4, "text-anchor": "middle" }, g);
+      const t = el("text", { x: cx, y: cy + 4, "text-anchor": "middle", class: g.classList.contains("back") ? "back" : "" }, gLab);
       c.lines.forEach((l, i) => (el("tspan", { x: cx, dy: i ? 13 : 0 }, t).textContent = l));
     });
   }
