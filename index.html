@@ -359,7 +359,7 @@ dialog::backdrop { background: rgba(0,0,0,.4) }
 dialog h3 { font: 650 20px var(--display); margin-bottom: 8px }
 dialog .x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 20px; cursor: pointer }
 dialog ul, dialog ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px }
-.frmap { margin: 10px 0 6px } .frmap svg { width: 100%; max-height: 320px; display: block } .frmap .cty { stroke: var(--surface); stroke-width: .6 }
+.frmap { margin: 10px 0 6px } .frgrad { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 6px } .frgrad > i { width: 180px; height: 10px; border-radius: 5px } .frgrad .nn { display: inline-flex; gap: 5px; align-items: center; margin-left: 12px } .frgrad .nn i { width: 10px; height: 10px; border-radius: 2px } .frmap svg { width: 100%; max-height: 320px; display: block } .frmap .cty { stroke: var(--surface); stroke-width: .6 }
 details.sfold { border-top: 1px solid var(--line); padding-top: 10px } details.sfold > summary { list-style: none; cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap }
 details.sfold > summary::-webkit-details-marker { display: none } details.sfold > summary::before { content: "+"; font: 600 16px var(--mono); color: var(--gold); width: 12px }
 details.sfold[open] > summary::before { content: "–" } details.sfold > summary p { color: var(--muted); font-size: 12.5px } details.sfold > .sub { margin-top: 10px }
@@ -1417,11 +1417,17 @@ const sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
 const FRCTX = {};
 // a map of the same countries, each shaded by how its plan frames the storm (the page map's zoom is kept as it was)
 function frMap(sts, i) {
-  const FRC = { opp: ["var(--gold)", "also sees an opportunity"], risk: ["var(--storm)", "names it only as a risk"], none: ["color-mix(in oklab, var(--muted) 30%, var(--surface))", "does not name it"] };
+  // one colour a country, on a gradient: gold where the plan names the storm only as a risk, dark green where it also
+  // sees an opportunity, deeper the larger the share of the plan on it (his ask, 16 Dec); grey where it does not name it
+  const GO = "var(--gold)", GR = "#1f5c3d", PALE = "color-mix(in oklab, var(--gold) 12%, var(--surface))", NONE = "color-mix(in oklab, var(--muted) 30%, var(--surface))";
+  const sc = s => { const f = framing(s, i); return f === "opp" ? s.storms[i] : f === "risk" ? -s.storms[i] : null; };
+  const mx = Math.max(0.001, ...sts.map(s => Math.abs(sc(s) || 0)));
+  const col = s => { const v = sc(s); if (v == null) return NONE; const t = Math.round(100 * Math.min(1, Math.sqrt(Math.abs(v) / mx))); return `color-mix(in oklab, ${v >= 0 ? GR : GO} ${t}%, ${PALE})`; };
   const keep = { k: MAPZ.k, box: MAPZ.box }; MAPZ.k = null;
-  const svg = mapSvg(sts, { fill: s => (FRC[framing(s, i)] || FRC.none)[0], tip: s => (FRC[framing(s, i)] || [0, "not read"])[1] + ` · ${pct(s.storms[i], 0)} of its plan` + (s.thin ? " (thin plan)" : "") });
+  const svg = mapSvg(sts, { fill: col, tip: s => { const f = framing(s, i); return (f === "opp" ? "also sees an opportunity" : f === "risk" ? "names it only as a risk" : "does not name it") + ` · ${pct(s.storms[i], 0)} of its plan` + (s.thin ? " (thin plan)" : ""); } });
   MAPZ.k = keep.k; MAPZ.box = keep.box;
-  return svg ? `<div class="frmap">${svg.replace(" data-map", "")}<div class="key">${["opp", "risk", "none"].map(k => `<span><i style="background:${FRC[k][0]}"></i>${FRC[k][1]}</span>`).join("")}</div></div>` : "";
+  return svg ? `<div class="frmap">${svg.replace(" data-map", "")}<div class="frgrad"><span>Risk only</span><i style="background:linear-gradient(90deg, ${GO}, ${PALE} 50%, ${GR})"></i><span>Also an opportunity</span><span class="nn"><i style="background:${NONE}"></i>does not name it</span></div>
+    <p class="note">Deeper colour: a larger share of the plan on ${esc(RISKS[i])}${mx >= 0.001 ? ` (darkest at ${pct(mx, 0)})` : ""}.</p></div>` : "";
 }
 function framePop(i, ctx) {
   // the five plans that lean most towards the storm as an opportunity and the five most set on it as a risk: a plan that
@@ -1453,9 +1459,13 @@ function framingHtml(sts, groups, own, what) {
   const w = v => 50 * Math.min(1, v / mx), lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
   const line = r => {
     // one dot a sub-region (or peer group): its net, the opportunity bar less the risk bar, so it sits on the side that wins
-    const dots = gv.map(({ g, v }) => { const { f, sd } = v[r.i]; if (sd[1] == null) return "";
-      const net = sd[1] - sd[0], at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
-      return `<i class="dot${go}" style="left:${net >= 0 ? 50 + w(net) : 50 - w(-net)}%;background:${g.col}"${at} data-tip="${esc(g.name)}: net ${net >= 0 ? "opportunity" : "risk"} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
+    // dots at the same net (East Asia and the Pacific can both sit at 0) are set side by side, so none hides another
+    const ds = gv.map(({ g, v }) => { const { f, sd } = v[r.i]; if (sd[1] == null) return null; const net = sd[1] - sd[0]; return { g, f, net, x: net >= 0 ? 50 + w(net) : 50 - w(-net) }; }).filter(Boolean).sort((a, b) => a.x - b.x);
+    const cl_ = []; ds.forEach(d => { const c = cl_[cl_.length - 1]; if (c && d.x - c[c.length - 1].x < 1.2) c.push(d); else cl_.push([d]); });
+    cl_.forEach(c => c.forEach((d, j) => (d.dx = (j - (c.length - 1) / 2) * 12)));
+    const dots = ds.map(({ g, f, net, x, dx }) => { const at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
+      const side = net > 0.0005 ? "net opportunity" : net < -0.0005 ? "net risk" : "balanced";
+      return `<i class="dot${go}" style="left:${x}%;margin-left:${dx - 5}px;background:${g.col}"${at} data-tip="${esc(g.name)}: ${side} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-frpop="${r.i}|${own ? "ct" : "rg"}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
@@ -2120,15 +2130,18 @@ function leverWhere(k) {   // [group key, branch key] of a lever on the framewor
   const fam = F[LVR[k].family_id], sp = fam && fam.subpillar_code; return sp && LEAF.rhdr[sp] ? [LEAF.rhdr[sp].g, sp] : null;
 }
 function sideLevers(sts, per = 5) {
+  // every figure is a share of the responses in view (those on the storm or branch picked), so the branches add up to
+  // 100%; across countries each country's own split is averaged, each country counted once (his ask, 16 Dec)
   const rank = leverRank(sts); if (!rank.length) return "";
-  const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.n || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
+  const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.M.length || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
   const tree_ = {}, node = sp => { const lf = LEAF[S.fw][sp], g = lf.g, P_ = tree_[g] = tree_[g] || { g, sh: 0, subs: {} };
-    return [P_, P_.subs[sp] = P_.subs[sp] || { k: sp, name: S.fw === "sdg" ? lf.short : lf.std ? "Standard branch" : lf.name, std: !!lf.std, sh: 0, rest: 0, lv: [] }]; };
-  const onLev = new Set(); rank.forEach(a => { const w = leverWhere(a.k); if (!w || !LEAF[S.fw][w[1]]) return; onLev.add(a.k); const [P_, Q] = node(w[1]); P_.sh += a.sh; Q.sh += a.sh; Q.lv.push(a); });
-  // responses not on a shown lever (placed on a family, the general or standard branch) still count in their branch, so the pillars add up to the share above
-  const L = live(sts).length || 1;
-  sts.forEach(s => { if (s.thin) return; s.M.forEach(r => { if (r[5] && onLev.has(r[5])) return;
-    FW[S.fw].w(r).forEach(([sp, w]) => { if (!LEAF[S.fw][sp]) return; const v = w / s.n / L, [P_, Q] = node(sp); P_.sh += v; Q.sh += v; Q.rest += v; }); }); });
+    return [P_, P_.subs[sp] = P_.subs[sp] || { k: sp, name: S.fw === "sdg" ? lf.short : lf.name, sh: 0, rest: 0, lv: [] }]; };
+  const LV = {}, onLev = new Set(); rank.forEach(a => { const w = leverWhere(a.k); if (!w || !LEAF[S.fw][w[1]]) return; onLev.add(a.k); LV[a.k] = { ...a, sh: 0, sp: w[1] }; });
+  const C = live(sts).filter(s => s.M.length), L = C.length || 1;
+  C.forEach(s => s.M.forEach(r => { const u = 1 / s.M.length / L;
+    if (r[5] && onLev.has(r[5])) { const a = LV[r[5]], [P_, Q] = node(a.sp); a.sh += u; P_.sh += u; Q.sh += u; return; }
+    const ws = FW[S.fw].w(r), t = sum(ws.map(x => x[1])) || 1; ws.forEach(([sp, w]) => { if (!LEAF[S.fw][sp]) return; const v = u * w / t, [P_, Q] = node(sp); P_.sh += v; Q.sh += v; Q.rest += v; }); }));
+  Object.values(LV).sort((a, b) => b.sh - a.sh || b.n - a.n).forEach(a => node(a.sp)[1].lv.push(a));
   const ps = Object.values(tree_).sort((a, b) => b.sh - a.sh), one = sts.length === 1;
   if (!LVO.set) LVO.set = new Set();
   // nothing opened yet in this view: open the biggest group and its biggest branch
@@ -2136,12 +2149,12 @@ function sideLevers(sts, per = 5) {
   const cur = S.lever && LVR[S.lever] ? leverWhere(S.lever) : null;
   const isOpen = k => LVO.set.has(k) || dflt.has(k) || (cur && (k === "p:" + cur[0] || k === "s:" + cur[1]));
   const lev = a => { const w = who(a.k), fam = F[LVR[a.k].family_id];
-    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}" data-tip="${esc(fam ? G[fam.group_id].group + " › " + fam.family : "")}"><span>${esc(LVR[a.k].lever)}</span><small>${one ? pct(w[0] ? w[0].v : 0) + " of the plan" : `in ${a.n} ${a.n === 1 ? "country" : "countries"}`}</small>${one ? "" : `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4} more` : ""}</em>`}</button>`; };
-  return `<span class="eyebrow">Levers used most, by branch · click a lever for its policies</span><div class="lvg">${ps.map(P_ => { const gr = GRP[S.fw][P_.g] || {};
-    return `<details class="lp" data-lvo="p:${P_.g}" ${isOpen("p:" + P_.g) ? "open" : ""}><summary><i style="background:${gr.col}"></i><b>${esc(S.fw === "sdg" ? gr.name + " (" + gr.sub + ")" : PNAME[P_.g].name)}</b><small>${pct(P_.sh)} of ${one ? "the" : "the average"} plan</small></summary>
+    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}" data-tip="${esc(fam ? G[fam.group_id].group + " › " + fam.family : "")}"><span>${esc(LVR[a.k].lever)}</span><small>${one ? pct(a.sh) : `${pct(a.sh)} · in ${a.n} ${a.n === 1 ? "country" : "countries"}`}</small>${one ? "" : `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4} more` : ""}</em>`}</button>`; };
+  return `<span class="eyebrow">Of the responses on ${esc(selText())}: where they sit · click a lever for its policies</span><div class="lvg">${ps.map(P_ => { const gr = GRP[S.fw][P_.g] || {};
+    return `<details class="lp" data-lvo="p:${P_.g}" ${isOpen("p:" + P_.g) ? "open" : ""}><summary><i style="background:${gr.col}"></i><b>${esc(S.fw === "sdg" ? gr.name + " (" + gr.sub + ")" : PNAME[P_.g].name)}</b><small>${pct(P_.sh)}</small></summary>
       ${Object.values(P_.subs).sort((a, b) => b.sh - a.sh).map(Q => `<details class="ls" data-lvo="s:${Q.k}" ${isOpen("s:" + Q.k) ? "open" : ""}><summary>${esc(Q.name)}<small>${pct(Q.sh)}${Q.lv.length ? ` · ${Q.lv.length} lever${Q.lv.length === 1 ? "" : "s"} used` : ""}</small></summary>
-        <div class="lv">${Q.lv.slice(0, per).map(lev).join("")}${Q.lv.length > per ? `<p class="note">+${Q.lv.length - per} more levers in Policies, below.</p>` : ""}${Q.rest >= 0.0005 ? `<p class="lrest"><span>${Q.std ? "Standard services, not on a lever" : "On the branch, no single lever"}</span><small>${pct(Q.rest)}</small></p>` : ""}</div></details>`).join("")}</details>`; }).join("")}</div>
-    <p class="note">Every figure is a share of ${one ? "the plan's responses" : "the average plan's responses (each country counted once)"}, so the branches add up to the share above. "Levers used": levers with at least one response in view${one ? "" : "; \"in N countries\": countries whose plans use the lever, then each one's share of its own plan on it"}. "No single lever": responses placed on one of the branch's families but on no lever.${S.fw === "sdg" ? " A lever sits under the goal most of its responses name; responses with no SDG goal are left out." : ""}</p>`;
+        <div class="lv">${Q.lv.slice(0, per).map(lev).join("")}${Q.lv.length > per ? `<p class="note">+${Q.lv.length - per} more levers in Policies, below.</p>` : ""}${Q.rest >= 0.0005 ? `<p class="lrest"><span>On the branch, no single lever</span><small>${pct(Q.rest)}</small></p>` : ""}</div></details>`).join("")}</details>`; }).join("")}</div>
+    <p class="note">Every figure is a share of ${one ? "the plan's" : "each plan's"} responses on ${esc(selText())}, so the branches add up to 100%${one ? "" : " (each country's split averaged, each country counted once)"}. "Levers used": levers with at least one of those responses${one ? "" : "; \"in N countries\": countries whose plans use the lever, then each one's share of its own responses on it"}. "No single lever": responses on one of the branch's families but on no lever.${S.fw === "sdg" ? " A lever sits under the goal most of its responses name; a response naming several goals is split between them; responses with no SDG goal are left out." : ""}</p>`;
 }
 document.addEventListener("toggle", e => { const d = e.target; if (!d.dataset || !d.dataset.lvo) return; if (!LVO.set) LVO.set = new Set(); d.open ? LVO.set.add(d.dataset.lvo) : LVO.set.delete(d.dataset.lvo); }, true);
 function sideRegional(sts) {
