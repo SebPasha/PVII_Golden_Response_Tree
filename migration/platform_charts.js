@@ -3,8 +3,9 @@
 // All of them read the same selection state S as the rest of the page. The ones that need to know their width (charts and
 // the branch) leave an empty box in the HTML; drawCharts() fills it after each redraw and again when the window changes.
 
-// ---------- a headline and one big number at the top of a section ----------
-const hl = (big, line, sub, extra) => `<div class="hl"><b class="big num">${big}</b><div class="hl-t"><p class="hl-s">${line}</p>${sub ? `<p class="muted small">${sub}</p>` : ""}</div>${extra || ""}</div>`;
+// ---------- the call-out at the top of a section ----------
+// his rule (16 Dec): no big numbers and no explanatory sentences; a section opens on a short call-out of its main category
+const hl = () => "";   // his rule (16 Dec): no headline, no big number, no call-out at the top of any section
 const sgnPts = v => ptsf(v).replace(" pts", "") + "<small>pts</small>";
 const sayT = n => String(n).replace(/^(\d+) (.*)/, "$2 (goal $1)"), say = n => esc(sayT(n));   // "13 Climate action" inside a sentence
 const placeName = () => S.region === "All" ? "all countries" : S.region;
@@ -14,50 +15,48 @@ const twoBars = (a, b, col, la, lb) => { const m = Math.max(a, b, 0.01), bar = (
 // whose plan or plans a section is about: one country's plan, or the average plan of the region in view
 function headRisk(sts, own) {
   const att = i => own ? own.storms[i] : gmean(sts, s => s.storms[i]) || 0, ord = RISKS.map((_, i) => i).sort((a, b) => att(b) - att(a)), i = S.storm != null ? S.storm : ord[0], rank = ord.indexOf(i) + 1;
-  if (!att(i)) return hl("0%", S.storm != null ? `No response in view answers ${esc(RISKS[i])}` : "No response in view answers a storm");
-  const who = own ? esc(own.c.name) + "'s plan" : "the average plan", f = frameCount(sts, i), fr = own && framing(own, i);
-  const line = S.storm != null && rank > 1 ? `${esc(RISKS[i])} is number ${rank} of ${RISKS.length} storms in ${who}` : `${esc(RISKS[i])} is the storm ${who} answers most`;
-  return hl(pct(att(i), 0), line, `Share of its responses${S.sel ? " on " + esc(selName(S.sel)) : ""}. ` + (own ? (fr ? `The plan ${fr === "opp" ? "also sees an opportunity in it" : fr === "risk" ? "names it only as a risk" : "does not name it"}; its peers average ${pct(gmean(sts, s => s.storms[i]), 0)}.` : `Its peers average ${pct(gmean(sts, s => s.storms[i]), 0)}.`)
-    : f.N ? `${f.o} of ${f.N} plans also see an opportunity in it.` : ""));
+  if (!att(i)) return "";
+  const who = own ? esc(own.c.name) + "'s plan talks" : "Plans talk", f = frameCount(sts, i), fr = own && framing(own, i);
+  const as = own ? (fr === "opp" ? "risk and opportunity" : "a risk") : f.N && f.o * 2 >= f.N ? "risk and opportunity" : "a risk";
+  return hl(esc(RISKS[i]));
 }
 function headTree(sts, own, psts) {
-  const st = S.storm != null, m = st ? (own ? own.part : meanMap(sts, s => s.part)) : mcomp(own ? [own] : sts), tot = sum(Object.values(m)), who = own ? esc(own.c.name) : `The average plan in ${esc(placeName())}`;
+  const st = S.storm != null, m = st ? (own ? own.part : meanMap(sts, s => s.part)) : mcomp(own ? [own] : sts), tot = sum(Object.values(m)), who = own ? esc(own.c.name) : "";
   const same = S.sel && S.sel.fw === S.fw, v = k => GRP[S.fw][k] ? groupShares(m)[k] || 0 : m[k] || 0;
-  if (!tot) return hl("0%", `Nothing on the tree answers ${esc(selText())}`);
+  if (!tot) return "";
   const k = same ? S.sel.k : FW[S.fw].leaves.map(l => l.k).sort((a, b) => v(b) - v(a))[0], x = v(k) / tot, nm = say(GRP[S.fw][k] ? GRP[S.fw][k].name : leafName(k));
   const p = psts && live(psts).length ? (() => { const q = st ? meanMap(psts, s => s.part) : mcomp(live(psts)), t = sum(Object.values(q)) || 1; return (GRP[S.fw][k] ? groupShares(q)[k] || 0 : q[k] || 0) / t; })() : null;
-  return hl(pct(x, 0), st ? `${who} answers ${esc(RISKS[S.storm])} ${same ? "with" : "most with"} ${nm}` : same ? `${who} gives this much to ${nm}` : `${who} leans most on ${nm}`,
-    `Share of the responses ${st ? "that answer the storm" : "on the tree"}${S.q ? ` that match “${esc(S.q)}”` : ""}${p == null ? "" : `; its peers give it ${pct(p, 0)}`}.`);
+  const vb = own ? "leans" : "lean", pr = p == null || Math.abs(p - x) < 0.02 ? "" : p > x ? "; peers lean on it more" : "; peers less";
+  return hl(nm);
 }
 const ORIW = v => v < 1.5 ? "inactive" : v < 2.5 ? "reactive" : v < 3.5 ? "proactive" : "transformative";
 function headIndex(f, kind, me, sts, all) {   // me: the country's own value, or null; sts: the region in view or the peers
   const ref = gmean(sts.filter(s => !s.qo), f), glob = gmean(all.filter(s => !s.qo), f), v = me === undefined ? ref : me, cmp = me === undefined ? glob : ref, who = me === undefined ? "Plans in " + esc(placeName()) : esc(SLUG[S.c].name) + "'s plan", be = me === undefined ? "are" : "is";
-  if (v == null) return hl("–", "Not read for this selection", "The re-score covers the latest plans, and needs at least five responses.");
+  if (v == null) return "";
   const than = me === undefined ? "all countries" : "its peers", d = cmp == null ? 0 : v - cmp, self = me === undefined && S.region === "All" && !S.inc && !S.hd;
-  if (kind === "fot") return hl(v.toFixed(2), `${who} ${be} closest to ${ORIW(v)}`, self || cmp == null ? "On a scale of 1 to 4." : Math.abs(d) < 0.02 ? `On a scale of 1 to 4; level with ${than}.` : `On a scale of 1 to 4; ${d > 0 ? "more" : "less"} future-oriented than ${than} (${cmp.toFixed(2)}).`);
+  const vs = self || cmp == null || Math.abs(d) < 0.02 ? "" : `; ${d > 0 ? "more" : "less"} so than ${than}`;
+  if (kind === "fot") return hl(cap(ORIW(v)));
   const w = v < -0.25 ? "treat the risks as far from urgent" : v < 0.25 ? "treat the risks as routine" : "describe the risks as pressing", s2 = x => (x > -0.005 ? "+" : "−") + Math.abs(x).toFixed(2);
-  return hl(s2(v), `${who} ${me === undefined ? w : w.replace("treat", "treats").replace("describe", "describes")}`, self || cmp == null ? "On a scale of −1 to +1." : Math.abs(d) < 0.02 ? `On a scale of −1 to +1; level with ${than}.` : `On a scale of −1 to +1; ${d > 0 ? "more" : "less"} urgent than ${than} (${s2(cmp)}).`);
+  return hl(v < -0.25 ? "Far from urgent" : v < 0.25 ? "Routine" : "Pressing");
 }
 // rows: {k, name, col, a: share of the plan's responses, b: share of the budget's money}
 function headBudget(rows, own) {
   if (!rows.length) return "";
   const s = S.sel && S.sel.fw === S.fw ? S.sel : null, g = (s && rows.find(r => r.k === s.k || (s.t === "l" && r.k === LEAF[s.fw][s.k].g))) || [...rows].sort((a, b) => Math.abs(b.b - b.a) - Math.abs(a.b - a.a))[0], d = g.b - g.a;
   const who = own ? esc(own.c.name) + "'s plan talks" : "Plans talk", what = say(g.name), bud = own ? "the budget doesn't follow" : "budgets don't follow";
-  // no big number: the section opens on one sentence that names the branch where plan and budget part most
-  const pp = pct(g.a, 0) + " of responses", mm = pct(g.b, 0) + " of the money";
-  const line = d < -0.02 ? `${who} about ${what} (${pp}); ${bud} (${mm})` : d > 0.02 ? `${own ? "The budget puts" : "Budgets put"} ${mm} into ${what}; ${own ? "the plan gives" : "plans give"} it ${pp}` : `Plan${own ? "" : "s"} and budget${own ? "" : "s"} give ${what} the same weight (${pp}, ${mm})`;
-  return `<h2 class="callout">${line}</h2><p class="muted small">Plans carry no money: this sets where a plan puts its attention beside where the budget puts its money.</p>`;
+  // the branch where plan and budget part most, as a call-out
+  return hl(what);
 }
 function headCompare(sts) {
   const L = live(sts); if (L.length < 2) return "";
   let f = s => s.att, what = selText();
   if (!selOn()) { const m = mcomp(L), k = FW[S.fw].leaves.map(l => l.k).sort((a, b) => (m[b] || 0) - (m[a] || 0))[0]; f = s => s.comp[k] || 0; what = leafName(k); }
   const o = [...L].sort((a, b) => f(b) - f(a)), a = o[0], z = o[o.length - 1];
-  return hl(pct(f(a), 0), `${esc(a.c.name)} gives the most to ${say(what)}`, `Share of its plan; ${esc(z.c.name)} gives the least, ${pct(f(z), f(z) ? 0 : 0)}. ${L.length} countries.`);
+  return hl(say(what));
 }
 function headPolicies(sts) {
-  const rank = leverRank(sts), n = sum(sts.map(s => s.M.length)); if (!n) return hl("0", "No response fits the selection");
-  const a = rank[0]; return hl(n.toLocaleString(), `response${n === 1 ? "" : "s"}${selOn() ? " on " + esc(selText()) : " in view"}${a ? `; the lever used most is ${esc(LVR[a.k].lever)}` : ""}`, a && sts.length > 1 ? `Used in ${a.n} of ${live(sts).length} countries' plans.` : a ? `${a.rows} of the plan's responses sit on it.` : "");
+  const rank = leverRank(sts), n = sum(sts.map(s => s.M.length)); if (!n) return "";
+  const a = rank[0]; return a ? hl(esc(LVR[a.k].lever)) : "";
 }
 
 // ---------- boxes drawn to their own width ----------
@@ -122,26 +121,31 @@ function gapLevers(own, psts, rest) {
     return Object.values(acc).sort((a, b) => b.n - a.n || b.sh - a.sh); };
   let list = use(psts).slice(0, 12), N = live(psts).length, who = "peers";
   if (list.length < 6) { const r = live(rest()), x = use(r).slice(0, 12); if (x.length > list.length) { list = x; N = r.length; who = "other countries"; } }   // a narrow selection: look beyond the peers
+  // covered another way: no response on the lever, but one on another lever of the same family (or on the family with
+  // no lever) that answers the same storms. Read from the tree's structure only, no model judgement.
+  list.forEach(a => { if (a.has) return; const fam = LVR[a.k].family_id;
+    const r = own.M.find(r => on(r) && r[5] !== a.k && (r[5] && LVR[r[5]] ? LVR[r[5]].family_id === fam : r[4] === fam)); a.alt = r || null; });
   return { list, N, who, has: list.filter(a => a.has).length, risks: top.map(i => RISKS[i]) };
 }
 let GAPS = [];
 function gapBranch(g) {
-  GAPS = g.list;
+  GAPS = g.list; POL.gapalt = g.list.map(a => a.alt || null);
+  const altName = r => r[5] && LVR[r[5]] ? LVR[r[5]].lever : F[r[4]] ? F[r[4]].family + " (the family)" : r[1];
   return chartBox("gapb", (el, W) => {
     const two = W >= 640, side = two ? W / 2 : W, tw = two ? Math.min(90, side * 0.2) : 44, x0 = two ? W / 2 : 14, font = "500 13px " + BODYF, lw = side - tw - 56 - (two ? 0 : 14), leaf = 13;
-    const it = g.list.map(a => ({ a, ls: wrapPx(LVR[a.k].lever, lw, font) })), rows = two ? Math.ceil(it.length / 2) : it.length;
-    const hgt = i => Math.max(...(two ? [it[2 * i], it[2 * i + 1]] : [it[i]]).filter(Boolean).map(x => x.ls.length * 16 + 16)) + 14;
+    const it = g.list.map(a => ({ a, ls: wrapPx(LVR[a.k].lever, lw, font), al: a.alt ? wrapPx("Covered another way: " + altName(a.alt), lw, font) : [] })), rows = two ? Math.ceil(it.length / 2) : it.length;
+    const hgt = i => Math.max(...(two ? [it[2 * i], it[2 * i + 1]] : [it[i]]).filter(Boolean).map(x => (x.ls.length + x.al.length) * 16 + 16)) + 14;
     const ys = []; let y = 14; for (let i = 0; i < rows; i++) { const h = hgt(i); ys.push(y + h / 2); y += h; } const H = y + 26;
     const wig = v => x0 + (two ? 7 : 3) * Math.sin(v / 46), L = [], R = [];
     for (let v = 4; v <= H; v += 8) { const w = (two ? 2 : 1.5) + (two ? 7 : 4) * v / H; L.push(`${(wig(v) - w).toFixed(1)},${v}`); R.push(`${(wig(v) + w).toFixed(1)},${v}`); }
-    const t = it.map((x, i) => { const r = two ? i >> 1 : i, d = two && i % 2 === 0 ? -1 : 1, yy = ys[r], xb = wig(yy + 22), xe = x0 + d * tw, has = x.a.has, tx = xe + d * (leaf * 2 + 14), n = x.ls.length, ty = yy - (n * 16 + 14) / 2 + 12;
-      const tip = `${x.a.n} of ${g.N} ${g.who} use it, ${pct(x.a.sh)} of their plans on average. ${has ? "Click for this plan's policies on it." : "This plan does not. Click for examples."}`;
-      return `<g class="twig${has ? " has" : ""}" tabindex="0" role="button" ${has ? `data-lever="${x.a.k}"` : `data-gap="${i}"`} aria-label="${esc(LVR[x.a.k].lever)}: ${has ? "in this plan" : "not in this plan"}" data-tip="${esc(tip)}">
+    const t = it.map((x, i) => { const r = two ? i >> 1 : i, d = two && i % 2 === 0 ? -1 : 1, yy = ys[r], xb = wig(yy + 22), xe = x0 + d * tw, has = x.a.has, alt = !has && x.a.alt, tx = xe + d * (leaf * 2 + 14), n = x.ls.length, na = x.al.length, ty = yy - ((n + na) * 16 + 14) / 2 + 12;
+      const tip = `${x.a.n} of ${g.N} ${g.who} use it, ${pct(x.a.sh)} of their plans on average. ${has ? "Click for this plan's policies on it." : alt ? "This plan has no response on it, but one on another lever of the same family that answers the same storms. Click to read it." : "This plan does not. Click for examples."}`;
+      return `<g class="twig${has ? " has" : alt ? " alt" : ""}" tabindex="0" role="button" ${has ? `data-lever="${x.a.k}"` : alt ? `data-row="gapalt:${i}"` : `data-gap="${i}"`} aria-label="${esc(LVR[x.a.k].lever)}: ${has ? "in this plan" : alt ? "covered another way" : "not in this plan"}" data-tip="${esc(tip)}">
         <rect x="${d < 0 ? 0 : x0}" y="${(yy - hgt(r) / 2 + 2).toFixed(1)}" width="${side - (two ? 8 : 14)}" height="${hgt(r) - 4}" rx="8" class="hit"/>
         <path class="tw" d="M${xb.toFixed(1)},${(yy + 22).toFixed(1)} Q${(x0 + d * tw * 0.45).toFixed(1)},${(yy + 10).toFixed(1)} ${xe.toFixed(1)},${yy.toFixed(1)}"/>
         <path class="lf" d="M0,0C5,-11 19,-12 26,0C19,12 5,11 0,0Z" transform="translate(${xe.toFixed(1)} ${yy.toFixed(1)}) rotate(${d < 0 ? 180 : 0})"/>
-        ${has ? `<path class="rib" d="M${xe.toFixed(1)},${yy.toFixed(1)}h${d * 19}"/>` : `<path class="xx" d="M${xe + d * leaf - 8},${yy - 8} l16,16 m0,-16 l-16,16"/>`}
-        <text text-anchor="${d < 0 ? "end" : "start"}">${x.ls.map((l, j) => `<tspan x="${tx.toFixed(1)}" y="${(ty + j * 16).toFixed(1)}">${esc(l)}</tspan>`).join("")}<tspan class="sub" x="${tx.toFixed(1)}" y="${(ty + n * 16 - 1).toFixed(1)}">${x.a.n} of ${g.N} ${g.who}</tspan></text></g>`; }).join("");
+        ${has || alt ? `<path class="rib" d="M${xe.toFixed(1)},${yy.toFixed(1)}h${d * 19}"/>` : `<path class="xx" d="M${xe + d * leaf - 8},${yy - 8} l16,16 m0,-16 l-16,16"/>`}
+        <text text-anchor="${d < 0 ? "end" : "start"}">${x.ls.map((l, j) => `<tspan x="${tx.toFixed(1)}" y="${(ty + j * 16).toFixed(1)}">${esc(l)}</tspan>`).join("")}${x.al.map((l, j) => `<tspan class="altl" x="${tx.toFixed(1)}" y="${(ty + (n + j) * 16).toFixed(1)}">${esc(l)}</tspan>`).join("")}<tspan class="sub" x="${tx.toFixed(1)}" y="${(ty + (n + na) * 16 - 1).toFixed(1)}">${x.a.n} of ${g.N} ${g.who}</tspan></text></g>`; }).join("");
     el.innerHTML = `<svg width="${W}" height="${H}" role="group" aria-label="Levers the ${g.who} use most">${`<path class="stem" d="M${L.join("L")}L${R.reverse().join("L")}Z"/>`}${t}</svg>`;
   }, "gapb");
 }
@@ -233,7 +237,7 @@ function hDraw(el, W, o) {
   if (labs.length) { labs.forEach(b => { b.h = b.ls.length * 15 + 15; b.y = Y(val(b.l, b.l.pts.length - 1)) - b.h / 2; }); labs.sort((a, b) => a.y - b.y);
     labs.forEach((b, i) => { b.y = Math.max(i ? labs[i - 1].y + labs[i - 1].h + 5 : 2, b.y); }); for (let i = labs.length - 1; i >= 0; i--) b_up(labs, i, H - B + 2);
     g += labs.map(b => `<g class="endl"><line x1="${W - R + 3}" x2="${W - R + 9}" y1="${f(Y(val(b.l, b.l.pts.length - 1)))}" y2="${f(b.y + b.h / 2)}" style="stroke:${b.l.col}"/><text>${b.ls.map((t, j) => `<tspan x="${W - R + 13}" y="${f(b.y + 12 + 15 * j)}">${esc(t)}</tspan>`).join("")}<tspan class="v" style="fill:${b.l.col}" x="${W - R + 13}" y="${f(b.y + 12 + 15 * b.ls.length)}">${share ? pct(b.l.end, 0) : ptsf(b.l.d)}</tspan></text></g>`).join(""); }
-  if (o.ann && !mini) { const p = o.ann.l.pts[o.ann.i], x = X(p.x0), y = Y(val(o.ann.l, o.ann.i)), t = `${p.lab.slice(0, 4)}: ${o.ann.t}`, ls = wrapPx(t, Math.min(W - 16, 420), "600 12.5px " + BODYF), w = Math.max(...ls.map(z => textW(z, "600 12.5px " + BODYF))) / 2 + 4, cx = Math.max(w, Math.min(W - w, x));
+  if (false && o.ann && !mini) { const p = o.ann.l.pts[o.ann.i], x = X(p.x0), y = Y(val(o.ann.l, o.ann.i)), t = `${p.lab.slice(0, 4)}: ${o.ann.t}`, ls = wrapPx(t, Math.min(W - 16, 420), "600 12.5px " + BODYF), w = Math.max(...ls.map(z => textW(z, "600 12.5px " + BODYF))) / 2 + 4, cx = Math.max(w, Math.min(W - w, x));
     g += `<g class="ann"><line x1="${f(x)}" x2="${f(x)}" y1="${ls.length > 1 ? 34 : 20}" y2="${f(y - 5)}"/><circle cx="${f(x)}" cy="${f(y)}" r="5.5"/><text text-anchor="middle">${ls.slice(0, 2).map((z, j) => `<tspan x="${f(cx)}" y="${13 + 15 * j}">${esc(z)}</tspan>`).join("")}</text></g>`; }
   el.innerHTML = (narrow && !mini ? `<div class="key endk">${hi.map(l => `<span><i style="background:${l.col}"></i><b>${esc(l.name)}</b> ${share ? pct(l.end, 0) : ptsf(l.d)}</span>`).join("")}</div>` : "") + `<svg width="${W}" height="${H}" role="img" aria-label="${esc(o.label || "Shares over time")}">${g}<circle class="cur" r="6" visibility="hidden"/></svg>`;
   // the nearest point under the pointer answers, so a thin line is easy to hit; the lines in colour win a near tie
@@ -263,11 +267,9 @@ function historyHtml(points, o) {
   const yrs = dom[1] - dom[0], ystep = yrs <= 8 ? 1 : yrs <= 16 ? 2 : 5, yt = []; for (let v = Math.ceil(dom[0] / ystep) * ystep; v <= dom[1]; v += ystep) yt.push([v, String(v)]);
   const ticks = ord ? pts.map((p, i) => [i, p.lab]) : reg ? yt.map(([v, t]) => { const p = pts.find(q => q.x0 === v); return [v, t, p ? live(p.sts).length + " plans" : ""]; }) : yt;
   const up = [...ls].sort((a, b) => b.d - a.d)[0], dn = [...ls].sort((a, b) => a.d - b.d)[0], sel0 = hi[0], picked = S.sel && S.sel.fw === S.fw || lv === "s" && S.storm != null;
-  const t0 = pts[0].lab.slice(0, 4), head = n < 2 ? hl(pct([...ls].sort((a, b) => b.end - a.end)[0].end, 0), `One plan so far: ${say([...ls].sort((a, b) => b.end - a.end)[0].name)} is its largest ${lv === "s" ? "storm" : "branch"}`, "A second plan is needed before there is a change to show.")
-    : picked && sel0 ? hl(sgnPts(sel0.d), `${say(sel0.name)} went from ${pct(sel0.pts[0].v, 0)} to ${pct(sel0.end, 0)} since ${t0}`, up !== sel0 && up.d > 0 ? `${say(up.name)} grew most, ${ptsf(up.d)}.` : dn.d < 0 ? `${say(dn.name)} fell most, ${ptsf(dn.d)}.` : "")
-    : hl(sgnPts(up.d), `${say(up.name)} ${up.d > 0 ? "grew" : "changed"} most since ${t0}`, dn.d < 0 ? `${say(dn.name)} fell most, ${ptsf(dn.d)}.` : "");
+  const t0 = pts[0].lab.slice(0, 4), head = hl(say((n < 2 ? [...ls].sort((a, b) => b.end - a.end)[0] : picked && sel0 ? sel0 : up).name));
   const scope = (lv !== "s" && S.storm != null ? `Only responses that answer ${esc(RISKS[S.storm])}. ` : lv === "s" && S.sel ? `Only responses on ${esc(selName(S.sel))}. ` : "") + (S.q ? `Only responses that match “${esc(S.q)}”. ` : "");
-  const foot = scope + (view === "one" ? `In colour: ${picked ? "what the filters pick" + (hi.length > 1 && sel0 ? ", and the lines that moved most" : "") : "the lines that moved most, and the largest"}. Point at any line for its name. ` : `Grey dashes: ${o.refName}. `)
+  const foot = scope + (view === "one" ? `In colour, at most three lines: ${picked ? "what the Storm or Branch filter picks, largest move first; if it picks only one line, then " : ""}the line that rose most from the first year to the last, the one that fell most, and the largest in the last year. Every other line is grey; point at one for its name. ` : `Grey dashes: ${o.refName}. `)
     + (reg ? `${view === "cty" ? "Each bar is a plan over its period. " : "Every year reads the plan then in force in each country, so the countries change over time. "}` : span ? "Each bar is a plan over the years it covers; dotted where no plan was in force. " : "");
   let body;
   if (view === "one") body = chartBox("his", (el, W) => hDraw(el, W, { ls, lv, span, y, dom, ticks, ns: reg, ann: hTurn(hi, reg ? " in a year" : " on the plan before", y === "chg") }));

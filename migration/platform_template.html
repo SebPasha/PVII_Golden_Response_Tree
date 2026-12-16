@@ -141,7 +141,7 @@ html.embed .brand, html.embed .tabs { display: none } html.embed header { grid-t
 .lvg details > summary::before { content: "+"; font: 600 13px var(--mono); color: var(--gold); width: 10px; flex: none } .lvg details[open] > summary::before { content: "–" }
 .lvg summary small { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap }
 .lvg .lp > summary i { width: 9px; height: 9px; border-radius: 2px; flex: none; align-self: center } .lvg .lp > summary b { font-weight: 600 }
-.lvg .ls { margin-left: 14px } .lvg .ls > summary { font-weight: 500 } .lvg .ls .lv { margin-left: 14px }
+.lvg .lrest { display: flex; gap: 8px; align-items: baseline; margin: 2px 0 6px; padding: 4px 6px; font-size: 12.5px; color: var(--muted); font-style: italic } .lvg .lrest small { margin-left: auto; font-style: normal; font-variant-numeric: tabular-nums } .lvg .ls { margin-left: 14px } .lvg .ls > summary { font-weight: 500 } .lvg .ls .lv { margin-left: 14px }
 .treebox { position: relative }
 .treebox svg { width: 100%; height: auto; display: block; max-height: 86vh }
 .forest { margin: 0; background: #06110d; border-radius: 10px; padding: 12px 14px 10px; color: #cfe3d6 } .forest .pline { font: italic 17px/1.35 var(--display); color: #f1d58a; margin: 0 0 6px; background: none } .forest svg { width: 100%; height: auto; display: block } .forest .culm { cursor: pointer } .forest .culm:focus { outline: none } .forest .culm:focus-visible, .forest .culm:hover { filter: brightness(1.35) }
@@ -188,7 +188,7 @@ html.embed .brand, html.embed .tabs { display: none } html.embed header { grid-t
 .strip .mk.all span { color: var(--muted) }
 .strip .mk.l span { left: auto; right: 5px }
 .strip .mk.up span { top: -32px }
-.band:has(> .bh-b) { position: relative } .bh-b { position: absolute; top: 22px; right: 24px; margin: 0 }
+.bh-b { display: flex; justify-content: flex-end; margin: 0 0 4px }
 .ptab2 table { border-collapse: separate; border-spacing: 3px 3px } .ptab2 thead th { vertical-align: bottom; text-align: center; font-weight: 600; padding: 4px 8px }
 .ptab2 thead th small { display: block; color: var(--muted); font-weight: 400; font-size: 11px } .ptab2 thead th.me button { color: var(--gold); font-weight: 700 }
 .ptab2 tbody th { text-align: left; font-weight: 500; padding: 5px 10px; white-space: nowrap; border-left: 3px solid var(--c) } .ptab2 tr.lv0 th { font-weight: 650 }
@@ -196,7 +196,7 @@ html.embed .brand, html.embed .tabs { display: none } html.embed header { grid-t
 .ptab2 .tog { display: inline-block; width: 14px; color: var(--gold) } .ptab2 td { text-align: center; padding: 5px 10px; min-width: 76px; font-variant-numeric: tabular-nums } .ptab2 td.thin { opacity: .55 }
 .ptab2 th.avg, .ptab2 td[data-avg] { border-left: 2px solid var(--line) }
 h2.callout { font-size: 1.25rem; line-height: 1.35; margin: 0 0 4px; padding-right: 230px }
-@media (max-width: 700px) { .bh-b { position: static; margin-bottom: 8px } h2.callout { padding-right: 0 } }
+@media (max-width: 700px) { .bh-b { margin-bottom: 8px } }
 
 /* dumbbells and gap bars */
 .db { display: grid; gap: 6px }
@@ -309,7 +309,7 @@ button.tag { text-align: left; cursor: pointer; font: inherit; font-size: 12.5px
 .stem { fill: var(--bark) } .twig { cursor: pointer; outline: none } .twig .hit { fill: transparent } .twig:hover .hit, .twig:focus-visible .hit { fill: color-mix(in oklab, var(--gold-soft) 60%, transparent) }
 .twig .tw { fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-dasharray: 5 4 } .twig.has .tw { stroke: var(--bark); stroke-width: 3; stroke-dasharray: none }
 .twig .lf { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 3 3 } .twig.has .lf { fill: var(--gold); stroke: none }
-.twig .rib { stroke: var(--surface); stroke-width: 1.4; opacity: .75 } .twig .xx { fill: none; stroke: var(--economy); stroke-width: 2; stroke-linecap: round }
+.twig.alt .lf { fill: color-mix(in oklab, var(--gold) 40%, var(--surface)); stroke: var(--gold); stroke-dasharray: none } .twig.alt .tw { stroke: var(--bark); stroke-dasharray: 2 3 } .twig .altl { fill: color-mix(in oklab, var(--gold) 70%, var(--ink)); font-style: italic; font-size: 12.5px } .twig .rib { stroke: var(--surface); stroke-width: 1.4; opacity: .75 } .twig .xx { fill: none; stroke: var(--economy); stroke-width: 2; stroke-linecap: round }
 .twig text { font: 500 13px var(--body); fill: var(--muted) } .twig.has text { fill: var(--ink); font-weight: 600 } .twig .sub { font: 500 11px var(--mono); fill: var(--muted) }
 /* history */
 .hctl { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center } .hctl > span { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; min-width: 0 } .hctl .seg { flex-wrap: wrap; border-radius: 14px }
@@ -324,7 +324,7 @@ button.tag { text-align: left; cursor: pointer; font: inherit; font-size: 12.5px
 .minis { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px 18px; align-items: end } .mini { min-width: 0 } .mh { display: grid; grid-template-columns: 9px minmax(0, 1fr) auto; gap: 7px; align-items: baseline; font-size: 13px; line-height: 1.25 } .mh i { width: 9px; height: 9px; border-radius: 2px } .mh span { font-weight: 600 }
 .endk { margin-bottom: 6px; color: var(--ink) }
 .tip.rich { display: grid; gap: 3px; padding: 9px 12px; max-width: 330px; line-height: 1.35 } .tip.rich b { font-size: 13.5px } .tip.rich .tv { font: 600 17px var(--display) } .tip.rich .tv em { font: 500 12px var(--body); opacity: .8 } .tip.rich i { font-style: normal; opacity: .7 } .tip.rich .tq { font-style: italic; opacity: .85 } .tip.rich .th { opacity: .7; font-size: 11.5px }
-.oakc .psh { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 12px; font-size: 12.5px } .oakc .psh span { white-space: nowrap } .oakc .psh b { font-variant-numeric: tabular-nums } .oakc .psh em { font-style: normal; font-size: 10.5px; margin-left: 2px } .oakc .psh em.up { color: var(--people) } .oakc .psh em.dn { color: var(--economy) } #ct-tl .oaks { grid-template-columns: repeat(auto-fill, minmax(340px, 380px)) }
+.oakc .psh { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 9px; font-size: 12px; letter-spacing: -.01em } .oakc .psh span { white-space: nowrap } .oakc .psh b { font-variant-numeric: tabular-nums } .oakc .psh em { font-style: normal; font-size: 9.5px; margin-left: 1px } .oakc .psh em.up { color: var(--people) } .oakc .psh em.dn { color: var(--economy) } #ct-tl .oaks { grid-template-columns: repeat(auto-fill, minmax(340px, 380px)) }
 /* timelines */
 .tl { display: grid; gap: 2px; font-size: 12px }
 .tl-r { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px; align-items: center; min-height: 22px }
@@ -339,8 +339,8 @@ button.tag { text-align: left; cursor: pointer; font: inherit; font-size: 12.5px
 .tlb:hover { border-color: var(--gold) } .tlb.me { background: var(--gold); color: var(--bg); border-color: var(--gold) } .tlb.in { border: 2px solid var(--ink) } .tlb.thin { opacity: .5 }
 .tld { position: absolute; top: 6px; height: 8px; border-radius: 2px; opacity: .75 } .tld.sector { background: var(--people) } .tld.unga { background: var(--storm) } .tld.budget { background: var(--gold) }
 /* history */
-.oaks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 40px; margin-top: 8px }
-.oakc { display: grid; gap: 8px; text-align: center; border: 1px solid transparent; border-radius: 10px; padding: 12px 10px; background: none; cursor: default }
+.oaks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 16px; margin-top: 8px }
+.oakc { display: grid; gap: 8px; text-align: center; border: 1px solid transparent; border-radius: 10px; padding: 12px 2px; background: none; cursor: default }
 button.oakc { cursor: pointer } button.oakc:hover { border-color: var(--gold) } .oakc.me { border-color: var(--gold); background: var(--gold-soft) }
 .oakc svg { width: 100%; height: auto }
 .oakc b { font: 650 18px var(--display) }
@@ -358,7 +358,14 @@ dialog { border: 1px solid var(--line); border-radius: 12px; background: var(--s
 dialog::backdrop { background: rgba(0,0,0,.4) }
 dialog h3 { font: 650 20px var(--display); margin-bottom: 8px }
 dialog .x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 20px; cursor: pointer }
-dialog ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px }
+dialog ul, dialog ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px }
+.frmap { margin: 10px 0 6px } .frmap svg { width: 100%; max-height: 320px; display: block } .frmap .cty { stroke: var(--surface); stroke-width: .6 }
+details.sfold { border-top: 1px solid var(--line); padding-top: 10px } details.sfold > summary { list-style: none; cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap }
+details.sfold > summary::-webkit-details-marker { display: none } details.sfold > summary::before { content: "+"; font: 600 16px var(--mono); color: var(--gold); width: 12px }
+details.sfold[open] > summary::before { content: "–" } details.sfold > summary p { color: var(--muted); font-size: 12.5px } details.sfold > .sub { margin-top: 10px }
+details.srcs > summary { cursor: pointer; font-size: 12.5px; color: var(--muted) } .mini-t { border-collapse: collapse; font-size: 12.5px; margin: 6px 0 } .mini-t td { padding: 3px 10px 3px 0; border-bottom: 1px solid var(--line); vertical-align: top } .mini-t td:first-child { font-weight: 500 } @media (max-width: 700px) { .mini-t td { display: block; border: 0; padding: 0 } .mini-t tr { display: block; padding: 4px 0; border-bottom: 1px solid var(--line) } }
+dialog:has(.frp) { max-width: min(980px, 94vw) } .frp { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 6px 0 10px } .frp li { font-size: 13px; line-height: 1.4 } @media (max-width: 700px) { .frp { grid-template-columns: 1fr } }
+.fr-l .frn { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help } dialog .lk { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 2px; cursor: pointer }
 
 /* methodology */
 .steps { display: grid; gap: 14px; counter-reset: st }

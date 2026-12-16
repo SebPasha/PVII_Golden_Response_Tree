@@ -324,7 +324,7 @@ function draw(svg, slug, name, rows, D, pick) {
       });
       clumpX[s.code] = [cx0, x];
     });
-    x += 30; slots.push({ std: p, x: x + 20 }); x += 40;
+    if (std[p] && std[p].length) { x += 30; slots.push({ std: p, x: x + 20 }); x += 40; } else x += 12;
     standX[p] = [sx0, x];
   });
   const sc = (W - 70) / x;

@@ -39,7 +39,7 @@ const GSHORT = [null, "No poverty", "Zero hunger", "Health", "Education", "Gende
 const FW = {
   rhdr: { k: "rhdr", name: "RHDR", leaf: "subpillar", group: "pillar",
     groups: [{ k: "SMG", name: "Smarter Growth", sub: "economy", col: "var(--economy)" }, { k: "PFA", name: "People-first Approach", sub: "people", col: "var(--people)" }, { k: "MCH", name: "Making Change Happen", sub: "governance", col: "var(--gov)" }],
-    leaves: ORDER.flatMap(([pc, sps]) => [...sps.map(sc => ({ k: sc, g: pc, name: SP[sc].name })), { k: HOLD[pc], g: pc, std: true, name: HNAME[HOLD[pc]].name.replace(/ (\w)/, (m, a) => " " + a.toLowerCase()) }]),
+    leaves: ORDER.flatMap(([pc, sps]) => sps.map(sc => ({ k: sc, g: pc, name: SP[sc].name }))),
     w: r => r.rl ? [[r.rl, 1]] : [] },
   sdg: { k: "sdg", name: "SDG", leaf: "goal", group: "group",
     groups: [{ k: "People", name: "People", sub: "goals 1–5", col: "var(--g-people)" }, { k: "Planet", name: "Planet", sub: "goals 6, 12–15", col: "var(--g-planet)" }, { k: "Prosperity", name: "Prosperity", sub: "goals 7–11", col: "var(--g-prosperity)" },
@@ -62,7 +62,11 @@ function prep(r, k) {
   const gs = new Set(); (r[15][7] || []).forEach(i => { const g = parseInt(DS[k].sdgs[i], 10); if (g >= 1 && g <= 17) gs.add(g); });
   r.gl = [...gs];
 }
-function addRows(k, Y) { DS[k] = Y; Y.rows.forEach(r => { prep(r, k); let a = BYPLAN.get(r[0]); if (!a) BYPLAN.set(r[0], a = []); a.push(r); }); }
+// the three general (standard) branches are left off this page (his call, 16 Dec): their responses fit no family of the
+// tree, so every share is a share of the responses placed on the tree's families and levers
+const DROPPED = { n: 0 };
+function addRows(k, Y) { DS[k] = Y; Y.rows = Y.rows.filter(r => { prep(r, k); if (r.rl && HNAME[r.rl]) { if (k === "plans") DROPPED.n++; return false; } return true; });
+  Y.rows.forEach(r => { let a = BYPLAN.get(r[0]); if (!a) BYPLAN.set(r[0], a = []); a.push(r); }); }
 addRows("plans", SET);
 window.PVR = (k, Y) => { if (LOADED[k]) return; addRows(k, Y); LOADED[k] = true; LOADING[k] = false; VIEW.clear(); redraw(); };
 function loadSource(k) { if (LOADED[k] || LOADING[k]) return; LOADING[k] = true; const s = document.createElement("script"); s.src = `rows_${k}.js`;
@@ -80,7 +84,7 @@ if (EMBED) document.documentElement.classList.add("embed");
 
 // ---------- the selection: one state, read by every visual ----------
 const S = { tab: "regional", fw: "rhdr", region: "Asia-Pacific", inc: null, hd: null, src: new Set(["plans"]), storm: null, sel: null, year: null, q: "",
-  c: null, plan: null, peers: "dev", custom: [], layer: "lead", hl: "l", hv: "one", hx: "cal", hy: "share", cmp: false, tv: "plant", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr", doc: "all" };
+  c: null, plan: null, peers: "region", custom: [], layer: "lead", hl: "l", hv: "one", hx: "cal", hy: "share", cmp: false, tv: "plant", lever: null, same: false, sub: false, open: new Set(), sort: "c", dir: 1, page: 0, xk: "rhdr", doc: "all" };
 try { const f = localStorage.getItem("gt-fw"); if (f === "sdg" || f === "rhdr") S.fw = f; const t = localStorage.getItem("gt-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
@@ -97,12 +101,12 @@ function readHash() {
 function writeHash() {
   const h = new URLSearchParams(); h.set("tab", S.tab); if (S.fw !== "rhdr") h.set("fw", S.fw); if (S.doc !== "all") h.set("doc", S.doc);
   if (S.tab === "regional") { h.set("region", S.region); if (S.year) h.set("year", S.year); if (S.inc) h.set("inc", [...S.inc].join(",")); if (S.hd) h.set("hd", [...S.hd].join(",")); }
-  if (S.tab === "country" && S.c) { h.set("c", S.c); if (S.plan) h.set("plan", S.plan); if (S.peers !== "dev") h.set("peers", S.peers); if (S.peers === "custom" && S.custom.length) h.set("custom", S.custom.join(",")); }
+  if (S.tab === "country" && S.c) { h.set("c", S.c); if (S.plan) h.set("plan", S.plan); if (S.peers !== "region") h.set("peers", S.peers); if (S.peers === "custom" && S.custom.length) h.set("custom", S.custom.join(",")); }
   if (S.storm != null) h.set("storm", S.storm); if (S.sel) h.set("sel", [S.sel.fw, S.sel.t, S.sel.k].join(".")); if (S.q) h.set("q", S.q);
   const his = [S.hl, S.hv, S.hx, S.hy].join("."); if (his !== "l.one.cal.share") h.set("his", his);
   if (S.cmp && S.tab === "country") h.set("cmp", "1"); if (S.tv === "oak" && S.tab === "country") h.set("tv", "oak");
   if (S.open.size) h.set("open", [...S.open].join(","));
-  history.replaceState(null, "", "#" + h.toString());
+  try { history.replaceState(null, "", "#" + h.toString()); } catch (e) { /* a page shown from srcdoc (a file viewer) cannot keep its state in the address */ }
   if (EMBED && parent !== self) parent.postMessage({ goldenTree: location.hash }, "*");
 }
 const selName = s => !s ? "" : s.t === "g" ? GRP[s.fw][s.k].name : LEAF[s.fw][s.k].name;
@@ -241,7 +245,36 @@ function tree(svg, sts, o = {}) {
 // talk alone, in grey. A pair of dots a sub-group (hollow: risk, filled: opportunity); a click on one sets the region.
 const netOf = f => f.N ? (f.o - f.risk) / f.N : null;
 const sgn = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+// the pop-up behind a storm's name: how the plans in view frame it as an opportunity (step K's reading of each plan)
+// and as a risk (the plans' own responses on it), country by country, in the plans' words
+const FRCTX = {};
+// a map of the same countries, each shaded by how its plan frames the storm (the page map's zoom is kept as it was)
+function frMap(sts, i) {
+  const FRC = { opp: ["var(--gold)", "also sees an opportunity"], risk: ["var(--storm)", "names it only as a risk"], none: ["color-mix(in oklab, var(--muted) 30%, var(--surface))", "does not name it"] };
+  const keep = { k: MAPZ.k, box: MAPZ.box }; MAPZ.k = null;
+  const svg = mapSvg(sts, { fill: s => (FRC[framing(s, i)] || FRC.none)[0], tip: s => (FRC[framing(s, i)] || [0, "not read"])[1] + ` · ${pct(s.storms[i], 0)} of its plan` + (s.thin ? " (thin plan)" : "") });
+  MAPZ.k = keep.k; MAPZ.box = keep.box;
+  return svg ? `<div class="frmap">${svg.replace(" data-map", "")}<div class="key">${["opp", "risk", "none"].map(k => `<span><i style="background:${FRC[k][0]}"></i>${FRC[k][1]}</span>`).join("")}</div></div>` : "";
+}
+function framePop(i, ctx) {
+  // the five plans that lean most towards the storm as an opportunity and the five most set on it as a risk: a plan that
+  // also sees an opportunity scores its share of responses on the storm, one that names it only as a risk the minus of
+  // it; good pairs to compare later
+  const { sts, own } = FRCTX[ctx] || {}; if (!sts) return;
+  const L = live(own ? [own].concat(sts.filter(s => s !== own)) : sts).filter(s => framing(s, i) && framing(s, i) !== "none");
+  const cut = (t, n) => { t = String(t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s\S*$/, "") + "…" : t; };
+  const sc = s => (framing(s, i) === "opp" ? 1 : -1) * s.storms[i], o = [...L].sort((a, b) => sc(b) - sc(a));
+  const quote = s => { const rs = natRows(s.p).filter(r => r[9].includes(i) && r[15] && r[15][1]); const r = rs.find(r => r[17] != null && r[17] >= 1) || rs[0]; return r ? r[15][1] : ""; };
+  const top = o.filter(s => sc(s) > 0).slice(0, 5), bot = o.filter(s => sc(s) < 0).reverse().slice(0, 5);
+  const li = (xs, opp) => xs.map(s => `<li><button type="button" class="lk" data-go="${s.c.slug}">${esc(s.c.name)}</button>${own && s === own ? " (this plan)" : ""} <span class="muted">${pct(s.storms[i], 0)} of its plan</span><br>${opp ? esc(cut(oppText(s, i), 160)) : "“" + esc(cut(quote(s), 160)) + "”"}</li>`).join("");
+  pop(`<h3>${esc(RISKS[i])}</h3><div class="frp"><div><span class="eyebrow">Most opportunity-minded · ${top.length} of ${L.length}</span>${top.length ? `<ol>${li(top, true)}</ol>` : `<p class="muted">No plan here sees an opportunity in it.</p>`}</div>
+    <div><span class="eyebrow">Most risk-minded · ${bot.length} of ${L.length}</span>${bot.length ? `<ol>${li(bot, false)}</ol>` : `<p class="muted">No plan here names it only as a risk.</p>`}</div></div>
+    <p class="note">Ranked by share of the plan on the storm. Left: plans that also see an opportunity (step K's reading). Right: plans that name it only as a risk (their own words).</p>
+    ${frMap(own ? [own].concat(sts.filter(s => s !== own)) : sts, i)}
+    <button type="button" class="lk" data-storm="${i}" data-close>Filter the page to ${esc(RISKS[i])}</button>`);
+}
 function framingHtml(sts, groups, own, what) {
+  FRCTX[own ? "ct" : "rg"] = { sts, own };
   const attOf = (ss, i) => ss.length === 1 ? ss[0].storms[i] : gmean(ss, s => s.storms[i]) || 0;
   const sides = (ss, i, f) => { const a = attOf(ss, i); return f.N ? [a * f.risk / f.N, a * f.o / f.N] : [a, null]; };
   const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined, att = own ? own.storms[i] : attOf(sts, i);
@@ -252,11 +285,12 @@ function framingHtml(sts, groups, own, what) {
   const mx = Math.max(1e-9, ...all.flatMap(r => [r.rv, r.ov || 0]), ...gv.flatMap(x => x.v.flatMap(y => [y.sd[0], y.sd[1] || 0])));
   const w = v => 50 * Math.min(1, v / mx), lab = { opp: "also opportunity", risk: "risk only", none: "not named" };
   const line = r => {
-    const dots = gv.map(({ g, v }) => { const { f, sd } = v[r.i], at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
-      return `<i class="dot hol${go}" style="left:${50 - w(sd[0])}%;border-color:${g.col}"${at} data-tip="${esc(g.name)}: ${pct(attOf(g.sts, r.i))} of responses${f.N ? `; ${f.risk} of ${f.N} plans name it as a risk` : ""}.${cl}"></i>`
-        + (sd[1] != null ? `<i class="dot${go}" style="left:${50 + w(sd[1])}%;background:${g.col}"${at} data-tip="${esc(g.name)}: ${f.o} of ${f.N} plans also see an opportunity in it.${cl}"></i>` : ""); }).join("");
+    // one dot a sub-region (or peer group): its net, the opportunity bar less the risk bar, so it sits on the side that wins
+    const dots = gv.map(({ g, v }) => { const { f, sd } = v[r.i]; if (sd[1] == null) return "";
+      const net = sd[1] - sd[0], at = g.region ? ` data-region="${esc(g.region)}" data-rs="${r.i}"` : "", go = g.region ? " go" : "", cl = g.region ? " Click to filter the page to it." : "";
+      return `<i class="dot${go}" style="left:${net >= 0 ? 50 + w(net) : 50 - w(-net)}%;background:${g.col}"${at} data-tip="${esc(g.name)}: net ${net >= 0 ? "opportunity" : "risk"} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
-    return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-storm="${r.i}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
+    return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-frpop="${r.i}|${own ? "ct" : "rg"}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
       <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
       <div class="fr-bar"><span class="neg${r.ov == null ? " grey" : ""}" style="width:${w(r.rv)}%"></span>${r.ov ? `<span class="pos" style="width:${w(r.ov)}%"></span>` : ""}${dots}</div>
       <div class="fr-n" data-tip="${esc(tip)}"><b>${pct(r.att, 0)}</b>${r.N && !own ? ` · ${r.risk} risk · ${r.o} opp. · <b class="${r.net < -0.05 ? "nr" : r.net > 0.05 ? "no" : ""}">net ${sgn(r.net)}</b>` : ""}${r.press != null ? ` · ${pct(r.press, 0)} pressing` : ""}</div></button>`; };
@@ -294,44 +328,51 @@ function indexStrips(sts, ref, me, peerSet) {   // sts: the dots; ref: what the 
       ${stripHtml({ lo: -0.7, hi: 0.5, ticks: [[-0.5, "−0.5"], [-0.25, "−0.25"], [0, "0 routine"], [0.25, "+0.25"]], dots: dots(s => s.urg), marks: mk(s => s.urg), fmt: v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2) })}
       <p class="note">How urgently each response describes the risk it answers. ${sts.filter(s => s.urg != null).length} countries, one dot each; hollow dots are thin plans or plans read from quotes only.</p></div></div>`;
 }
-// plans against budgets: share of the plan's responses and share of the budget's money, a pillar a row
-function budgetHtml(sts, own) {
-  if (S.fw === "sdg") return budgetSdg(sts, own);
-  const B = sts.filter(s => P.budget[s.c.slug] && S.src.has("plans")), bud = own ? P.budget[own.c.slug] : null;
-  if (own ? !bud : !B.length) return `<p class="note">${own ? esc(own.c.name) + " has no budget years that add up to their stated totals inside this plan's period, so plan and budget cannot be set side by side yet." : "No country in view has comparable budget years."}</p>`;
-  const rows = S.sub ? FW.rhdr.leaves.map(l => ({ k: l.k, name: l.name, col: leafCol("rhdr", l.k), key: l.std ? cap(l.name) : l.name, sub: true })) : FW.rhdr.groups.map(g => ({ k: g.k, name: g.name, col: g.col, key: g.name }));
-  const plan = (slug, r) => r.sub ? null : P.budget[slug].pri[r.key], money_ = (slug, r) => { const b = P.budget[slug]; return r.sub ? b.sub[r.key] || 0 : b.pri[r.key] && b.aln[r.key] != null ? b.pri[r.key] / Math.exp(b.aln[r.key]) : null; };
-  // subpillar plan shares come from the plan as read here (no storm or branch applied), so the two sides share one basis
-  const subPlan = (slug, r) => { const st = stat(LATEST(SLUG[slug]), NOF); const tot = sum(FW.rhdr.leaves.map(l => st.comp[l.k] || 0)) || 1; return S.fw === "rhdr" ? (st.comp[r.k] || 0) / tot : null; };
-  const val = (slug, r) => [r.sub ? subPlan(slug, r) : plan(slug, r), money_(slug, r)];
-  const slugs = own ? [own.c.slug] : B.map(s => s.c.slug), mx = 0.6;
-  const body = rows.map(r => { const v = slugs.map(s => val(s, r)).filter(x => x[0] != null && x[1] != null); if (!v.length) return "";
-    const a = mean(v.map(x => x[0])), b = mean(v.map(x => x[1])), l = x => Math.min(100, 100 * x / mx);
-    return `<div class="db-row"><div class="db-l"><i style="background:${r.col}"></i><span>${esc(r.name)}</span></div>
-      <div class="db-t"><span class="ln" style="left:${l(Math.min(a, b))}%;width:${Math.abs(l(a) - l(b))}%"></span><span class="a" style="left:${l(a)}%;border-color:${r.col}" data-tip="Plan: ${pct(a)} of responses"></span><span class="b" style="left:${l(b)}%;background:${r.col}" data-tip="Budget: ${pct(b)} of the money"></span></div>
-      <div class="db-g ${b - a >= 0 ? "up" : "dn"}">${ptsf(b - a)}</div></div>`; }).join("");
-  const yrs = own ? bud.years.join(", ") : "";
-  const gaps = rows.map(r => { const v = slugs.map(s => val(s, r)).filter(x => x[0] != null && x[1] != null); return v.length ? { k: r.k, name: r.name, col: r.col, a: mean(v.map(x => x[0])), b: mean(v.map(x => x[1])) } : null; }).filter(Boolean);
-  return headBudget(gaps, own) + `<div class="db"><div class="db-row h"><div>${S.sub ? "Subpillar" : "Pillar"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
-    <p class="note">${own ? `Budget years ${yrs}, programme lines only.` : `${B.length} of ${sts.length} countries in view have budget years that add up to their stated totals; each counted once.`} Budget lines carry no storm ${S.fw === "sdg" ? "or SDG tags, so this band stays on the RHDR pillars and" : "tags, so this band"} does not follow the storm filter.</p>`;
+// plans against budgets: a row a pillar (or subpillar, SDG group, goal). Plan side: the share of the plan's responses
+// in view (every filter: sources, plan year, storm, search) on the row. Money side: the share of the budget's money on
+// it, over the comparable budget years inside the period of the plan in view (programme lines, main placement only).
+// The branch filter keeps the rows of that branch. Budget lines carry no storm tags and no SDG tags: under the SDG a
+// line on a framework family takes the goal mix of the national responses on that family, and lines on the general
+// (standard) branches or on no branch are left out; the note says how much money that is.
+function budgetMoney(s) {
+  const bm = P.bm[s.c.slug]; if (!bm) return null;
+  const ys = Object.keys(bm).filter(y => +y >= s.p.start && +y <= s.p.end).sort(); if (!ys.length) return null;
+  const m = {}; let gen = 0, none = 0;
+  ys.forEach(y => { for (const k in bm[y]) { const v = bm[y][k] / ys.length, [leaf, fam] = k.split("|");
+    if (!leaf) { none += v; continue; } if (HNAME[leaf]) { gen += v; continue; }
+    if (S.fw === "rhdr") { if (LEAF.rhdr[leaf]) m[leaf] = (m[leaf] || 0) + v; }
+    else if (fam && P.famgoal[fam]) for (const g in P.famgoal[fam]) m["g" + g] = (m["g" + g] || 0) + v * P.famgoal[fam][g]; } });
+  const on = sum(Object.values(m)) || 1; for (const k in m) m[k] /= on;
+  return { m, ys, gen, none, cov: S.fw === "rhdr" ? 1 - none - gen : on };
 }
-// the same band on the SDG: budget lines carry no SDG tags, so a line on a framework family takes the goal mix of the
-// national responses on that family (platform_page.py); lines on general branches are left out of this reading
-function budgetSdg(sts, own) {
-  const ok = s => P.budget[s.c.slug] && P.budget[s.c.slug].sdg && S.src.has("plans"), B = own ? (ok(own) ? [own] : []) : sts.filter(ok);
-  if (!B.length) return `<p class="note">${own ? esc(own.c.name) + " has no budget years that add up to their stated totals inside this plan's period, so plan and budget cannot be set side by side yet." : "No country in view has comparable budget years."}</p>`;
-  const fw = FW.sdg, rows = S.sub ? fw.leaves.map(l => ({ k: l.k, ks: [l.k], name: l.short, col: leafCol("sdg", l.k) })) : fw.groups.map(g => ({ k: g.k, ks: fw.leaves.filter(l => l.g === g.k).map(l => l.k), name: g.name + " (" + g.sub + ")", col: g.col }));
-  // the plan side: the plan's responses by goal, as read here (no storm or branch applied), so the two sides share one basis
-  const planSh = B.map(s => { const st = stat(LATEST(s.c) || s.p, NOF), tot = sum(fw.leaves.map(l => st.comp[l.k] || 0)) || 1; return k => (st.comp[k] || 0) / tot; });
-  const vals = r => B.map((s, i) => [sum(r.ks.map(planSh[i])), sum(r.ks.map(k => P.budget[s.c.slug].sdg[k] || 0))]);
-  const cov = mean(B.map(s => P.budget[s.c.slug].sdg_cov)), mx = S.sub ? 0.4 : 0.7;
-  const gaps = rows.map(r => { const v = vals(r); return { r, a: mean(v.map(x => x[0])), b: mean(v.map(x => x[1])) }; }).filter(x => x.a > 0.005 || x.b > 0.005);
+function planMix(s) {
+  const q = (S.q || "").toLowerCase(), cross = S.sel && S.sel.fw !== S.fw;
+  const rows = !S.sel ? s.M : viewRows(s.p).filter(r => passQ(r, q) && (S.storm == null || r[9].includes(S.storm)) && (!cross || passSel(r, S.sel)));
+  const m = {}; let t = 0; rows.forEach(r => FW[S.fw].w(r).forEach(([k, x]) => { m[k] = (m[k] || 0) + x; t += x; }));
+  for (const k in m) m[k] /= t || 1; return t ? m : null;
+}
+function budgetHtml(sts, own) {
+  const fw = FW[S.fw], sdg = S.fw === "sdg";
+  if (!S.src.has("plans")) return `<p class="note">Tick Development plans or Long-term visions under Sources: the plan side needs the plans.</p>`;
+  const B = (own ? [own] : live(sts)).map(s => ({ s, mo: budgetMoney(s), pl: planMix(s) })).filter(x => x.mo && x.pl);
+  if (!B.length) return `<p class="note">${own ? esc(own.c.name) + " has no budget years that add up to their stated totals inside this plan's period, so plan and budget cannot be set side by side yet." : "No country in view has comparable budget years inside the period of its plan."}</p>`;
+  const sel = S.sel && S.sel.fw === S.fw ? S.sel : null;
+  let rows = S.sub ? fw.leaves.map(l => ({ ks: [l.k], g: l.g, k: l.k, name: sdg ? l.short : l.std ? cap(l.name) : l.name, col: leafCol(S.fw, l.k) }))
+    : fw.groups.map(g => ({ ks: fw.leaves.filter(l => l.g === g.k).map(l => l.k), g: g.k, k: g.k, name: sdg ? g.name + " (" + g.sub + ")" : g.name, col: g.col }));
+  if (sel) rows = rows.filter(r => sel.t === "g" ? r.g === sel.k : S.sub ? r.k === sel.k : r.g === LEAF[S.fw][sel.k].g);
+  const mx = S.sub ? 0.4 : 0.7;
+  const gaps = rows.map(r => { const v = B.map(x => [sum(r.ks.map(k => x.pl[k] || 0)), sum(r.ks.map(k => x.mo.m[k] || 0))]);
+    return { r, a: mean(v.map(x => x[0])), b: mean(v.map(x => x[1])) }; }).filter(x => x.a > 0.003 || x.b > 0.003);
   const body = gaps.map(({ r, a, b }) => { const l = x => Math.min(100, 100 * x / mx);
     return `<div class="db-row"><div class="db-l"><i style="background:${r.col}"></i><span>${esc(r.name)}</span></div>
-      <div class="db-t"><span class="ln" style="left:${l(Math.min(a, b))}%;width:${Math.abs(l(a) - l(b))}%"></span><span class="a" style="left:${l(a)}%;border-color:${r.col}" data-tip="Plan: ${pct(a)} of responses"></span><span class="b" style="left:${l(b)}%;background:${r.col}" data-tip="Budget: ${pct(b)} of the money read"></span></div>
+      <div class="db-t"><span class="ln" style="left:${l(Math.min(a, b))}%;width:${Math.abs(l(a) - l(b))}%"></span><span class="a" style="left:${l(a)}%;border-color:${r.col}" data-tip="Plan: ${pct(a)} of responses in view"></span><span class="b" style="left:${l(b)}%;background:${r.col}" data-tip="Budget: ${pct(b)} of the money${sdg ? " read" : ""}"></span></div>
       <div class="db-g ${b - a >= 0 ? "up" : "dn"}">${ptsf(b - a)}</div></div>`; }).join("");
-  return headBudget(gaps.map(x => ({ k: x.r.k, name: x.r.name, col: x.r.col, a: x.a, b: x.b })), own) + `<div class="db"><div class="db-row h"><div>${S.sub ? "Goal" : "SDG group"}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
-    <p class="note">${own ? `Budget years ${P.budget[own.c.slug].years.join(", ")}, programme lines only.` : `${B.length} of ${sts.length} countries in view have budget years that add up to their stated totals; each counted once.`} Budget lines carry no SDG tags: a line placed on a framework family takes the goal mix of the plan responses on that family, and lines on general branches are left out, so this reads ${pct(cov, 0)} of the money${own ? "" : " on average"}. It does not follow the storm filter.</p>`;
+  const gen = mean(B.map(x => x.mo.gen)), none = mean(B.map(x => x.mo.none)), cov = mean(B.map(x => x.mo.cov));
+  const who = own ? `Budget years ${B[0].mo.ys.join(", ")}` : `${B.length} of ${live(sts).length} countries in view have comparable budget years inside their plan's period; each counted once`;
+  const genTxt = sdg ? `Budget lines carry no SDG tags: a line on a framework family takes the goal mix of the plan responses on that family; lines on the general branches (${pct(gen, 0)} of the money) or on no branch (${pct(none, 0)}) are left out, so this reads ${pct(cov, 0)} of the money.`
+    : `The general (standard) branches are left off this page: ${pct(gen, 0)} of the money sits there${none >= 0.005 ? ` and ${pct(none, 0)} on no branch` : ""}, so money shares are of the ${pct(cov, 0)} on the tree's branches.`;
+  return `<div class="db"><div class="db-row h"><div>${S.sub ? (sdg ? "Goal" : "Subpillar") : (sdg ? "SDG group" : "Pillar")}</div><div class="key"><span><i style="border:2.5px solid var(--ink);background:var(--surface)"></i>share of plan responses in view</span><span><i style="background:var(--ink)"></i>share of budget money</span></div><div style="text-align:right">budget − plan</div></div>${body}</div>
+    <p class="note">${who}; programme lines, main placement only. ${genTxt} The plan side follows every filter; budget lines carry no storm tags, so ${S.storm != null ? "with a storm picked the plan side is its responses on " + esc(RISKS[S.storm]) + " while the money side is the whole budget" : "the money side cannot follow a storm"}.</p>`;
 }
 // a heat table: countries down, the framework's boughs across, each cell a share of the plan
 function heatHtml(sts, it, o = {}) {
@@ -494,7 +535,15 @@ function mselHtml(id, label, opts, set) {   // a dropdown of ticks with "Select 
     ${opts.map(o => `<label><input type="checkbox" data-mopt="${id}" value="${esc(o[0])}" ${!set || set.has(o[0]) ? "checked" : ""}> ${esc(o[1])}</label>`).join("")}</div>` : ""}</span>`;
 }
 let MOPEN = null;
-const MSETS = { inc: () => Object.entries(INC), hd: () => ["Very high", "High", "Medium", "Low"].map(x => [x, x]), src: () => SET.sources.map(s => [s.k, s.label]) };
+const MSETS = { inc: () => Object.entries(INC), hd: () => ["Very high", "High", "Medium", "Low"].map(x => [x, x]), src: () => [["ndp", "Development plans (NDP)"], ["vision", "Long-term visions"]].concat(SET.sources.filter(s => s.k !== "plans").map(s => [s.k, s.label])) };
+// the Sources filter shows development plans and long-term visions as two choices; underneath, national strategies are
+// the "plans" source and S.doc keeps to one kind or both
+const srcShown = () => { const o = new Set([...S.src].filter(k => k !== "plans")); if (S.src.has("plans")) (S.doc === "all" ? ["ndp", "vision"] : [S.doc]).forEach(k => o.add(k)); return o; };
+function srcSet(set) {
+  const nd = set.has("ndp"), vi = set.has("vision"), rest = [...set].filter(k => k !== "ndp" && k !== "vision");
+  S.src = new Set(rest); if (nd || vi || !rest.length) S.src.add("plans");
+  S.doc = nd && !vi ? "ndp" : vi && !nd ? "vision" : "all"; S.plan = null; S.src.forEach(loadSource); VIEW.clear();
+}
 
 // ---------- one place for clicks ----------
 function goPolicies() { setTimeout(() => { const t = $(`#${S.tab === "country" ? "ct" : "rg"}-pol .ptools`) || $(`#${S.tab === "country" ? "ct" : "rg"}-polf`); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }, 40); }
@@ -510,9 +559,10 @@ document.addEventListener("click", e => {
   if ((m = q("[data-go]"))) { if ($("#pop").open) $("#pop").close(); openCountry(m.dataset.go, m.dataset.plan || null); return; }
   if ((m = q("[data-region]"))) { S.region = m.dataset.region; S.storm = +m.dataset.rs; S.page = 0; redraw(); setTimeout(() => { const t = $("#rg-tg"); t && t.scrollIntoView({ behavior: "smooth", block: "center" }); }, 30); return; }
   if ((m = q("[data-gap]"))) { gapPop(+m.dataset.gap); return; }
-  if ((m = q("[data-storm]"))) { pickStorm(m.dataset.storm); return; }
+  if ((m = q("[data-frpop]"))) { const [i, c] = m.dataset.frpop.split("|"); framePop(+i, c); return; }
+  if ((m = q("[data-storm]"))) { if ($("#pop").open) $("#pop").close(); pickStorm(m.dataset.storm); return; }
   if ((m = q("[data-sel]"))) { pickSel(m.dataset.sel); return; }
-  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; S.doc = "all"; S.plan = null; S.peers = "dev"; S.custom = []; S.cmp = false; S.src = new Set(["plans"]); $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
+  if ((m = q("[data-clear]"))) { if (m.dataset.clear === "sel") S.sel = null; else if (m.dataset.clear === "pick") { S.sel = null; S.storm = null; } else { S.storm = null; S.sel = null; S.q = ""; S.inc = S.hd = null; S.year = null; S.lever = null; S.doc = "all"; S.plan = null; S.peers = "region"; S.custom = []; S.cmp = false; S.src = new Set(["plans"]); $$("input[type=search]").forEach(i => (i.value = "")); } S.page = 0; redraw(); return; }
   if ((m = q("[data-lever]"))) { S.lever = S.lever === m.dataset.lever ? null : m.dataset.lever; S.page = 0; if (S.lever) S.open.add("pol"); redraw(); if (S.lever) goPolicies(); return; }
   if ((m = q("[data-sort]"))) { const k = m.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = 1; } S.page = 0; redraw(); return; }
   if ((m = q("[data-page]"))) { S.page += +m.dataset.page; redraw(); return; }
@@ -525,9 +575,9 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("change", e => {
   const t = e.target;
-  if (t.dataset.mall) { const id = t.dataset.mall; if (id === "src") { S.src = new Set(t.checked ? MSETS.src().map(o => o[0]) : ["plans"]); S.src.forEach(loadSource); } else S[id] = t.checked ? null : new Set(); VIEW.clear(); S.page = 0; redraw(); return; }
-  if (t.dataset.mopt) { const id = t.dataset.mopt, all = MSETS[id]().map(o => o[0]); let set = new Set(S[id] || all); t.checked ? set.add(t.value) : set.delete(t.value);
-    if (id === "src") { if (!set.size) set = new Set(["plans"]); S.src = set; set.forEach(loadSource); VIEW.clear(); } else S[id] = set.size === all.length ? null : set; S.page = 0; redraw(); return; }
+  if (t.dataset.mall) { const id = t.dataset.mall; if (id === "src") srcSet(new Set(t.checked ? MSETS.src().map(o => o[0]) : ["ndp", "vision"])); else S[id] = t.checked ? null : new Set(); VIEW.clear(); S.page = 0; redraw(); return; }
+  if (t.dataset.mopt) { const id = t.dataset.mopt, all = MSETS[id]().map(o => o[0]); let set = new Set(id === "src" ? srcShown() : S[id] || all); t.checked ? set.add(t.value) : set.delete(t.value);
+    if (id === "src") srcSet(set); else S[id] = set.size === all.length ? null : set; S.page = 0; redraw(); return; }
   if (t.dataset.f === "storm") { S.storm = t.value === "" ? null : +t.value; S.page = 0; redraw(); }
   else if (t.dataset.f === "branch") { if (t.value) { S.sel = { fw: S.fw, t: GRP[S.fw][t.value] ? "g" : "l", k: t.value }; } else S.sel = null; S.lever = null; S.page = 0; redraw(); }
   else if (t.dataset.f === "region") { S.region = t.value; redraw(); }
