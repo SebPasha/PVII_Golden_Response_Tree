@@ -68,15 +68,18 @@ function leverWhere(k) {   // [group key, branch key] of a lever on the framewor
   const fam = F[LVR[k].family_id], sp = fam && fam.subpillar_code; return sp && LEAF.rhdr[sp] ? [LEAF.rhdr[sp].g, sp] : null;
 }
 function sideLevers(sts, per = 5) {
+  // every figure is a share of the responses in view (those on the storm or branch picked), so the branches add up to
+  // 100%; across countries each country's own split is averaged, each country counted once (his ask, 16 Dec)
   const rank = leverRank(sts); if (!rank.length) return "";
-  const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.n || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
+  const who = k => sts.map(s => ({ s, v: s.M.filter(x => x[5] === k).length / (s.M.length || 1) })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
   const tree_ = {}, node = sp => { const lf = LEAF[S.fw][sp], g = lf.g, P_ = tree_[g] = tree_[g] || { g, sh: 0, subs: {} };
-    return [P_, P_.subs[sp] = P_.subs[sp] || { k: sp, name: S.fw === "sdg" ? lf.short : lf.std ? "Standard branch" : lf.name, std: !!lf.std, sh: 0, rest: 0, lv: [] }]; };
-  const onLev = new Set(); rank.forEach(a => { const w = leverWhere(a.k); if (!w || !LEAF[S.fw][w[1]]) return; onLev.add(a.k); const [P_, Q] = node(w[1]); P_.sh += a.sh; Q.sh += a.sh; Q.lv.push(a); });
-  // responses not on a shown lever (placed on a family, the general or standard branch) still count in their branch, so the pillars add up to the share above
-  const L = live(sts).length || 1;
-  sts.forEach(s => { if (s.thin) return; s.M.forEach(r => { if (r[5] && onLev.has(r[5])) return;
-    FW[S.fw].w(r).forEach(([sp, w]) => { if (!LEAF[S.fw][sp]) return; const v = w / s.n / L, [P_, Q] = node(sp); P_.sh += v; Q.sh += v; Q.rest += v; }); }); });
+    return [P_, P_.subs[sp] = P_.subs[sp] || { k: sp, name: S.fw === "sdg" ? lf.short : lf.name, sh: 0, rest: 0, lv: [] }]; };
+  const LV = {}, onLev = new Set(); rank.forEach(a => { const w = leverWhere(a.k); if (!w || !LEAF[S.fw][w[1]]) return; onLev.add(a.k); LV[a.k] = { ...a, sh: 0, sp: w[1] }; });
+  const C = live(sts).filter(s => s.M.length), L = C.length || 1;
+  C.forEach(s => s.M.forEach(r => { const u = 1 / s.M.length / L;
+    if (r[5] && onLev.has(r[5])) { const a = LV[r[5]], [P_, Q] = node(a.sp); a.sh += u; P_.sh += u; Q.sh += u; return; }
+    const ws = FW[S.fw].w(r), t = sum(ws.map(x => x[1])) || 1; ws.forEach(([sp, w]) => { if (!LEAF[S.fw][sp]) return; const v = u * w / t, [P_, Q] = node(sp); P_.sh += v; Q.sh += v; Q.rest += v; }); }));
+  Object.values(LV).sort((a, b) => b.sh - a.sh || b.n - a.n).forEach(a => node(a.sp)[1].lv.push(a));
   const ps = Object.values(tree_).sort((a, b) => b.sh - a.sh), one = sts.length === 1;
   if (!LVO.set) LVO.set = new Set();
   // nothing opened yet in this view: open the biggest group and its biggest branch
@@ -84,12 +87,12 @@ function sideLevers(sts, per = 5) {
   const cur = S.lever && LVR[S.lever] ? leverWhere(S.lever) : null;
   const isOpen = k => LVO.set.has(k) || dflt.has(k) || (cur && (k === "p:" + cur[0] || k === "s:" + cur[1]));
   const lev = a => { const w = who(a.k), fam = F[LVR[a.k].family_id];
-    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}" data-tip="${esc(fam ? G[fam.group_id].group + " › " + fam.family : "")}"><span>${esc(LVR[a.k].lever)}</span><small>${one ? pct(w[0] ? w[0].v : 0) + " of the plan" : `in ${a.n} ${a.n === 1 ? "country" : "countries"}`}</small>${one ? "" : `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4} more` : ""}</em>`}</button>`; };
-  return `<span class="eyebrow">Levers used most, by branch · click a lever for its policies</span><div class="lvg">${ps.map(P_ => { const gr = GRP[S.fw][P_.g] || {};
-    return `<details class="lp" data-lvo="p:${P_.g}" ${isOpen("p:" + P_.g) ? "open" : ""}><summary><i style="background:${gr.col}"></i><b>${esc(S.fw === "sdg" ? gr.name + " (" + gr.sub + ")" : PNAME[P_.g].name)}</b><small>${pct(P_.sh)} of ${one ? "the" : "the average"} plan</small></summary>
+    return `<button type="button" class="lev lev2" data-lever="${a.k}" aria-pressed="${S.lever === a.k}" data-tip="${esc(fam ? G[fam.group_id].group + " › " + fam.family : "")}"><span>${esc(LVR[a.k].lever)}</span><small>${one ? pct(a.sh) : `${pct(a.sh)} · in ${a.n} ${a.n === 1 ? "country" : "countries"}`}</small>${one ? "" : `<em>${w.slice(0, 4).map(x => `${esc(x.s.c.name)} ${pct(x.v)}`).join(" · ")}${w.length > 4 ? ` · +${w.length - 4} more` : ""}</em>`}</button>`; };
+  return `<span class="eyebrow">Of the responses on ${esc(selText())}: where they sit · click a lever for its policies</span><div class="lvg">${ps.map(P_ => { const gr = GRP[S.fw][P_.g] || {};
+    return `<details class="lp" data-lvo="p:${P_.g}" ${isOpen("p:" + P_.g) ? "open" : ""}><summary><i style="background:${gr.col}"></i><b>${esc(S.fw === "sdg" ? gr.name + " (" + gr.sub + ")" : PNAME[P_.g].name)}</b><small>${pct(P_.sh)}</small></summary>
       ${Object.values(P_.subs).sort((a, b) => b.sh - a.sh).map(Q => `<details class="ls" data-lvo="s:${Q.k}" ${isOpen("s:" + Q.k) ? "open" : ""}><summary>${esc(Q.name)}<small>${pct(Q.sh)}${Q.lv.length ? ` · ${Q.lv.length} lever${Q.lv.length === 1 ? "" : "s"} used` : ""}</small></summary>
-        <div class="lv">${Q.lv.slice(0, per).map(lev).join("")}${Q.lv.length > per ? `<p class="note">+${Q.lv.length - per} more levers in Policies, below.</p>` : ""}${Q.rest >= 0.0005 ? `<p class="lrest"><span>${Q.std ? "Standard services, not on a lever" : "On the branch, no single lever"}</span><small>${pct(Q.rest)}</small></p>` : ""}</div></details>`).join("")}</details>`; }).join("")}</div>
-    <p class="note">Every figure is a share of ${one ? "the plan's responses" : "the average plan's responses (each country counted once)"}, so the branches add up to the share above. "Levers used": levers with at least one response in view${one ? "" : "; \"in N countries\": countries whose plans use the lever, then each one's share of its own plan on it"}. "No single lever": responses placed on one of the branch's families but on no lever.${S.fw === "sdg" ? " A lever sits under the goal most of its responses name; responses with no SDG goal are left out." : ""}</p>`;
+        <div class="lv">${Q.lv.slice(0, per).map(lev).join("")}${Q.lv.length > per ? `<p class="note">+${Q.lv.length - per} more levers in Policies, below.</p>` : ""}${Q.rest >= 0.0005 ? `<p class="lrest"><span>On the branch, no single lever</span><small>${pct(Q.rest)}</small></p>` : ""}</div></details>`).join("")}</details>`; }).join("")}</div>
+    <p class="note">Every figure is a share of ${one ? "the plan's" : "each plan's"} responses on ${esc(selText())}, so the branches add up to 100%${one ? "" : " (each country's split averaged, each country counted once)"}. "Levers used": levers with at least one of those responses${one ? "" : "; \"in N countries\": countries whose plans use the lever, then each one's share of its own responses on it"}. "No single lever": responses on one of the branch's families but on no lever.${S.fw === "sdg" ? " A lever sits under the goal most of its responses name; a response naming several goals is split between them; responses with no SDG goal are left out." : ""}</p>`;
 }
 document.addEventListener("toggle", e => { const d = e.target; if (!d.dataset || !d.dataset.lvo) return; if (!LVO.set) LVO.set = new Set(); d.open ? LVO.set.add(d.dataset.lvo) : LVO.set.delete(d.dataset.lvo); }, true);
 function sideRegional(sts) {
