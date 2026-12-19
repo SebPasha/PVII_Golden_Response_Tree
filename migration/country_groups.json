@@ -19,5 +19,9 @@
  "egypt": ["LMIC", 0.754], "morocco": ["LMIC", 0.710], "saudi_arabia": ["HIC", 0.900], "uae": ["HIC", 0.940],
  "ethiopia": ["", 0.497], "ghana": ["LMIC", 0.628], "kenya": ["LMIC", 0.628], "nigeria": ["LMIC", 0.560], "rwanda": ["LIC", 0.578],
  "brazil": ["UMIC", 0.786], "colombia": ["UMIC", 0.788], "jamaica": ["UMIC", 0.720], "peru": ["UMIC", 0.794],
- "uruguay": ["HIC", 0.862]
+ "uruguay": ["HIC", 0.862],
+ "usa": ["HIC", 0.938], "canada": ["HIC", 0.939], "united_kingdom": ["HIC", 0.946], "germany": ["HIC", 0.959],
+ "france": ["HIC", 0.920], "italy": ["HIC", 0.915], "australia": ["HIC", 0.958], "chile": ["HIC", 0.878],
+ "mexico": ["UMIC", 0.789], "bolivia": ["LMIC", 0.733], "south_africa": ["UMIC", 0.741], "turkiye": ["UMIC", 0.853],
+ "moldova": ["UMIC", 0.785], "tajikistan": ["LMIC", 0.691], "micronesia": ["LMIC", 0.615], "cook_islands": ["", null]
 }

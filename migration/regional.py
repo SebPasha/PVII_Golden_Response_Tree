@@ -112,7 +112,7 @@ for c, p in latest.items():
     }
 
 REG = ["South-East Asia", "South Asia", "East Asia", "Pacific", "Europe and Central Asia", "Arab States", "Africa",
-       "Latin America and the Caribbean"]
+       "Latin America and the Caribbean", "Western Europe and North America"]
 regions = [r for r in REG if any(v["region"] == r for v in cty.values())]
 thin = sorted(c for c in cty if prof[c]["n"] < MIN_N)   # left out of the averages, listed on the page
 members = {r: sorted(c for c, v in cty.items() if v["region"] == r and c not in thin) for r in regions}
