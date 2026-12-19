@@ -41,6 +41,8 @@ if compgen -G "added/*/" > /dev/null; then
   echo "== 6b. countries run through the current workflow (added/)"
   python3 add_country.py "$OUT" added/*/
 fi
+echo "== 6b2. storm tags kept only where the plan's words tie the response to the storm (run/storm_check.csv)"
+python3 storm_check_run.py "$OUT" --apply
 # 6c (restore_levers.py) is left out: the December remap had LV-177, LV-178 and LV-190 in the tree, so its
 # wording rules would overrule the model's own placement; the script stays for the November answers in run/2026-11/.
 echo "== 6d. plan and sector responses tied to the budget lines that fund them (clear matches only)"
@@ -50,5 +52,5 @@ python3 regional.py "$OUT"
 echo "== 6f. country comparison over the whole database (case studies, strengths, peers; no model calls)"
 python3 compare.py "$OUT"
 echo "== 7. the page"
-python3 viewer.py "$OUT" "$OUT/page/index.html"
+python3 platform_page.py "$OUT" "$OUT/page/index.html"   # the platform page; it runs viewer.py for workbench.html
 echo "done: open $OUT/page/index.html (keep rows_*.js and detail/ beside it when you publish it)"

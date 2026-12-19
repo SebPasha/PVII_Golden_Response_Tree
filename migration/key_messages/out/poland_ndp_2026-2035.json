@@ -1,0 +1,5358 @@
+{
+ "plan": "poland_ndp_2026-2035",
+ "country": "Poland",
+ "slug": "poland",
+ "title": "Strategia Rozwoju Polski do 2035 r. (draft)",
+ "region": "Europe and Central Asia",
+ "period": "2026-2035",
+ "doc_type": "ndp",
+ "strategies": 199,
+ "mentions": 2841,
+ "on_a_lever": 155,
+ "objectives": {
+  "Governance": 48,
+  "Wellbeing": 80,
+  "Growth": 71
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Governance",
+   "mentions": 238,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s127",
+     "name": "International Diplomacy, Economic Cooperation and Global Partnerships",
+     "mentions": 39,
+     "lever": "",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s132",
+     "name": "Border Security, Maritime Surveillance and Migration Management",
+     "mentions": 26,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s131",
+     "name": "Defence Technology, Research and Space Capability Development",
+     "mentions": 24,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s97",
+     "name": "Nuclear Energy Development and Nuclear Capability Building",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s130",
+     "name": "Defence Industrial Capacity, Ammunition and Supply Continuity",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "",
+     "target": "Oil, gas and coal sector",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s129",
+     "name": "Armed Forces Capability, Personnel and Infrastructure Modernisation",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s7",
+     "name": "National Security, Civil Protection and Crisis Preparedness",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Pandemics",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s133",
+     "name": "Allied Deterrence, NATO Interoperability and Military Mobility",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s126",
+     "name": "Foreign Policy, Regional Cooperation and International Security",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s123",
+     "name": "Youth Development and Participation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s138",
+     "name": "Cultural Heritage Protection and Risk Management",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s199",
+     "name": "Defence Modernisation and Security Financing",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s177",
+     "name": "National Security and Border Defence Infrastructure",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s188",
+     "name": "Security, Civil Protection and Border Infrastructure",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s34",
+     "name": "International Cooperation and Alliance Building",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     42
+    ],
+    [
+     "Shifts in Globalisation",
+     39
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     23
+    ],
+    [
+     "Pandemics",
+     19
+    ],
+    [
+     "Technological Change",
+     19
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     28
+    ],
+    [
+     "Fund",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     34
+    ]
+   ],
+   "targets": [
+    [
+     "Armed forces and security sector",
+     73
+    ],
+    [
+     "Development partners and diplomatic missions",
+     51
+    ],
+    [
+     "Energy sector",
+     23
+    ],
+    [
+     "Oil, gas and coal sector",
+     22
+    ],
+    [
+     "Youth",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.084
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 186,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s14",
+     "name": "National Multimodal Transport Connectivity",
+     "mentions": 48,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s71",
+     "name": "National Railway Modernisation, High-Speed Rail and Regional Connectivity",
+     "mentions": 30,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s81",
+     "name": "Digital Transport Systems and Mobility Innovation",
+     "mentions": 19,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s6",
+     "name": "Integrated Low-Emission Transport and Sustainable Mobility",
+     "mentions": 18,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s9",
+     "name": "Road Network Development, Maintenance and Financing",
+     "mentions": 17,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s180",
+     "name": "Central Transport Hub and Airport Area Development",
+     "mentions": 17,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s69",
+     "name": "Integrated Transport Infrastructure and Network Financing",
+     "mentions": 11,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s82",
+     "name": "Universal Digital Connectivity and Digital Inclusion",
+     "mentions": 9,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s205",
+     "name": "Low-Emission Transport and Railway Network Development",
+     "mentions": 7,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Rail sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s189",
+     "name": "Local Infrastructure, Mobility and Public Facility Modernisation",
+     "mentions": 6,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s168",
+     "name": "Active Mobility and Public Transport Development",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     152
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     28
+    ],
+    [
+     "LV-125 Rural roads and last-mile access",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     78
+    ],
+    [
+     "Climate Change",
+     48
+    ],
+    [
+     "Demographic Shifts",
+     30
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     28
+    ],
+    [
+     "Information system or platform",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     47
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     21
+    ],
+    [
+     "Rail sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.065
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 178,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s48",
+     "name": "Health Promotion, Nutrition and Physical Activity",
+     "mentions": 28,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s39",
+     "name": "Reproductive, Maternal and Perinatal Health Services",
+     "mentions": 24,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s54",
+     "name": "Healthcare System Reorganisation and Service Network Reform",
+     "mentions": 20,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s50",
+     "name": "Preventive Care, Screening and Vaccination Services",
+     "mentions": 19,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s55",
+     "name": "Integrated Oncology, Cardiology and Healthcare Quality Improvement",
+     "mentions": 16,
+     "lever": "Clinical guidelines, accreditation, supervision",
+     "instrument": "Standards",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s59",
+     "name": "Pharmaceutical Security and Domestic Biomedical Innovation",
+     "mentions": 16,
+     "lever": "Procurement, pricing, regulation and supply of medicines",
+     "instrument": "",
+     "target": "Pharmaceutical sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s57",
+     "name": "Health Workforce Education, Recruitment and Retention",
+     "mentions": 14,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s49",
+     "name": "Addiction Prevention and Substance-Control Measures",
+     "mentions": 10,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Tax or levy",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s51",
+     "name": "Mental Health and Community Psychiatric Care Reform",
+     "mentions": 10,
+     "lever": "Mental health services, counselling, suicide prevention",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s74",
+     "name": "Road Safety and Accessible Mobility",
+     "mentions": 7,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s60",
+     "name": "Preventive Health, Family Care and Accessibility Services",
+     "mentions": 6,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s183",
+     "name": "Specialized and Local Health Care Development",
+     "mentions": 5,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s31",
+     "name": "Healthcare, Long-Term Care and Social Services Reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     44
+    ],
+    [
+     "LV-046 Maternal, newborn and child health programmes, including immunisation",
+     30
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     28
+    ],
+    [
+     "LV-043 Clinical guidelines, accreditation, supervision",
+     16
+    ],
+    [
+     "LV-045 Procurement, pricing, regulation and supply of medicines",
+     16
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     14
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     10
+    ],
+    [
+     "LV-051 Mental health services, counselling, suicide prevention",
+     10
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     39
+    ],
+    [
+     "Demographic Shifts",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     16
+    ],
+    [
+     "Tax or levy",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     26
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     67
+    ],
+    [
+     "Patients",
+     21
+    ],
+    [
+     "Health sector",
+     20
+    ],
+    [
+     "Pharmaceutical sector",
+     16
+    ],
+    [
+     "Health workers",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.063
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 162,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s11",
+     "name": "Renewable Energy, Distributed Energy and Storage Expansion",
+     "mentions": 37,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s12",
+     "name": "Just Transition Employment, Skills and Enterprise Support",
+     "mentions": 26,
+     "lever": "Transition support for workers, firms and places hit by decarbonisation",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s100",
+     "name": "Hydrogen, Biomethane and Renewable Fuels Development",
+     "mentions": 21,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Fund",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s104",
+     "name": "Building Decarbonisation and Energy Poverty Support",
+     "mentions": 14,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Subsidy",
+     "target": "Low-income households",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s92",
+     "name": "Industrial Decarbonisation and Carbon Management",
+     "mentions": 12,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Fund",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s105",
+     "name": "Economy-Wide Energy Efficiency and Clean Construction",
+     "mentions": 12,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Standards",
+     "target": "Whole economy",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s3",
+     "name": "Clean Energy Transition, Energy Security and Efficiency",
+     "mentions": 9,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s181",
+     "name": "Regional Transition Around Strategic Energy Investments",
+     "mentions": 8,
+     "lever": "Transition support for workers, firms and places hit by decarbonisation",
+     "instrument": "",
+     "target": "Resource-dependent regions",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s184",
+     "name": "Nuclear, Offshore Wind and Energy Storage Development",
+     "mentions": 6,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s204",
+     "name": "Building Energy Efficiency and Low-Emission Heating Transition",
+     "mentions": 5,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "",
+     "target": "Buildings",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s4",
+     "name": "Circular Economy, Sustainable Consumption and Pollution Reduction",
+     "mentions": 3,
+     "lever": "Circular-economy and producer-responsibility regulation",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s77",
+     "name": "Green and Resilient Maritime Transport",
+     "mentions": 3,
+     "lever": "Transition support for workers, firms and places hit by decarbonisation",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s114",
+     "name": "Energy, Transport and Enterprise Decarbonisation",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s148",
+     "name": "Agricultural Renewable Energy and Circular Bioeconomy",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Shifts in Globalisation",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     88
+    ],
+    [
+     "LV-068 Transition support for workers, firms and places hit by decarbonisation",
+     37
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     31
+    ],
+    [
+     "LV-N02 Circular-economy and producer-responsibility regulation",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     141
+    ],
+    [
+     "Climate Change",
+     133
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     31
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     33
+    ],
+    [
+     "Subsidy",
+     14
+    ],
+    [
+     "Standards",
+     12
+    ],
+    [
+     "Facility or network built",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     65
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     27
+    ],
+    [
+     "Low-income households",
+     14
+    ],
+    [
+     "Firms and enterprises",
+     12
+    ],
+    [
+     "Whole economy",
+     12
+    ],
+    [
+     "Resource-dependent regions",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 144,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s88",
+     "name": "Research Commercialisation and Innovation Ecosystem Development",
+     "mentions": 33,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s93",
+     "name": "Critical Technologies, Research and Innovation Financing",
+     "mentions": 31,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Shifts in Globalisation",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s96",
+     "name": "Artificial Intelligence Infrastructure, Adoption and Governance",
+     "mentions": 26,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Information system or platform",
+     "target": "Whole economy",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s86",
+     "name": "Enterprise Digitalisation, Automation and Green Transformation",
+     "mentions": 24,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Fund",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s87",
+     "name": "Research Excellence, Researcher Mobility and Infrastructure",
+     "mentions": 18,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund",
+     "target": "Researchers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s89",
+     "name": "Innovation Policy Delivery and Public Administration Capacity",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     50
+    ],
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     33
+    ],
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     31
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     18
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     64
+    ],
+    [
+     "Technological Change",
+     50
+    ],
+    [
+     "Resource and Energy Pressures",
+     31
+    ],
+    [
+     "Climate Change",
+     24
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     42
+    ],
+    [
+     "Information system or platform",
+     26
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     68
+    ]
+   ],
+   "targets": [
+    [
+     "Research and innovation sector",
+     31
+    ],
+    [
+     "Whole economy",
+     26
+    ],
+    [
+     "Firms and enterprises",
+     24
+    ],
+    [
+     "Researchers",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 123,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s62",
+     "name": "Teacher Recruitment, Professional Development and Working Conditions",
+     "mentions": 32,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s67",
+     "name": "Higher Education Quality, Capacity and Research Excellence",
+     "mentions": 25,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Technological Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s63",
+     "name": "Inclusive Education, Learner Support and Career Guidance",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s61",
+     "name": "School Curriculum, Learning Quality and Student Development",
+     "mentions": 16,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s121",
+     "name": "Inclusive Rural Education and Cultural Participation",
+     "mentions": 14,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s41",
+     "name": "Inclusive and Student-Centred School Education",
+     "mentions": 11,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s28",
+     "name": "Research, Higher Education and Future Skills Development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     32
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     27
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     25
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     32
+    ],
+    [
+     "Demographic Shifts",
+     32
+    ],
+    [
+     "Resource and Energy Pressures",
+     25
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Teachers and educators",
+     32
+    ],
+    [
+     "Education sector",
+     16
+    ],
+    [
+     "Rural areas",
+     14
+    ],
+    [
+     "Students",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.043
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 122,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s172",
+     "name": "Integrated Spatial Planning and Digital Land Management Reform",
+     "mentions": 31,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Law or regulation",
+     "target": "Cities",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s79",
+     "name": "Integrated Public Transport Reform and Service Provision",
+     "mentions": 23,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s70",
+     "name": "Public Transport, Low-Emission Mobility and Road Safety",
+     "mentions": 18,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s107",
+     "name": "Urban Climate Adaptation and Blue-Green Infrastructure",
+     "mentions": 14,
+     "lever": "Urban green and public-space provision",
+     "instrument": "Fund",
+     "target": "Cities",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s80",
+     "name": "Sustainable Urban Mobility and Clean Transport Transition",
+     "mentions": 13,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s78",
+     "name": "Inland Waterway and Active Travel Development",
+     "mentions": 11,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s192",
+     "name": "Integrated Urban Development and Functional Area Governance",
+     "mentions": 8,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s8",
+     "name": "Integrated Spatial Planning and Sustainable Land Management",
+     "mentions": 4,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     65
+    ],
+    [
+     "LV-138 Urban planning and serviced expansion",
+     43
+    ],
+    [
+     "LV-N05 Urban green and public-space provision",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     80
+    ],
+    [
+     "Climate Change",
+     49
+    ],
+    [
+     "Demographic Shifts",
+     23
+    ],
+    [
+     "Biodiversity Loss",
+     14
+    ],
+    [
+     "Resource and Energy Pressures",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     31
+    ],
+    [
+     "Fund",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     45
+    ]
+   ],
+   "targets": [
+    [
+     "Cities",
+     53
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.043
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 103,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s175",
+     "name": "Urban Revitalization, Regeneration and Heritage Protection",
+     "mentions": 26,
+     "lever": "",
+     "instrument": "",
+     "target": "Cities",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s179",
+     "name": "Metropolitan, Regional City and Rural Development Support",
+     "mentions": 26,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Fund",
+     "target": "Rural and urban areas",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s193",
+     "name": "Rural Development, Services and Demographic Inclusion",
+     "mentions": 16,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Rural areas",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s35",
+     "name": "Polycentric Regional Development and Territorial Inclusion",
+     "mentions": 13,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Regions",
+     "risks": [
+      "Increased Polarisation",
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s46",
+     "name": "Flexible Work and Rural Employment Development",
+     "mentions": 11,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s206",
+     "name": "National and Regional Development Fund Management",
+     "mentions": 6,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Fund",
+     "target": "Regions",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s187",
+     "name": "Border Area Resilience and Local Economic Recovery",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Border areas",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s166",
+     "name": "Urban and Rural Area Revitalisation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "Rural and urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     64
+    ],
+    [
+     "LV-140 Rural non-farm enterprise and job creation",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     55
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     26
+    ],
+    [
+     "Increased Polarisation",
+     13
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     6
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     32
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     32
+    ]
+   ],
+   "targets": [
+    [
+     "Rural and urban areas",
+     28
+    ],
+    [
+     "Rural areas",
+     27
+    ],
+    [
+     "Cities",
+     26
+    ],
+    [
+     "Regions",
+     19
+    ],
+    [
+     "Border areas",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 102,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s53",
+     "name": "Long-Term Care System Reform and Deinstitutionalisation",
+     "mentions": 34,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Law or regulation",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s29",
+     "name": "Demographic Resilience, Families and Childcare",
+     "mentions": 20,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s52",
+     "name": "Healthy Ageing, Senior Participation and Care Support",
+     "mentions": 17,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s120",
+     "name": "Accessibility, Independent Living and Care Support",
+     "mentions": 16,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s115",
+     "name": "Integrated Community Social Services",
+     "mentions": 15,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     82
+    ],
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     86
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     34
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     34
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     51
+    ],
+    [
+     "Families",
+     20
+    ],
+    [
+     "Persons with disabilities",
+     16
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 98,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s75",
+     "name": "National Airport and Aviation Connectivity Development",
+     "mentions": 24,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s76",
+     "name": "Seaport Capacity, Logistics and Maritime Competitiveness",
+     "mentions": 21,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s72",
+     "name": "Airport, Maritime Port and Multimodal Freight Development",
+     "mentions": 16,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s73",
+     "name": "Railway Infrastructure and Intermodal Freight Development",
+     "mentions": 16,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s10",
+     "name": "Export Promotion and International Innovation Partnerships",
+     "mentions": 12,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s141",
+     "name": "Agricultural Trade Protection and Domestic Food Market Development",
+     "mentions": 5,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s169",
+     "name": "Maritime Port and Airport Connectivity Development",
+     "mentions": 4,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     57
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     24
+    ],
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     12
+    ],
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     40
+    ],
+    [
+     "Resource and Energy Pressures",
+     21
+    ],
+    [
+     "Shifts in Globalisation",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     12
+    ],
+    [
+     "Maritime and ports sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 90,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s98",
+     "name": "Power System Security, Flexibility and Grid Modernisation",
+     "mentions": 33,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s171",
+     "name": "Energy Networks, Security and Hydrogen Infrastructure",
+     "mentions": 28,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s101",
+     "name": "District Heating Transformation and Building Energy Efficiency",
+     "mentions": 23,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Fund",
+     "target": "Utilities",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s209",
+     "name": "Maritime Port Electrification and Stakeholder Coordination",
+     "mentions": 4,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s170",
+     "name": "Energy System Interconnection and Decarbonisation",
+     "mentions": 2,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     88
+    ],
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     84
+    ],
+    [
+     "Technological Change",
+     33
+    ],
+    [
+     "Climate Change",
+     25
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     67
+    ],
+    [
+     "Fund",
+     23
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     90
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     63
+    ],
+    [
+     "Utilities",
+     23
+    ],
+    [
+     "Maritime and ports sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 89,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s65",
+     "name": "Vocational Education and Industry-Linked Skills Development",
+     "mentions": 35,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s64",
+     "name": "Digital Inclusion, Digital Skills and Cyber Safety Education",
+     "mentions": 23,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s66",
+     "name": "Lifelong Learning, Qualifications and Adult Skills Systems",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s83",
+     "name": "Digital Infrastructure for Schools and Vocational Education",
+     "mentions": 4,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s208",
+     "name": "Skills, Higher Education and Digital Capability Development",
+     "mentions": 4,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     39
+    ],
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     23
+    ],
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 88,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s13",
+     "name": "Sustainable, Climate-Resilient and Innovative Agriculture",
+     "mentions": 43,
+     "lever": "",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s145",
+     "name": "Farm Structure, Succession and Rural Livelihoods",
+     "mentions": 18,
+     "lever": "Land consolidation, large-scale farming and mechanisation",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s149",
+     "name": "Plant, Animal and Food Biosecurity",
+     "mentions": 11,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s142",
+     "name": "Agricultural Modernisation, Digitalisation and Innovation",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s143",
+     "name": "Agricultural Knowledge, Advisory and Business Management",
+     "mentions": 6,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-152 Land consolidation, large-scale farming and mechanisation",
+     18
+    ],
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     11
+    ],
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     64
+    ],
+    [
+     "Biodiversity Loss",
+     54
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     53
+    ],
+    [
+     "Demographic Shifts",
+     18
+    ],
+    [
+     "Resource and Energy Pressures",
+     10
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Agriculture sector",
+     43
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 80,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s2",
+     "name": "Affordable, Inclusive and Age-Friendly Housing Development",
+     "mentions": 25,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s109",
+     "name": "Water and Wastewater Infrastructure Modernisation",
+     "mentions": 17,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s176",
+     "name": "Inclusive Housing, Public Services and Demographic Adaptation",
+     "mentions": 15,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "Households",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s194",
+     "name": "Local Social, Education, Care and Transport Services",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s118",
+     "name": "Homelessness Prevention and Housing Inclusion",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "Homeless and landless households",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s200",
+     "name": "Social Housing, Childcare and Public Institution Investment",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "Low-income households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     54
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     49
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ],
+    [
+     "Resource and Energy Pressures",
+     17
+    ],
+    [
+     "Climate Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     39
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     39
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     17
+    ],
+    [
+     "Households",
+     15
+    ],
+    [
+     "Homeless and landless households",
+     7
+    ],
+    [
+     "Low-income households",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 76,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s134",
+     "name": "Civil Protection, Public Warning and Shelter Infrastructure",
+     "mentions": 32,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s103",
+     "name": "Raw Materials Security, Recovery and Domestic Processing",
+     "mentions": 25,
+     "lever": "Reducing concentration and dependence in trade and supply",
+     "instrument": "",
+     "target": "Whole economy",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s99",
+     "name": "Energy Independence and Fuel Supply Security",
+     "mentions": 19,
+     "lever": "Reducing concentration and dependence in trade and supply",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-173 Reducing concentration and dependence in trade and supply",
+     44
+    ],
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     32
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     44
+    ],
+    [
+     "Shifts in Globalisation",
+     25
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     32
+    ],
+    [
+     "Facility or network built",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     51
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     32
+    ],
+    [
+     "Whole economy",
+     25
+    ],
+    [
+     "Energy sector",
+     19
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.027
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 64,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s182",
+     "name": "Energy-Linked Industrial Development, Skills and Supply Chains",
+     "mentions": 26,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s91",
+     "name": "Strategic Industrial Development and Defence Production",
+     "mentions": 15,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Fund",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s26",
+     "name": "Strategic Industry, Innovation and Enterprise Development",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s202",
+     "name": "Industrial Innovation, Critical Technologies and Enterprise Finance",
+     "mentions": 11,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Fund",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     52
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     27
+    ],
+    [
+     "Climate Change",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     26
+    ],
+    [
+     "Subsidy",
+     26
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     52
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     26
+    ],
+    [
+     "Mining and extractives sector",
+     15
+    ],
+    [
+     "Firms and enterprises",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.023
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 63,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s111",
+     "name": "Circular Economy and Sustainable Production Transition",
+     "mentions": 18,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Law or regulation",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s110",
+     "name": "Soil, Contaminated Land and Baltic Sea Remediation",
+     "mentions": 12,
+     "lever": "Measures that cut people's exposure to polluted air and water",
+     "instrument": "Information system or platform",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s102",
+     "name": "Environmental Resilience, Circular Economy and Natural Systems Restoration",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s151",
+     "name": "Food Waste Prevention, Redistribution and Circularity",
+     "mentions": 10,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s113",
+     "name": "Environmental Education and Green Public Administration",
+     "mentions": 8,
+     "lever": "Campaigns, environmental education, labels and feedback",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s112",
+     "name": "Hazardous Waste Management Capacity",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s201",
+     "name": "Environmental Protection and Urban Climate Adaptation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     31
+    ],
+    [
+     "LV-086 Measures that cut people's exposure to polluted air and water",
+     12
+    ],
+    [
+     "LV-089 Campaigns, environmental education, labels and feedback",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     63
+    ],
+    [
+     "Resource and Energy Pressures",
+     28
+    ],
+    [
+     "Climate Change",
+     20
+    ],
+    [
+     "Biodiversity Loss",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     18
+    ],
+    [
+     "Information system or platform",
+     12
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     33
+    ]
+   ],
+   "targets": [
+    [
+     "Ecosystems and natural resources",
+     22
+    ],
+    [
+     "Firms and enterprises",
+     18
+    ],
+    [
+     "Waste sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 55,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s108",
+     "name": "Forest, Wetland and Nature Restoration",
+     "mentions": 33,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s174",
+     "name": "Biodiversity, Forest and Protected-Area Conservation",
+     "mentions": 16,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s186",
+     "name": "Post-Mining Land Restoration and Water Management",
+     "mentions": 5,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Facility or network built",
+     "target": "Infrastructure and investment projects",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s5",
+     "name": "Biodiversity Conservation, Ecosystem Restoration and Sustainable Agriculture",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     38
+    ],
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     50
+    ],
+    [
+     "Climate Change",
+     50
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     39
+    ],
+    [
+     "Resource and Energy Pressures",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     16
+    ],
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Ecosystems and natural resources",
+     49
+    ],
+    [
+     "Infrastructure and investment projects",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 54,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s152",
+     "name": "Public Administration Capacity and Civil Service Reform",
+     "mentions": 28,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Information system or platform",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s160",
+     "name": "Justice System Digitalisation and Institutional Reform",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s32",
+     "name": "Public Administration Modernisation and Multi-Level Governance",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     28
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     28
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     28
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     28
+    ],
+    [
+     "Courts and justice sector",
+     19
+    ],
+    [
+     "Public sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s154",
+     "name": "State Digital Governance and Interoperability",
+     "mentions": 23,
+     "lever": "Shared registries, data standards",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s156",
+     "name": "Public Data Governance and Data Economy",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s157",
+     "name": "Official Statistics and Evidence-Based Policy Systems",
+     "mentions": 14,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "Statistical system",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-180 Shared registries, data standards",
+     23
+    ],
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     53
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     53
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     23
+    ],
+    [
+     "Statistical system",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 52,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s95",
+     "name": "Domestic Content and Strategic Public Procurement",
+     "mentions": 16,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s90",
+     "name": "Investment Zones and Export Promotion",
+     "mentions": 13,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s144",
+     "name": "Agri-Food Markets, Processing and Supply Chains",
+     "mentions": 11,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s94",
+     "name": "Green Industrial Districts and Strategic Regional Investment",
+     "mentions": 8,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "",
+     "target": "Regions",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s27",
+     "name": "Domestic Supply Chain Resilience and Economic Integration",
+     "mentions": 3,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s167",
+     "name": "Technology, Science and Industrial Park Development",
+     "mentions": 1,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "Facility or network built",
+     "target": "Research and innovation sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     30
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     21
+    ],
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     27
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     16
+    ],
+    [
+     "Regions",
+     8
+    ],
+    [
+     "Research and innovation sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 49,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s135",
+     "name": "Public Security Services, Crime Prevention and Threat Response",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s161",
+     "name": "Court Caseload Reform and Alternative Dispute Resolution",
+     "mentions": 12,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Register",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s162",
+     "name": "Penitentiary and Juvenile Rehabilitation Services",
+     "mentions": 9,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Facility or network built",
+     "target": "Prisoners and offenders",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s119",
+     "name": "Prisoner Reintegration and Custodial Support",
+     "mentions": 5,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     14
+    ],
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Register",
+     12
+    ],
+    [
+     "Facility or network built",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s164",
+     "name": "Civil Society Capacity, Financing and Local Participation",
+     "mentions": 18,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Fund",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s47",
+     "name": "Social Economy and Local Social Services Development",
+     "mentions": 13,
+     "lever": "Community-driven development and community enterprise funds",
+     "instrument": "Fund",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s122",
+     "name": "Volunteering and Civil Society Capacity Development",
+     "mentions": 13,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     31
+    ],
+    [
+     "LV-222 Community-driven development and community enterprise funds",
+     13
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund",
+     31
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     31
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     31
+    ],
+    [
+     "Cooperatives and social enterprises",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s196",
+     "name": "Regional Policy Planning, Territorial Instruments and Decentralisation",
+     "mentions": 26,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s139",
+     "name": "National Resilience, Climate Adaptation and Food Security Planning",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s185",
+     "name": "Energy Transition Investment Coordination and Regional Transformation",
+     "mentions": 6,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s1",
+     "name": "Strategic Foresight, Development Planning and Public Participation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     32
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     13
+    ],
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Increased Polarisation",
+     7
+    ],
+    [
+     "Pandemics",
+     4
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Local and subnational governments",
+     26
+    ],
+    [
+     "Energy sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 42,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s38",
+     "name": "Family-Friendly Employment, Childcare and Parenthood Support",
+     "mentions": 25,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "",
+     "target": "Unpaid carers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s116",
+     "name": "Fair Work, Labour Inspection and Collective Bargaining",
+     "mentions": 17,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "",
+     "target": "Workers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     25
+    ],
+    [
+     "LV-005 Collective bargaining rights, labour standards and their enforcement",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     25
+    ],
+    [
+     "Technological Change",
+     17
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Unpaid carers",
+     25
+    ],
+    [
+     "Workers",
+     17
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s45",
+     "name": "Employment Activation and Inclusive Labour Market Services",
+     "mentions": 27,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "",
+     "target": "Jobseekers and unemployed",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s30",
+     "name": "Labour Market Inclusion, Migration and Ageing Adaptation",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Increased Polarisation",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     27
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     40
+    ],
+    [
+     "Increased Polarisation",
+     13
+    ],
+    [
+     "Technological Change",
+     13
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Jobseekers and unemployed",
+     27
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s136",
+     "name": "Critical Infrastructure and Essential Services Resilience",
+     "mentions": 37,
+     "lever": "Continuity plans and backup delivery",
+     "instrument": "",
+     "target": "Infrastructure and investment projects",
+     "risks": [
+      "Pandemics",
+      "Resource and Energy Pressures",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s56",
+     "name": "Health Emergency Preparedness and Medical Rescue",
+     "mentions": 3,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Facility or network built",
+     "target": "Emergency services",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-198 Continuity plans and backup delivery",
+     37
+    ],
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     37
+    ],
+    [
+     "Resource and Energy Pressures",
+     37
+    ],
+    [
+     "Technological Change",
+     37
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Infrastructure and investment projects",
+     37
+    ],
+    [
+     "Emergency services",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s84",
+     "name": "Enterprise Finance, Venture Capital and Capital Market Development",
+     "mentions": 24,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Loan or guarantee",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s85",
+     "name": "Business Regulation, Innovation Procurement and Startup Support",
+     "mentions": 14,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     24
+    ],
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee",
+     24
+    ],
+    [
+     "Law or regulation",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     38
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     24
+    ],
+    [
+     "MSMEs",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 37,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s178",
+     "name": "Territorial and Regional Development Governance",
+     "mentions": 25,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Law or regulation",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s153",
+     "name": "Joined-Up Public Administration and Policy Coordination",
+     "mentions": 9,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s191",
+     "name": "Coordination of Territorial Intervention Areas",
+     "mentions": 3,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     37
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     25
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     25
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     25
+    ],
+    [
+     "Government agencies",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s106",
+     "name": "Integrated Water Security, Flood and Drought Resilience",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "",
+     "target": "Hazard-prone areas",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s173",
+     "name": "Climate-Resilient Land, Water and Landscape Management",
+     "mentions": 12,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "",
+     "target": "Hazard-prone areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s203",
+     "name": "Social Climate Fund and Energy Poverty Support",
+     "mentions": 6,
+     "lever": "Protection and recovery support aimed at poor households' assets",
+     "instrument": "Fund",
+     "target": "Vulnerable households",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     12
+    ],
+    [
+     "LV-073 Protection and recovery support aimed at poor households' assets",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     32
+    ],
+    [
+     "Biodiversity Loss",
+     26
+    ],
+    [
+     "Resource and Energy Pressures",
+     20
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Hazard-prone areas",
+     26
+    ],
+    [
+     "Vulnerable households",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s42",
+     "name": "Managed Immigration, Labour Migration and Foreign Talent Attraction",
+     "mentions": 29,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "",
+     "target": "Migrants",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     29
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Migrants",
+     29
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s137",
+     "name": "National Cybersecurity, Digital Resilience and Cyber Skills",
+     "mentions": 27,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     27
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     27
+    ],
+    [
+     "Shifts in Globalisation",
+     27
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     27
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     27
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     27
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s125",
+     "name": "Media Pluralism, Disinformation Resilience and Platform Regulation",
+     "mentions": 14,
+     "lever": "Countering disinformation and media literacy",
+     "instrument": "Loan or guarantee",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s158",
+     "name": "Open Legislative Process and Public Legal Information",
+     "mentions": 11,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-213 Countering disinformation and media literacy",
+     14
+    ],
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     14
+    ],
+    [
+     "Increased Polarisation",
+     14
+    ],
+    [
+     "Technological Change",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee",
+     14
+    ],
+    [
+     "Information system or platform",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     25
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s58",
+     "name": "Digital Health Services, Data Systems and Medical Innovation",
+     "mentions": 12,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s155",
+     "name": "Digital Public Services and Electronic Identity",
+     "mentions": 10,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s36",
+     "name": "Digital Infrastructure and Digital Public Services",
+     "mentions": 2,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     24
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     24
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     24
+    ]
+   ],
+   "targets": [
+    [
+     "Service users",
+     22
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s159",
+     "name": "Digital Tax Administration and Tax Compliance",
+     "mentions": 12,
+     "lever": "Third-party reporting, data matching and tax enforcement",
+     "instrument": "Information system or platform",
+     "target": "Revenue and customs agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s197",
+     "name": "European Union Policy Engagement and External Funding Coordination",
+     "mentions": 8,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s207",
+     "name": "Public-Private Partnership Development and Project Preparation",
+     "mentions": 4,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "Infrastructure and investment projects",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-201 Third-party reporting, data matching and tax enforcement",
+     12
+    ],
+    [
+     "LV-207 Aid coordination and use of country systems",
+     8
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     12
+    ],
+    [
+     "Public-private partnership",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Revenue and customs agencies",
+     12
+    ],
+    [
+     "Development partners and diplomatic missions",
+     8
+    ],
+    [
+     "Infrastructure and investment projects",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s44",
+     "name": "Migrant Return, Repatriation and Diaspora Engagement",
+     "mentions": 18,
+     "lever": "Diaspora engagement for trade, investment and knowledge",
+     "instrument": "",
+     "target": "Diaspora and citizens abroad",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-123 Diaspora engagement for trade, investment and knowledge",
+     18
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Diaspora and citizens abroad",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s195",
+     "name": "National Strategy Implementation, Monitoring and Review",
+     "mentions": 18,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     18
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Government agencies",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s117",
+     "name": "Social Benefits and Disability Support Reform",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s147",
+     "name": "Agricultural Risk Management and Insurance",
+     "mentions": 6,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Insurance",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Insurance",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-05",
+   "family": "Displaced and uprooted populations",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s43",
+     "name": "Migrant Integration, Language Learning and Citizenship",
+     "mentions": 16,
+     "lever": "Work permits, services and integration programmes",
+     "instrument": "",
+     "target": "Migrants",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-019 Work permits, services and integration programmes",
+     16
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Migrants",
+     16
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s198",
+     "name": "Fiscal Sustainability, Tax Administration and Public Spending Reform",
+     "mentions": 14,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "",
+     "target": "Whole economy",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Whole economy",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s146",
+     "name": "Agricultural Producer Cooperation and Value-Chain Integration",
+     "mentions": 6,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s140",
+     "name": "Agricultural Market Resilience, Risk Management and Producer Cooperation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     5
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s150",
+     "name": "Food Quality, Regional Products and Consumer Information",
+     "mentions": 11,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s40",
+     "name": "Family Support, Foster Care and Child Protection Services",
+     "mentions": 8,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "",
+     "target": "Vulnerable children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "poland_ndp_2026-2035#s163",
+     "name": "Protection of Minors from Domestic Violence",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable children",
+     8
+    ],
+    [
+     "Children",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s124",
+     "name": "Participatory Democracy and Social Dialogue",
+     "mentions": 7,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s68",
+     "name": "Social Cohesion and Polarisation Prevention Education",
+     "mentions": 2,
+     "lever": "Reducing polarisation between groups and parties",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-224 Reducing polarisation between groups and parties",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     2
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s33",
+     "name": "Rule of Law, Anti-Corruption and Civic Participation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Increased Polarisation",
+      "Democratic Backsliding",
+      "Growing Populism"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Increased Polarisation",
+     1
+    ],
+    [
+     "Democratic Backsliding",
+     1
+    ],
+    [
+     "Growing Populism",
+     1
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.0
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s190",
+     "name": "Local Tourism and Recreation Development",
+     "mentions": 1,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.0
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s210",
+     "name": "Natural Gas Supply Security Infrastructure",
+     "mentions": 1,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.0
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "poland_ndp_2026-2035#s211",
+     "name": "Employee Capital Saving Support",
+     "mentions": 1,
+     "lever": "Savings products and financial literacy",
+     "instrument": "",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-147 Savings products and financial literacy",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.0
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 39,
+   "mentions": 553,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     10
+    ],
+    [
+     "Urban systems",
+     4
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Smallholder productivity",
+     3
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 5,
+   "mentions": 99,
+   "families": [
+    [
+     "Health security",
+     2
+    ],
+    [
+     "Development planning",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 9,
+   "mentions": 154,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Smallholder productivity",
+     2
+    ],
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 34,
+   "mentions": 457,
+   "families": [
+    [
+     "Environmental quality",
+     7
+    ],
+    [
+     "Climate stabilisation and just transition",
+     6
+    ],
+    [
+     "Internal connectivity",
+     5
+    ],
+    [
+     "Urban systems",
+     5
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 35,
+   "mentions": 548,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     11
+    ],
+    [
+     "Infrastructure services",
+     3
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Production linkages and clusters",
+     2
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 13,
+   "mentions": 213,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     2
+    ],
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 15,
+   "mentions": 301,
+   "families": [
+    [
+     "Knowledge: schooling and higher education",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Jobs and job matching",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 20,
+   "mentions": 381,
+   "families": [
+    [
+     "Human and demographic capital",
+     4
+    ],
+    [
+     "Living environment and basic services",
+     3
+    ],
+    [
+     "Lagging regions and place-based development",
+     3
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     2
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 15,
+   "families": [
+    [
+     "Horizontal accountability",
+     1
+    ],
+    [
+     "Information and transparency",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 1,
+   "mentions": 1,
+   "families": [
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Increased Polarisation": {
+   "strategies": 6,
+   "mentions": 50,
+   "families": [
+    [
+     "Jobs and job matching",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ],
+    [
+     "Lagging regions and place-based development",
+     1
+    ],
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Strategic transport and logistics position",
+    "evidence": [
+     "National Multimodal Transport Connectivity [poland_ndp_2026-2035#s14]",
+     "Central Transport Hub and Airport Area Development [poland_ndp_2026-2035#s180]",
+     "Seaport Capacity, Logistics and Maritime Competitiveness [poland_ndp_2026-2035#s76]"
+    ]
+   },
+   {
+    "advantage": "Research and higher education base",
+    "evidence": [
+     "Higher Education Quality, Capacity and Research Excellence [poland_ndp_2026-2035#s67]",
+     "Research Excellence, Researcher Mobility and Infrastructure [poland_ndp_2026-2035#s87]",
+     "Research Commercialisation and Innovation Ecosystem Development [poland_ndp_2026-2035#s88]"
+    ]
+   },
+   {
+    "advantage": "Industrial and defence production capability",
+    "evidence": [
+     "Defence Industrial Capacity, Ammunition and Supply Continuity [poland_ndp_2026-2035#s130]",
+     "Strategic Industrial Development and Defence Production [poland_ndp_2026-2035#s91]",
+     "Energy-Linked Industrial Development, Skills and Supply Chains [poland_ndp_2026-2035#s182]"
+    ]
+   },
+   {
+    "advantage": "Energy system and transition platform",
+    "evidence": [
+     "Power System Security, Flexibility and Grid Modernisation [poland_ndp_2026-2035#s98]",
+     "Energy Networks, Security and Hydrogen Infrastructure [poland_ndp_2026-2035#s171]",
+     "Renewable Energy, Distributed Energy and Storage Expansion [poland_ndp_2026-2035#s11]"
+    ]
+   },
+   {
+    "advantage": "Agricultural base",
+    "evidence": [
+     "Sustainable, Climate-Resilient and Innovative Agriculture [poland_ndp_2026-2035#s13]",
+     "Agricultural Modernisation, Digitalisation and Innovation [poland_ndp_2026-2035#s142]",
+     "Plant, Animal and Food Biosecurity [poland_ndp_2026-2035#s149]"
+    ]
+   },
+   {
+    "advantage": "Port, maritime and airport infrastructure",
+    "evidence": [
+     "National Airport and Aviation Connectivity Development [poland_ndp_2026-2035#s75]",
+     "Airport, Maritime Port and Multimodal Freight Development [poland_ndp_2026-2035#s72]",
+     "Maritime Port Electrification and Stakeholder Coordination [poland_ndp_2026-2035#s209]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use decarbonisation to expand renewables, storage, hydrogen, cleaner buildings, cleaner industry and climate-resilient agriculture.",
+    "evidence": [
+     "poland_ndp_2026-2035#s11",
+     "poland_ndp_2026-2035#s100",
+     "poland_ndp_2026-2035#s104",
+     "poland_ndp_2026-2035#s92",
+     "poland_ndp_2026-2035#s13"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Turn energy pressure into a push for domestic clean energy, grids, hydrogen, raw-material recovery and energy-linked industry.",
+    "evidence": [
+     "poland_ndp_2026-2035#s11",
+     "poland_ndp_2026-2035#s171",
+     "poland_ndp_2026-2035#s103",
+     "poland_ndp_2026-2035#s182",
+     "poland_ndp_2026-2035#s100"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use global fragmentation to deepen export promotion, logistics, diplomacy, strategic industry and domestic innovation capability.",
+    "evidence": [
+     "poland_ndp_2026-2035#s10",
+     "poland_ndp_2026-2035#s127",
+     "poland_ndp_2026-2035#s88",
+     "poland_ndp_2026-2035#s93",
+     "poland_ndp_2026-2035#s91"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital and frontier technologies to raise firm productivity, build AI capability and upgrade skills and research.",
+    "evidence": [
+     "poland_ndp_2026-2035#s96",
+     "poland_ndp_2026-2035#s86",
+     "poland_ndp_2026-2035#s64",
+     "poland_ndp_2026-2035#s65",
+     "poland_ndp_2026-2035#s67"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use demographic change to reorganise care, housing, transport, education and regional policy around ageing and inclusion.",
+    "evidence": [
+     "poland_ndp_2026-2035#s53",
+     "poland_ndp_2026-2035#s29",
+     "poland_ndp_2026-2035#s2",
+     "poland_ndp_2026-2035#s179",
+     "poland_ndp_2026-2035#s71"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Build cleaner connectivity",
+    "objective": "Growth",
+    "sentence": "Facing climate, pollution and ageing pressures, and building on strategic transport and logistics position, Poland works through national transport networks to growth, using rail modernisation, roads, multimodal links, digital mobility systems and airport development for transport and rail sectors.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Climate Change",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "Strategic transport and logistics position",
+    "families": [
+     "F-25"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127",
+     "LV-125"
+    ],
+    "instruments": [
+     "rail modernisation and high-speed rail [Facility or network built]",
+     "multimodal transport links [Facility or network built]",
+     "road development and maintenance [Facility or network built]",
+     "digital transport systems [Information system or platform]",
+     "airport hub development [Facility or network built]"
+    ],
+    "targets": [
+     "Transport sector",
+     "Rail sector"
+    ],
+    "gap": "The family is infrastructure-heavy and names sectors rather than people, so who gains most from better connectivity is not clearly specified.",
+    "card": "Poland bets on cleaner, faster national connectivity to raise growth and territorial integration.",
+    "evidence": [
+     "poland_ndp_2026-2035#s14",
+     "poland_ndp_2026-2035#s71",
+     "poland_ndp_2026-2035#s81",
+     "poland_ndp_2026-2035#s180"
+    ],
+    "mentions": 186,
+    "share": 0.065
+   },
+   {
+    "title": "Secure health and ageing",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics and demographic shifts, Poland works through broader health coverage, prevention, medicines security and workforce retention to wellbeing, using service-network reform, screening and vaccination, maternal care, pharmaceutical measures and health-worker training for patients, health workers and the general population.",
+    "risks": [
+     "Pandemics",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-19"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-046",
+     "LV-047",
+     "LV-043",
+     "LV-045",
+     "LV-044",
+     "LV-100",
+     "LV-097"
+    ],
+    "instruments": [
+     "health service-network reform [Standards]",
+     "screening and vaccination [Standards]",
+     "maternal and perinatal services [Standards]",
+     "pharmaceutical security measures [Standards]",
+     "health-worker education and retention [Standards]",
+     "long-term care reform and deinstitutionalisation [Law or regulation]",
+     "family and childcare measures [Law or regulation]"
+    ],
+    "targets": [
+     "General population",
+     "Patients",
+     "Health workers",
+     "Older persons",
+     "Families",
+     "Persons with disabilities",
+     "Health sector",
+     "Pharmaceutical sector"
+    ],
+    "gap": "The plan commits strongly on standards and regulation, but no budget is shown here for health and care expansion despite the scale of ageing and pandemic pressures.",
+    "card": "Poland bets on prevention, care reform and ageing support to protect wellbeing.",
+    "evidence": [
+     "poland_ndp_2026-2035#s54",
+     "poland_ndp_2026-2035#s50",
+     "poland_ndp_2026-2035#s59",
+     "poland_ndp_2026-2035#s53",
+     "poland_ndp_2026-2035#s29"
+    ],
+    "mentions": 280,
+    "share": 0.099
+   },
+   {
+    "title": "Power the green transition",
+    "objective": "Wellbeing",
+    "sentence": "Facing energy, climate and pollution pressures, and building on energy system and transition platform, Poland works through clean energy deployment, efficiency and just-transition support to wellbeing, using renewable and storage investment, hydrogen, building retrofits, industrial decarbonisation and worker support for households, firms, energy sectors and transition regions.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Energy system and transition platform",
+    "families": [
+     "F-13",
+     "F-26"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-068",
+     "LV-066",
+     "LV-N02",
+     "LV-129",
+     "LV-132"
+    ],
+    "instruments": [
+     "renewable energy and storage investment [Fund]",
+     "just transition support [Fund]",
+     "hydrogen and renewable fuels support [Fund]",
+     "building decarbonisation support [Subsidy]",
+     "efficiency standards [Standards]",
+     "grid modernisation and energy networks [Facility or network built]"
+    ],
+    "targets": [
+     "Energy sector",
+     "Low-income households",
+     "Firms and enterprises",
+     "Whole economy",
+     "Resource-dependent regions",
+     "Utilities",
+     "Maritime and ports sector"
+    ],
+    "gap": "The plan backs transition and energy security strongly, but biodiversity loss is not a central part of this energy package despite large land and infrastructure implications.",
+    "card": "Poland bets on clean energy, grids and just transition to cut vulnerability and protect households.",
+    "evidence": [
+     "poland_ndp_2026-2035#s11",
+     "poland_ndp_2026-2035#s12",
+     "poland_ndp_2026-2035#s104",
+     "poland_ndp_2026-2035#s98",
+     "poland_ndp_2026-2035#s171"
+    ],
+    "mentions": 252,
+    "share": 0.089
+   },
+   {
+    "title": "Upgrade innovation and industry",
+    "objective": "Growth",
+    "sentence": "Facing technological change, global fragmentation and energy pressures, and building on research and higher education base, Poland works through innovation finance, commercialisation and technology adoption to growth, using R&D funds, AI infrastructure, firm digitalisation and university-industry links for firms, researchers and the whole economy.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change",
+     "Resource and Energy Pressures",
+     "Climate Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Research and higher education base",
+    "families": [
+     "F-23",
+     "F-22"
+    ],
+    "levers": [
+     "LV-115",
+     "LV-117",
+     "LV-118",
+     "LV-114",
+     "LV-112"
+    ],
+    "instruments": [
+     "R&D and critical technology financing [Fund]",
+     "research commercialisation platforms [Information system or platform]",
+     "AI infrastructure and governance [Fund]",
+     "enterprise digitalisation support [Fund]",
+     "strategic industry support [Subsidy]"
+    ],
+    "targets": [
+     "Research and innovation sector",
+     "Whole economy",
+     "Firms and enterprises",
+     "Researchers",
+     "Priority and productive sectors",
+     "Mining and extractives sector"
+    ],
+    "gap": "The plan commits to frontier innovation and strategic industry, but worker-facing reskilling and social adjustment are less visible inside this upgrading package.",
+    "card": "Poland bets on innovation, AI and strategic industry to lift productivity and resilience.",
+    "evidence": [
+     "poland_ndp_2026-2035#s88",
+     "poland_ndp_2026-2035#s93",
+     "poland_ndp_2026-2035#s96",
+     "poland_ndp_2026-2035#s86",
+     "poland_ndp_2026-2035#s91"
+    ],
+    "mentions": 208,
+    "share": 0.073
+   },
+   {
+    "title": "Adapt places to ageing",
+    "objective": "Growth",
+    "sentence": "Facing demographic decline, polarisation and local decline, Poland works through place-based regional support, housing and urban reform to growth, using regional funds, revitalisation, spatial planning, public transport and local service investment for regions, rural areas, cities, border areas and households.",
+    "risks": [
+     "Demographic Shifts",
+     "Increased Polarisation",
+     "Environmental Degradation and Pollution",
+     "Climate Change",
+     "Biodiversity Loss",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "local decline and uneven territorial development",
+    "advantage": "",
+    "families": [
+     "F-29",
+     "F-28",
+     "F-09"
+    ],
+    "levers": [
+     "LV-139",
+     "LV-140",
+     "LV-136",
+     "LV-138",
+     "LV-N05",
+     "LV-041",
+     "LV-039"
+    ],
+    "instruments": [
+     "regional development funds [Fund]",
+     "urban revitalisation [Fund]",
+     "spatial planning reform [Law or regulation]",
+     "public transport reform [Fund]",
+     "housing development [Facility or network built]",
+     "water and wastewater modernisation [Facility or network built]"
+    ],
+    "targets": [
+     "Rural and urban areas",
+     "Rural areas",
+     "Cities",
+     "Regions",
+     "Border areas",
+     "Households",
+     "Low-income households",
+     "Homeless and landless households"
+    ],
+    "gap": "This territorial package is broad, but no clear answer appears for democratic backsliding or growing populism, even though territorial divides can feed both.",
+    "card": "Poland bets on place-based renewal and age-friendly services to keep regions viable.",
+    "evidence": [
+     "poland_ndp_2026-2035#s179",
+     "poland_ndp_2026-2035#s193",
+     "poland_ndp_2026-2035#s172",
+     "poland_ndp_2026-2035#s79",
+     "poland_ndp_2026-2035#s2"
+    ],
+    "mentions": 305,
+    "share": 0.107
+   },
+   {
+    "title": "Harden security and supply",
+    "objective": "Governance",
+    "sentence": "Facing global fragmentation, energy insecurity, pandemics and technology risks, and building on industrial and defence production capability, Poland works through defence modernisation, crisis preparedness and strategic supply security to governance, using military infrastructure, civil protection, nuclear development, raw-material processing and fuel-security measures for security forces, energy sectors and the population.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Resource and Energy Pressures",
+     "Pandemics",
+     "Technological Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Industrial and defence production capability",
+    "families": [
+     "off-tree",
+     "F-39"
+    ],
+    "levers": [
+     "LV-173",
+     "LV-170"
+    ],
+    "instruments": [
+     "military modernisation and infrastructure [Facility or network built]",
+     "civil protection and shelter infrastructure [Facility or network built]",
+     "nuclear capability building [Facility or network built]",
+     "raw-material recovery and processing systems [Information system or platform]",
+     "fuel supply security measures [Facility or network built]"
+    ],
+    "targets": [
+     "Armed forces and security sector",
+     "Development partners and diplomatic missions",
+     "Energy sector",
+     "Oil, gas and coal sector",
+     "Youth",
+     "General population",
+     "Whole economy"
+    ],
+    "gap": "Democratic backsliding and growing populism are named megatrends but receive almost no visible governance response compared with security and supply risks.",
+    "card": "Poland bets on defence, crisis readiness and strategic supplies to protect state resilience.",
+    "evidence": [
+     "poland_ndp_2026-2035#s129",
+     "poland_ndp_2026-2035#s97",
+     "poland_ndp_2026-2035#s7",
+     "poland_ndp_2026-2035#s103",
+     "poland_ndp_2026-2035#s99"
+    ],
+    "mentions": 314,
+    "share": 0.111
+   }
+  ],
+  "summary": "The plan bets on a dual strategy: build hard capabilities in transport, energy, security and strategic industry, while adapting health, care and places to ageing and shocks. Across the RHDR objectives, it leans on infrastructure, regulation and funds to make Poland more connected, more secure and more innovation-driven under climate, energy, technological and geopolitical pressure.",
+  "to_check": [
+   "Does the draft plan assign annual budgets by family or flagship programme that are not shown in this input?",
+   "What specific measures address Democratic Backsliding beyond the two strategies and 15 mentions recorded here?",
+   "What specific measure is the single strategy linked to Growing Populism, and what instrument does it use?",
+   "Are there quantified targets for renewable capacity, rail expansion, housing or health workforce in the plan text?",
+   "Does the plan identify any explicit national strengths or opportunities section that names comparative advantages in its own words?"
+  ]
+ }
+}

@@ -1,0 +1,4954 @@
+{
+ "plan": "sri_lanka_ndp_2026-2030",
+ "country": "Sri Lanka",
+ "slug": "sri_lanka",
+ "title": "National plan 2026-2030",
+ "region": "South Asia",
+ "period": "2026-2030",
+ "doc_type": "ndp",
+ "strategies": 152,
+ "mentions": 1000,
+ "on_a_lever": 117,
+ "objectives": {
+  "Wellbeing": 72,
+  "Not placed": 9,
+  "Governance": 22,
+  "Growth": 49
+ },
+ "budget_years": [
+  "2023",
+  "2024"
+ ],
+ "chains": [
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 93,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s7",
+     "name": "Rural school infrastructure and learning environment improvement",
+     "mentions": 26,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s9",
+     "name": "Higher education expansion, quality improvement and university modernization",
+     "mentions": 18,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s1",
+     "name": "School curriculum modernization for STEM, soft skills and labour market readiness",
+     "mentions": 14,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s10",
+     "name": "Early childhood education expansion, standards and teacher development",
+     "mentions": 9,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Education programme (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s133",
+     "name": "Internationalization and expansion of higher education provision",
+     "mentions": 5,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s65",
+     "name": "Higher education access and student financial support",
+     "mentions": 4,
+     "lever": "Scholarships, fee abolition, stipends and student loans",
+     "instrument": "Scholarship",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s135",
+     "name": "Higher education digital access and infrastructure modernization",
+     "mentions": 4,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Facility or network built",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s64",
+     "name": "Teacher professionalization and instructional quality improvement",
+     "mentions": 3,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Training programme (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s130",
+     "name": "School health, safety and student well-being education",
+     "mentions": 3,
+     "lever": "School health, sanitation and nutrition services",
+     "instrument": "Information campaign (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s131",
+     "name": "Education management, regulation and assessment reform",
+     "mentions": 3,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Law or regulation",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s86",
+     "name": "Universal and inclusive school education reform",
+     "mentions": 2,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s89",
+     "name": "Digital learning and technical skills support in schools",
+     "mentions": 2,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     28
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     27
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     19
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     9
+    ],
+    [
+     "LV-056 Scholarships, fee abolition, stipends and student loans",
+     4
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     3
+    ],
+    [
+     "LV-057 School health, sanitation and nutrition services",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     30
+    ],
+    [
+     "Law or regulation (Authority)",
+     20
+    ],
+    [
+     "Curriculum reform (Organisation)",
+     14
+    ],
+    [
+     "Education programme (Organisation)",
+     9
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     37
+    ],
+    [
+     "Organisation",
+     33
+    ],
+    [
+     "Authority",
+     20
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     28
+    ],
+    [
+     "Universities and higher education institutions",
+     27
+    ],
+    [
+     "Students",
+     21
+    ],
+    [
+     "Children",
+     11
+    ],
+    [
+     "Teachers and educators",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.093
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 84,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s93",
+     "name": "Cultural policy, infrastructure and heritage sector modernization",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s5",
+     "name": "National security and defence capability modernization",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "International cooperation (Information)",
+     "target": "Armed forces and security sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s3",
+     "name": "Economic diplomacy and overseas mission reform",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s123",
+     "name": "Expand local administrative buildings and service access points",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s70",
+     "name": "Sports development, participation and governance reform",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Sports development programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s85",
+     "name": "Medical tourism and alternative medicine service development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s127",
+     "name": "Public service and broadcasting digitalisation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Digital broadcasting infrastructure (Organisation)",
+     "target": "Media and broadcasting sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s61",
+     "name": "Human capital investment in education, health and social welfare",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s111",
+     "name": "Cultural and heritage tourism promotion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Shifts in Globalisation",
+     11
+    ],
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     33
+    ],
+    [
+     "International cooperation (Information)",
+     18
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     11
+    ],
+    [
+     "Facility or network built (Organisation)",
+     8
+    ],
+    [
+     "Sports development programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     33
+    ],
+    [
+     "unclassed",
+     33
+    ],
+    [
+     "Information",
+     18
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     22
+    ],
+    [
+     "Armed forces and security sector",
+     18
+    ],
+    [
+     "Development partners and diplomatic missions",
+     11
+    ],
+    [
+     "Tourists and visitors",
+     7
+    ],
+    [
+     "Media and broadcasting sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.084
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 79,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s76",
+     "name": "Specialized hospital and emergency care infrastructure expansion",
+     "mentions": 26,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s13",
+     "name": "Primary care strengthening and referral system reform",
+     "mentions": 9,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Service delivery reorganisation (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s14",
+     "name": "Community health promotion and preventive care",
+     "mentions": 8,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s16",
+     "name": "Health system laboratories, medical research and supply chain modernization",
+     "mentions": 8,
+     "lever": "Procurement, pricing, regulation and supply of medicines",
+     "instrument": "Supply chain system (Organisation)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s122",
+     "name": "Expand drug prevention, treatment, rehabilitation and forensic capacity",
+     "mentions": 7,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "Programme (Organisation)",
+     "target": "People who use drugs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s38",
+     "name": "Road safety enhancement",
+     "mentions": 6,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Dedicated budget allocation (Money)",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s90",
+     "name": "Health workforce planning, staffing and retention",
+     "mentions": 6,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Health workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s105",
+     "name": "Walking and cycling infrastructure and non-motorized transport promotion",
+     "mentions": 4,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Facility or network built",
+     "target": "Service users",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s132",
+     "name": "Higher education quality assurance and accreditation reform",
+     "mentions": 3,
+     "lever": "Clinical guidelines, accreditation, supervision",
+     "instrument": "Quality assurance system (Information)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s67",
+     "name": "Postgraduate medical education expansion",
+     "mentions": 1,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s92",
+     "name": "Ayurvedic healthcare service strengthening",
+     "mentions": 1,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health services (Organisation)",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     36
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     10
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     8
+    ],
+    [
+     "LV-045 Procurement, pricing, regulation and supply of medicines",
+     8
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     7
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     7
+    ],
+    [
+     "LV-043 Clinical guidelines, accreditation, supervision",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     30
+    ],
+    [
+     "Service delivery reorganisation (Organisation)",
+     9
+    ],
+    [
+     "Information campaign (Information)",
+     8
+    ],
+    [
+     "Supply chain system (Organisation)",
+     8
+    ],
+    [
+     "Programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     31
+    ],
+    [
+     "unclassed",
+     30
+    ],
+    [
+     "Information",
+     11
+    ],
+    [
+     "Money",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     26
+    ],
+    [
+     "General population",
+     9
+    ],
+    [
+     "Local communities",
+     8
+    ],
+    [
+     "Health sector",
+     8
+    ],
+    [
+     "Health workers",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.079
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 65,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s73",
+     "name": "Livestock transformation and dairy productivity development",
+     "mentions": 20,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Livestock and dairy sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s113",
+     "name": "Other field crops self-sufficiency and import substitution",
+     "mentions": 19,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Training programme (Organisation)",
+     "target": "Staple and food crops",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s26",
+     "name": "Plantation crop rehabilitation and agro-industry upgrading",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s114",
+     "name": "Plantation modernization, land reform and investment enabling measures",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s27",
+     "name": "Fisheries harbour and aquaculture production development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s96",
+     "name": "Agro-entrepreneurship, productivity and advisory services",
+     "mentions": 4,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Value chain programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-N06 Farm production transition and diversification",
+     19
+    ],
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     39
+    ],
+    [
+     "Biodiversity Loss",
+     37
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     20
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     39
+    ],
+    [
+     "Facility or network built (Organisation)",
+     13
+    ],
+    [
+     "Programme (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Value chain programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     61
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     22
+    ],
+    [
+     "Livestock and dairy sector",
+     20
+    ],
+    [
+     "Staple and food crops",
+     19
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.065
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 55,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s35",
+     "name": "Integrated port and logistics modernization to expand trade competitiveness",
+     "mentions": 23,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s36",
+     "name": "Airport network expansion and aviation hub development",
+     "mentions": 21,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s21",
+     "name": "Trade policy, facilitation, and export market integration reform",
+     "mentions": 6,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s148",
+     "name": "Digitize SME and trade facilitation systems",
+     "mentions": 3,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "Information system or platform",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s129",
+     "name": "Export promotion, market diversification and import substitution",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     23
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     21
+    ],
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     6
+    ],
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     44
+    ],
+    [
+     "Information system or platform",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     47
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Maritime and ports sector",
+     23
+    ],
+    [
+     "MSMEs",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.055
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 49,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s41",
+     "name": "Road network expansion and strategic road planning",
+     "mentions": 16,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s33",
+     "name": "Rail infrastructure and rolling stock modernization",
+     "mentions": 10,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility rehabilitation (Organisation)",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s37",
+     "name": "Road maintenance funding, rehabilitation and routine upkeep",
+     "mentions": 9,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Fund",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s32",
+     "name": "Integrated and intermodal transport connectivity",
+     "mentions": 5,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s39",
+     "name": "Rural and provincial road connectivity upgrading",
+     "mentions": 5,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s143",
+     "name": "Digital transport systems and sector innovation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Transport sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     40
+    ],
+    [
+     "LV-125 Rural roads and last-mile access",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     26
+    ],
+    [
+     "Facility rehabilitation (Organisation)",
+     10
+    ],
+    [
+     "Fund",
+     9
+    ],
+    [
+     "Information system or platform",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     39
+    ],
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Road sector",
+     25
+    ],
+    [
+     "Rail sector",
+     10
+    ],
+    [
+     "Transport sector",
+     9
+    ],
+    [
+     "Rural areas",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.01
+   },
+   "share": 0.049
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s51",
+     "name": "Affordable and inclusive housing for vulnerable and underserved communities",
+     "mentions": 26,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Concessional loan (Money)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s30",
+     "name": "Expand wastewater, sanitation and fecal sludge management systems",
+     "mentions": 9,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s29",
+     "name": "Expand drinking water supply and treatment capacity",
+     "mentions": 7,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s140",
+     "name": "Plantation community infrastructure upgrading",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     26
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     33
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Concessional loan (Money)",
+     26
+    ],
+    [
+     "Facility or network built",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     26
+    ],
+    [
+     "unclassed",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     26
+    ],
+    [
+     "Water sector",
+     16
+    ],
+    [
+     "Local communities",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.043
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 42,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s2",
+     "name": "Judicial modernization and access to justice reform",
+     "mentions": 16,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Information system or platform (Information)",
+     "target": "Courts and justice sector",
+     "risks": [
+      "Democratic Backsliding",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s81",
+     "name": "Police modernization, public safety and crime control",
+     "mentions": 14,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "Information system or platform (Information)",
+     "target": "Police and law enforcement",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s80",
+     "name": "Prison rehabilitation, facilities upgrading and offender reintegration",
+     "mentions": 12,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Facility or network built",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     16
+    ],
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     14
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     30
+    ],
+    [
+     "Democratic Backsliding",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     30
+    ],
+    [
+     "Facility or network built",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     30
+    ],
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Courts and justice sector",
+     16
+    ],
+    [
+     "Police and law enforcement",
+     14
+    ],
+    [
+     "Prisoners and offenders",
+     12
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.042
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 35,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s24",
+     "name": "Strengthen handloom, batik and rural industry value chains",
+     "mentions": 17,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Training programme (Organisation)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s20",
+     "name": "Economic zone expansion and industrial zone development",
+     "mentions": 14,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s115",
+     "name": "Industrial supply chains, market transparency and input access",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     21
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     17
+    ],
+    [
+     "Facility or network built",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ],
+    [
+     "unclassed",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     17
+    ],
+    [
+     "Manufacturing sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.035
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 34,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s8",
+     "name": "Technical and vocational education modernization",
+     "mentions": 14,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s11",
+     "name": "Career guidance and labour-market transition support in education",
+     "mentions": 7,
+     "lever": "Apprenticeships, dual systems, internships, cooperative education",
+     "instrument": "Career guidance system (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s95",
+     "name": "Digital economy skills, startups and ICT policy reform",
+     "mentions": 5,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "Workers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s136",
+     "name": "Qualification framework reform and workforce skills upgrading",
+     "mentions": 3,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Qualification standards (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s12",
+     "name": "Skills development and vocational training for employment",
+     "mentions": 2,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s149",
+     "name": "Build construction equipment operator training capacity",
+     "mentions": 2,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "",
+     "target": "Construction workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s119",
+     "name": "Build tourism service skills for youth, women and local providers",
+     "mentions": 1,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Multi-stakeholder partnership (Organisation)",
+     "target": "Women and youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     19
+    ],
+    [
+     "LV-060 Apprenticeships, dual systems, internships, cooperative education",
+     7
+    ],
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     5
+    ],
+    [
+     "LV-061 Qualification frameworks, skills certification, occupational standards",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Career guidance system (Information)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     7
+    ],
+    [
+     "Qualification standards (Authority)",
+     3
+    ],
+    [
+     "Multi-stakeholder partnership (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "Information",
+     7
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     10
+    ],
+    [
+     "Students",
+     7
+    ],
+    [
+     "Construction workers",
+     2
+    ],
+    [
+     "Women and youth",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s28",
+     "name": "Integrated irrigation and water resource management",
+     "mentions": 30,
+     "lever": "Reservoirs, irrigation storage, small water sources and distribution",
+     "instrument": "Facility or network built",
+     "target": "Farmers",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-083 Reservoirs, irrigation storage, small water sources and distribution",
+     30
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     30
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     30
+    ],
+    [
+     "Resource and Energy Pressures",
+     30
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     30
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     30
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     30
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.03
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s52",
+     "name": "Integrated urban development and city competitiveness",
+     "mentions": 13,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Cities",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s31",
+     "name": "Public transport modernization and service improvement",
+     "mentions": 12,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Public service provision (Organisation)",
+     "target": "Public transport",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s34",
+     "name": "Intelligent urban traffic management and bus priority systems",
+     "mentions": 4,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Tax or levy",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     16
+    ],
+    [
+     "LV-138 Urban planning and serviced expansion",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Climate Change",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     13
+    ],
+    [
+     "Public service provision (Organisation)",
+     12
+    ],
+    [
+     "Tax or levy",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ],
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Cities",
+     13
+    ],
+    [
+     "Public transport",
+     12
+    ],
+    [
+     "Urban areas",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s60",
+     "name": "Disaster risk reduction, anticipatory action and resilient recovery",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s120",
+     "name": "Strengthen urban drainage, flood control and stormwater management",
+     "mentions": 5,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s139",
+     "name": "Climate resilience, pest management and occupational safety in plantations",
+     "mentions": 4,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Risk assessment programme (Information)",
+     "target": "Plantation and industrial crops",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s55",
+     "name": "Watershed protection and flood mitigation",
+     "mentions": 2,
+     "lever": "Mangroves, wetlands, forests and other nature-based protection",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s125",
+     "name": "Strengthen climate reporting, adaptation planning and resilience programmes",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Capacity building programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s40",
+     "name": "Climate-resilient roads and disaster risk reduction",
+     "mentions": 1,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "",
+     "target": "Road sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     10
+    ],
+    [
+     "LV-071 Mangroves, wetlands, forests and other nature-based protection",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     27
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Risk assessment programme (Information)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ],
+    [
+     "Capacity building programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     5
+    ],
+    [
+     "Plantation and industrial crops",
+     4
+    ],
+    [
+     "Road sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.027
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s18",
+     "name": "National innovation ecosystem and commercialization reform",
+     "mentions": 9,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s17",
+     "name": "National research, science and innovation ecosystem development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s66",
+     "name": "Research coordination and commercialization in higher education",
+     "mentions": 5,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Training programme (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s23",
+     "name": "Expand industrial testing, design and innovation facilities",
+     "mentions": 3,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s25",
+     "name": "Gem, jewellery and mineral industry modernization",
+     "mentions": 2,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     17
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ],
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Training programme (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Universities and higher education institutions",
+     5
+    ],
+    [
+     "Manufacturing sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.01
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s53",
+     "name": "Integrated solid waste management and circular economy development",
+     "mentions": 10,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s58",
+     "name": "Strengthen environmental policy, waste management, and pollution control systems",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s121",
+     "name": "Restore canal, reservoir and urban water quality",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s150",
+     "name": "Strengthen chemicals and mercury waste management capacity",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Capacity building programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s126",
+     "name": "Environmental education and civic values formation",
+     "mentions": 2,
+     "lever": "Campaigns, environmental education, labels and feedback",
+     "instrument": "Information campaign (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s142",
+     "name": "Industrial environmental sustainability and fair trade compliance",
+     "mentions": 2,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     13
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     3
+    ],
+    [
+     "LV-089 Campaigns, environmental education, labels and feedback",
+     2
+    ],
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     21
+    ],
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     10
+    ],
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Capacity building programme (Organisation)",
+     3
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ],
+    [
+     "Information",
+     9
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Ecosystems and natural resources",
+     3
+    ],
+    [
+     "Students",
+     2
+    ],
+    [
+     "Manufacturing sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s43",
+     "name": "Integrated social protection system reform and targeting",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s15",
+     "name": "Universal health coverage, health financing, and digital health systems",
+     "mentions": 4,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s47",
+     "name": "Support vulnerable children, women and female-headed households through livelihoods and services",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Social welfare programme (Organisation)",
+     "target": "Female-headed households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s109",
+     "name": "Social security mechanisms",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     13
+    ],
+    [
+     "Information system or platform",
+     4
+    ],
+    [
+     "Social welfare programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     13
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     4
+    ],
+    [
+     "Female-headed households",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.04,
+    "2024": 0.99
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s145",
+     "name": "Marine, coastal and ecosystem restoration and protection",
+     "mentions": 6,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s98",
+     "name": "Sustainable fisheries resource management and climate resilience",
+     "mentions": 5,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s56",
+     "name": "Forest conservation, reforestation, and watershed restoration",
+     "mentions": 3,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s59",
+     "name": "Protect water sources and conserve sensitive environmental areas",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Environmental protection regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s106",
+     "name": "Nature-based livelihoods and circular green economy promotion",
+     "mentions": 2,
+     "lever": "Payments for ecosystem services, conservation-linked livelihoods",
+     "instrument": "Payment for ecosystem services",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     9
+    ],
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     5
+    ],
+    [
+     "LV-077 Payments for ecosystem services, conservation-linked livelihoods",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     8
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ],
+    [
+     "Biodiversity Loss",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Programme (Organisation)",
+     3
+    ],
+    [
+     "Environmental protection regulation (Authority)",
+     3
+    ],
+    [
+     "Payment for ecosystem services",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Authority",
+     8
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.019
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s75",
+     "name": "Regional development and lagging province revitalization",
+     "mentions": 12,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Lagging regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s99",
+     "name": "Fishing community safety, infrastructure and livelihood support",
+     "mentions": 4,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Facility or network built",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s141",
+     "name": "Economic support facilities in irrigated areas",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Irrigation sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     12
+    ],
+    [
+     "LV-140 Rural non-farm enterprise and job creation",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     12
+    ],
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Lagging regions",
+     12
+    ],
+    [
+     "Local communities",
+     4
+    ],
+    [
+     "Irrigation sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s78",
+     "name": "Tourism product development and destination standardization",
+     "mentions": 16,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     16
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards",
+     16
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s48",
+     "name": "Power grid expansion, reliability and renewable integration",
+     "mentions": 9,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s22",
+     "name": "Industrial infrastructure and essential services upgrading",
+     "mentions": 3,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s50",
+     "name": "Reform power sector governance, planning and utility financing",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Planning framework (Information)",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s42",
+     "name": "Airport modernization, efficiency and regulatory upgrading",
+     "mentions": 1,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     12
+    ],
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     14
+    ],
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     9
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Planning framework (Information)",
+     2
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ],
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     3
+    ],
+    [
+     "Energy sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s45",
+     "name": "Elderly care, rights and participation support",
+     "mentions": 5,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s110",
+     "name": "Healthy ageing and elderly care response",
+     "mentions": 5,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s151",
+     "name": "Expand social development training and inclusive care services",
+     "mentions": 4,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Care services programme (Organisation)",
+     "target": "Social workers and volunteers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     10
+    ],
+    [
+     "Care services programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     10
+    ],
+    [
+     "Social workers and volunteers",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s103",
+     "name": "Entrepreneurship, startups and SME support",
+     "mentions": 14,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Subsidy (Money)",
+     "target": "Entrepreneurs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Entrepreneurs",
+     14
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.05
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s69",
+     "name": "Digital health systems and hospital digitalization",
+     "mentions": 7,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s71",
+     "name": "Digital public infrastructure and integrated e-government services",
+     "mentions": 6,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     7
+    ],
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s79",
+     "name": "Digital transformation and efficiency improvement in public administration",
+     "mentions": 7,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Administrative procedures reform (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s117",
+     "name": "Participatory transport planning and institutional strengthening",
+     "mentions": 3,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Institutional strengthening programme (Organisation)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s144",
+     "name": "Inclusive public sector recruitment and workforce development",
+     "mentions": 3,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     7
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     3
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Administrative procedures reform (Organisation)",
+     7
+    ],
+    [
+     "Institutional strengthening programme (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     10
+    ],
+    [
+     "Transport sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s101",
+     "name": "Export-oriented services and domestic industry modernization",
+     "mentions": 7,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s104",
+     "name": "Import substitution and local production expansion",
+     "mentions": 5,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s152",
+     "name": "Processed food and light manufacturing industry development",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Industrial development programme (Organisation)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     7
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     5
+    ],
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     7
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     5
+    ],
+    [
+     "Industrial development programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s19",
+     "name": "Investment-friendly business environment reforms",
+     "mentions": 9,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s97",
+     "name": "Fisheries investment, export diversification and value chain development",
+     "mentions": 3,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s46",
+     "name": "Gender equality, women's empowerment and protection",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Standards (Authority)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s49",
+     "name": "Expand solar generation and distributed renewable energy facilities",
+     "mentions": 4,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s54",
+     "name": "Climate finance and green financing mobilization",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Green finance measures (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s57",
+     "name": "National emissions reduction and clean technology transition",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s138",
+     "name": "Green energy in food production and value chains",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Information campaign (Information)",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Green finance measures (Money)",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s128",
+     "name": "Integrated public investment planning and adaptive policy coordination",
+     "mentions": 6,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s100",
+     "name": "National industrial policy and sector governance reform",
+     "mentions": 5,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s83",
+     "name": "Disability inclusion, accessibility and life-cycle support",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Care services programme (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Care services programme (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s6",
+     "name": "Land use planning, tenure reform and development facilitation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Land allotment (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Land allotment (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s44",
+     "name": "Child protection, early childhood care and inclusive learning support",
+     "mentions": 8,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Foster care service (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Foster care service (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s74",
+     "name": "Digital land administration and integrated land information systems",
+     "mentions": 5,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s108",
+     "name": "Digitalization and stakeholder connectivity for vocational training",
+     "mentions": 3,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Information system or platform (Information)",
+     "target": "TVET institutions",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-181 Build, digitise and maintain the registries",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     5
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "TVET institutions",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s88",
+     "name": "Strengthen disaster mitigation, early warning and safe shelter systems",
+     "mentions": 3,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Information system or platform (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s77",
+     "name": "One Health pandemic preparedness and response strengthening",
+     "mentions": 2,
+     "lever": "One Health programmes at the animal-human-environment interface",
+     "instrument": "Health systems strengthening project (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s91",
+     "name": "Communicable disease early warning and surveillance",
+     "mentions": 1,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     3
+    ],
+    [
+     "LV-172 One Health programmes at the animal-human-environment interface",
+     2
+    ],
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     3
+    ],
+    [
+     "Health systems strengthening project (Organisation)",
+     2
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     3
+    ],
+    [
+     "General population",
+     2
+    ],
+    [
+     "Health sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s82",
+     "name": "Climate and environmental mainstreaming in public investment",
+     "mentions": 3,
+     "lever": "Public investment management",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s124",
+     "name": "Digitize grassroots administration and public financial management systems",
+     "mentions": 3,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Information system or platform",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-204 Public investment management",
+     3
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.06
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s84",
+     "name": "Youth education, employability, and technology capability development",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s107",
+     "name": "Digital labour market information and matching system",
+     "mentions": 1,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s137",
+     "name": "Productive activity and job creation support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     4
+    ],
+    [
+     "Information system or platform",
+     1
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "unclassed",
+     1
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-58",
+   "family": "Reform commitment and coalitions",
+   "group": "Coalitions and commitment",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s102",
+     "name": "Public-private and triple-helix industrial collaboration",
+     "mentions": 5,
+     "lever": "Public-private dialogue and joint committees",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-219 Public-private dialogue and joint committees",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s146",
+     "name": "Labour market governance and migrant worker support",
+     "mentions": 5,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Facility or network built",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s72",
+     "name": "Cybersecurity, data protection and digital governance frameworks",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "sri_lanka_ndp_2026-2030#s147",
+     "name": "Government cyber security and digital capability strengthening",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Training programme (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     2
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s118",
+     "name": "Petroleum logistics and downstream infrastructure development",
+     "mentions": 4,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 0.45
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s63",
+     "name": "Anti-corruption, transparency and rule-of-law reforms",
+     "mentions": 3,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s62",
+     "name": "Debt sustainability and fiscal reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Tax or levy (Authority)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax or levy (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s87",
+     "name": "Fisheries access, harbour infrastructure and logistics development",
+     "mentions": 2,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.002
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s134",
+     "name": "Higher education governance and performance management reform",
+     "mentions": 2,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Universities and higher education institutions",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s4",
+     "name": "National reconciliation and transitional justice implementation",
+     "mentions": 1,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-226 Reconciliation, peace processes and transitional justice",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 0.0
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s68",
+     "name": "Labour law simplification",
+     "mentions": 1,
+     "lever": "Rules on hiring, dismissal and contract types",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-003 Rules on hiring, dismissal and contract types",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s94",
+     "name": "Electronic payment system promotion and digital payments adoption",
+     "mentions": 1,
+     "lever": "Mobile money and digital payments",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-148 Mobile money and digital payments",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.0
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s112",
+     "name": "Food safety, SPS compliance and quality standards for trade",
+     "mentions": 1,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Standards",
+     "target": "Traders and retailers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Traders and retailers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "sri_lanka_ndp_2026-2030#s116",
+     "name": "Community oversight of transport infrastructure projects",
+     "mentions": 1,
+     "lever": "Community scorecards and monitoring of providers",
+     "instrument": "Public consultation requirement (Authority)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-221 Community scorecards and monitoring of providers",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public consultation requirement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 26,
+   "mentions": 206,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     6
+    ],
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ],
+    [
+     "Infrastructure services",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 2,
+   "mentions": 3,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     2
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 5,
+   "mentions": 44,
+   "families": [
+    [
+     "Smallholder productivity",
+     3
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 16,
+   "mentions": 121,
+   "families": [
+    [
+     "Environmental quality",
+     4
+    ],
+    [
+     "Climate risk to assets and people",
+     3
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Infrastructure services",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 7,
+   "mentions": 58,
+   "families": [
+    [
+     "Infrastructure services",
+     3
+    ],
+    [
+     "Water resources",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 6,
+   "mentions": 33,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Foreign capital, knowledge and networks",
+     1
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 10,
+   "mentions": 67,
+   "families": [
+    [
+     "Personal security",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Finance for small borrowers and savers",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 2,
+   "mentions": 11,
+   "families": [
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 19,
+   "families": [
+    [
+     "Personal security",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Port location and maritime logistics platform",
+    "evidence": [
+     "Integrated port and logistics modernization to expand trade competitiveness [sri_lanka_ndp_2026-2030#s35]",
+     "Airport network expansion and aviation hub development [sri_lanka_ndp_2026-2030#s36]"
+    ]
+   },
+   {
+    "advantage": "University and higher education base",
+    "evidence": [
+     "Higher education expansion, quality improvement and university modernization [sri_lanka_ndp_2026-2030#s9]",
+     "National innovation ecosystem and commercialization reform [sri_lanka_ndp_2026-2030#s18]"
+    ]
+   },
+   {
+    "advantage": "Agricultural, plantation, livestock and fisheries base",
+    "evidence": [
+     "Livestock transformation and dairy productivity development [sri_lanka_ndp_2026-2030#s73]",
+     "Plantation crop rehabilitation and agro-industry upgrading [sri_lanka_ndp_2026-2030#s26]",
+     "Fisheries harbour and aquaculture production development [sri_lanka_ndp_2026-2030#s27]"
+    ]
+   },
+   {
+    "advantage": "Creative and cultural industries and heritage assets",
+    "evidence": [
+     "Strengthen handloom, batik and rural industry value chains [sri_lanka_ndp_2026-2030#s24]",
+     "Cultural policy, infrastructure and heritage sector modernization [sri_lanka_ndp_2026-2030#s93]"
+    ]
+   },
+   {
+    "advantage": "Tourism and medical service potential",
+    "evidence": [
+     "Medical tourism and alternative medicine service development [sri_lanka_ndp_2026-2030#s85]",
+     "Build tourism service skills for youth, women and local providers [sri_lanka_ndp_2026-2030#s119]"
+    ]
+   },
+   {
+    "advantage": "Water storage and irrigation systems serving farmers",
+    "evidence": [
+     "Integrated irrigation and water resource management [sri_lanka_ndp_2026-2030#s28]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use trade, logistics, aviation, diplomacy and export diversification to reposition Sri Lanka in changing regional and global markets.",
+    "evidence": [
+     "Integrated port and logistics modernization to expand trade competitiveness [sri_lanka_ndp_2026-2030#s35]",
+     "Airport network expansion and aviation hub development [sri_lanka_ndp_2026-2030#s36]",
+     "Trade policy, facilitation, and export market integration reform [sri_lanka_ndp_2026-2030#s21]",
+     "Economic diplomacy and overseas mission reform [sri_lanka_ndp_2026-2030#s3]",
+     "Export promotion, market diversification and import substitution [sri_lanka_ndp_2026-2030#s129]"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital skills, innovation reform, university research links and digital systems to upgrade firms, services and jobs.",
+    "evidence": [
+     "Digital economy skills, startups and ICT policy reform [sri_lanka_ndp_2026-2030#s95]",
+     "National innovation ecosystem and commercialization reform [sri_lanka_ndp_2026-2030#s18]",
+     "Research coordination and commercialization in higher education [sri_lanka_ndp_2026-2030#s66]",
+     "Public service and broadcasting digitalisation [sri_lanka_ndp_2026-2030#s127]",
+     "Digital transport systems and sector innovation [sri_lanka_ndp_2026-2030#s143]"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Build skills from school",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and weak school-to-work readiness, and building on a university and school base, Sri Lanka works through education quality and access to improve wellbeing, using school upgrades, curriculum reform, higher education expansion and TVET for children, students, teachers, workers, women and youth.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "weak learning environments and school-to-work transition",
+    "advantage": "University and higher education base",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-052",
+     "LV-058",
+     "LV-053",
+     "LV-055",
+     "LV-059",
+     "LV-060",
+     "LV-062"
+    ],
+    "instruments": [
+     "school and university facilities [Facility or network built]",
+     "curriculum reform [Organisation]",
+     "education and training programmes [Organisation]",
+     "career guidance [Information]",
+     "qualification standards [Authority]"
+    ],
+    "targets": [
+     "Children",
+     "Students",
+     "Teachers and educators",
+     "Workers",
+     "Women and youth"
+    ],
+    "gap": "These education and skills families carry high weight but show zero budget in the plan years listed.",
+    "card": "Sri Lanka bets on stronger schooling, universities and job skills to raise human capital and labour-market readiness.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s7",
+     "sri_lanka_ndp_2026-2030#s9",
+     "sri_lanka_ndp_2026-2030#s1",
+     "sri_lanka_ndp_2026-2030#s8",
+     "sri_lanka_ndp_2026-2030#s11"
+    ],
+    "mentions": 127,
+    "share": 0.127
+   },
+   {
+    "title": "Expand health and prevention",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts, climate change and gaps in emergency and primary care, Sri Lanka works through broader health coverage and prevention to improve wellbeing, using hospital expansion, primary care reform, laboratories, supply chains, health promotion and workforce planning for the general population, communities and health workers.",
+    "risks": [
+     "Demographic Shifts",
+     "Climate Change"
+    ],
+    "pressures": "gaps in emergency care, primary care and health staffing",
+    "advantage": "",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-050",
+     "LV-047",
+     "LV-045",
+     "LV-044",
+     "LV-049"
+    ],
+    "instruments": [
+     "hospital and health facility expansion [Facility or network built]",
+     "service delivery reorganisation [Organisation]",
+     "information campaigns [Information]",
+     "supply chain systems [Organisation]",
+     "health programmes [Organisation]"
+    ],
+    "targets": [
+     "General population",
+     "Local communities",
+     "Health workers",
+     "Health facilities and providers"
+    ],
+    "gap": "This is a heavy commitment with zero budget shown in the listed plan years, and pandemics are barely addressed elsewhere in the plan.",
+    "card": "Sri Lanka bets on hospitals, primary care and prevention to protect health and extend service coverage.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s76",
+     "sri_lanka_ndp_2026-2030#s13",
+     "sri_lanka_ndp_2026-2030#s14",
+     "sri_lanka_ndp_2026-2030#s16",
+     "sri_lanka_ndp_2026-2030#s90"
+    ],
+    "mentions": 79,
+    "share": 0.079
+   },
+   {
+    "title": "Modernize farms and water",
+    "objective": "Growth",
+    "sentence": "Facing climate change, biodiversity loss, pollution and resource pressures, and building on Sri Lanka's farm, plantation, fisheries and irrigation base, Sri Lanka works through productivity and resource management to support growth, using crop diversification, livestock upgrading, fisheries facilities and irrigation systems for farmers and rural producers.",
+    "risks": [
+     "Climate Change",
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Agricultural, plantation, livestock and fisheries base",
+    "families": [
+     "F-32",
+     "F-16"
+    ],
+    "levers": [
+     "LV-N06",
+     "LV-150",
+     "LV-083"
+    ],
+    "instruments": [
+     "training programmes [Organisation]",
+     "production and value-chain programmes [Organisation]",
+     "harbour and farm facilities [Facility or network built]",
+     "irrigation and water systems [Facility or network built]"
+    ],
+    "targets": [
+     "Farmers",
+     "Agriculture sector",
+     "Livestock and dairy sector",
+     "Staple and food crops",
+     "Fisheries and aquaculture sector"
+    ],
+    "gap": "The plan leans heavily on production and infrastructure, but the listed budgets for these families are zero in the plan years shown.",
+    "card": "Sri Lanka bets on climate-stressed agriculture, livestock, fisheries and irrigation to secure rural production and food supply.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s73",
+     "sri_lanka_ndp_2026-2030#s113",
+     "sri_lanka_ndp_2026-2030#s26",
+     "sri_lanka_ndp_2026-2030#s27",
+     "sri_lanka_ndp_2026-2030#s28"
+    ],
+    "mentions": 95,
+    "share": 0.095
+   },
+   {
+    "title": "Trade through ports and airports",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, and building on Sri Lanka's logistics location, Sri Lanka works through lower trade and travel costs to support growth, using port modernization, airport expansion, trade facilitation, digital trade systems and export promotion for MSMEs and the maritime and ports sector.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Port location and maritime logistics platform",
+    "families": [
+     "F-20"
+    ],
+    "levers": [
+     "LV-102",
+     "LV-104",
+     "LV-105",
+     "LV-103"
+    ],
+    "instruments": [
+     "port and airport infrastructure [Facility or network built]",
+     "trade and customs digital systems [Information system or platform]",
+     "trade policy and facilitation plans [Information]"
+    ],
+    "targets": [
+     "MSMEs",
+     "Maritime and ports sector"
+    ],
+    "gap": "This outward-facing priority is prominent, but the listed budget for the family is zero in the plan years shown.",
+    "card": "Sri Lanka bets on ports, airports and trade facilitation to win market access and export competitiveness.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s35",
+     "sri_lanka_ndp_2026-2030#s36",
+     "sri_lanka_ndp_2026-2030#s21",
+     "sri_lanka_ndp_2026-2030#s148"
+    ],
+    "mentions": 55,
+    "share": 0.055
+   },
+   {
+    "title": "Connect the country better",
+    "objective": "Growth",
+    "sentence": "Facing climate change and transport bottlenecks, Sri Lanka works through roads, rail and intermodal links to support growth, using road expansion, maintenance funds, rail modernization, rural road upgrades and digital transport systems for rural areas and the transport sector.",
+    "risks": [
+     "Climate Change",
+     "Technological Change"
+    ],
+    "pressures": "transport bottlenecks and weak last-mile access",
+    "advantage": "",
+    "families": [
+     "F-25",
+     "F-28"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-125",
+     "LV-136",
+     "LV-138"
+    ],
+    "instruments": [
+     "road and rail infrastructure [Facility or network built]",
+     "facility rehabilitation [Organisation]",
+     "maintenance fund [Fund]",
+     "digital transport systems [Information system or platform]",
+     "urban transport plans and services [Information]"
+    ],
+    "targets": [
+     "Rural areas",
+     "Road sector",
+     "Rail sector",
+     "Transport sector",
+     "Cities",
+     "Public transport"
+    ],
+    "gap": "The plan commits to extensive connectivity upgrades, but the listed budgets are negligible or zero in the plan years shown.",
+    "card": "Sri Lanka bets on roads, rail and urban transport to cut internal distance and improve market access.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s41",
+     "sri_lanka_ndp_2026-2030#s33",
+     "sri_lanka_ndp_2026-2030#s37",
+     "sri_lanka_ndp_2026-2030#s39",
+     "sri_lanka_ndp_2026-2030#s52"
+    ],
+    "mentions": 78,
+    "share": 0.078
+   },
+   {
+    "title": "Protect vulnerable households",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, pollution and basic service gaps, Sri Lanka works through housing, water, sanitation and social protection to improve wellbeing, using affordable housing, drinking water, wastewater systems, cash transfers and welfare system reform for vulnerable and marginalised groups, female-headed households and local communities.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "housing and basic service gaps",
+    "advantage": "",
+    "families": [
+     "F-09",
+     "F-06"
+    ],
+    "levers": [
+     "LV-041",
+     "LV-039",
+     "LV-023"
+    ],
+    "instruments": [
+     "concessional housing loans [Money]",
+     "water and sanitation infrastructure [Facility or network built]",
+     "cash transfers [Money]",
+     "social welfare programmes [Organisation]",
+     "targeting and digital systems [Information system or platform]"
+    ],
+    "targets": [
+     "Vulnerable and marginalised groups",
+     "Female-headed households",
+     "Local communities",
+     "General population"
+    ],
+    "gap": "Housing and water commitments are substantial but show zero budget in the listed years, while social protection has budget but limited named target groups.",
+    "card": "Sri Lanka bets on housing, water, sanitation and social protection to cushion vulnerable households.",
+    "evidence": [
+     "sri_lanka_ndp_2026-2030#s51",
+     "sri_lanka_ndp_2026-2030#s30",
+     "sri_lanka_ndp_2026-2030#s29",
+     "sri_lanka_ndp_2026-2030#s43",
+     "sri_lanka_ndp_2026-2030#s47"
+    ],
+    "mentions": 64,
+    "share": 0.064
+   }
+  ],
+  "summary": "Sri Lanka's plan bets on human capital, health and basic services at home while using transport, logistics and farm modernization to revive growth. Across the plan, climate change is the dominant pressure, with secondary bets on adapting to technological change and shifts in globalisation through skills, innovation and trade connectivity.",
+  "to_check": [
+   "What domestic labour-market problem does the plan diagnose behind its strong emphasis on curriculum reform, TVET and career guidance?",
+   "Does the plan specify financing sources or medium-term allocations for the many high-weight families that show zero budget in the listed years?",
+   "Does the plan identify priority regions or provinces for port, airport, road, rail, housing or irrigation investments?",
+   "What baseline weaknesses in learning, health coverage or logistics performance does the plan cite to justify these commitments?",
+   "Are there plan provisions outside this input that address pandemics more fully than the two low-mention strategies shown?",
+   "Does the plan explain why growing populism and increased polarisation are not addressed despite the RHDR megatrend framework?"
+  ]
+ }
+}

@@ -1,0 +1,5080 @@
+{
+ "plan": "nepal_ndp_2025-2029",
+ "country": "Nepal",
+ "slug": "nepal",
+ "title": "Sixteenth Plan",
+ "region": "South Asia",
+ "period": "2025-2029",
+ "doc_type": "ndp",
+ "strategies": 157,
+ "mentions": 767,
+ "on_a_lever": 105,
+ "objectives": {
+  "Governance": 42,
+  "Wellbeing": 50,
+  "Not placed": 16,
+  "Growth": 49
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 71,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s86",
+     "name": "Public expenditure management and fiscal discipline",
+     "mentions": 36,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s6",
+     "name": "Integrated planning, monitoring, and medium-term expenditure framework reform",
+     "mentions": 10,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Monitoring framework (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s143",
+     "name": "Fiscal federalism and subnational public financial management reform",
+     "mentions": 8,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Procurement reform (Authority)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s3",
+     "name": "Project prioritization, project bank, and resource-based planning",
+     "mentions": 5,
+     "lever": "Public investment management",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s13",
+     "name": "Integrate foreign aid with national budgeting and development priorities",
+     "mentions": 4,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Information system or platform",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s154",
+     "name": "Macroeconomic policy coordination and domestic resource mobilization",
+     "mentions": 4,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s71",
+     "name": "Domestic resource mobilization and tax reform",
+     "mentions": 2,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s138",
+     "name": "Infrastructure finance mobilization and construction materials development",
+     "mentions": 2,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     54
+    ],
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     6
+    ],
+    [
+     "LV-204 Public investment management",
+     5
+    ],
+    [
+     "LV-207 Aid coordination and use of country systems",
+     4
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     36
+    ],
+    [
+     "Climate Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     45
+    ],
+    [
+     "Monitoring framework (Information)",
+     10
+    ],
+    [
+     "Procurement reform (Authority)",
+     8
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     45
+    ],
+    [
+     "Information",
+     10
+    ],
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     8
+    ],
+    [
+     "Development partners and diplomatic missions",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.093
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 67,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s44",
+     "name": "Inclusive state restructuring and welfare state building",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Roadmap (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s40",
+     "name": "Anti-human trafficking prevention, protection, and rehabilitation",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s11",
+     "name": "Sports infrastructure and institutional development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s52",
+     "name": "Hydropower generation and power trade development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s150",
+     "name": "Human security, national security and border management strengthening",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s153",
+     "name": "LDC graduation transition and post-graduation resilience",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s104",
+     "name": "Economic transformation and productivity enhancement",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Whole economy",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s107",
+     "name": "Foreign exchange, remittance, and external account management",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Development programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s55",
+     "name": "Civil aviation infrastructure and air service expansion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s125",
+     "name": "Health tourism development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s8",
+     "name": "Economic diplomacy for trade, investment, tourism, and development cooperation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s95",
+     "name": "Security printing modernization",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s119",
+     "name": "Nuclear technology safety regulation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s139",
+     "name": "Film destination infrastructure development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s140",
+     "name": "Archaeological resource conservation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Conservation programme (Organisation)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     14
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ],
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     21
+    ],
+    [
+     "Roadmap (Information)",
+     12
+    ],
+    [
+     "Law or regulation (Authority)",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     10
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     22
+    ],
+    [
+     "Information",
+     22
+    ],
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "Authority",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Whole economy",
+     3
+    ],
+    [
+     "Aviation sector",
+     2
+    ],
+    [
+     "Tourism sector",
+     2
+    ],
+    [
+     "Government agencies",
+     1
+    ],
+    [
+     "Creative and cultural sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.087
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s38",
+     "name": "Integrated social protection and social security system reform",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Social protection reform (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s84",
+     "name": "Expand social protection and social security for vulnerable groups",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s39",
+     "name": "Targeted poverty alleviation and livelihood promotion",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s27",
+     "name": "Equitable health service strengthening and health insurance expansion",
+     "mentions": 5,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "General population",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s29",
+     "name": "Health insurance and social health protection expansion",
+     "mentions": 4,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     26
+    ],
+    [
+     "Pandemics",
+     26
+    ],
+    [
+     "Demographic Shifts",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Social protection reform (Organisation)",
+     14
+    ],
+    [
+     "Cash transfer (Money)",
+     12
+    ],
+    [
+     "Health insurance",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Money",
+     12
+    ],
+    [
+     "unclassed",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     12
+    ],
+    [
+     "Poor households",
+     11
+    ],
+    [
+     "General population",
+     9
+    ]
+   ],
+   "budget_bn": {
+    "2023": 1.11,
+    "2024": 0.12,
+    "2025": 0.12,
+    "2026": 0.14
+   },
+   "share": 0.06
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 36,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s34",
+     "name": "Industrial infrastructure, innovation, and competitiveness",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s36",
+     "name": "Promote exports, import substitution, and trade-oriented production",
+     "mentions": 8,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Export promotion programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s28",
+     "name": "Pharmaceutical regulation and domestic health product production",
+     "mentions": 6,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Law or regulation",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s96",
+     "name": "Postal, film, and security printing modernization",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility modernization programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s102",
+     "name": "Private sector investment and production support",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Economic development strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s156",
+     "name": "Information technology services and digital commerce development",
+     "mentions": 2,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     8
+    ],
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     6
+    ],
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     14
+    ],
+    [
+     "Export promotion programme (Organisation)",
+     8
+    ],
+    [
+     "Law or regulation",
+     6
+    ],
+    [
+     "Facility modernization programme (Organisation)",
+     4
+    ],
+    [
+     "Economic development strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     26
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     14
+    ],
+    [
+     "Pharmaceutical sector",
+     6
+    ],
+    [
+     "Digital and ICT sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s54",
+     "name": "Strategic road network development and maintenance",
+     "mentions": 11,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s57",
+     "name": "Digital connectivity and telecommunications expansion",
+     "mentions": 7,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s134",
+     "name": "Integrated road, energy and multipurpose infrastructure development",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s137",
+     "name": "Road maintenance, asset management and toll-based upkeep",
+     "mentions": 3,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s56",
+     "name": "Rail, metro, cable, and alternative transport network development",
+     "mentions": 2,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     20
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     20
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     20
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Road sector",
+     14
+    ],
+    [
+     "Transport sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 8.26,
+    "2025": 0.08,
+    "2026": 0.63
+   },
+   "share": 0.035
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s16",
+     "name": "Climate change adaptation, mitigation, finance, and local implementation",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s53",
+     "name": "Clean energy use and alternative energy expansion",
+     "mentions": 8,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     26
+    ],
+    [
+     "Resource and Energy Pressures",
+     26
+    ],
+    [
+     "Biodiversity Loss",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     18
+    ],
+    [
+     "Research funding (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     26
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.0,
+    "2026": 0.22
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s47",
+     "name": "Higher education governance, quality assurance, and institutional reform",
+     "mentions": 6,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Quality assurance system (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s49",
+     "name": "General education system reform and lifelong learning",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Education system reform (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s45",
+     "name": "School education quality, teacher development, and learning standards",
+     "mentions": 4,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Teacher deployment reform (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s89",
+     "name": "School curriculum, science learning, and digital content reform",
+     "mentions": 4,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Organisation)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s128",
+     "name": "Education infrastructure, digital learning and school environment improvement",
+     "mentions": 4,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s68",
+     "name": "Health and education system reform and public responsibility expansion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Public service provision (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s129",
+     "name": "Climate-resilient education system development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Education sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s149",
+     "name": "Human capital development linking education, skills, health and employment",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     6
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     4
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     4
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Quality assurance system (Organisation)",
+     6
+    ],
+    [
+     "Education system reform (Organisation)",
+     5
+    ],
+    [
+     "Teacher deployment reform (Organisation)",
+     4
+    ],
+    [
+     "Curriculum reform (Organisation)",
+     4
+    ],
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     20
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Information",
+     1
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     12
+    ],
+    [
+     "Universities and higher education institutions",
+     6
+    ],
+    [
+     "Students",
+     5
+    ],
+    [
+     "Education sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2024": 0.87,
+    "2025": 0.01,
+    "2026": 0.01
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s14",
+     "name": "Agricultural transformation for food security and commercialization",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s15",
+     "name": "Irrigation expansion, restoration and year-round water supply for agriculture",
+     "mentions": 10,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Irrigation facilities (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s112",
+     "name": "Agricultural land management and production zoning",
+     "mentions": 1,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Land classification system (Information)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s114",
+     "name": "Mountain, remote area, and alternative land-based agricultural livelihoods",
+     "mentions": 1,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Remote areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s115",
+     "name": "Agricultural input manufacturing and organic fertilizer development",
+     "mentions": 1,
+     "lever": "Input subsidies, credit and supply of seed and fertiliser",
+     "instrument": "Production programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s133",
+     "name": "Agricultural support infrastructure development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     10
+    ],
+    [
+     "LV-N06 Farm production transition and diversification",
+     2
+    ],
+    [
+     "LV-149 Input subsidies, credit and supply of seed and fertiliser",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     22
+    ],
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Irrigation facilities (Organisation)",
+     10
+    ],
+    [
+     "Land classification system (Information)",
+     1
+    ],
+    [
+     "Public works programme (Organisation)",
+     1
+    ],
+    [
+     "Production programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     23
+    ],
+    [
+     "Information",
+     1
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     24
+    ],
+    [
+     "Remote areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 3.13,
+    "2024": 1.91,
+    "2025": 1.28,
+    "2026": 2.42
+   },
+   "share": 0.033
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s90",
+     "name": "National qualifications, accreditation, and skills recognition system",
+     "mentions": 23,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Standards (Authority)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts",
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s46",
+     "name": "Technical and vocational education and skills development expansion",
+     "mentions": 2,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-061 Qualification frameworks, skills certification, occupational standards",
+     23
+    ],
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     25
+    ],
+    [
+     "Technological Change",
+     23
+    ],
+    [
+     "Shifts in Globalisation",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     23
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     23
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     23
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.033
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s2",
+     "name": "Governance structure mobilization and federalism implementation",
+     "mentions": 13,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Governance reform programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s73",
+     "name": "Integrated infrastructure subsector coordination and capacity development",
+     "mentions": 6,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s113",
+     "name": "Productive sector governance, accountability, and coordination",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Coordinating body (Organisation)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s157",
+     "name": "Social inclusion and intergovernmental coordination for equitable development",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Intergovernmental coordination mechanism (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s1",
+     "name": "Intergovernmental planning coordination and localization",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     24
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Governance reform programme (Organisation)",
+     13
+    ],
+    [
+     "Coordinating body (Organisation)",
+     8
+    ],
+    [
+     "Intergovernmental coordination mechanism (Organisation)",
+     2
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     23
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s33",
+     "name": "Science, technology, and human resource development",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s82",
+     "name": "Agricultural research and irrigation expansion",
+     "mentions": 5,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s37",
+     "name": "Research, development, and innovation capacity building",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s48",
+     "name": "Education financing, student support and research investment",
+     "mentions": 2,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund (Money)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s130",
+     "name": "Indigenous product and technology innovation promotion",
+     "mentions": 1,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Research funding (Information)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s135",
+     "name": "Infrastructure technology innovation using local resources and traditional skills",
+     "mentions": 1,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Agency coordination mechanism (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     5
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     2
+    ],
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     15
+    ],
+    [
+     "Biodiversity Loss",
+     11
+    ],
+    [
+     "Climate Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     11
+    ],
+    [
+     "Research funding (Information)",
+     5
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ],
+    [
+     "Fund (Money)",
+     2
+    ],
+    [
+     "Agency coordination mechanism (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     5
+    ],
+    [
+     "Students",
+     2
+    ],
+    [
+     "Indigenous peoples",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.38
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s61",
+     "name": "Integrated settlement and planned urban development",
+     "mentions": 15,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s141",
+     "name": "Urban governance, information systems and institutional coordination",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s93",
+     "name": "Public transport modernization and road safety management",
+     "mentions": 4,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Public investment programme (Money)",
+     "target": "Transport sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     15
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     19
+    ],
+    [
+     "Climate Change",
+     4
+    ],
+    [
+     "Resource and Energy Pressures",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     15
+    ],
+    [
+     "Information system or platform",
+     5
+    ],
+    [
+     "Public investment programme (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     15
+    ],
+    [
+     "Cities",
+     5
+    ],
+    [
+     "Transport sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.01,
+    "2024": 0.03,
+    "2025": 0.01
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s64",
+     "name": "Employment promotion, labour market services, and worker protection",
+     "mentions": 23,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     23
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     23
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     23
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.01,
+    "2024": 0.21,
+    "2025": 0.0
+   },
+   "share": 0.03
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s10",
+     "name": "Disaggregated data, reporting and local monitoring systems",
+     "mentions": 8,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s5",
+     "name": "National statistical system strengthening and data governance modernization",
+     "mentions": 5,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s31",
+     "name": "Health research and evidence generation system strengthening",
+     "mentions": 3,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Research programme (Information)",
+     "target": "Researchers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s75",
+     "name": "Health technology, digital records, and health data systems",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s80",
+     "name": "Policy research, research and development coordination, and evidence systems for policymaking",
+     "mentions": 2,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     18
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     11
+    ],
+    [
+     "Information system or platform (Information)",
+     5
+    ],
+    [
+     "Research programme (Information)",
+     3
+    ],
+    [
+     "Research funding (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ],
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Researchers",
+     3
+    ],
+    [
+     "Health sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.027
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s69",
+     "name": "Fiscal federalism and intergovernmental resource framework",
+     "mentions": 8,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s9",
+     "name": "Reform cooperative governance, regulation, and information systems",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s127",
+     "name": "Health sector governance, financing and accountability reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s132",
+     "name": "Transport administration digitalization and regulatory process reform",
+     "mentions": 3,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Information system or platform (Information)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s110",
+     "name": "Intergovernmental fiscal transfer and finance management reform",
+     "mentions": 2,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s146",
+     "name": "Equitable grants and regional balance support",
+     "mentions": 2,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Fund (Money)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     12
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Law or regulation",
+     3
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     3
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ],
+    [
+     "Tax or levy (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ],
+    [
+     "Authority",
+     5
+    ],
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     10
+    ],
+    [
+     "Cooperatives and social enterprises",
+     3
+    ],
+    [
+     "Health sector",
+     3
+    ],
+    [
+     "Transport sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 1.0,
+    "2024": 0.1,
+    "2025": 0.52,
+    "2026": 0.36
+   },
+   "share": 0.027
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s62",
+     "name": "Sustainable and climate-sensitive infrastructure development",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s19",
+     "name": "Watershed, Chure, wetland, and landslide risk management",
+     "mentions": 4,
+     "lever": "Mangroves, wetlands, forests and other nature-based protection",
+     "instrument": "Public works programme (Organisation)",
+     "target": "River basins and deltas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s147",
+     "name": "Climate-responsive inclusion in policies and community planning",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s72",
+     "name": "Climate-resilient and sustainable agriculture",
+     "mentions": 3,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "Training programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-071 Mangroves, wetlands, forests and other nature-based protection",
+     4
+    ],
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     19
+    ],
+    [
+     "Biodiversity Loss",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     8
+    ],
+    [
+     "Public works programme (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ],
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "River basins and deltas",
+     4
+    ],
+    [
+     "Local communities",
+     4
+    ],
+    [
+     "Agriculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.0,
+    "2025": 0.01
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s98",
+     "name": "SDG mainstreaming in planning, budgeting, and intergovernmental implementation",
+     "mentions": 6,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s131",
+     "name": "Integrated transport and digital connectivity planning",
+     "mentions": 4,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Integrated transport plan (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s65",
+     "name": "Local infrastructure development and investment",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s70",
+     "name": "National infrastructure investment and flagship project completion",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s136",
+     "name": "Climate-resilient and risk-informed infrastructure financing and planning",
+     "mentions": 2,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Fund (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s111",
+     "name": "Resilient physical and social infrastructure investment",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Public investment programme (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s120",
+     "name": "Social sector infrastructure, technology and investment mobilization",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Integrated transport plan (Information)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Fund (Money)",
+     2
+    ],
+    [
+     "Public investment programme (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.023
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s123",
+     "name": "Preventive and promotive community health services",
+     "mentions": 4,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Information campaign (Information)",
+     "target": "Local communities",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s126",
+     "name": "Disease control, nutrition and One Health public health programming",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Organisation programme (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s30",
+     "name": "Health emergency preparedness and resilient health infrastructure",
+     "mentions": 3,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s76",
+     "name": "Health workforce planning, scholarships, and financing reform",
+     "mentions": 3,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s124",
+     "name": "Provincial and specialized hospital infrastructure development",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s121",
+     "name": "Health and education service provider capacity strengthening",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Capacity-building programme (Organisation)",
+     "target": "Social sectors",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     5
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     4
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     8
+    ],
+    [
+     "Demographic Shifts",
+     4
+    ],
+    [
+     "Pandemics",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Information campaign (Information)",
+     4
+    ],
+    [
+     "Organisation programme (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Capacity-building programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     5
+    ],
+    [
+     "Local communities",
+     4
+    ],
+    [
+     "General population",
+     4
+    ],
+    [
+     "Health workers",
+     3
+    ],
+    [
+     "Social sectors",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.24,
+    "2024": 0.4,
+    "2025": 0.01,
+    "2026": 0.33
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s144",
+     "name": "Subnational economic policy and local economic development",
+     "mentions": 7,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Economic policy framework (Information)",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s148",
+     "name": "Provincial and local economic development and balanced territorial development",
+     "mentions": 7,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Research programme (Information)",
+     "target": "Provinces and districts",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s145",
+     "name": "Local enterprise, employment, tourism and agricultural commercialization",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Regions",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Economic policy framework (Information)",
+     7
+    ],
+    [
+     "Research programme (Information)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     14
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     7
+    ],
+    [
+     "Provinces and districts",
+     7
+    ],
+    [
+     "Regions",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 1.57,
+    "2025": 0.8,
+    "2026": 0.0
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s20",
+     "name": "Pollution control, waste management, and environmental compliance",
+     "mentions": 5,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s152",
+     "name": "Climate and environmental governance, evidence, and mainstreaming",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s101",
+     "name": "Urban environmental management and low-carbon transition",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Standards (Authority)",
+     "target": "Urban areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s122",
+     "name": "Environmental health integration and pollution-related public health protection",
+     "mentions": 2,
+     "lever": "Measures that cut people's exposure to polluted air and water",
+     "instrument": "Plan or strategy (Information)",
+     "target": "General population",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     5
+    ],
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     3
+    ],
+    [
+     "LV-086 Measures that cut people's exposure to polluted air and water",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     10
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     8
+    ],
+    [
+     "Information campaign (Information)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Information",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     3
+    ],
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.02
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s58",
+     "name": "Digital government and cyber systems modernization",
+     "mentions": 9,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s60",
+     "name": "Digital connectivity and e-government infrastructure",
+     "mentions": 5,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Facility or network built",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s85",
+     "name": "Digitalize public service delivery and administrative services",
+     "mentions": 1,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     15
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     9
+    ],
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     9
+    ],
+    [
+     "General population",
+     5
+    ],
+    [
+     "Service users",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s35",
+     "name": "Private sector competitiveness and industrial investment promotion",
+     "mentions": 11,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Investment promotion (Information)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s88",
+     "name": "Investment climate and public-private partnership promotion",
+     "mentions": 2,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s108",
+     "name": "Investment approval automation and control of illegal financial transactions",
+     "mentions": 1,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Information system or platform",
+     "target": "Investors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Investment promotion (Information)",
+     11
+    ],
+    [
+     "Public-private partnership",
+     2
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     11
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     11
+    ],
+    [
+     "Investors",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2025": 0.74
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s67",
+     "name": "Women's empowerment and gender-responsive governance",
+     "mentions": 7,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s142",
+     "name": "Dalit and marginalized community empowerment and livelihoods",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Empowerment programme (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-011 Quotas, reserved seats and leadership programmes",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Empowerment programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     7
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s117",
+     "name": "Formalization and regulation of informal work and labour standards",
+     "mentions": 5,
+     "lever": "Lower taxes, simpler registration and visible benefits for formal work",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Informal workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s77",
+     "name": "Women's economic empowerment, livelihoods, and access to finance",
+     "mentions": 4,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Information campaign (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s109",
+     "name": "Formalization of informal economic activity",
+     "mentions": 4,
+     "lever": "Lower taxes, simpler registration and visible benefits for formal work",
+     "instrument": "Business registration reform (Authority)",
+     "target": "Informal workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-004 Lower taxes, simpler registration and visible benefits for formal work",
+     9
+    ],
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Information campaign (Information)",
+     4
+    ],
+    [
+     "Business registration reform (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     9
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Informal workers",
+     9
+    ],
+    [
+     "Women and girls",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2024": 0.1
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s92",
+     "name": "Safe foreign employment and bilateral labour diplomacy",
+     "mentions": 7,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Trade agreement (Authority)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s118",
+     "name": "Migration data, returnee reintegration, and remittance investment mobilization",
+     "mentions": 6,
+     "lever": "Skilled emigration, return and retention",
+     "instrument": "Reintegration programme (Organisation)",
+     "target": "Returning migrants",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     7
+    ],
+    [
+     "LV-162 Skilled emigration, return and retention",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Trade agreement (Authority)",
+     7
+    ],
+    [
+     "Reintegration programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     7
+    ],
+    [
+     "Returning migrants",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s18",
+     "name": "Sustainable forest management and forest-based enterprise development",
+     "mentions": 10,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Forest management standards (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Biodiversity Loss",
+     10
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Forest management standards (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 0.65
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s41",
+     "name": "Disability rights, inclusion, and accessible public services",
+     "mentions": 5,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Cash transfer (Money)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s91",
+     "name": "Inclusive education for persons with disabilities",
+     "mentions": 5,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Standards (Authority)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     5
+    ],
+    [
+     "Standards (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     5
+    ],
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s23",
+     "name": "Trade facilitation, export promotion, and trade diplomacy",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s103",
+     "name": "Trade regulation, logistics, and domestic market infrastructure",
+     "mentions": 2,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     7
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     7
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s97",
+     "name": "Anti-corruption enforcement, integrity systems, and asset recovery",
+     "mentions": 9,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s17",
+     "name": "Sustainable forest management and biodiversity conservation",
+     "mentions": 6,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Species conservation programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s99",
+     "name": "Water source protection, watershed conservation, and reuse",
+     "mentions": 2,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     6
+    ],
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     8
+    ],
+    [
+     "Biodiversity Loss",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Species conservation programme (Organisation)",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s63",
+     "name": "Justice system reform, judicial modernization, and rule of law strengthening",
+     "mentions": 6,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s79",
+     "name": "Access to justice and free legal aid for excluded groups",
+     "mentions": 2,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s50",
+     "name": "Youth civic participation, volunteering, and governance engagement",
+     "mentions": 4,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Public participation programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s83",
+     "name": "NGO and partnership mobilization for development delivery",
+     "mentions": 3,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public participation programme (Organisation)",
+     4
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     4
+    ],
+    [
+     "Civil society organisations",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s24",
+     "name": "Trade shock mitigation and external sector resilience",
+     "mentions": 3,
+     "lever": "Reducing concentration and dependence in trade and supply",
+     "instrument": "Public investment programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s81",
+     "name": "Hydrometeorological services, forecasting, and climate information systems",
+     "mentions": 3,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-173 Reducing concentration and dependence in trade and supply",
+     3
+    ],
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Public investment programme (Organisation)",
+     3
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s25",
+     "name": "Tourism infrastructure, destination diversification, and promotion",
+     "mentions": 5,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s26",
+     "name": "Sustainable and climate-resilient tourism management",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Promotion campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ],
+    [
+     "Promotion campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s74",
+     "name": "Public debt management and capital market enabling reforms",
+     "mentions": 6,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s155",
+     "name": "Employment, entrepreneurship, and productivity growth",
+     "mentions": 5,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s106",
+     "name": "Informal economy formalization and illicit market control",
+     "mentions": 1,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Business registration reform (Authority)",
+     "target": "Informal economy",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     5
+    ],
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     5
+    ],
+    [
+     "Business registration reform (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Informal economy",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.01,
+    "2024": 0.0
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s59",
+     "name": "Cybersecurity and secure digital infrastructure",
+     "mentions": 5,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s4",
+     "name": "Demographic management, migration planning, and population data systems",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s32",
+     "name": "Adolescent sexual and reproductive health and life skills services",
+     "mentions": 2,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Public health service delivery (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     2
+    ],
+    [
+     "Public health service delivery (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s12",
+     "name": "Financial inclusion, insurance, and capital market development",
+     "mentions": 4,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Insurance",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Insurance",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 0.01
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s42",
+     "name": "Child protection, rescue and child justice services",
+     "mentions": 4,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Zero-tolerance policy (Authority)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Zero-tolerance policy (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.31
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s51",
+     "name": "Power generation, transmission, and distribution expansion",
+     "mentions": 2,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s94",
+     "name": "Transport system governance and service modernization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.04,
+    "2026": 0.07
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s66",
+     "name": "Cooperative sector development",
+     "mentions": 2,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s116",
+     "name": "Producer market assurance and farm-gate marketing systems",
+     "mentions": 2,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Market assurance programme (Organisation)",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     2
+    ],
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Market assurance programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Cooperatives and social enterprises",
+     2
+    ],
+    [
+     "Producers and suppliers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s87",
+     "name": "Public enterprise restructuring and governance reform",
+     "mentions": 2,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s105",
+     "name": "Cooperative sector governance and productive mobilization",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     2
+    ],
+    [
+     "Cooperatives and social enterprises",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s21",
+     "name": "Basic drinking water and sanitation access expansion",
+     "mentions": 2,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nepal_ndp_2025-2029#s22",
+     "name": "Urban water supply and sanitation expansion",
+     "mentions": 1,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2023": 0.79,
+    "2024": 1.3,
+    "2025": 1.17,
+    "2026": 0.01
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s43",
+     "name": "Food security, food rights, and nutrition support systems",
+     "mentions": 3,
+     "lever": "Food access and food price measures",
+     "instrument": "Distribution system (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-028 Food access and food price measures",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Distribution system (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2023": 0.01,
+    "2025": 0.01,
+    "2026": 0.0
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s78",
+     "name": "Election administration modernization and electoral integrity",
+     "mentions": 3,
+     "lever": "Electoral competition and integrity",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation",
+      "Growing Populism"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-210 Electoral competition and integrity",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     3
+    ],
+    [
+     "Increased Polarisation",
+     3
+    ],
+    [
+     "Growing Populism",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s100",
+     "name": "Integrated water resources governance, research, and multi-purpose development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2025": 0.37
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "nepal_ndp_2025-2029#s7",
+     "name": "Civil society engagement and citizen feedback for development governance",
+     "mentions": 1,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Community mobilisation programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Community mobilisation programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 32,
+   "mentions": 185,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     4
+    ],
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Health security",
+     3
+    ],
+    [
+     "Lagging regions and place-based development",
+     3
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 3,
+   "mentions": 29,
+   "families": [
+    [
+     "Economic security",
+     2
+    ],
+    [
+     "Health security",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 8,
+   "mentions": 62,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 13,
+   "mentions": 83,
+   "families": [
+    [
+     "Smallholder productivity",
+     3
+    ],
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Urban systems",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 8,
+   "mentions": 58,
+   "families": [
+    [
+     "Smallholder productivity",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 40,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 7,
+   "mentions": 94,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ],
+    [
+     "Personal security",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 8,
+   "mentions": 65,
+   "families": [
+    [
+     "Skills for work",
+     2
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Statistics and data sharing",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 12,
+   "families": [
+    [
+     "Electoral accountability",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 1,
+   "mentions": 3,
+   "families": [
+    [
+     "Electoral accountability",
+     1
+    ]
+   ]
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 3,
+   "families": [
+    [
+     "Electoral accountability",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Hydropower potential and power trade",
+    "evidence": [
+     "Hydropower generation and power trade development [nepal_ndp_2025-2029#s52]"
+    ]
+   },
+   {
+    "advantage": "Agricultural base with irrigable land and rural production systems",
+    "evidence": [
+     "Agricultural transformation for food security and commercialization [nepal_ndp_2025-2029#s14]",
+     "Irrigation expansion, restoration and year-round water supply for agriculture [nepal_ndp_2025-2029#s15]"
+    ]
+   },
+   {
+    "advantage": "Federal and local government system that can implement and localize policy",
+    "evidence": [
+     "Governance structure mobilization and federalism implementation [nepal_ndp_2025-2029#s2]",
+     "Fiscal federalism and subnational public financial management reform [nepal_ndp_2025-2029#s143]"
+    ]
+   },
+   {
+    "advantage": "Young workers whose skills can be certified and upgraded",
+    "evidence": [
+     "National qualifications, accreditation, and skills recognition system [nepal_ndp_2025-2029#s90]",
+     "Employment promotion, labour market services, and worker protection [nepal_ndp_2025-2029#s64]"
+    ]
+   },
+   {
+    "advantage": "Emerging science, technology and higher education base",
+    "evidence": [
+     "Science, technology, and human resource development [nepal_ndp_2025-2029#s33]",
+     "Higher education governance, quality assurance, and institutional reform [nepal_ndp_2025-2029#s47]"
+    ]
+   },
+   {
+    "advantage": "Indigenous products, local resources and traditional skills",
+    "evidence": [
+     "Indigenous product and technology innovation promotion [nepal_ndp_2025-2029#s130]",
+     "Infrastructure technology innovation using local resources and traditional skills [nepal_ndp_2025-2029#s135]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate finance, clean energy and resilient local implementation to modernize infrastructure, energy use and community planning.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s16",
+     "nepal_ndp_2025-2029#s53",
+     "nepal_ndp_2025-2029#s62",
+     "nepal_ndp_2025-2029#s147"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Turn biodiversity protection into a base for innovation, watershed management and climate-resilient agriculture.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s16",
+     "nepal_ndp_2025-2029#s19",
+     "nepal_ndp_2025-2029#s33",
+     "nepal_ndp_2025-2029#s72"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Expand clean and alternative energy, hydropower and domestic production to ease energy pressure and support growth.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s52",
+     "nepal_ndp_2025-2029#s53",
+     "nepal_ndp_2025-2029#s28",
+     "nepal_ndp_2025-2029#s15"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use export upgrading, ICT services, hydropower trade and LDC graduation planning to reposition Nepal externally.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s36",
+     "nepal_ndp_2025-2029#s156",
+     "nepal_ndp_2025-2029#s52",
+     "nepal_ndp_2025-2029#s153"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital systems, ICT services, research and skills certification to raise state capability and new service exports.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s86",
+     "nepal_ndp_2025-2029#s33",
+     "nepal_ndp_2025-2029#s37",
+     "nepal_ndp_2025-2029#s90",
+     "nepal_ndp_2025-2029#s156"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Convert labour-force pressure into productivity through skills recognition, employment services and economic transformation.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s90",
+     "nepal_ndp_2025-2029#s64",
+     "nepal_ndp_2025-2029#s46",
+     "nepal_ndp_2025-2029#s104"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Tighten public money systems",
+    "objective": "Governance",
+    "sentence": "Facing climate and technology pressures, and building on Nepal's federal system, Nepal works through stronger budgeting and fiscal federalism to Governance, using planning and monitoring platforms, procurement reform, regulations and aid-budget integration for local governments and development partners.",
+    "risks": [
+     "Technological Change",
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "Federal and local government system that can implement and localize policy",
+    "families": [
+     "F-52",
+     "F-50",
+     "F-48"
+    ],
+    "levers": [
+     "LV-205",
+     "LV-202",
+     "LV-204",
+     "LV-207",
+     "LV-206",
+     "LV-194",
+     "LV-190"
+    ],
+    "instruments": [
+     "planning and monitoring platforms [Information system or platform]",
+     "monitoring frameworks [Information]",
+     "procurement reform [Authority]",
+     "laws and regulations [Authority]",
+     "governance reform programmes [Organisation]",
+     "intergovernmental coordination mechanisms [Organisation]"
+    ],
+    "targets": [
+     "Local and subnational governments",
+     "Development partners and diplomatic missions",
+     "Priority and productive sectors"
+    ],
+    "gap": "This heavy governance priority is framed against climate and technology risks, but no direct budget is shown for F-52.",
+    "card": "Nepal bets on tighter budgeting and fiscal federalism to make delivery work across the state.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s86",
+     "nepal_ndp_2025-2029#s6",
+     "nepal_ndp_2025-2029#s143",
+     "nepal_ndp_2025-2029#s3",
+     "nepal_ndp_2025-2029#s13"
+    ],
+    "mentions": 116,
+    "share": 0.151
+   },
+   {
+    "title": "Protect vulnerable households",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate shocks, pandemics and poverty, Nepal works through social protection and health insurance to Wellbeing, using social protection reform, cash transfers and insurance expansion for vulnerable and marginalised groups, poor households and the general population.",
+    "risks": [
+     "Climate Change",
+     "Pandemics",
+     "Demographic Shifts"
+    ],
+    "pressures": "poverty",
+    "advantage": "",
+    "families": [
+     "F-06"
+    ],
+    "levers": [
+     "LV-023"
+    ],
+    "instruments": [
+     "social protection reform [Organisation]",
+     "cash transfers [Money]",
+     "health insurance"
+    ],
+    "targets": [
+     "Vulnerable and marginalised groups",
+     "Poor households",
+     "General population"
+    ],
+    "gap": "The family has a budget, but it falls sharply after 2023 despite the plan giving high weight to climate and pandemic protection.",
+    "card": "Nepal bets on social protection and health insurance to shield poor and vulnerable people from shocks.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s38",
+     "nepal_ndp_2025-2029#s84",
+     "nepal_ndp_2025-2029#s39",
+     "nepal_ndp_2025-2029#s27",
+     "nepal_ndp_2025-2029#s29"
+    ],
+    "mentions": 46,
+    "share": 0.06
+   },
+   {
+    "title": "Upgrade industry and exports",
+    "objective": "Growth",
+    "sentence": "Facing resource pressures, pollution and shifts in globalisation, and building on hydropower and an emerging digital base, Nepal works through industrial upgrading and export diversification to Growth, using export promotion, modernization programmes, regulations, PPPs and ICT service development for manufacturing, pharmaceuticals and digital firms.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Hydropower potential and power trade",
+    "families": [
+     "F-22"
+    ],
+    "levers": [
+     "LV-111",
+     "LV-112",
+     "LV-113"
+    ],
+    "instruments": [
+     "public-private partnerships [Organisation]",
+     "export promotion programmes [Organisation]",
+     "laws and regulations",
+     "facility modernization programmes [Organisation]",
+     "economic development strategies [Information]"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Pharmaceutical sector",
+     "Digital and ICT sector"
+    ],
+    "gap": "This growth priority has effectively no budget shown, with F-22 listing 0.0 in 2026.",
+    "card": "Nepal bets on industrial upgrading, exports and ICT services to raise growth and reduce import dependence.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s34",
+     "nepal_ndp_2025-2029#s36",
+     "nepal_ndp_2025-2029#s28",
+     "nepal_ndp_2025-2029#s156"
+    ],
+    "mentions": 36,
+    "share": 0.047
+   },
+   {
+    "title": "Build roads and digital links",
+    "objective": "Growth",
+    "sentence": "Facing geographic fragmentation and pollution pressures, Nepal works through transport and digital connectivity to Growth, using road building and maintenance, telecom expansion and integrated infrastructure for road and transport sectors.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Climate Change",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "geographic fragmentation",
+    "advantage": "",
+    "families": [
+     "F-25",
+     "F-28"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127",
+     "LV-138",
+     "LV-136"
+    ],
+    "instruments": [
+     "facilities and networks built [Facility or network built]",
+     "laws and regulations [Authority]",
+     "information systems and platforms",
+     "public investment programmes [Money]"
+    ],
+    "targets": [
+     "Road sector",
+     "Transport sector",
+     "Urban areas",
+     "Cities"
+    ],
+    "gap": "Budgets are shown, but urban systems receive very small allocations relative to the weight placed on planned urban development and transport modernization.",
+    "card": "Nepal bets on roads, telecoms and planned urban systems to connect places and support growth.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s54",
+     "nepal_ndp_2025-2029#s57",
+     "nepal_ndp_2025-2029#s61",
+     "nepal_ndp_2025-2029#s93"
+    ],
+    "mentions": 51,
+    "share": 0.066
+   },
+   {
+    "title": "Raise farm productivity safely",
+    "objective": "Growth",
+    "sentence": "Facing climate change, pollution and energy pressures, and building on Nepal's agricultural base, Nepal works through irrigation and agricultural transformation to Growth, using irrigation works, production programmes, land zoning and support infrastructure for the agriculture sector and remote areas.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Agricultural base with irrigable land and rural production systems",
+    "families": [
+     "F-32",
+     "F-14"
+    ],
+    "levers": [
+     "LV-151",
+     "LV-N06",
+     "LV-149",
+     "LV-071",
+     "LV-072"
+    ],
+    "instruments": [
+     "irrigation facilities [Organisation]",
+     "facilities and networks built [Organisation]",
+     "land classification systems [Information]",
+     "public works programmes [Organisation]",
+     "production programmes [Organisation]",
+     "plans and strategies [Information]",
+     "training programmes [Organisation]"
+    ],
+    "targets": [
+     "Agriculture sector",
+     "Remote areas",
+     "Local communities"
+    ],
+    "gap": "Climate adaptation is prominent, but much of the climate response here relies on plans and public works, with very limited budget shown for F-14.",
+    "card": "Nepal bets on irrigation and farm transformation to secure food, livelihoods and rural growth under climate stress.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s14",
+     "nepal_ndp_2025-2029#s15",
+     "nepal_ndp_2025-2029#s62",
+     "nepal_ndp_2025-2029#s72"
+    ],
+    "mentions": 44,
+    "share": 0.057
+   },
+   {
+    "title": "Certify skills for jobs",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic change, technological change and shifts in globalisation, and building on a young workforce, Nepal works through qualifications, skills recognition and labour-market services to Wellbeing, using standards, training and employment services for workers.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Young workers whose skills can be certified and upgraded",
+    "families": [
+     "F-12",
+     "F-34"
+    ],
+    "levers": [
+     "LV-061",
+     "LV-059",
+     "LV-157"
+    ],
+    "instruments": [
+     "standards [Authority]",
+     "training programmes [Organisation]"
+    ],
+    "targets": [
+     "Workers"
+    ],
+    "gap": "Skills and jobs are prominent, but the jobs family shows 0.0 budget in 2025 and the skills family shows no budget.",
+    "card": "Nepal bets on skills recognition and labour-market services to turn workforce pressure into jobs.",
+    "evidence": [
+     "nepal_ndp_2025-2029#s90",
+     "nepal_ndp_2025-2029#s46",
+     "nepal_ndp_2025-2029#s64"
+    ],
+    "mentions": 48,
+    "share": 0.063
+   }
+  ],
+  "summary": "Nepal's plan bets on stronger state capability, especially budgeting, coordination and federal implementation, while protecting vulnerable households from climate and health shocks. For growth, it leans on connectivity, farm productivity, industrial upgrading, skills and energy-related opportunities, but several of these priorities have thin or missing budgets in the plan data.",
+  "to_check": [
+   "What specific domestic pressures does the plan name behind public financial management reform beyond the listed megatrends?",
+   "Does the plan identify hydropower, tourism or remittances as explicit national strengths or opportunities in a narrative section not included here?",
+   "What financing source is expected to fund industrial upgrading and export promotion given the 0.0 budget shown for F-22 in 2026?",
+   "Are there named programmes or institutions for implementing the national qualifications and skills recognition system?",
+   "Does the plan set any quantitative targets for poverty reduction, employment creation, export growth or electricity trade that are not shown here?",
+   "How does the plan address Democratic Backsliding, Growing Populism and Increased Polarisation beyond the few strategies counted under those megatrends?"
+  ]
+ }
+}

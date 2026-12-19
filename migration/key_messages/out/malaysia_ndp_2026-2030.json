@@ -1,0 +1,5907 @@
+{
+ "plan": "malaysia_ndp_2026-2030",
+ "country": "Malaysia",
+ "slug": "malaysia",
+ "title": "Thirteenth Malaysia Plan",
+ "region": "South-East Asia",
+ "period": "2026-2030",
+ "doc_type": "ndp",
+ "strategies": 202,
+ "mentions": 649,
+ "on_a_lever": 143,
+ "objectives": {
+  "Governance": 40,
+  "Not placed": 24,
+  "Growth": 62,
+  "Wellbeing": 76
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 50,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s33",
+     "name": "Third Sector Capacity, Financing and Market Access Development",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Support programme (Organisation)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s188",
+     "name": "Defence capability modernisation and force readiness",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Capability development programme (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s69",
+     "name": "Youth skills, leadership and employability development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s104",
+     "name": "AI-enabled national security, border control and cybersecurity",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Technology-enabled security system (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s135",
+     "name": "Blue economy development and marine industry modernisation",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s191",
+     "name": "Defence industry ecosystem development and international defence cooperation",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Industry development programme (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s42",
+     "name": "Welfare and living conditions for security personnel",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Social support programme (Organisation)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s83",
+     "name": "Border management and illegal immigration control",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s117",
+     "name": "Legislative modernisation and public finance governance reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s133",
+     "name": "Retail modernisation, consumer protection and franchise reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s172",
+     "name": "Federal land management and acquisition for public development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Register (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s202",
+     "name": "Governance integrity and institutional reform",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s8",
+     "name": "Judicial digitalisation and remote court reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Courts and justice sector",
+     "risks": [
+      "Pandemics",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s57",
+     "name": "High-performance athlete development and support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Leadership programme (Organisation)",
+     "target": "Athletes and coaches",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s58",
+     "name": "Sports industry and sports tourism development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ],
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Support programme (Organisation)",
+     9
+    ],
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Training programme (Organisation)",
+     5
+    ],
+    [
+     "Capability development programme (Organisation)",
+     5
+    ],
+    [
+     "Technology-enabled security system (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     34
+    ],
+    [
+     "Information",
+     13
+    ],
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Armed forces and security sector",
+     10
+    ],
+    [
+     "Civil society organisations",
+     9
+    ],
+    [
+     "Youth",
+     4
+    ],
+    [
+     "Athletes and coaches",
+     2
+    ],
+    [
+     "Trade and commerce sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.077
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 42,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s3",
+     "name": "Public service delivery and administrative modernisation",
+     "mentions": 19,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s1",
+     "name": "Public service reform, integrity and digital government",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s147",
+     "name": "Education Governance and Institutional Realignment",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s4",
+     "name": "Public service talent management and leadership development",
+     "mentions": 2,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Talent management programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s12",
+     "name": "Regulatory review, simplification and productivity governance",
+     "mentions": 2,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s169",
+     "name": "Public sector remuneration and retirement reform",
+     "mentions": 2,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     21
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     35
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ],
+    [
+     "Talent management programme (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     35
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Service users",
+     19
+    ],
+    [
+     "Education sector",
+     3
+    ],
+    [
+     "Civil servants",
+     2
+    ],
+    [
+     "Public sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 10347117.1,
+    "2023": 16990483.1,
+    "2024": 4453552.8,
+    "2025": 20064674.0,
+    "2026": 18744104.2
+   },
+   "share": 0.065
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s119",
+     "name": "Research, development, commercialisation and innovation ecosystem strengthening",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s118",
+     "name": "Advanced technology, AI and digital transformation for the economy",
+     "mentions": 10,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Research funding (Information)",
+     "target": "Whole economy",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s17",
+     "name": "MSME innovation and commercialisation ecosystem",
+     "mentions": 4,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s14",
+     "name": "Technology commercialisation and innovation testing ecosystem",
+     "mentions": 3,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s13",
+     "name": "Construction digitalisation, quality and sustainable building practices",
+     "mentions": 2,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Construction sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s65",
+     "name": "Smart Farming Framework, Technology Adoption and Demonstration",
+     "mentions": 2,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Demonstration programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s106",
+     "name": "AI ecosystem partnerships and innovation commercialisation",
+     "mentions": 2,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s22",
+     "name": "MSME digital adoption and financing support",
+     "mentions": 1,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Information campaign (Information)",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s145",
+     "name": "AI-Driven Innovation and Future-Ready Talent Development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Skilled workers and professionals",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     15
+    ],
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     18
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     15
+    ],
+    [
+     "Research funding (Information)",
+     10
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     4
+    ],
+    [
+     "Tax incentive (Money)",
+     3
+    ],
+    [
+     "Demonstration programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     26
+    ],
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Whole economy",
+     10
+    ],
+    [
+     "MSMEs",
+     5
+    ],
+    [
+     "Construction sector",
+     2
+    ],
+    [
+     "Agriculture sector",
+     2
+    ],
+    [
+     "Skilled workers and professionals",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1080797.4,
+    "2023": 1275670.7,
+    "2024": 1472438.4,
+    "2025": 2214606.7,
+    "2026": 1664532.4
+   },
+   "share": 0.059
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s24",
+     "name": "Economic diversification into new growth sectors",
+     "mentions": 8,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s23",
+     "name": "Export promotion, investment facilitation and market diversification",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s99",
+     "name": "Industrial transformation and semiconductor development",
+     "mentions": 6,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Innovation programme (Organisation)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s15",
+     "name": "Mining and mineral industry transformation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s16",
+     "name": "Integrated Halal Industry Development and Master Planning",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s123",
+     "name": "Semiconductor industry upgrading and strategic collaboration",
+     "mentions": 2,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Advanced manufacturing and electronics",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s127",
+     "name": "Air mobility innovation and aviation ecosystem development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Industry development programme (Organisation)",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     14
+    ],
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Research funding (Information)",
+     8
+    ],
+    [
+     "Innovation programme (Organisation)",
+     6
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     17
+    ],
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     6
+    ],
+    [
+     "Mining and extractives sector",
+     4
+    ],
+    [
+     "Food and agro-processing sector",
+     4
+    ],
+    [
+     "Advanced manufacturing and electronics",
+     2
+    ],
+    [
+     "Aviation sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 196782.1,
+    "2023": 436789.8,
+    "2024": 1745386.3,
+    "2025": 102035.1,
+    "2026": 1966245.8
+   },
+   "share": 0.051
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s47",
+     "name": "Affordable housing expansion",
+     "mentions": 11,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Housing assistance programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s92",
+     "name": "Housing governance, quality regulation and market delivery reform",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s38",
+     "name": "Rural infrastructure, amenities and service delivery improvement",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s187",
+     "name": "Housing quality and green building standards",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s68",
+     "name": "Rural electrification and basic utilities expansion",
+     "mentions": 1,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s153",
+     "name": "Housing and Basic Services for Poor and Rural Households",
+     "mentions": 1,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Housing assistance programme (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     14
+    ],
+    [
+     "LV-038 Household electrification and affordable connections",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     16
+    ],
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Housing assistance programme (Organisation)",
+     12
+    ],
+    [
+     "Law or regulation",
+     8
+    ],
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Standards",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     18
+    ],
+    [
+     "unclassed",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     6
+    ],
+    [
+     "Poor households",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 3754140.8,
+    "2023": 103613.8,
+    "2024": 218712.2,
+    "2025": 4083185.3,
+    "2026": 4167899.2
+   },
+   "share": 0.043
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s27",
+     "name": "Hardcore poverty eradication and income upliftment",
+     "mentions": 8,
+     "lever": "Graduation programmes",
+     "instrument": "Cash transfer (Money)",
+     "target": "Extremely poor households",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s45",
+     "name": "Health financing and governance reform",
+     "mentions": 8,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "User fee (Money)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s98",
+     "name": "Inclusive growth and social mobility support",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s34",
+     "name": "Retirement Income and Worker Social Protection Reform",
+     "mentions": 3,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Workers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s35",
+     "name": "Multidimensional Poverty Targeting and Eligibility Reform",
+     "mentions": 2,
+     "lever": "Targeting systems, poverty registries and eligibility rules",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-026 Graduation programmes",
+     8
+    ],
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     8
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     3
+    ],
+    [
+     "LV-024 Targeting systems, poverty registries and eligibility rules",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     8
+    ],
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     8
+    ],
+    [
+     "User fee (Money)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     16
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Extremely poor households",
+     8
+    ],
+    [
+     "Health sector",
+     8
+    ],
+    [
+     "Workers",
+     3
+    ],
+    [
+     "Poor households",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 28539993.8,
+    "2023": 73571323.5,
+    "2024": 69216300.8,
+    "2025": 42247644.9,
+    "2026": 72405906.3
+   },
+   "share": 0.04
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s121",
+     "name": "National energy transition and renewable energy deployment",
+     "mentions": 6,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Implementation programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s134",
+     "name": "National emissions reduction, carbon market and carbon capture development",
+     "mentions": 5,
+     "lever": "Price emissions through carbon taxes or emissions trading",
+     "instrument": "Carbon pricing or market (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s194",
+     "name": "Climate policy, adaptation planning and carbon market development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s61",
+     "name": "Environmental sustainability and climate action mainstreaming",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s96",
+     "name": "Renewable energy generation and energy efficiency expansion",
+     "mentions": 2,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s86",
+     "name": "Aviation decarbonisation and sustainable aviation fuel readiness",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Research funding (Information)",
+     "target": "Aviation sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s108",
+     "name": "National energy transition and green economy transformation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s126",
+     "name": "Nuclear energy programme development and governance",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s162",
+     "name": "Low-Carbon and Biodiversity Initiatives in Planned Settlements",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Pilot projects (Organisation)",
+     "target": "Informal settlements",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     10
+    ],
+    [
+     "LV-064 Price emissions through carbon taxes or emissions trading",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     23
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ],
+    [
+     "Biodiversity Loss",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Implementation programme (Organisation)",
+     6
+    ],
+    [
+     "Carbon pricing or market (Authority)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "Authority",
+     10
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Aviation sector",
+     1
+    ],
+    [
+     "Informal settlements",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 10081.5,
+    "2024": 7146.7,
+    "2025": 6737.7,
+    "2026": 4000.0
+   },
+   "share": 0.037
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s64",
+     "name": "Agriculture modernisation and food security",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     22
+    ],
+    [
+     "Climate Change",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     22
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     22
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     22
+    ]
+   ],
+   "budget_bn": {
+    "2022": 2203973.2,
+    "2023": 453595.0,
+    "2024": 510069.4,
+    "2025": 3696539.0,
+    "2026": 4066174.1
+   },
+   "share": 0.034
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s52",
+     "name": "Future talent and labour market alignment",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s48",
+     "name": "TVET governance, quality assurance and industry alignment",
+     "mentions": 3,
+     "lever": "Qualification frameworks, skills certification, occupational standards",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s53",
+     "name": "Lifelong Learning for an Ageing Society",
+     "mentions": 3,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s101",
+     "name": "AI-enabled talent analytics and digital skills development",
+     "mentions": 3,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "Skilled workers and professionals",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s146",
+     "name": "Education and TVET Reform for Social Mobility",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Education reform (Authority)",
+     "target": "TVET learners and apprentices",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s163",
+     "name": "Rural Digital Ecosystem and Entrepreneur Digital Skills",
+     "mentions": 2,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Digital skills programme (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     5
+    ],
+    [
+     "LV-061 Qualification frameworks, skills certification, occupational standards",
+     3
+    ],
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     13
+    ],
+    [
+     "Standards (Authority)",
+     3
+    ],
+    [
+     "Education reform (Authority)",
+     3
+    ],
+    [
+     "Digital skills programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     3
+    ],
+    [
+     "Skilled workers and professionals",
+     3
+    ],
+    [
+     "TVET learners and apprentices",
+     3
+    ],
+    [
+     "Rural areas",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 3288792.7,
+    "2023": 1632406.5,
+    "2024": 1886523.3,
+    "2025": 3086756.1,
+    "2026": 1682363.5
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s32",
+     "name": "Older persons care, health access and active ageing support",
+     "mentions": 8,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Care programme (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s178",
+     "name": "Long-term care policy, legislation and governance reform",
+     "mentions": 3,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Law or regulation",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s180",
+     "name": "Home, community and mobile care services expansion",
+     "mentions": 3,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Care service programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s179",
+     "name": "Long-term care workforce development and caregiver professionalisation",
+     "mentions": 2,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Training programme (Organisation)",
+     "target": "Domestic and care workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s181",
+     "name": "Care economy industry development and innovation for ageing solutions",
+     "mentions": 2,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Service development programme (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s182",
+     "name": "Labour market and flexible work reform for an ageing workforce",
+     "mentions": 2,
+     "lever": "Retirement age, incentives and support for older workers",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Older workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     18
+    ],
+    [
+     "LV-099 Retirement age, incentives and support for older workers",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     20
+    ]
+   ],
+   "instruments": [
+    [
+     "Care programme (Organisation)",
+     8
+    ],
+    [
+     "Law or regulation",
+     3
+    ],
+    [
+     "Care service programme (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Service development programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     15
+    ],
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     13
+    ],
+    [
+     "Domestic and care workers",
+     2
+    ],
+    [
+     "Older workers",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 87769.6,
+    "2024": 98565.0,
+    "2025": 125128.0
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s44",
+     "name": "Healthcare facilities, workforce and service capacity expansion",
+     "mentions": 4,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s56",
+     "name": "Sports participation and active living promotion",
+     "mentions": 3,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Training programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s185",
+     "name": "Public health prevention, health literacy and health security",
+     "mentions": 3,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Tax or levy (Authority)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s54",
+     "name": "Digital health systems and data integration",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s152",
+     "name": "Life-Cycle Health Support for Poor and Vulnerable Households",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public healthcare services (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s186",
+     "name": "Health legislation modernisation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s43",
+     "name": "Drug prevention, treatment and enforcement reform",
+     "mentions": 1,
+     "lever": "Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     "instrument": "",
+     "target": "People who use drugs",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s46",
+     "name": "Health workforce, research and innovation strengthening",
+     "mentions": 1,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Workforce mapping system (Information)",
+     "target": "Health workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s160",
+     "name": "Road Safety Infrastructure and Speed Enforcement",
+     "mentions": 1,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s170",
+     "name": "Civil servant wellbeing and mental health support",
+     "mentions": 1,
+     "lever": "Mental health services, counselling, suicide prevention",
+     "instrument": "Counselling services (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     6
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     6
+    ],
+    [
+     "LV-049 Taxes, limits, treatment and control of tobacco, alcohol and drugs",
+     1
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     1
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     1
+    ],
+    [
+     "LV-051 Mental health services, counselling, suicide prevention",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     7
+    ],
+    [
+     "Demographic Shifts",
+     5
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     5
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ],
+    [
+     "Tax or levy (Authority)",
+     3
+    ],
+    [
+     "Information system or platform",
+     2
+    ],
+    [
+     "Public healthcare services (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health facilities and providers",
+     4
+    ],
+    [
+     "Health sector",
+     4
+    ],
+    [
+     "Local communities",
+     3
+    ],
+    [
+     "General population",
+     3
+    ],
+    [
+     "Poor households",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 73347412.3,
+    "2023": 62822839.7,
+    "2024": 64878772.8,
+    "2025": 85760607.1,
+    "2026": 72826363.2
+   },
+   "share": 0.031
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s72",
+     "name": "Public transport integration and modal shift",
+     "mentions": 10,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Transport sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s78",
+     "name": "Urban planning, smart city systems and urban data governance",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s79",
+     "name": "Kampong Bharu urban redevelopment",
+     "mentions": 2,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s82",
+     "name": "Urban public transport system improvement and capacity expansion",
+     "mentions": 2,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s80",
+     "name": "Green city planning and sustainable urban governance",
+     "mentions": 1,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Urban areas",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s164",
+     "name": "Transit-Oriented Development and Active Mobility",
+     "mentions": 1,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s165",
+     "name": "Urban Growth Management and Revitalisation",
+     "mentions": 1,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     12
+    ],
+    [
+     "LV-138 Urban planning and serviced expansion",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Demographic Shifts",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     11
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built",
+     2
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "Information",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     10
+    ],
+    [
+     "Urban areas",
+     7
+    ],
+    [
+     "Cities",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1881085.4,
+    "2023": 4928088.3,
+    "2024": 5451345.0,
+    "2025": 1639482.9,
+    "2026": 1820330.6
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s10",
+     "name": "Development project monitoring and implementation management",
+     "mentions": 4,
+     "lever": "Public investment management",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s81",
+     "name": "Public-private partnership governance and user-pay infrastructure delivery",
+     "mentions": 4,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s9",
+     "name": "Public procurement reform and digital procurement systems",
+     "mentions": 3,
+     "lever": "Procurement reform and transparency",
+     "instrument": "Information system or platform",
+     "target": "Public procurement and spending",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s11",
+     "name": "Fiscal consolidation, subsidy rationalisation and revenue reform",
+     "mentions": 3,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Subsidy",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s107",
+     "name": "Public investment programming and development financing",
+     "mentions": 2,
+     "lever": "Public investment management",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s95",
+     "name": "Tax administration and compliance enforcement strengthening",
+     "mentions": 1,
+     "lever": "Third-party reporting, data matching and tax enforcement",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Taxpayers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s173",
+     "name": "Tax reform and digital revenue administration",
+     "mentions": 1,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Tax or levy (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-204 Public investment management",
+     6
+    ],
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     4
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     4
+    ],
+    [
+     "LV-203 Procurement reform and transparency",
+     3
+    ],
+    [
+     "LV-201 Third-party reporting, data matching and tax enforcement",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     7
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     4
+    ],
+    [
+     "Subsidy",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     10
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     2
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     4
+    ],
+    [
+     "Public procurement and spending",
+     3
+    ],
+    [
+     "Taxpayers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 3065495.4,
+    "2023": 3250495.6,
+    "2024": 3494846.6,
+    "2025": 3409029.0,
+    "2026": 2025517.1
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s75",
+     "name": "Wage policy and labour income reform",
+     "mentions": 7,
+     "lever": "Minimum wages",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s150",
+     "name": "Industry-Based Upskilling and Workforce Matching",
+     "mentions": 6,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s90",
+     "name": "Labour market reform and employment services modernisation",
+     "mentions": 4,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s192",
+     "name": "Veterans support, training and employability",
+     "mentions": 1,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Veterans and former combatants",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     11
+    ],
+    [
+     "LV-158 Minimum wages",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Training programme (Organisation)",
+     7
+    ],
+    [
+     "Information system or platform (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Organisation",
+     7
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     7
+    ],
+    [
+     "Veterans and former combatants",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1292420.0,
+    "2023": 1358189.3,
+    "2024": 1467578.9,
+    "2025": 1825469.5,
+    "2026": 1828370.2
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s20",
+     "name": "Advance Bumiputera socioeconomic development, entrepreneurship and wealth creation",
+     "mentions": 4,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s31",
+     "name": "Advance Orang Asli integrated development, education and basic services",
+     "mentions": 3,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Integrated development programme (Organisation)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s36",
+     "name": "Targeted development support for Sabah, Sarawak and Indian communities",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Support programme (Organisation)",
+     "target": "Ethnic minorities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s28",
+     "name": "Family wellbeing and parenting support",
+     "mentions": 2,
+     "lever": "Family support, parenting and household programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s155",
+     "name": "Indian Community Social Mobility and Local Enterprise Support",
+     "mentions": 2,
+     "lever": "Policies that close gaps between identity groups",
+     "instrument": "Programme (Organisation)",
+     "target": "Ethnic minorities",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s71",
+     "name": "Women's empowerment, protection and gender mainstreaming",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s87",
+     "name": "Bumiputera agenda mainstreaming and institutional coordination",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Indigenous peoples",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-012 Policies that close gaps between identity groups",
+     9
+    ],
+    [
+     "LV-010 Family support, parenting and household programmes",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     2
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Integrated development programme (Organisation)",
+     3
+    ],
+    [
+     "Support programme (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Indigenous peoples",
+     8
+    ],
+    [
+     "Ethnic minorities",
+     5
+    ],
+    [
+     "Families",
+     2
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 19681.3,
+    "2024": 99749.6
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s175",
+     "name": "Social economy policy, legislation and governance reform",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Cooperatives and social enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s174",
+     "name": "Social economy ecosystem development and third sector participation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s139",
+     "name": "Fisheries hubs, aquaculture and vessel support infrastructure",
+     "mentions": 3,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "Facility or network built",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s67",
+     "name": "Natural Gas Industry Development and Regional Gas Hub Positioning",
+     "mentions": 1,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     3
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Cooperatives and social enterprises",
+     8
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2023": 2000.0,
+    "2024": 1500.0,
+    "2026": 81641.1
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s112",
+     "name": "Entrepreneurship and income-generation support for vulnerable groups",
+     "mentions": 4,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Training programme (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s18",
+     "name": "Inclusive MSME, cooperative and social enterprise development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s66",
+     "name": "Creative and cultural industry development",
+     "mentions": 3,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Fund",
+     "target": "Creative and cultural sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s144",
+     "name": "MSME ESG Capability and Sustainable Finance Reform",
+     "mentions": 2,
+     "lever": "Management training, business development services, consulting for firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s200",
+     "name": "Economic ecosystem facilitation and policy support",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Capacity-building programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s25",
+     "name": "B40 income generation and entrepreneurship support",
+     "mentions": 1,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Entrepreneurship programme (Organisation)",
+     "target": "Low-income households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     8
+    ],
+    [
+     "LV-141 Management training, business development services, consulting for firms",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     6
+    ],
+    [
+     "Subsidy (Money)",
+     3
+    ],
+    [
+     "Fund",
+     3
+    ],
+    [
+     "Capacity-building programme (Organisation)",
+     2
+    ],
+    [
+     "Entrepreneurship programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Money",
+     3
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     7
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     4
+    ],
+    [
+     "Creative and cultural sector",
+     3
+    ],
+    [
+     "Low-income households",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 256360.2,
+    "2023": 362595.0,
+    "2024": 389933.6,
+    "2025": 351994.2,
+    "2026": 450808.8
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s62",
+     "name": "Circular economy and waste management transition",
+     "mentions": 5,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Guidelines and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s138",
+     "name": "Marine pollution control and blue carbon market development",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s197",
+     "name": "Integrated solid waste services and landfill transition",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s59",
+     "name": "Solid waste management federalisation",
+     "mentions": 1,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s63",
+     "name": "Environmental regulation, chemical management and compliance enforcement",
+     "mentions": 1,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s124",
+     "name": "Manufacturing productivity, circular economy and skills upgrading",
+     "mentions": 1,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s195",
+     "name": "Environmental awareness, data systems and green financing mobilisation",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     9
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     4
+    ],
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     14
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Guidelines and enforcement (Authority)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Waste sector",
+     3
+    ],
+    [
+     "Manufacturing sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 3707437.8,
+    "2023": 89888.3,
+    "2024": 241797.9,
+    "2025": 221031.3,
+    "2026": 361255.6
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s84",
+     "name": "Disaster preparedness, early warning and response systems",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Early warning system (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s141",
+     "name": "Flood recovery financing and community disaster resilience",
+     "mentions": 3,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "Cash transfer",
+     "target": "Disaster-affected people",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s198",
+     "name": "Disaster response operations, shelters and post-disaster support",
+     "mentions": 2,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Standard operating procedures (Authority)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-199 Relief delivery and victim assistance",
+     3
+    ],
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Early warning system (Information)",
+     10
+    ],
+    [
+     "Cash transfer",
+     3
+    ],
+    [
+     "Standard operating procedures (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ],
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Disaster-affected people",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 2000000.0,
+    "2023": 2000000.0,
+    "2024": 2264913.6,
+    "2025": 2008000.0,
+    "2026": 2006152.0
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s40",
+     "name": "Flood mitigation, adaptation and flood-resilient development",
+     "mentions": 13,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Hazard-prone areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s168",
+     "name": "Integrated land use and coastal planning reform",
+     "mentions": 1,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     13
+    ],
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     13
+    ],
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Hazard-prone areas",
+     13
+    ]
+   ],
+   "budget_bn": {
+    "2022": 6982.4,
+    "2024": 75000.0,
+    "2025": 7389.4,
+    "2026": 287385.3
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s88",
+     "name": "Adaptive national plan implementation and review",
+     "mentions": 12,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s93",
+     "name": "Public service performance monitoring and outcome management",
+     "mentions": 2,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 889446.8,
+    "2023": 668120.3,
+    "2024": 4224.1
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s7",
+     "name": "Anti-corruption and integrity strengthening",
+     "mentions": 11,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Public sector",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s167",
+     "name": "Syariah justice system harmonisation and judicial reform",
+     "mentions": 1,
+     "lever": "Judicial independence and safeguards of checks and balances",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     11
+    ],
+    [
+     "LV-215 Judicial independence and safeguards of checks and balances",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     11
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     11
+    ],
+    [
+     "Courts and justice sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1261810.1,
+    "2023": 1292737.9,
+    "2024": 957301.5,
+    "2025": 1078142.9,
+    "2026": 1239664.1
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s49",
+     "name": "School quality, curriculum and assessment reform",
+     "mentions": 3,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Curriculum reform (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s51",
+     "name": "Flexible higher education and work-based learning pathways",
+     "mentions": 3,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s50",
+     "name": "Teacher and lecturer professional development",
+     "mentions": 2,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Training programme (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s156",
+     "name": "Holistic Child Development and Participation",
+     "mentions": 2,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Framework and guideline (Information)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s148",
+     "name": "Education Infrastructure Expansion and Investment Efficiency",
+     "mentions": 1,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s149",
+     "name": "Education Sponsorship and Student Financing Reform",
+     "mentions": 1,
+     "lever": "Scholarships, fee abolition, stipends and student loans",
+     "instrument": "Scholarship (Money)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     3
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     3
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     2
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     2
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     1
+    ],
+    [
+     "LV-056 Scholarships, fee abolition, stipends and student loans",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Curriculum reform (Authority)",
+     3
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Framework and guideline (Information)",
+     2
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Information",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     7
+    ],
+    [
+     "Teachers and educators",
+     2
+    ],
+    [
+     "Children",
+     2
+    ],
+    [
+     "Schools",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 30409973.3,
+    "2023": 21611792.7,
+    "2024": 22424864.6,
+    "2025": 30312911.2,
+    "2026": 25166654.0
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s21",
+     "name": "Regional growth nodes and hotspot area development",
+     "mentions": 4,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Industrial cluster programme (Organisation)",
+     "target": "Regions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s37",
+     "name": "Regional development and narrowing territorial disparities",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s110",
+     "name": "Regional development, rural infrastructure and growth hubs",
+     "mentions": 3,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s161",
+     "name": "Planned Settlement and Village Upgrading",
+     "mentions": 1,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Village upgrading programme (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     5
+    ],
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Industrial cluster programme (Organisation)",
+     4
+    ],
+    [
+     "Village upgrading programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     4
+    ],
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 5949514.9,
+    "2023": 5659534.6,
+    "2024": 6262817.7,
+    "2025": 7353011.1,
+    "2026": 5632463.3
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s26",
+     "name": "National unity, patriotism and social cohesion programmes",
+     "mentions": 8,
+     "lever": "Structured contact and cooperation across groups",
+     "instrument": "Social cohesion programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s113",
+     "name": "Nationhood, patriotism and civic values promotion",
+     "mentions": 2,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Education reform (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-229 Structured contact and cooperation across groups",
+     8
+    ],
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Social cohesion programme (Organisation)",
+     8
+    ],
+    [
+     "Education reform (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 342528.4,
+    "2023": 541595.3,
+    "2024": 547590.9,
+    "2025": 665426.8,
+    "2026": 826967.8
+   },
+   "share": 0.015
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s89",
+     "name": "Cost of living relief and price stabilisation",
+     "mentions": 8,
+     "lever": "Food access and food price measures",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s111",
+     "name": "Domestic price stabilisation and affordable food access",
+     "mentions": 2,
+     "lever": "Food access and food price measures",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-028 Food access and food price measures",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     8
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     8
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Households",
+     8
+    ]
+   ],
+   "budget_bn": {
+    "2022": 2697376.8,
+    "2023": 7213770.2,
+    "2024": 6482485.3,
+    "2025": 8318118.1,
+    "2026": 11643829.8
+   },
+   "share": 0.015
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s94",
+     "name": "Digital government architecture and shared ICT services reform",
+     "mentions": 5,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Procurement reform (Authority)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s55",
+     "name": "Government digital transformation and GovTech mainstreaming",
+     "mentions": 2,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Government digital platform (Organisation)",
+     "target": "Government agencies",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s102",
+     "name": "Health digitalisation and AI-enabled service delivery",
+     "mentions": 2,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Procurement reform (Authority)",
+     5
+    ],
+    [
+     "Government digital platform (Organisation)",
+     2
+    ],
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     5
+    ],
+    [
+     "Government agencies",
+     2
+    ],
+    [
+     "Patients",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 128432.0,
+    "2023": 1876609.3,
+    "2024": 1945229.1,
+    "2025": 1115945.6,
+    "2026": 1110068.3
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s85",
+     "name": "Logistics modernisation, rail freight shift and supply chain performance improvement",
+     "mentions": 4,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Logistics and freight",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s128",
+     "name": "Air transport capacity expansion and route development",
+     "mentions": 2,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Industry development programme (Organisation)",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s137",
+     "name": "Shipping, ports and green maritime infrastructure expansion",
+     "mentions": 2,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s109",
+     "name": "Strategic transport, port and construction infrastructure development",
+     "mentions": 1,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     7
+    ],
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Industry development programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Logistics and freight",
+     4
+    ],
+    [
+     "Aviation sector",
+     2
+    ],
+    [
+     "Maritime and ports sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 199680.6,
+    "2023": 416823.4,
+    "2024": 718240.6,
+    "2025": 363673.9,
+    "2026": 688270.2
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s97",
+     "name": "Cross-sector digital and AI transformation",
+     "mentions": 6,
+     "lever": "Rules and incentives steering AI and automation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Whole economy",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s105",
+     "name": "Digital trust, cybersecurity and safe online ecosystem",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Cybersecurity programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s189",
+     "name": "Cybercrime prevention and scam response",
+     "mentions": 1,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-188 Rules and incentives steering AI and automation",
+     6
+    ],
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Cybersecurity programme (Organisation)",
+     2
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Whole economy",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 1414.0
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s122",
+     "name": "Capital market deepening and venture financing development",
+     "mentions": 3,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s76",
+     "name": "Islamic finance leadership and halal-linked financial solutions",
+     "mentions": 2,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Information campaign (Information)",
+     "target": "Financial sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s132",
+     "name": "Inclusive digital finance and alternative financing innovation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s157",
+     "name": "Youth Financial Security and Housing Support",
+     "mentions": 1,
+     "lever": "Savings products and financial literacy",
+     "instrument": "Fund (Money)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     5
+    ],
+    [
+     "LV-147 Savings products and financial literacy",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ],
+    [
+     "Fund (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     2
+    ],
+    [
+     "Youth",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 0.1,
+    "2023": 105436.5,
+    "2024": 100000.1,
+    "2025": 100000.0,
+    "2026": 56678.6
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s183",
+     "name": "Age-friendly infrastructure and healthy ageing environment",
+     "mentions": 4,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Facility or network built",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s30",
+     "name": "Improve accessibility, inclusion and economic participation for persons with disabilities",
+     "mentions": 3,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Inclusion programme (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Inclusion programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     4
+    ],
+    [
+     "Persons with disabilities",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 2443674.0,
+    "2023": 1536927.8,
+    "2024": 2906555.5,
+    "2025": 3520985.7,
+    "2026": 804182.8
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s166",
+     "name": "Regional and Rural Development Data Systems",
+     "mentions": 3,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s5",
+     "name": "National data governance, statistics and evidence systems",
+     "mentions": 2,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s103",
+     "name": "AI-enabled environmental monitoring and green transition",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ],
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2022": 331375.1,
+    "2023": 2000.0,
+    "2024": 10065.0,
+    "2026": 144669.8
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s125",
+     "name": "Electricity market reform, grid modernisation and energy efficiency",
+     "mentions": 3,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s143",
+     "name": "Rail Governance and Charging Reform",
+     "mentions": 2,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s39",
+     "name": "Non-revenue water reduction and network efficiency improvement",
+     "mentions": 1,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Utilities",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Rail sector",
+     2
+    ],
+    [
+     "Utilities",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 98743.1,
+    "2024": 235777.9,
+    "2025": 4609228.7,
+    "2026": 4866394.4
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s184",
+     "name": "Medicine, pharmaceutical and medical device security",
+     "mentions": 5,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s115",
+     "name": "Medical supply security and domestic health manufacturing resilience",
+     "mentions": 1,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Industrial policy support (Organisation)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     5
+    ],
+    [
+     "Industrial policy support (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 1232461.4,
+    "2023": 1319068.2,
+    "2024": 1350561.0,
+    "2025": 1344445.4,
+    "2026": 1418265.0
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s129",
+     "name": "Tourism destination development, connectivity and community tourism",
+     "mentions": 3,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s130",
+     "name": "Arts, heritage and culture-led tourism revitalisation",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Revitalisation programme (Organisation)",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s140",
+     "name": "Coastal and island sustainable tourism and blue renewable energy exploration",
+     "mentions": 1,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Tourism development programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Revitalisation programme (Organisation)",
+     2
+    ],
+    [
+     "Tourism development programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     4
+    ],
+    [
+     "Tourism sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 174515.7,
+    "2023": 181585.2,
+    "2024": 186288.5,
+    "2025": 194910.4,
+    "2026": 197536.6
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s142",
+     "name": "Productivity growth, wage progression and competition reform",
+     "mentions": 6,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Competition law reform (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Competition law reform (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2022": 13516.5,
+    "2023": 292108.6,
+    "2024": 2113.0,
+    "2025": 19864.9,
+    "2026": 398022.9
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s41",
+     "name": "Crime prevention and safer communities",
+     "mentions": 3,
+     "lever": "Prevention programmes for at-risk people",
+     "instrument": "Volunteer programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s77",
+     "name": "Prison management, rehabilitation and alternatives to imprisonment",
+     "mentions": 2,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Rehabilitation programme (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-034 Prevention programmes for at-risk people",
+     3
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Volunteer programme (Organisation)",
+     3
+    ],
+    [
+     "Rehabilitation programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     3
+    ],
+    [
+     "Prisoners and offenders",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 21350.4,
+    "2023": 8854.7,
+    "2024": 11635.3,
+    "2025": 11034723.5,
+    "2026": 12031556.0
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s196",
+     "name": "Biodiversity conservation, restoration and wildlife protection",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s201",
+     "name": "Environmental governance and biodiversity stewardship",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s60",
+     "name": "Marine and coastal ecosystem management",
+     "mentions": 1,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 356519.8,
+    "2024": 196052.5,
+    "2025": 247111.1,
+    "2026": 489163.9
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s171",
+     "name": "Public infrastructure delivery and small projects implementation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s100",
+     "name": "AI-enabled energy planning",
+     "mentions": 1,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Information system or platform (Information)",
+     "target": "Energy sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     4
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 33226.2,
+    "2023": 1609218.6,
+    "2024": 947724.0,
+    "2025": 1869333.0,
+    "2026": 1787061.0
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s2",
+     "name": "Whole-of-government coordination and public service governance reform",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s151",
+     "name": "Integrated Workforce Planning and Skills Coordination",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s154",
+     "name": "State-Level Inclusive Development Coordination",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s190",
+     "name": "Security crisis management coordination and asset readiness",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Standards (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ],
+    [
+     "Standards (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ],
+    [
+     "Organisation",
+     1
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     1
+    ],
+    [
+     "Local and subnational governments",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 91787.1,
+    "2023": 93066.9,
+    "2024": 95131.5,
+    "2025": 37118.1,
+    "2026": 116595.0
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s74",
+     "name": "Foreign labour management and worker protection",
+     "mentions": 4,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Tax or levy",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax or levy",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2025": 8000.0,
+    "2026": 2000.0
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s91",
+     "name": "Flexible work and labour force participation expansion",
+     "mentions": 4,
+     "lever": "Rules on hiring, dismissal and contract types",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-003 Rules on hiring, dismissal and contract types",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 290197.6,
+    "2023": 437109.1,
+    "2024": 301792.3,
+    "2025": 315067.1,
+    "2026": 332303.9
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s6",
+     "name": "Parliamentary, electoral and democratic governance reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     3
+    ],
+    [
+     "Increased Polarisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 356839.3,
+    "2023": 113616.6,
+    "2024": 153893.0,
+    "2025": 168051.0,
+    "2026": 372564.5
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s19",
+     "name": "MSME market access and procurement participation",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Procurement reform (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Procurement reform (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 498458.4,
+    "2023": 92427.9,
+    "2024": 97925.7,
+    "2025": 583437.9,
+    "2026": 615213.2
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s29",
+     "name": "Child protection and community child welfare services",
+     "mentions": 1,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Child welfare services (Organisation)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s158",
+     "name": "Domestic Violence Response and Women's Support Services",
+     "mentions": 1,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     1
+    ],
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Child welfare services (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     1
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 5500.0,
+    "2025": 14300.0
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s73",
+     "name": "Strategic highway and rail connectivity expansion",
+     "mentions": 2,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 4516278.4,
+    "2023": 3835139.0,
+    "2024": 9642110.9,
+    "2025": 3695194.6,
+    "2026": 4225302.7
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "malaysia_ndp_2026-2030#s131",
+     "name": "Investment attraction and services value chain upgrading",
+     "mentions": 1,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Investment promotion programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "malaysia_ndp_2026-2030#s159",
+     "name": "Rural Investment, Border Development and Skills Collaboration",
+     "mentions": 1,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Information system or platform (Information)",
+     "target": "Border areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Investment promotion programme (Organisation)",
+     1
+    ],
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Border areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 173083.2,
+    "2023": 404409.9,
+    "2024": 487328.0,
+    "2025": 283364.1,
+    "2026": 461881.3
+   },
+   "share": 0.003
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 30,
+   "mentions": 111,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     8
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Urban systems",
+     3
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 5,
+   "mentions": 14,
+   "families": [
+    [
+     "Health security",
+     2
+    ],
+    [
+     "Contingency buffers and pre-arranged finance",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 7,
+   "mentions": 14,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Climate stabilisation and just transition",
+     3
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 17,
+   "mentions": 32,
+   "families": [
+    [
+     "Environmental quality",
+     6
+    ],
+    [
+     "Climate stabilisation and just transition",
+     4
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Statistics and data sharing",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 9,
+   "mentions": 44,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     3
+    ],
+    [
+     "Infrastructure services",
+     2
+    ],
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 5,
+   "mentions": 18,
+   "families": [
+    [
+     "Lagging regions and place-based development",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 15,
+   "mentions": 58,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     4
+    ],
+    [
+     "Regulatory adaptation to technology",
+     3
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 18,
+   "mentions": 69,
+   "families": [
+    [
+     "Human and demographic capital",
+     6
+    ],
+    [
+     "Exclusion from services and entitlements",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ],
+    [
+     "Health security",
+     2
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 14,
+   "families": [
+    [
+     "Electoral accountability",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 3,
+   "families": [
+    [
+     "Electoral accountability",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Public sector administrative platform",
+    "evidence": [
+     "Public service delivery and administrative modernisation [malaysia_ndp_2026-2030#s3]",
+     "Public service reform, integrity and digital government [malaysia_ndp_2026-2030#s1]"
+    ]
+   },
+   {
+    "advantage": "Research and university-industry innovation base",
+    "evidence": [
+     "Research, development, commercialisation and innovation ecosystem strengthening [malaysia_ndp_2026-2030#s119]",
+     "Technology commercialisation and innovation testing ecosystem [malaysia_ndp_2026-2030#s14]"
+    ]
+   },
+   {
+    "advantage": "Semiconductor and advanced manufacturing base",
+    "evidence": [
+     "Industrial transformation and semiconductor development [malaysia_ndp_2026-2030#s99]",
+     "Semiconductor industry upgrading and strategic collaboration [malaysia_ndp_2026-2030#s123]"
+    ]
+   },
+   {
+    "advantage": "Agriculture and food production base",
+    "evidence": [
+     "Agriculture modernisation and food security [malaysia_ndp_2026-2030#s64]",
+     "Smart Farming Framework, Technology Adoption and Demonstration [malaysia_ndp_2026-2030#s65]"
+    ]
+   },
+   {
+    "advantage": "Energy and gas platform",
+    "evidence": [
+     "National energy transition and renewable energy deployment [malaysia_ndp_2026-2030#s121]",
+     "Natural Gas Industry Development and Regional Gas Hub Positioning [malaysia_ndp_2026-2030#s67]"
+    ]
+   },
+   {
+    "advantage": "Marine and aviation economy platforms",
+    "evidence": [
+     "Blue economy development and marine industry modernisation [malaysia_ndp_2026-2030#s135]",
+     "Air mobility innovation and aviation ecosystem development [malaysia_ndp_2026-2030#s127]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the energy transition and green economy to build new industries and cleaner transport, through renewable energy, carbon markets, aviation decarbonisation and modal shift.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s121",
+     "malaysia_ndp_2026-2030#s134",
+     "malaysia_ndp_2026-2030#s108",
+     "malaysia_ndp_2026-2030#s86",
+     "malaysia_ndp_2026-2030#s72"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Turn energy and resource pressure into a push for renewable energy, efficiency, food security and gas-hub positioning.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s121",
+     "malaysia_ndp_2026-2030#s96",
+     "malaysia_ndp_2026-2030#s64",
+     "malaysia_ndp_2026-2030#s67"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use changing trade patterns to diversify exports and move into higher-value sectors such as semiconductors, halal and aviation.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s23",
+     "malaysia_ndp_2026-2030#s24",
+     "malaysia_ndp_2026-2030#s99",
+     "malaysia_ndp_2026-2030#s16",
+     "malaysia_ndp_2026-2030#s127"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use AI, digitalisation and commercialisation to raise firm productivity, modernise government and build new skills.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s118",
+     "malaysia_ndp_2026-2030#s119",
+     "malaysia_ndp_2026-2030#s1",
+     "malaysia_ndp_2026-2030#s101"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use ageing and labour-force change to grow the care economy, lifelong learning and active ageing services.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s181",
+     "malaysia_ndp_2026-2030#s53",
+     "malaysia_ndp_2026-2030#s32",
+     "malaysia_ndp_2026-2030#s182"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Modernise the state",
+    "objective": "Governance",
+    "sentence": "Facing service bottlenecks and Technological Change, and building on a public sector administrative platform, Malaysia works through administrative and regulatory reform to Governance, using digital government, regulatory simplification, talent management and remuneration reform for service users, civil servants and the public sector.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "Slow procedures, fragmented administration, integrity concerns and outdated public service systems.",
+    "advantage": "Public sector administrative platform",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-196",
+     "LV-192"
+    ],
+    "instruments": [
+     "digital government plans and service modernisation [Information]",
+     "regulatory review and simplification [Authority]",
+     "agency coordination [Organisation]",
+     "talent management programmes [Organisation]",
+     "public sector remuneration reform [Authority]"
+    ],
+    "targets": [
+     "Service users",
+     "Civil servants",
+     "Public sector",
+     "Education sector"
+    ],
+    "gap": "",
+    "card": "Malaysia bets on a faster, cleaner digital state to improve delivery and implementation.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s3",
+     "malaysia_ndp_2026-2030#s1",
+     "malaysia_ndp_2026-2030#s12",
+     "malaysia_ndp_2026-2030#s4",
+     "malaysia_ndp_2026-2030#s169"
+    ],
+    "mentions": 42,
+    "share": 0.065
+   },
+   {
+    "title": "Innovate and move up",
+    "objective": "Growth",
+    "sentence": "Facing Technological Change and Shifts in Globalisation, and building on a research and semiconductor base, Malaysia works through firm technology adoption and commercialisation to Growth, using research funding, tax incentives, partnerships and demonstration programmes for MSMEs, productive sectors and skilled workers.",
+    "risks": [
+     "Technological Change",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Research and semiconductor base",
+    "families": [
+     "F-23",
+     "F-22"
+    ],
+    "levers": [
+     "LV-115",
+     "LV-117",
+     "LV-111",
+     "LV-112"
+    ],
+    "instruments": [
+     "research funding [Information]",
+     "tax incentives [Money]",
+     "public-private partnerships [Organisation]",
+     "demonstration programmes [Organisation]",
+     "export promotion and investment facilitation plans [Information]",
+     "industry laws and coordinating bodies [Authority/Organisation]"
+    ],
+    "targets": [
+     "MSMEs",
+     "Whole economy",
+     "Skilled workers and professionals",
+     "Priority and productive sectors",
+     "Advanced manufacturing and electronics",
+     "Food and agro-processing sector",
+     "Aviation sector",
+     "Mining and extractives sector"
+    ],
+    "gap": "Much of the innovation push relies on plans, research funding and partnerships; the input does not show strong direct support for workers displaced by technological upgrading.",
+    "card": "Malaysia bets on technology and export upgrading to keep growth competitive.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s119",
+     "malaysia_ndp_2026-2030#s118",
+     "malaysia_ndp_2026-2030#s24",
+     "malaysia_ndp_2026-2030#s23",
+     "malaysia_ndp_2026-2030#s99"
+    ],
+    "mentions": 71,
+    "share": 0.109
+   },
+   {
+    "title": "Protect incomes and health",
+    "objective": "Wellbeing",
+    "sentence": "Facing ageing, poverty and pandemic risks, Malaysia works through social protection and health-system reform to Wellbeing, using cash transfers, fee reforms, public healthcare expansion, health prevention and targeting systems for poor households, workers, health providers and the general population.",
+    "risks": [
+     "Demographic Shifts",
+     "Pandemics",
+     "Technological Change"
+    ],
+    "pressures": "Hardcore poverty, weak income security, health financing strain and unequal access to care.",
+    "advantage": "",
+    "families": [
+     "F-06",
+     "F-10"
+    ],
+    "levers": [
+     "LV-026",
+     "LV-023",
+     "LV-022",
+     "LV-024",
+     "LV-042",
+     "LV-047",
+     "LV-049",
+     "LV-044",
+     "LV-050",
+     "LV-051"
+    ],
+    "instruments": [
+     "cash transfers [Money]",
+     "user fee reforms [Money]",
+     "health financing and governance reform [Authority/Information]",
+     "public healthcare services [Organisation]",
+     "health facilities and networks [Organisation]",
+     "training programmes for health workers [Organisation]",
+     "health information systems [Information]",
+     "tax or levy for harmful products [Authority]"
+    ],
+    "targets": [
+     "Extremely poor households",
+     "Poor households",
+     "Workers",
+     "Health sector",
+     "Health facilities and providers",
+     "Local communities",
+     "General population"
+    ],
+    "gap": "",
+    "card": "Malaysia bets on stronger social protection and health systems to reduce vulnerability.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s27",
+     "malaysia_ndp_2026-2030#s45",
+     "malaysia_ndp_2026-2030#s44",
+     "malaysia_ndp_2026-2030#s185",
+     "malaysia_ndp_2026-2030#s35"
+    ],
+    "mentions": 46,
+    "share": 0.071
+   },
+   {
+    "title": "House, connect and upgrade",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic pressure and rural service gaps, Malaysia works through housing expansion and basic-service provision to Wellbeing, using housing assistance, quality regulation, rural infrastructure and utilities expansion for poor households and rural areas.",
+    "risks": [
+     "Demographic Shifts",
+     "Climate Change"
+    ],
+    "pressures": "Housing affordability problems, uneven rural amenities and weak housing quality.",
+    "advantage": "",
+    "families": [
+     "F-09"
+    ],
+    "levers": [
+     "LV-041",
+     "LV-038"
+    ],
+    "instruments": [
+     "housing assistance programmes [Organisation]",
+     "housing regulation and standards [Authority]",
+     "rural infrastructure and amenities [Organisation]",
+     "electrification and utilities networks [Organisation]"
+    ],
+    "targets": [
+     "Poor households",
+     "Rural areas"
+    ],
+    "gap": "",
+    "card": "Malaysia bets on affordable housing and rural services to lift living standards.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s47",
+     "malaysia_ndp_2026-2030#s92",
+     "malaysia_ndp_2026-2030#s38",
+     "malaysia_ndp_2026-2030#s68"
+    ],
+    "mentions": 28,
+    "share": 0.043
+   },
+   {
+    "title": "Green energy and food security",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change and Resource and Energy Pressures, and building on agriculture and energy platforms, Malaysia works through energy transition and farm modernisation to Wellbeing, using renewable energy deployment, carbon-market rules, efficiency measures and farmer training for the agriculture sector and affected industries.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "Agriculture and energy platforms",
+    "families": [
+     "F-13",
+     "F-32"
+    ],
+    "levers": [
+     "LV-065",
+     "LV-064"
+    ],
+    "instruments": [
+     "renewable energy deployment programmes [Organisation]",
+     "carbon pricing or market rules [Authority]",
+     "climate and adaptation plans [Information]",
+     "energy facilities and networks [Organisation]",
+     "training programmes for agriculture modernisation [Organisation]"
+    ],
+    "targets": [
+     "Agriculture sector",
+     "Aviation sector",
+     "Informal settlements"
+    ],
+    "gap": "This is a prominent climate commitment, but the budget shown for the climate-transition family is small relative to its breadth of aims.",
+    "card": "Malaysia bets on cleaner energy and modern farming to manage climate and resource stress.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s121",
+     "malaysia_ndp_2026-2030#s134",
+     "malaysia_ndp_2026-2030#s194",
+     "malaysia_ndp_2026-2030#s64"
+    ],
+    "mentions": 46,
+    "share": 0.071
+   },
+   {
+    "title": "Prepare workers for ageing",
+    "objective": "Wellbeing",
+    "sentence": "Facing Demographic Shifts and labour-market change, Malaysia works through skills, care systems and active ageing support to Wellbeing, using TVET reform, lifelong learning, care services, caregiver training and flexible work reform for older persons, older workers and trainees.",
+    "risks": [
+     "Demographic Shifts"
+    ],
+    "pressures": "Ageing population, skills mismatch and limited long-term care.",
+    "advantage": "",
+    "families": [
+     "F-12",
+     "F-19"
+    ],
+    "levers": [
+     "LV-062",
+     "LV-061",
+     "LV-059",
+     "LV-100",
+     "LV-099"
+    ],
+    "instruments": [
+     "training programmes [Organisation]",
+     "skills standards and certification [Authority]",
+     "education and TVET reform [Authority]",
+     "care programmes and services [Organisation]",
+     "service development programmes [Organisation]",
+     "labour and care legislation [Authority]"
+    ],
+    "targets": [
+     "Older persons",
+     "Older workers",
+     "Domestic and care workers",
+     "TVET learners and apprentices",
+     "Skilled workers and professionals",
+     "Rural areas"
+    ],
+    "gap": "The plan commits to a broad ageing response, but the budget shown for long-term care is limited beside the scale of demographic change named.",
+    "card": "Malaysia bets on skills and care systems to adapt to an ageing society.",
+    "evidence": [
+     "malaysia_ndp_2026-2030#s52",
+     "malaysia_ndp_2026-2030#s53",
+     "malaysia_ndp_2026-2030#s32",
+     "malaysia_ndp_2026-2030#s178",
+     "malaysia_ndp_2026-2030#s182"
+    ],
+    "mentions": 41,
+    "share": 0.063
+   }
+  ],
+  "summary": "The plan bets on a capable digital state, technology-led upgrading and stronger social protection to keep growth competitive while cushioning households. It also commits to adapt to ageing, climate and resource stress through housing, health, care, energy transition and farm modernisation.",
+  "to_check": [
+   "What fiscal years and units exactly underlie the family budget figures, and are they directly comparable across families?",
+   "Does the plan set quantified national targets for poverty reduction, renewable energy, emissions or housing delivery that are not shown in this input?",
+   "What specific laws or regulations are intended under health legislation modernisation, long-term care legislation and carbon-market development?",
+   "How does the plan define and operationalise hardcore poverty and multidimensional poverty targeting in practice?",
+   "Are there implementation arrangements or lead agencies for semiconductor upgrading, AI commercialisation and energy transition beyond the strategy titles shown here?",
+   "Does the plan contain any substantive response to Democratic Backsliding or Increased Polarisation beyond the few mentions recorded?",
+   "What financing instruments, if any, support workers or communities that may lose from decarbonisation, automation or subsidy rationalisation?"
+  ]
+ }
+}

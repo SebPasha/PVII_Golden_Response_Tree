@@ -1,0 +1,1537 @@
+{
+ "plan": "ethiopia_vision_2021-2030",
+ "country": "Ethiopia",
+ "slug": "ethiopia",
+ "title": "Ten Year Development Plan 2021-2030",
+ "region": "Africa",
+ "period": "2021-2030",
+ "doc_type": "vision",
+ "strategies": 30,
+ "mentions": 71,
+ "on_a_lever": 19,
+ "objectives": {
+  "Growth": 12,
+  "Not placed": 2,
+  "Wellbeing": 11,
+  "Governance": 5
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s2",
+     "name": "Home-grown economic and institutional reform",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s12",
+     "name": "Mining sector development and geological information systems",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Information system or platform",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Mining and extractives sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.113
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s1",
+     "name": "Public-private investment and business climate reform",
+     "mentions": 7,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.099
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s19",
+     "name": "Domestic revenue mobilization and tax system modernization",
+     "mentions": 4,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s23",
+     "name": "Public expenditure efficiency and institutional performance improvement",
+     "mentions": 1,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Procurement reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     4
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     4
+    ],
+    [
+     "Procurement reform (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.07
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s26",
+     "name": "Inclusive basic and secondary education access and quality improvement",
+     "mentions": 4,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s27",
+     "name": "Education and training relevance alignment",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running facilities (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.07
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s9",
+     "name": "Livestock research, genetic resource conservation and extension services",
+     "mentions": 2,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Research funding (Information)",
+     "target": "Livestock and dairy sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s17",
+     "name": "National research, innovation and technology development",
+     "mentions": 2,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     2
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Livestock and dairy sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.056
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s20",
+     "name": "Sustainable public financing and domestic savings mobilization",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Fund (Money)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Fund (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.056
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s21",
+     "name": "Climate-resilient and inclusive transport infrastructure and logistics",
+     "mentions": 4,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.056
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s7",
+     "name": "Agricultural productivity and output improvement",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s25",
+     "name": "Irrigation financing development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Loan or guarantee (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     2
+    ],
+    [
+     "Farmers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s8",
+     "name": "Agricultural value addition and market linkage development",
+     "mentions": 3,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Training programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s11",
+     "name": "Youth employment and microenterprise development",
+     "mentions": 3,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s16",
+     "name": "Integrated urban infrastructure, services and municipal finance",
+     "mentions": 3,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s28",
+     "name": "Universal health coverage and health service competitiveness",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Building and running health services (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ethiopia_vision_2021-2030#s22",
+     "name": "Transport safety improvement",
+     "mentions": 1,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     2
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running health services (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     2
+    ],
+    [
+     "Transport sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s3",
+     "name": "Community participation for poverty reduction and school excellence",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s4",
+     "name": "Integrated basin and forest ecosystem management",
+     "mentions": 2,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Biodiversity Loss",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s6",
+     "name": "Export market intelligence and competitive product development",
+     "mentions": 2,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Research funding (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s10",
+     "name": "Industrialization and productive sector linkages",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s13",
+     "name": "Government information systems and implementation capacity strengthening",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s14",
+     "name": "Urban land administration and development",
+     "mentions": 2,
+     "lever": "Land registries, rental markets and transaction rules",
+     "instrument": "",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-168 Land registries, rental markets and transaction rules",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Cities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s15",
+     "name": "Affordable housing development and access expansion",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s5",
+     "name": "Renewable electricity expansion",
+     "mentions": 1,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s18",
+     "name": "Digital security and data protection systems",
+     "mentions": 1,
+     "lever": "Data protection law and rights",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-185 Data protection law and rights",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s24",
+     "name": "Gender and disability inclusion",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s29",
+     "name": "Rural finance access improvement",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ethiopia_vision_2021-2030#s30",
+     "name": "National statistical data generation and administrative data systems",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 2,
+   "mentions": 5,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 1,
+   "mentions": 2,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 1,
+   "mentions": 2,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Shifts in Globalisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Technological Change": {
+   "strategies": 1,
+   "mentions": 1,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Agricultural base and rural producers",
+    "evidence": [
+     "Agricultural productivity and output improvement [ethiopia_vision_2021-2030#s7]",
+     "Agricultural value addition and market linkage development [ethiopia_vision_2021-2030#s8]"
+    ]
+   },
+   {
+    "advantage": "Livestock and dairy resources",
+    "evidence": [
+     "Livestock research, genetic resource conservation and extension services [ethiopia_vision_2021-2030#s9]"
+    ]
+   },
+   {
+    "advantage": "Urban centres as platforms for growth",
+    "evidence": [
+     "Integrated urban infrastructure, services and municipal finance [ethiopia_vision_2021-2030#s16]"
+    ]
+   },
+   {
+    "advantage": "Mining and geological resource potential",
+    "evidence": [
+     "Mining sector development and geological information systems [ethiopia_vision_2021-2030#s12]"
+    ]
+   },
+   {
+    "advantage": "Domestic public financing and savings base",
+    "evidence": [
+     "Sustainable public financing and domestic savings mobilization [ethiopia_vision_2021-2030#s20]",
+     "Domestic revenue mobilization and tax system modernization [ethiopia_vision_2021-2030#s19]"
+    ]
+   },
+   {
+    "advantage": "Young people as an enterprise base",
+    "evidence": [
+     "Youth employment and microenterprise development [ethiopia_vision_2021-2030#s11]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate-resilient transport and logistics investment to keep connectivity and inclusion moving under climate stress.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s21"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use national research, innovation and technology development to upgrade production and capabilities.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s17"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Crowd in private investment",
+    "objective": "Growth",
+    "sentence": "Facing pressure for jobs and growth, Ethiopia works through investment attraction and business climate reform to drive Growth, using public-private investment and business climate reform for investors and businesses.",
+    "risks": [],
+    "pressures": "Need for jobs, business expansion and faster growth",
+    "advantage": "",
+    "families": [
+     "F-24"
+    ],
+    "levers": [
+     "LV-120"
+    ],
+    "instruments": [
+     "public-private investment and business climate reform"
+    ],
+    "targets": [
+     "investors",
+     "businesses"
+    ],
+    "gap": "No megatrend is named, despite likely exposure to shifts in globalisation and technological change.",
+    "card": "Bet on private investment and business climate reform to expand growth and jobs.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s1"
+    ],
+    "mentions": 7,
+    "share": 0.099
+   },
+   {
+    "title": "Raise revenue, spend better",
+    "objective": "Governance",
+    "sentence": "Facing pressure to finance development, Ethiopia works through tax reform and better budgeting to strengthen Governance, using tax system modernization, information systems, procurement reform and expenditure efficiency measures for government agencies.",
+    "risks": [],
+    "pressures": "Need to finance the plan and improve public spending performance",
+    "advantage": "Domestic public financing and savings base",
+    "families": [
+     "F-52",
+     "F-18"
+    ],
+    "levers": [
+     "LV-202",
+     "LV-205"
+    ],
+    "instruments": [
+     "tax system modernization",
+     "information systems or platforms [Information]",
+     "procurement reform [Authority]",
+     "public expenditure efficiency measures",
+     "funds for domestic savings mobilization [Money]"
+    ],
+    "targets": [
+     "government agencies"
+    ],
+    "gap": "The financing push names institutions, but not the households or firms expected to bear or benefit from the fiscal contract.",
+    "card": "Bet on stronger revenue and spending systems to finance development more effectively.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s19",
+     "ethiopia_vision_2021-2030#s23",
+     "ethiopia_vision_2021-2030#s20"
+    ],
+    "mentions": 9,
+    "share": 0.127
+   },
+   {
+    "title": "Build skills through schools",
+    "objective": "Wellbeing",
+    "sentence": "Facing pressure for broader human development, Ethiopia works through school access, retention and training relevance to improve Wellbeing, using school facilities, service provision and education plans for students.",
+    "risks": [],
+    "pressures": "Unequal access to education and weak alignment between training and needs",
+    "advantage": "",
+    "families": [
+     "F-11"
+    ],
+    "levers": [
+     "LV-052"
+    ],
+    "instruments": [
+     "building and running school facilities [Organisation]",
+     "education plans or strategies [Information]"
+    ],
+    "targets": [
+     "students"
+    ],
+    "gap": "No budget is shown, and the plan does not name megatrends such as demographic shifts or technological change for education.",
+    "card": "Bet on wider school access and more relevant training to build human capabilities.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s26",
+     "ethiopia_vision_2021-2030#s27"
+    ],
+    "mentions": 5,
+    "share": 0.07
+   },
+   {
+    "title": "Modernise farms and markets",
+    "objective": "Growth",
+    "sentence": "Facing pressure for rural incomes and food production, and building on an agricultural base and livestock resources, Ethiopia works through productivity, irrigation, value addition and research to drive Growth, using training, loans, extension, research funding and market linkage support for farmers, agriculture and livestock producers.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "Low farm productivity, weak market links and limited rural enterprise opportunities",
+    "advantage": "Agricultural base and rural producers",
+    "families": [
+     "F-32",
+     "F-27",
+     "F-23"
+    ],
+    "levers": [
+     "LV-133",
+     "LV-119",
+     "LV-114"
+    ],
+    "instruments": [
+     "training programmes [Organisation]",
+     "loans or guarantees [Money]",
+     "extension services",
+     "research funding [Information]",
+     "market linkage development"
+    ],
+    "targets": [
+     "farmers",
+     "agriculture sector",
+     "livestock and dairy sector"
+    ],
+    "gap": "Much of the package relies on training and research, with limited rules or larger financing instruments beyond irrigation loans.",
+    "card": "Bet on higher farm productivity and value addition to raise rural incomes and output.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s7",
+     "ethiopia_vision_2021-2030#s8",
+     "ethiopia_vision_2021-2030#s9",
+     "ethiopia_vision_2021-2030#s25"
+    ],
+    "mentions": 10,
+    "share": 0.141
+   },
+   {
+    "title": "Build resilient infrastructure",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change and pressure for connectivity and safer cities, and building on urban centres as platforms for growth, Ethiopia works through resilient transport and urban systems to improve Wellbeing, using transport and municipal infrastructure, logistics networks and municipal finance for urban areas and the general population.",
+    "risks": [
+     "Climate Change"
+    ],
+    "pressures": "Infrastructure gaps, logistics constraints and unsafe transport",
+    "advantage": "Urban centres as platforms for growth",
+    "families": [
+     "F-14",
+     "F-28",
+     "F-10"
+    ],
+    "levers": [
+     "LV-070",
+     "LV-138",
+     "LV-042",
+     "LV-050"
+    ],
+    "instruments": [
+     "facility or network built",
+     "transport and logistics infrastructure",
+     "urban infrastructure and services",
+     "municipal finance",
+     "building and running health services [Organisation]",
+     "law or regulation [Authority]"
+    ],
+    "targets": [
+     "urban areas",
+     "general population",
+     "transport sector"
+    ],
+    "gap": "Climate risk is addressed in transport, but other named environmental pressures receive little response outside ecosystem management.",
+    "card": "Bet on climate-resilient transport and urban infrastructure to improve access, safety and inclusion.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s21",
+     "ethiopia_vision_2021-2030#s16",
+     "ethiopia_vision_2021-2030#s22",
+     "ethiopia_vision_2021-2030#s28"
+    ],
+    "mentions": 10,
+    "share": 0.141
+   },
+   {
+    "title": "Use mining and industry",
+    "objective": "Growth",
+    "sentence": "Facing pressure to diversify growth, and building on mining potential, Ethiopia works through geological information, industrial linkages and export intelligence to drive Growth, using sector strategies, information systems, research and product development support for mining and extractives and manufacturing.",
+    "risks": [],
+    "pressures": "Need to diversify production and connect sectors to markets",
+    "advantage": "Mining and geological resource potential",
+    "families": [
+     "off-tree",
+     "F-22",
+     "F-20"
+    ],
+    "levers": [
+     "LV-101"
+    ],
+    "instruments": [
+     "plan or strategy [Information]",
+     "information system or platform",
+     "research funding [Information]",
+     "competitive product development support"
+    ],
+    "targets": [
+     "mining and extractives sector",
+     "manufacturing sector"
+    ],
+    "gap": "This diversification push is heavily information-based, with no named financing or regulatory instruments for industrial upgrading.",
+    "card": "Bet on mining information, industrial linkages and export intelligence to diversify growth.",
+    "evidence": [
+     "ethiopia_vision_2021-2030#s12",
+     "ethiopia_vision_2021-2030#s10",
+     "ethiopia_vision_2021-2030#s6"
+    ],
+    "mentions": 12,
+    "share": 0.169
+   }
+  ],
+  "summary": "The plan bets on faster growth through private investment, agricultural upgrading, infrastructure and selective diversification, while trying to finance this with stronger domestic revenue and spending systems. It also commits to broader wellbeing through education, health and climate-resilient infrastructure, but gives limited direct attention to many RHDR megatrends beyond climate and a small technology push.",
+  "to_check": [
+   "Does the plan assign annual budgets or medium-term expenditure ceilings to the major strategy families not shown here?",
+   "Are there named flagship programmes or laws behind the home-grown economic and institutional reform strategy?",
+   "Does the plan specify priority export products or industrial subsectors for competitive product development and industrial linkages?",
+   "Are there implementation arrangements for youth employment and microenterprise development beyond training support?",
+   "Does the plan define measurable targets for universal health coverage, education access or climate-resilient transport by year?",
+   "Are there plan sections addressing pandemics, demographic shifts or shifts in globalisation that are not captured in these strategies?"
+  ]
+ }
+}

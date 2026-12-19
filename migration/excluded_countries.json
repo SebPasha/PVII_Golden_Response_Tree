@@ -1,0 +1,4 @@
+{
+ "_about": "Countries kept off the platform by decision: slug -> why. add_country.py leaves them out of the build, so they reach no page data, average, map, peer group or lesson; viewer.py drops lesson cards that name them. Source files stay in the repository. Keys starting with _ are ignored.",
+ "taiwan": "taken off the platform at Sebastian's request on 9 Dec 2026; source data kept in added/taiwan"
+}

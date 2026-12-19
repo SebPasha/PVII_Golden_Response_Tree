@@ -1,0 +1,5136 @@
+{
+ "plan": "cambodia_ndp_2024-2028",
+ "country": "Cambodia",
+ "slug": "cambodia",
+ "title": "National Strategic Development Plan 2024-2028",
+ "region": "South-East Asia",
+ "period": "2024-2028",
+ "doc_type": "ndp",
+ "strategies": 152,
+ "mentions": 1060,
+ "on_a_lever": 103,
+ "objectives": {
+  "Governance": 36,
+  "Wellbeing": 50,
+  "Growth": 43,
+  "Not placed": 23
+ },
+ "budget_years": [
+  "2022",
+  "2023",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 135,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s124",
+     "name": "National sovereignty, defense readiness, and foreign affairs capacity",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Defence and foreign service (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s45",
+     "name": "Trade diplomacy, market diversification, and international economic integration",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Trade promotion (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s68",
+     "name": "Cultural heritage conservation and safeguarding",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Standards (Authority)",
+     "target": "Cultural heritage",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s44",
+     "name": "Macroeconomic stability, investment climate, and competitiveness enhancement",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Macroeconomic stabilization measures (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s86",
+     "name": "Armed forces reform, modernization, and welfare support",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Organisational reform (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s125",
+     "name": "Border management, immigration control, and border area development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Border development strategy (Information)",
+     "target": "Border areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s129",
+     "name": "Cultural and creative industries development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Tax incentive (Money)",
+     "target": "Creative and cultural sector",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s20",
+     "name": "Postal service modernization and network expansion",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Telecommunications and postal sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s72",
+     "name": "Petroleum, gas, and mineral resource development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s73",
+     "name": "Civilian nuclear governance, safety, and capacity development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s111",
+     "name": "Mine action, clearance, and victim support",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s113",
+     "name": "Legislative and policy framework strengthening for public administration",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s122",
+     "name": "Justice sector legal modernization and regulatory review",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Courts and justice sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s35",
+     "name": "Social welfare, rehabilitation, and care services for vulnerable groups",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Care services (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s106",
+     "name": "Youth development, leadership, and sports promotion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     25
+    ],
+    [
+     "Democratic Backsliding",
+     25
+    ],
+    [
+     "Increased Polarisation",
+     20
+    ],
+    [
+     "Shifts in Globalisation",
+     15
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ],
+    [
+     "Technological Change",
+     8
+    ],
+    [
+     "Demographic Shifts",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     17
+    ],
+    [
+     "Defence and foreign service (Organisation)",
+     17
+    ],
+    [
+     "Trade promotion (Information)",
+     14
+    ],
+    [
+     "Standards (Authority)",
+     12
+    ],
+    [
+     "Macroeconomic stabilization measures (Money)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     45
+    ],
+    [
+     "Information",
+     36
+    ],
+    [
+     "unclassed",
+     23
+    ],
+    [
+     "Authority",
+     16
+    ],
+    [
+     "Money",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     14
+    ],
+    [
+     "Border areas",
+     7
+    ],
+    [
+     "Creative and cultural sector",
+     7
+    ],
+    [
+     "Telecommunications and postal sector",
+     6
+    ],
+    [
+     "Local communities",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.127
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 70,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s103",
+     "name": "Public finance management, budgeting, and fiscal consolidation",
+     "mentions": 26,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Fiscal stimulus package (Money)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s6",
+     "name": "Development cooperation, aid alignment, and partnership coordination",
+     "mentions": 23,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s54",
+     "name": "Public-private partnership and infrastructure investment management",
+     "mentions": 12,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s60",
+     "name": "Development financing diversification and aid coordination",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s74",
+     "name": "Energy investment, tariff reform, and regional power cooperation",
+     "mentions": 3,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s8",
+     "name": "Public financial management and budget alignment reform",
+     "mentions": 1,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Administrative reform programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s149",
+     "name": "Mobilize stakeholder and development partner coordination for implementation financing",
+     "mentions": 1,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Coordinating mechanism (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s151",
+     "name": "Revenue mobilization and tax administration reform",
+     "mentions": 1,
+     "lever": "Third-party reporting, data matching and tax enforcement",
+     "instrument": "Tax or levy (Authority)",
+     "target": "Revenue and customs agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     27
+    ],
+    [
+     "LV-207 Aid coordination and use of country systems",
+     24
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     15
+    ],
+    [
+     "LV-201 Third-party reporting, data matching and tax enforcement",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     23
+    ],
+    [
+     "Resource and Energy Pressures",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Fiscal stimulus package (Money)",
+     26
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     23
+    ],
+    [
+     "Public-private partnership",
+     12
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     28
+    ],
+    [
+     "Money",
+     26
+    ],
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Information",
+     3
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     26
+    ],
+    [
+     "Development partners and diplomatic missions",
+     23
+    ],
+    [
+     "Revenue and customs agencies",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.05
+   },
+   "share": 0.066
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 65,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s56",
+     "name": "Financial technology regulation, payments, and digital finance ecosystem development",
+     "mentions": 39,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s17",
+     "name": "Digital security and cybersecurity governance",
+     "mentions": 24,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Increased Polarisation",
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s133",
+     "name": "Financial sector cybersecurity and data governance",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Research funding (Information)",
+     "target": "Financial sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     26
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     26
+    ],
+    [
+     "Increased Polarisation",
+     24
+    ],
+    [
+     "Democratic Backsliding",
+     24
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     39
+    ],
+    [
+     "Facility or network built (Organisation)",
+     24
+    ],
+    [
+     "Research funding (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     39
+    ],
+    [
+     "Organisation",
+     24
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.061
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 64,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s95",
+     "name": "Civil service reform, merit management, and performance incentives",
+     "mentions": 19,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Performance incentive (Money)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s5",
+     "name": "Sub-national administration reform and decentralization",
+     "mentions": 14,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Subnational government reform (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s82",
+     "name": "Water supply policy, regulation, and service expansion",
+     "mentions": 11,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s43",
+     "name": "Mineral resource governance and community benefit management",
+     "mentions": 9,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s136",
+     "name": "Accounting, financial reporting, and regulatory administration strengthening",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s152",
+     "name": "Public service standards, quality assurance, and service delivery reform",
+     "mentions": 2,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Standards",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s9",
+     "name": "Public administration modernization and service delivery reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "One-stop service centre (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s147",
+     "name": "Consumer protection, product safety, and quality control enforcement",
+     "mentions": 1,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Standards (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     21
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     19
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     14
+    ],
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     20
+    ],
+    [
+     "Resource and Energy Pressures",
+     20
+    ],
+    [
+     "Climate Change",
+     20
+    ]
+   ],
+   "instruments": [
+    [
+     "Performance incentive (Money)",
+     19
+    ],
+    [
+     "Subnational government reform (Organisation)",
+     14
+    ],
+    [
+     "Law or regulation",
+     11
+    ],
+    [
+     "Plan or strategy (Information)",
+     9
+    ],
+    [
+     "Training programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     22
+    ],
+    [
+     "Money",
+     19
+    ],
+    [
+     "unclassed",
+     13
+    ],
+    [
+     "Information",
+     9
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     19
+    ],
+    [
+     "Local and subnational governments",
+     14
+    ],
+    [
+     "Water sector",
+     11
+    ],
+    [
+     "Mining and extractives sector",
+     9
+    ],
+    [
+     "Service users",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 14.89
+   },
+   "share": 0.06
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 47,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s13",
+     "name": "Expand digital connectivity and telecommunications infrastructure",
+     "mentions": 17,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s42",
+     "name": "National logistics, rail, port, aviation, and canal connectivity development",
+     "mentions": 14,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Logistics and freight",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s12",
+     "name": "National digital connectivity and telecommunications regulation",
+     "mentions": 6,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s41",
+     "name": "Rural infrastructure and community development",
+     "mentions": 4,
+     "lever": "Rural roads and last-mile access",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s18",
+     "name": "Digital trade and e-commerce ecosystem development",
+     "mentions": 3,
+     "lever": "E-commerce platforms, digital trade skills and delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s39",
+     "name": "Transport and logistics legal and policy reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     23
+    ],
+    [
+     "LV-124 National road, rail and inland transport networks",
+     14
+    ],
+    [
+     "LV-125 Rural roads and last-mile access",
+     4
+    ],
+    [
+     "LV-128 E-commerce platforms, digital trade skills and delivery",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     23
+    ],
+    [
+     "Shifts in Globalisation",
+     14
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     21
+    ],
+    [
+     "Facility or network built (Organisation)",
+     14
+    ],
+    [
+     "Law or regulation",
+     9
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     30
+    ],
+    [
+     "Organisation",
+     14
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Logistics and freight",
+     14
+    ],
+    [
+     "Rural areas",
+     4
+    ],
+    [
+     "Transport sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.08
+   },
+   "share": 0.044
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s51",
+     "name": "SME, startup, and entrepreneurship development",
+     "mentions": 29,
+     "lever": "",
+     "instrument": "SME support programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s47",
+     "name": "Private sector governance and business environment reform",
+     "mentions": 13,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Services sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s104",
+     "name": "Digital business registration and licensing simplification",
+     "mentions": 2,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Register",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s118",
+     "name": "Informal economy formalization and standards infrastructure reform",
+     "mentions": 1,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Standards",
+     "target": "Informal economy",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s119",
+     "name": "Information integrity, entity registration, and legal compliance",
+     "mentions": 1,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Register",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     31
+    ]
+   ],
+   "instruments": [
+    [
+     "SME support programme (Organisation)",
+     29
+    ],
+    [
+     "Law or regulation (Authority)",
+     13
+    ],
+    [
+     "Register",
+     3
+    ],
+    [
+     "Standards",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     29
+    ],
+    [
+     "Authority",
+     13
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     29
+    ],
+    [
+     "Services sector",
+     13
+    ],
+    [
+     "Firms and enterprises",
+     3
+    ],
+    [
+     "Informal economy",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.84
+   },
+   "share": 0.043
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s109",
+     "name": "Financial market development and investment financing mechanisms",
+     "mentions": 11,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s57",
+     "name": "Financial inclusion, literacy, and access to finance",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s134",
+     "name": "Securities market regulation and capital market infrastructure",
+     "mentions": 7,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s55",
+     "name": "Financial sector modernization and development",
+     "mentions": 6,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s58",
+     "name": "Insurance market development, supervision, and professional capacity",
+     "mentions": 6,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Insurance",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s94",
+     "name": "Non-bank financial sector regulation and supervision",
+     "mentions": 6,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     36
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     12
+    ],
+    [
+     "Climate Change",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     21
+    ],
+    [
+     "Law or regulation",
+     13
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Insurance",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     21
+    ],
+    [
+     "unclassed",
+     19
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.043
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 44,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s4",
+     "name": "National development plan coordination, implementation, and monitoring",
+     "mentions": 43,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s144",
+     "name": "Agricultural policy dialogue, research, and knowledge systems",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     43
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     43
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     43
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     43
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 7.24
+   },
+   "share": 0.042
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s23",
+     "name": "Technical and vocational education and skills development",
+     "mentions": 17,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Employment placement service (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s146",
+     "name": "Digital skills, talent, and higher education innovation",
+     "mentions": 16,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "Universities and higher education institutions",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s15",
+     "name": "Digital skills, inclusion, and e-learning development",
+     "mentions": 5,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s128",
+     "name": "Tourism workforce, digitalization, and institutional strengthening",
+     "mentions": 2,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     21
+    ],
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     23
+    ],
+    [
+     "Employment placement service (Organisation)",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     40
+    ]
+   ],
+   "targets": [
+    [
+     "Universities and higher education institutions",
+     16
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.16
+   },
+   "share": 0.038
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s99",
+     "name": "Digital government, telecommunications, and public digital services",
+     "mentions": 21,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Facility or network built",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s14",
+     "name": "Digital government infrastructure, identity, and public service platforms",
+     "mentions": 5,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s96",
+     "name": "Digital public administration and civil service information systems",
+     "mentions": 5,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     31
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     21
+    ],
+    [
+     "Information system or platform",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     31
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     21
+    ],
+    [
+     "General population",
+     5
+    ],
+    [
+     "Government agencies",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2026": 1.79
+   },
+   "share": 0.029
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s32",
+     "name": "Social protection system development and administration",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Employment programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s34",
+     "name": "Social health protection and cash support for vulnerable households",
+     "mentions": 10,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Cash transfer",
+     "target": "Vulnerable households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s33",
+     "name": "Social insurance and pension expansion for workers, civil servants, and veterans",
+     "mentions": 6,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Social security fund (Money)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     10
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Employment programme (Organisation)",
+     13
+    ],
+    [
+     "Cash transfer",
+     10
+    ],
+    [
+     "Social security fund (Money)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "unclassed",
+     10
+    ],
+    [
+     "Money",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable households",
+     10
+    ],
+    [
+     "Workers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 56.97
+   },
+   "share": 0.027
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s21",
+     "name": "Justice system strengthening, legal aid, and dispute resolution",
+     "mentions": 14,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Legal aid service (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s105",
+     "name": "Public safety, policing, and crime control",
+     "mentions": 9,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "Action plan (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s114",
+     "name": "Public safety, border management, and drug control",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s112",
+     "name": "Prison infrastructure, management, and rehabilitation reform",
+     "mentions": 2,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Facility renovation and construction (Organisation)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     14
+    ],
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     9
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     17
+    ],
+    [
+     "Increased Polarisation",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Legal aid service (Organisation)",
+     14
+    ],
+    [
+     "Action plan (Information)",
+     9
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Facility renovation and construction (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "Information",
+     9
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 6.04
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s26",
+     "name": "Health service delivery and primary care strengthening",
+     "mentions": 9,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Health service delivery programme (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s40",
+     "name": "Civil aviation safety, regulation, and airport modernization",
+     "mentions": 8,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Law or regulation",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s27",
+     "name": "Health governance, financing, and digital system reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s29",
+     "name": "Maternal, child, youth, and reproductive health support",
+     "mentions": 3,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "Information campaign (Information)",
+     "target": "Women and children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s98",
+     "name": "HIV prevention, treatment, and social support",
+     "mentions": 3,
+     "lever": "Control of infectious diseases",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s137",
+     "name": "Women's health access and gender-responsive health outreach",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Information campaign (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     11
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     8
+    ],
+    [
+     "LV-046 Maternal, newborn and child health programmes, including immunisation",
+     3
+    ],
+    [
+     "LV-048 Control of infectious diseases",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     15
+    ],
+    [
+     "Demographic Shifts",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Health service delivery programme (Organisation)",
+     9
+    ],
+    [
+     "Information campaign (Information)",
+     8
+    ],
+    [
+     "Law or regulation",
+     8
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ],
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     12
+    ],
+    [
+     "Aviation sector",
+     8
+    ],
+    [
+     "Health sector",
+     3
+    ],
+    [
+     "Women and children",
+     3
+    ],
+    [
+     "Women and girls",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 15.6
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s131",
+     "name": "Trade facilitation, business climate reform, and investment services",
+     "mentions": 19,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s50",
+     "name": "Trade regulation, certification, and export facilitation",
+     "mentions": 5,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s52",
+     "name": "Standards, metrology, and product quality infrastructure",
+     "mentions": 3,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s90",
+     "name": "Trade promotion and export market expansion",
+     "mentions": 1,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Trade promotion (Information)",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     19
+    ],
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     5
+    ],
+    [
+     "Standards",
+     3
+    ],
+    [
+     "Trade promotion (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 1.26
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s16",
+     "name": "Digital innovation, start-up ecosystem, and enterprise digital transformation",
+     "mentions": 27,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Startups and innovators",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     27
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     27
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     27
+    ]
+   ],
+   "targets": [
+    [
+     "Startups and innovators",
+     27
+    ]
+   ],
+   "budget_bn": {
+    "2026": 11.65
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s22",
+     "name": "General education access, quality and system management improvement",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Service delivery improvement programme (Organisation)",
+     "target": "Students",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s24",
+     "name": "Higher education reform, autonomy, and research strengthening",
+     "mentions": 6,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Scholarship (Money)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s126",
+     "name": "Moral, civic, and values education",
+     "mentions": 6,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Education programme (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s116",
+     "name": "Digital transformation of education and research systems",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Education sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     6
+    ],
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     13
+    ],
+    [
+     "Technological Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Service delivery improvement programme (Organisation)",
+     13
+    ],
+    [
+     "Scholarship (Money)",
+     6
+    ],
+    [
+     "Education programme (Organisation)",
+     6
+    ],
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "Money",
+     6
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     19
+    ],
+    [
+     "Universities and higher education institutions",
+     6
+    ],
+    [
+     "Education sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 16.63
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s46",
+     "name": "Investment attraction and special economic zone development",
+     "mentions": 26,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     26
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     26
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     26
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     26
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s75",
+     "name": "Gender mainstreaming and gender-responsive governance",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s110",
+     "name": "Women's economic empowerment, entrepreneurship, and skills development",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s31",
+     "name": "Women's economic empowerment, rights protection, and gender mainstreaming",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     11
+    ]
+   ],
+   "instruments": [
+    [
+     "Programme (Organisation)",
+     11
+    ],
+    [
+     "Training programme (Organisation)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     19
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2026": 16.26
+   },
+   "share": 0.02
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s97",
+     "name": "Integrity, anti-corruption, inspection, and complaint management",
+     "mentions": 19,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     19
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     19
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 310.61,
+    "2023": 342.44,
+    "2026": 427.64
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s2",
+     "name": "Food security, nutrition, and food systems coordination",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s65",
+     "name": "Agricultural price stabilization and value chain coordination",
+     "mentions": 4,
+     "lever": "Food access and food price measures",
+     "instrument": "Extension service (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s115",
+     "name": "Food security, nutrition, and clean water access for vulnerable groups",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-028 Food access and food price measures",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     12
+    ],
+    [
+     "Resource and Energy Pressures",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     12
+    ],
+    [
+     "Extension service (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     4
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 16.01
+   },
+   "share": 0.016
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s101",
+     "name": "Labor standards enforcement and industrial relations",
+     "mentions": 7,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s36",
+     "name": "Social security coverage, compliance, and fund management",
+     "mentions": 6,
+     "lever": "Extend pensions and health insurance to informal workers",
+     "instrument": "Insurance (Money)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s37",
+     "name": "Women’s economic empowerment and family support services",
+     "mentions": 1,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Gender equality strategy (Information)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s148",
+     "name": "Work-life balance and worker well-being policy development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-005 Collective bargaining rights, labour standards and their enforcement",
+     7
+    ],
+    [
+     "LV-007 Extend pensions and health insurance to informal workers",
+     6
+    ],
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards",
+     7
+    ],
+    [
+     "Insurance (Money)",
+     6
+    ],
+    [
+     "Gender equality strategy (Information)",
+     1
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Money",
+     6
+    ],
+    [
+     "Information",
+     1
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     7
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 3.05
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s53",
+     "name": "Industrial diversification, technology transfer, and quality infrastructure",
+     "mentions": 13,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     13
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s93",
+     "name": "Urban planning, housing, and construction regulation",
+     "mentions": 6,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Law or regulation",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s85",
+     "name": "Urban planning, green space development, and municipal modernization",
+     "mentions": 3,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Urban management programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s145",
+     "name": "Urban infrastructure upgrading and private participation for livable cities",
+     "mentions": 3,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     6
+    ],
+    [
+     "LV-137 Land-use and building regulation affecting housing supply",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     6
+    ],
+    [
+     "Urban management programme (Organisation)",
+     3
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     12
+    ]
+   ],
+   "budget_bn": {
+    "2026": 9.03
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s142",
+     "name": "Sustainable and community-based tourism development",
+     "mentions": 5,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Training programme (Organisation)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s87",
+     "name": "Tourism development, service quality, and destination promotion",
+     "mentions": 4,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s88",
+     "name": "Tourism planning, destination development, and international promotion",
+     "mentions": 3,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Pandemics",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     9
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     5
+    ],
+    [
+     "Tourists and visitors",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s3",
+     "name": "Green technology, sustainable urban development, and climate policy implementation",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s71",
+     "name": "Energy transition, renewable energy, and carbon neutrality planning",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     8
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s76",
+     "name": "Forest, protected area, and biodiversity conservation",
+     "mentions": 4,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Protected areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s79",
+     "name": "Protected area and community conservation management",
+     "mentions": 3,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Protected area management programme (Organisation)",
+     "target": "Local communities",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s63",
+     "name": "Community livelihoods and fisheries development linked to natural resources",
+     "mentions": 2,
+     "lever": "Community or co-management rules for shared resources",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Local communities",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s77",
+     "name": "Forest conservation, restoration, and community forestry",
+     "mentions": 2,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     7
+    ],
+    [
+     "LV-074 Community or co-management rules for shared resources",
+     2
+    ],
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Climate Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Protected area management programme (Organisation)",
+     3
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     5
+    ],
+    [
+     "Protected areas",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2026": 8.98
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s64",
+     "name": "Agricultural policy, climate resilience, and irrigation modernization",
+     "mentions": 6,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s138",
+     "name": "Gender-responsive climate adaptation and information systems",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Women and girls",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s80",
+     "name": "Coastal zone management and integrated territorial planning",
+     "mentions": 2,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     6
+    ],
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Biodiversity Loss",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     6
+    ],
+    [
+     "Women and girls",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2026": 9.18
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s83",
+     "name": "Integrated water security, irrigation, and hydrometeorological information systems",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s117",
+     "name": "Water resource cooperation, clean water management, and climate-resilient rural roads",
+     "mentions": 2,
+     "lever": "River basin institutions and cross-border water cooperation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-084 River basin institutions and cross-border water cooperation",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2026": 6.73
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s102",
+     "name": "Competition policy and consumer protection enforcement",
+     "mentions": 10,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Consumers",
+     10
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s1",
+     "name": "Disaster risk management, emergency preparedness, and response",
+     "mentions": 6,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s120",
+     "name": "COVID-19 economic recovery and support for affected sectors and households",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Priority and productive sectors",
+     "risks": [
+      "Pandemics",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Resource and Energy Pressures",
+     6
+    ],
+    [
+     "Pandemics",
+     3
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2026": 24.4
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s100",
+     "name": "Employment services, labor market intermediation, and wage support",
+     "mentions": 9,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Employment placement service (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Employment placement service (Organisation)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 2.68
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s132",
+     "name": "Financial stability, banking supervision, and crisis preparedness",
+     "mentions": 9,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Inspection and enforcement (Authority)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     9
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.02
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-58",
+   "family": "Reform commitment and coalitions",
+   "group": "Coalitions and commitment",
+   "objective": "Governance",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s48",
+     "name": "Strengthen government-private sector dialogue and partnership",
+     "mentions": 8,
+     "lever": "Public-private dialogue and joint committees",
+     "instrument": "Public-private partnership forum (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-219 Public-private dialogue and joint committees",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership forum (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s69",
+     "name": "Power supply diversification, grid expansion, and energy efficiency",
+     "mentions": 8,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s70",
+     "name": "Expand electricity access, rural electrification, and power connectivity",
+     "mentions": 3,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s91",
+     "name": "Affordable housing, social land concessions, and settlement upgrading",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Land grant (Money)",
+     "target": "Homeless and landless households",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s84",
+     "name": "Rural sanitation and environmental health improvement",
+     "mentions": 1,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Sanitation services (Organisation)",
+     "target": "Rural areas",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s130",
+     "name": "National wastewater systems planning",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-038 Household electrification and affordable connections",
+     3
+    ],
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     2
+    ],
+    [
+     "LV-039 Water supply and sanitation for households",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Land grant (Money)",
+     2
+    ],
+    [
+     "Sanitation services (Organisation)",
+     1
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Money",
+     2
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     4
+    ],
+    [
+     "Homeless and landless households",
+     2
+    ],
+    [
+     "Water sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.65
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s143",
+     "name": "Agro-industrial investment and export market development",
+     "mentions": 7,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Concessional loan (Money)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Concessional loan (Money)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2022": 11.37,
+    "2023": 12.98,
+    "2026": 29.4
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s61",
+     "name": "Agricultural productivity, irrigation, and rural producer organization support",
+     "mentions": 3,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s62",
+     "name": "Promote agricultural diversification, agro-processing, and agribusiness investment",
+     "mentions": 2,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Investment promotion programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s140",
+     "name": "Natural resource demand management and sustainable conservation",
+     "mentions": 1,
+     "lever": "Farm production transition and diversification",
+     "instrument": "Research and assessment programme (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     3
+    ],
+    [
+     "LV-N06 Farm production transition and diversification",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ],
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Investment promotion programme (Organisation)",
+     2
+    ],
+    [
+     "Research and assessment programme (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Producers and suppliers",
+     3
+    ],
+    [
+     "Agriculture sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 19.38
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s66",
+     "name": "Agricultural cooperatives, producer organizations, and extension services",
+     "mentions": 6,
+     "lever": "Cooperatives, producer groups and collective marketing",
+     "instrument": "Producer cooperative (Organisation)",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-155 Cooperatives, producer groups and collective marketing",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Producer cooperative (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Farmers",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.06
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s107",
+     "name": "Culture, heritage, and creative industries promotion",
+     "mentions": 6,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.01
+   },
+   "share": 0.006
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s7",
+     "name": "Land administration, registration, and dispute resolution reform",
+     "mentions": 3,
+     "lever": "Tenure security and land titling",
+     "instrument": "Register",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s139",
+     "name": "State land protection and natural resource enforcement",
+     "mentions": 2,
+     "lever": "Tenure security and land titling",
+     "instrument": "Register (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Biodiversity Loss",
+     2
+    ],
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Register",
+     3
+    ],
+    [
+     "Register (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s81",
+     "name": "Water resources governance and river basin cooperation",
+     "mentions": 3,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s30",
+     "name": "Food safety, food security, and nutrition coordination",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Training programme (Organisation)",
+     "target": "Government agencies",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     3
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.02
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s38",
+     "name": "Gender-based violence prevention, victim support, and anti-trafficking action",
+     "mentions": 5,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Support programme (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Support programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Victims and survivors",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2026": 9.92
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s49",
+     "name": "One Village One Product market development and partnerships",
+     "mentions": 4,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Development programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "cambodia_ndp_2024-2028#s92",
+     "name": "Rural economic diversification and livelihood support",
+     "mentions": 1,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-140 Rural non-farm enterprise and job creation",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Development programme (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     4
+    ],
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 1.38
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s108",
+     "name": "National statistics and cross-sector strategic planning",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Monitoring and evaluation framework (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Monitoring and evaluation framework (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 8.61
+   },
+   "share": 0.005
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s10",
+     "name": "Population policy and demographic planning",
+     "mentions": 4,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s123",
+     "name": "Government strategy monitoring, policy research, and public records management",
+     "mentions": 4,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Monitoring and evaluation framework (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Monitoring and evaluation framework (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 2.13
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s78",
+     "name": "Environmental awareness, pollution control, and compliance enforcement",
+     "mentions": 3,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2026": 6.24
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s89",
+     "name": "Labor migration governance and migrant worker protection",
+     "mentions": 2,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s121",
+     "name": "Public debt management and sovereign financing",
+     "mentions": 2,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s28",
+     "name": "Health security and epidemic preparedness",
+     "mentions": 1,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Law or regulation (Authority)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2026": 0.0
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "cambodia_ndp_2024-2028#s150",
+     "name": "Police reform, internal administration, and local one-window services",
+     "mentions": 1,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Police and law enforcement",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Police and law enforcement",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 27,
+   "mentions": 181,
+   "families": [
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 6,
+   "mentions": 23,
+   "families": [
+    [
+     "Health security",
+     3
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Tourism export destinations",
+     1
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 9,
+   "mentions": 27,
+   "families": [
+    [
+     "Living natural capital",
+     4
+    ],
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Land rights and land markets",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 24,
+   "mentions": 112,
+   "families": [
+    [
+     "Living natural capital",
+     4
+    ],
+    [
+     "Climate risk to assets and people",
+     3
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 9,
+   "mentions": 63,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     2
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ],
+    [
+     "Food security",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 7,
+   "mentions": 94,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ],
+    [
+     "Internal connectivity",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 15,
+   "mentions": 154,
+   "families": [
+    [
+     "Internal connectivity",
+     2
+    ],
+    [
+     "Regulatory adaptation to technology",
+     2
+    ],
+    [
+     "Small-firm capability and business formalisation",
+     2
+    ],
+    [
+     "Finance for small borrowers and savers",
+     2
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 8,
+   "mentions": 59,
+   "families": [
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 6,
+   "mentions": 85,
+   "families": [
+    [
+     "Personal security",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 5,
+   "mentions": 63,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ],
+    [
+     "Personal security",
+     1
+    ],
+    [
+     "Violence, coercion and denial of dignity",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Strategic trade and connectivity position",
+    "evidence": [
+     "National logistics, rail, port, aviation, and canal connectivity development [cambodia_ndp_2024-2028#s42]",
+     "Trade diplomacy, market diversification, and international economic integration [cambodia_ndp_2024-2028#s45]",
+     "Trade facilitation, business climate reform, and investment services [cambodia_ndp_2024-2028#s131]"
+    ]
+   },
+   {
+    "advantage": "Existing telecommunications and digital platform base",
+    "evidence": [
+     "Expand digital connectivity and telecommunications infrastructure [cambodia_ndp_2024-2028#s13]",
+     "Digital government, telecommunications, and public digital services [cambodia_ndp_2024-2028#s99]",
+     "Digital government infrastructure, identity, and public service platforms [cambodia_ndp_2024-2028#s14]"
+    ]
+   },
+   {
+    "advantage": "Financial sector and digital finance ecosystem",
+    "evidence": [
+     "Financial technology regulation, payments, and digital finance ecosystem development [cambodia_ndp_2024-2028#s56]",
+     "Financial market development and investment financing mechanisms [cambodia_ndp_2024-2028#s109]",
+     "Financial sector modernization and development [cambodia_ndp_2024-2028#s55]"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and creative assets",
+    "evidence": [
+     "Cultural heritage conservation and safeguarding [cambodia_ndp_2024-2028#s68]",
+     "Cultural and creative industries development [cambodia_ndp_2024-2028#s129]"
+    ]
+   },
+   {
+    "advantage": "Mineral resource base",
+    "evidence": [
+     "Mineral resource governance and community benefit management [cambodia_ndp_2024-2028#s43]"
+    ]
+   },
+   {
+    "advantage": "Agricultural policy and knowledge systems",
+    "evidence": [
+     "Agricultural policy dialogue, research, and knowledge systems [cambodia_ndp_2024-2028#s144]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Diversify markets and deepen international economic integration through trade diplomacy, logistics connectivity, trade facilitation, export certification, and market expansion.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s45",
+     "cambodia_ndp_2024-2028#s42",
+     "cambodia_ndp_2024-2028#s131",
+     "cambodia_ndp_2024-2028#s50",
+     "cambodia_ndp_2024-2028#s90"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digitalisation to raise enterprise capability, finance, skills, connectivity, innovation, and public service delivery.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s16",
+     "cambodia_ndp_2024-2028#s13",
+     "cambodia_ndp_2024-2028#s56",
+     "cambodia_ndp_2024-2028#s146",
+     "cambodia_ndp_2024-2028#s99"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Turn population change into a workforce and market opportunity through education, pensions, reproductive health, and creative industries.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s22",
+     "cambodia_ndp_2024-2028#s33",
+     "cambodia_ndp_2024-2028#s29",
+     "cambodia_ndp_2024-2028#s129"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "State capacity for delivery",
+    "objective": "Governance",
+    "sentence": "Facing climate change and implementation pressures, Cambodia works through planning, civil service reform, decentralisation, and budget systems to Governance, using plans, performance incentives, subnational reform, and fiscal management for civil servants, local governments, and the public sector.",
+    "risks": [
+     "Climate Change"
+    ],
+    "pressures": "Implementation and coordination weaknesses in public administration and service delivery.",
+    "advantage": "",
+    "families": [
+     "F-42",
+     "F-50",
+     "F-52"
+    ],
+    "levers": [
+     "LV-178",
+     "LV-195",
+     "LV-192",
+     "LV-193",
+     "LV-205",
+     "LV-207"
+    ],
+    "instruments": [
+     "plans and monitoring systems [Information]",
+     "performance incentives [Money]",
+     "subnational government reform [Organisation]",
+     "laws and regulations",
+     "fiscal management and budgeting reforms",
+     "aid coordination bodies [Organisation]"
+    ],
+    "targets": [
+     "civil servants",
+     "local and subnational governments",
+     "public sector",
+     "development partners and diplomatic missions",
+     "revenue and customs agencies"
+    ],
+    "gap": "Climate change is heavily named, but this state-capacity package is dominated by planning and administrative instruments rather than clear funded adaptation actions.",
+    "card": "Cambodia bets on a stronger state to coordinate, finance, and deliver the plan under climate and implementation pressure.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s4",
+     "cambodia_ndp_2024-2028#s95",
+     "cambodia_ndp_2024-2028#s5",
+     "cambodia_ndp_2024-2028#s103",
+     "cambodia_ndp_2024-2028#s6"
+    ],
+    "mentions": 178,
+    "share": 0.168
+   },
+   {
+    "title": "Digital economy and services",
+    "objective": "Growth",
+    "sentence": "Facing technological change, and building on an existing telecommunications and digital platform base, Cambodia works through connectivity, digital finance, innovation, skills, and digital government to Growth, using networks, platforms, regulation, startup support, and training for firms, innovators, students, government, and the general population.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Existing telecommunications and digital platform base",
+    "families": [
+     "F-25",
+     "F-46",
+     "F-23",
+     "F-12",
+     "F-53",
+     "F-30",
+     "F-31"
+    ],
+    "levers": [
+     "LV-127",
+     "LV-128",
+     "LV-186",
+     "LV-062",
+     "LV-208",
+     "LV-144",
+     "LV-145"
+    ],
+    "instruments": [
+     "digital connectivity infrastructure",
+     "public digital service platforms [Information]",
+     "digital identity systems",
+     "laws and regulations",
+     "startup and SME support programmes [Organisation]",
+     "training programmes [Organisation]",
+     "information systems and platforms [Information]"
+    ],
+    "targets": [
+     "firms and enterprises",
+     "MSMEs",
+     "startups and innovators",
+     "students",
+     "universities and higher education institutions",
+     "government agencies",
+     "general population",
+     "financial sector"
+    ],
+    "gap": "The plan names cybersecurity, but much of the digital push rests on infrastructure, platforms, and training; broader protections for groups beyond the financial sector are less visible.",
+    "card": "Cambodia bets on digital infrastructure, finance, skills, and public platforms to raise productivity and service access.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s13",
+     "cambodia_ndp_2024-2028#s56",
+     "cambodia_ndp_2024-2028#s16",
+     "cambodia_ndp_2024-2028#s146",
+     "cambodia_ndp_2024-2028#s99"
+    ],
+    "mentions": 302,
+    "share": 0.285
+   },
+   {
+    "title": "Trade routes and market reach",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, and building on a strategic trade and connectivity position, Cambodia works through logistics, trade diplomacy, customs reform, and export standards to Growth, using transport networks, trade promotion, certification, and border procedures for exporters, logistics operators, and border areas.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Strategic trade and connectivity position",
+    "families": [
+     "F-25",
+     "F-20",
+     "off-tree",
+     "F-52"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-103",
+     "LV-101",
+     "LV-207"
+    ],
+    "instruments": [
+     "transport and logistics networks",
+     "trade diplomacy and promotion [Information]",
+     "laws and regulations",
+     "standards and certification",
+     "customs and border procedure reforms",
+     "aid and partnership coordination [Organisation]"
+    ],
+    "targets": [
+     "exporters",
+     "logistics and freight",
+     "transport sector",
+     "border areas",
+     "development partners and diplomatic missions"
+    ],
+    "gap": "This trade push has relatively small identified budgets in the connectivity and export families despite its prominence in mentions.",
+    "card": "Cambodia bets on logistics, trade diplomacy, and export facilitation to keep growth moving as global trade shifts.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s42",
+     "cambodia_ndp_2024-2028#s45",
+     "cambodia_ndp_2024-2028#s131",
+     "cambodia_ndp_2024-2028#s50"
+    ],
+    "mentions": 280,
+    "share": 0.264
+   },
+   {
+    "title": "Protect households and workers",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and household vulnerability, Cambodia works through social protection, health coverage, pensions, and primary care to Wellbeing, using cash transfers, social insurance funds, health services, and benefit administration for vulnerable households, workers, women, children, and the general population.",
+    "risks": [
+     "Demographic Shifts",
+     "Pandemics"
+    ],
+    "pressures": "Household vulnerability and need for income and health protection.",
+    "advantage": "",
+    "families": [
+     "F-06",
+     "F-10"
+    ],
+    "levers": [
+     "LV-023",
+     "LV-022",
+     "LV-042",
+     "LV-046",
+     "LV-048"
+    ],
+    "instruments": [
+     "cash transfers",
+     "social security funds [Money]",
+     "health service delivery programmes [Organisation]",
+     "information systems and platforms [Information]",
+     "laws and regulations"
+    ],
+    "targets": [
+     "vulnerable households",
+     "workers",
+     "women and children",
+     "women and girls",
+     "general population",
+     "health sector"
+    ],
+    "gap": "Pandemics are addressed in health services, but no broader cross-sector preparedness package appears beyond the health family.",
+    "card": "Cambodia bets on social protection and basic health services to cushion vulnerable people against shocks and ageing.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s32",
+     "cambodia_ndp_2024-2028#s34",
+     "cambodia_ndp_2024-2028#s33",
+     "cambodia_ndp_2024-2028#s26",
+     "cambodia_ndp_2024-2028#s27"
+    ],
+    "mentions": 57,
+    "share": 0.054
+   },
+   {
+    "title": "Enterprise upgrading and formal jobs",
+    "objective": "Growth",
+    "sentence": "Facing technological change and informality, and building on a growing enterprise and finance base, Cambodia works through SME support, business simplification, financial inclusion, and capital market development to Growth, using support programmes, registration reform, standards, insurance, and financial regulation for MSMEs, informal firms, and enterprises.",
+    "risks": [
+     "Technological Change",
+     "Climate Change"
+    ],
+    "pressures": "Business informality and weak enterprise capability.",
+    "advantage": "Financial sector and digital finance ecosystem",
+    "families": [
+     "F-30",
+     "F-31"
+    ],
+    "levers": [
+     "LV-144",
+     "LV-145"
+    ],
+    "instruments": [
+     "SME support programmes [Organisation]",
+     "business registration and licensing reform",
+     "registers",
+     "standards",
+     "financial sector plans [Information]",
+     "laws and regulations",
+     "insurance"
+    ],
+    "targets": [
+     "MSMEs",
+     "firms and enterprises",
+     "informal economy",
+     "services sector",
+     "financial sector"
+    ],
+    "gap": "The targets are mostly firms and sectors; the plan says little here about which workers, women, or places should benefit most.",
+    "card": "Cambodia bets on SMEs, formalisation, and finance to broaden private investment and job creation.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s51",
+     "cambodia_ndp_2024-2028#s47",
+     "cambodia_ndp_2024-2028#s104",
+     "cambodia_ndp_2024-2028#s57",
+     "cambodia_ndp_2024-2028#s109"
+    ],
+    "mentions": 92,
+    "share": 0.087
+   },
+   {
+    "title": "Secure resources and basic services",
+    "objective": "Governance",
+    "sentence": "Facing climate change, pollution, and resource pressures, and building on mineral resources, Cambodia works through water regulation, extractive governance, and local administrative capacity to Governance, using regulation, service expansion, decentralisation, and training for water users, local governments, extractive communities, and service users.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Mineral resource base",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-195",
+     "LV-193"
+    ],
+    "instruments": [
+     "laws and regulations",
+     "water service expansion [Organisation]",
+     "subnational government reform [Organisation]",
+     "training programmes [Organisation]",
+     "plans and strategies [Information]"
+    ],
+    "targets": [
+     "local and subnational governments",
+     "water sector",
+     "mining and extractives sector",
+     "service users"
+    ],
+    "gap": "Biodiversity Loss is named at plan level but is not clearly carried by this resource-governance package.",
+    "card": "Cambodia bets on water and extractive governance to manage climate and resource stress while extending basic services.",
+    "evidence": [
+     "cambodia_ndp_2024-2028#s82",
+     "cambodia_ndp_2024-2028#s43",
+     "cambodia_ndp_2024-2028#s5"
+    ],
+    "mentions": 64,
+    "share": 0.06
+   }
+  ],
+  "summary": "The plan bets on a capable state, digital transformation, and trade connectivity to keep growth moving while improving delivery. It pairs that with social protection, health services, and resource governance to cushion households and manage climate, environmental, and demographic pressures.",
+  "to_check": [
+   "Does the plan document identify any specific law, decree, or institutional reform timetable for digital identity, cybersecurity, or fintech regulation?",
+   "Are there plan-stated baseline gaps or target outcomes for SME formalisation, access to finance, or startup growth that would clarify the scale of the enterprise push?",
+   "Does the plan specify any dedicated biodiversity programme or protected-area measure beyond the strategies listed here?",
+   "Are there named climate adaptation or disaster-risk financing programmes outside the planning and administrative families?",
+   "Does the plan identify priority regions, corridors, or border posts for the logistics and trade facilitation agenda?",
+   "Are there explicit implementation arrangements linking social protection databases with digital public service platforms?"
+  ]
+ }
+}

@@ -1,0 +1,401 @@
+plan_id,source_strategy_key,country,orientation,orientation_evidence,risk_urgency,basis
+afghanistan_ndp_2021-2025,"afghanistan|urban development, housing, land administration, and municipal reform",Afghanistan,transformative,reprioritize urban development programs within the larger framework of regional development,0,quote
+afghanistan_ndp_2021-2025,afghanistan|agriculture sector institutional reform,Afghanistan,inactive,,-2,quote
+afghanistan_ndp_2021-2025,"afghanistan|urban housing, settlement upgrading, and neighborhood improvement",Afghanistan,inactive,,-2,quote
+afghanistan_ndp_2021-2025,"afghanistan|defense force capability, support, and institutional efficiency",Afghanistan,proactive,"prevent violence, terrorism and crime",0,quote
+afghanistan_ndp_2021-2025,afghanistan|population policy and demographic transition management,Afghanistan,reactive,,1,quote
+bangladesh_ndp_2026-2031,bangladesh|national social security expansion and reform,Bangladesh,transformative,introduction of community- based beneficiary selection mechanisms,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|climate-resilient and environmentally sensitive road infrastructure,Bangladesh,inactive,,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|climate-resilient water infrastructure, flood control, and coastal protection programme",Bangladesh,proactive,forecast-based disaster management to address floods and flash floods,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|protected areas, wildlife and biodiversity conservation",Bangladesh,reactive,,2,quote
+bangladesh_ndp_2026-2031,"bangladesh|digital social protection targeting, beneficiary management and payment systems",Bangladesh,transformative,digital wallet integration,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|national telecom, cybersecurity and digital standards framework",Bangladesh,proactive,protection of critical infrastructure,0,quote
+bangladesh_ndp_2026-2031,bangladesh|regional industrial development and one district one product programme,Bangladesh,reactive,,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|food safety regulation, enforcement and public awareness",Bangladesh,reactive,,1,quote
+bangladesh_ndp_2026-2031,"bangladesh|banking sector governance, supervision, and resolution reform",Bangladesh,transformative,reforms aimed at developing a vibrant and efficient capital market,1,quote
+bangladesh_ndp_2026-2031,bangladesh|participatory local governance and social accountability,Bangladesh,transformative,Fully integrate citizen participation into budgeting and planning cycle,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|communicable disease prevention and surveillance preparedness,Bangladesh,proactive,early outbreak detection,0,quote
+bangladesh_ndp_2026-2031,bangladesh|energy efficiency and demand-side energy conservation programme,Bangladesh,transformative,Introduce mandatory fuel efficiency standards,0,quote
+bangladesh_ndp_2026-2031,bangladesh|education financing and medium-term budget expansion,Bangladesh,inactive,,-2,quote
+bangladesh_ndp_2026-2031,"bangladesh|education quality, access and institutional strengthening",Bangladesh,reactive,,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|water sector institutional reform, asset management, and sustainable operations financing",Bangladesh,transformative,"Institutionalise sustainable O&M financing, asset management, and periodic asset performance monitoring across all water infrastructure",-2,quote
+bangladesh_ndp_2026-2031,bangladesh|primary healthcare and community health workforce expansion,Bangladesh,reactive,,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|industrial coordination, monitoring and implementation management",Bangladesh,inactive,,0,quote
+bangladesh_ndp_2026-2031,bangladesh|leather and footwear industry upgrading and cluster development,Bangladesh,transformative,introduce grading and traceability mechanisms,-2,quote
+bangladesh_ndp_2026-2031,"bangladesh|national ai, cloud and data centre infrastructure development",Bangladesh,inactive,,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|grid modernisation and system efficiency improvement,Bangladesh,transformative,Advanced Metering Infrastructure (AMI),-2,quote
+bangladesh_ndp_2026-2031,"bangladesh|foundational learning, teacher quality, and curriculum modernisation",Bangladesh,transformative,move from access expansion to learning transformation,1,quote
+bangladesh_ndp_2026-2031,bangladesh|major river basin management and strategic water infrastructure development,Bangladesh,proactive,prevent floods,2,quote
+bangladesh_ndp_2026-2031,bangladesh|national food security coordination and monitoring architecture,Bangladesh,transformative,binding ADP alignment authority across the eight relevant ministries,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|industry-oriented skills, sme finance, and value-chain integration",Bangladesh,transformative,hub-and-spoke TVET model,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|creative exports, branding, and international market access",Bangladesh,reactive,,-2,quote
+bangladesh_ndp_2026-2031,"bangladesh|statistical coordination, harmonisation, and administrative data integration",Bangladesh,transformative,"Harmonise definitions, classifications, standards and calendars across National Statistical System",-2,quote
+bangladesh_ndp_2026-2031,bangladesh|transboundary river water quality monitoring,Bangladesh,inactive,,0,quote
+bangladesh_ndp_2026-2031,bangladesh|urban climate stress testing and project resilience screening,Bangladesh,proactive,Mandatory climate stress-testing for all new urban mega-projects,0,quote
+bangladesh_ndp_2026-2031,bangladesh|ombudsman and constitutional watchdog establishment,Bangladesh,transformative,Establishment of a powerful constitutional watchdog,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|sme and startup finance guarantee and specialised banking services,Bangladesh,inactive,,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|credit information infrastructure and enterprise recovery finance,Bangladesh,reactive,,1,quote
+bangladesh_ndp_2026-2031,"bangladesh|disability-inclusive public services, transport accessibility, and civic participation",Bangladesh,proactive,Expand disability services to district and upzila level,0,quote
+bangladesh_ndp_2026-2031,bangladesh|school-based tree planting and environmental stewardship,Bangladesh,inactive,,-2,quote
+bangladesh_ndp_2026-2031,"bangladesh|affordable medicines, vaccines, and local production support",Bangladesh,reactive,,1,quote
+bangladesh_ndp_2026-2031,"bangladesh|youth skills, overseas employment, and digital job matching expansion",Bangladesh,proactive,across 64 districts,-2,quote
+bangladesh_ndp_2026-2031,bangladesh|barind irrigation restoration and agricultural cold storage development,Bangladesh,reactive,,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|aquaculture modernisation, digital monitoring, and biosecurity",Bangladesh,transformative,Expand IoT-based pilot farms to commercial scale; establish automated farms,0,quote
+bangladesh_ndp_2026-2031,"bangladesh|deep-sea fishing fleet expansion, licensing, and marine harvesting modernization",Bangladesh,reactive,,-2,quote
+bhutan_ndp_2024-2029,bhutan|anti-corruption and audit system strengthening,Bhutan,reactive,,1,quote
+bhutan_ndp_2024-2029,bhutan|private sector enabling environment and regulatory reform,Bhutan,transformative,"regulations will be streamlined, simplified and eliminated",0,quote
+bhutan_ndp_2024-2029,bhutan|health infrastructure rationalisation and expansion,Bhutan,transformative,need-based rationalisation of health facilities,0,quote
+bhutan_ndp_2024-2029,bhutan|electoral system reform and democratic participation modernisation,Bhutan,transformative,reviewing and reforming electoral policies and systems,0,quote
+brazil_ndp_2024-2027,"brazil|participatory democracy, transparency, and social oversight",Brazil,proactive,"Ampliar a democracia participativa, a transparência e o controle social",0,quote
+brazil_ndp_2024-2027,brazil|sports and physical activity promotion,Brazil,proactive,"juventude negra nas periferias urbanas, periurbanas e em territórios rurais",-2,quote
+brazil_ndp_2024-2027,brazil|digital connectivity and digital economy expansion,Brazil,transformative,transformação digital da economia,-2,quote
+brazil_ndp_2024-2027,brazil|space sector autonomy and application development,Brazil,inactive,,-2,quote
+brazil_ndp_2024-2027,"brazil|road transport infrastructure maintenance, expansion and concessions",Brazil,reactive,,0,quote
+brazil_ndp_2024-2027,"brazil|care, reception, and prevention for alcohol and drug use",Brazil,proactive,grupos de pessoas e territórios vulnerabilizados,0,quote
+brazil_ndp_2024-2027,brazil|food and nutrition security and hunger reduction,Brazil,reactive,,1,quote
+brazil_ndp_2024-2027,"brazil|black youth rights, protection, and inclusion",Brazil,proactive,"territórios vulneráveis, periféricos e favelas",0,quote
+brazil_ndp_2024-2027,"brazil|social inclusion through citizenship, sport, and professionalization",Brazil,proactive,comunidades menos assistidas,0,quote
+brunei_ndp_2024-2029,brunei_ndp_2024-2029#s9,Brunei,reactive,,1,quote
+brunei_ndp_2024-2029,brunei_ndp_2024-2029#s25,Brunei,inactive,,-2,quote
+brunei_ndp_2024-2029,brunei_ndp_2024-2029#s42,Brunei,inactive,,-2,quote
+cambodia_ndp_2024-2028,"cambodia|land administration, registration, and dispute resolution reform",Cambodia,transformative,single-entry mechanisms for identification services,0,quote
+cambodia_ndp_2024-2028,cambodia|technical and vocational education and skills development,Cambodia,reactive,,0,quote
+cambodia_ndp_2024-2028,cambodia|women’s economic empowerment and family support services,Cambodia,reactive,,-2,quote
+cambodia_ndp_2024-2028,"cambodia|sme, startup, and entrepreneurship development",Cambodia,transformative,promoting the transition of informal economy into formal economy,0,quote
+cambodia_ndp_2024-2028,"cambodia|agricultural cooperatives, producer organizations, and extension services",Cambodia,transformative,"Develop legal frameworks, technical standards, and associated mechanisms",0,quote
+cambodia_ndp_2024-2028,cambodia|coastal zone management and integrated territorial planning,Cambodia,inactive,,0,quote
+cambodia_ndp_2024-2028,cambodia|digital public administration and civil service information systems,Cambodia,transformative,development of new information technology systems for comprehensive civil servant management,0,quote
+cambodia_ndp_2024-2028,"cambodia|women's economic empowerment, entrepreneurship, and skills development",Cambodia,inactive,,-2,quote
+cambodia_ndp_2024-2028,"cambodia|border management, immigration control, and border area development",Cambodia,inactive,,-2,quote
+cambodia_ndp_2024-2028,cambodia|state land protection and natural resource enforcement,Cambodia,proactive,"prevent soil quality decline, erosion and sediment run-off, nutrient depletion, and water-quality degradation",0,quote
+china_ndp_2026-2030,china|state-owned enterprise reform and state capital optimization,China,inactive,,-2,quote
+china_ndp_2026-2030,china|upgrading producer services and service-manufacturing integration,China,transformative,deepen the reform and open the sector wider,0,quote
+china_ndp_2026-2030,china|modern vocational education and school-enterprise training reform,China,transformative,modern vocational education system,0,quote
+china_ndp_2026-2030,china|ex-service member support and preferential services,China,transformative,reform of the management and support system for ex-service members,-2,quote
+china_ndp_2026-2030,china|developing integrated circuits and advanced semiconductors,China,reactive,,-2,quote
+china_ndp_2026-2030,"china|promote hong kong and macau governance, integration, and external cooperation",China,inactive,,-2,quote
+china_ndp_2026-2030,china|regional revitalization and strategic area development support,China,reactive,,0,quote
+china_ndp_2026-2030,china|affordable housing and urban village renovation,China,reactive,,0,quote
+china_ndp_2026-2030,china|medical service capacity expansion and hospital system reform,China,transformative,中西医协同旗舰医院,0,quote
+china_ndp_2026-2030,china|social management system and community governance modernization,China,transformative,完善共建共治共享的社会治理制度,-2,quote
+china_ndp_2026-2030,china|integrated urban-rural development and rural revitalization,China,reactive,,0,quote
+china_ndp_2026-2030,china|basic education expansion and quality improvement,China,proactive,special education schools,0,quote
+china_ndp_2026-2030,"china|forest, grassland, water, and mine ecological restoration",China,reactive,,-2,quote
+china_ndp_2026-2030,china|raising education attainment and workforce skills,China,inactive,,-2,quote
+china_ndp_2026-2030,china|modernizing irrigation districts and agricultural water conservancy,China,transformative,integrated modern renovation of large-scale irrigation districts,-2,quote
+china_ndp_2026-2030,china|agriculture and rural institutional reform,China,transformative,improve the institutional mechanisms and policy system,0,quote
+china_ndp_2026-2030,"china|ecological protection red lines, compensation, and natural resource rights reform",China,inactive,,0,quote
+china_ndp_2026-2030,"china|strengthen ai safety, data governance, and digital regulation",China,transformative,加强数据基础制度规则建设 和人工智能治理,0,quote
+china_ndp_2026-2030,china|promote cross-strait economic integration and development platforms,China,inactive,,0,quote
+colombia_ndp_2022-2026,colombia|adaptive social protection and citizen income transfers,Colombia,transformative,un sistema de protección social universal y adaptativo,0,quote
+colombia_ndp_2022-2026,colombia|peasant reserve zones and territorial consolidation,Colombia,reactive,,0,quote
+colombia_ndp_2022-2026,colombia|regional connectivity and basic infrastructure planning,Colombia,reactive,,0,quote
+colombia_ndp_2022-2026,colombia|preventive archaeology and archaeological heritage service management,Colombia,transformative,Créese la tasa de cobro por los procedimientos asociados a la protección y manejo de bienes arqueológicos,-2,quote
+colombia_ndp_2022-2026,"colombia|road, rail and river transport safety management",Colombia,transformative,modificar su planta de personal y estructura organizacional,0,quote
+colombia_ndp_2022-2026,colombia|national malnutrition monitoring and social response optimization,Colombia,reactive,,0,quote
+colombia_ndp_2022-2026,colombia|fuel price stabilization and regulated fuel market management,Colombia,reactive,,0,quote
+colombia_ndp_2022-2026,colombia|utility subsidies and targeting reform for basic services,Colombia,proactive,"a favor de los suscriptores residenciales de las zonas rurales, zonas insulares y áreas no municipalizadas",0,quote
+colombia_ndp_2022-2026,colombia|financial risk management for decentralized public entities,Colombia,proactive,prevea ejecutar para mitigar los riesgos,0,quote
+colombia_ndp_2022-2026,colombia|collective land rights and territorial protection for afro-descendant and indigenous communities,Colombia,proactive,las tierras baldías de las zonas rurales ribereñas de los ríos de la Cuenca del Pacífico,0,quote
+egypt_vision_2016-2030,egypt|citizen participation and multi-stakeholder partnership mechanisms,Egypt,reactive,,0,quote
+egypt_vision_2016-2030,egypt|environmental resource management and protection,Egypt,proactive,salvaguards the rights of future generations,0,quote
+egypt_vision_2016-2030,egypt|family planning and reproductive health services,Egypt,proactive,mobile clinics to cover remote areas,0,quote
+egypt_vision_2016-2030,egypt|housing access and urban development,Egypt,proactive,Expansion of New Cities in Governorates,1,quote
+egypt_vision_2016-2030,"egypt|oil, gas and energy supply infrastructure development",Egypt,reactive,,0,quote
+egypt_vision_2016-2030,egypt|green industrial transition and resource efficiency,Egypt,transformative,a strategic shift towards green industries,0,quote
+egypt_vision_2016-2030,egypt|road safety improvement,Egypt,transformative,"organizational complexities, interconnection challenges among relevant authorities and ministries",0,quote
+ethiopia_vision_2021-2030,ethiopia|integrated basin and forest ecosystem management,Ethiopia,reactive,,0,quote
+ethiopia_vision_2021-2030,ethiopia|digital security and data protection systems,Ethiopia,reactive,,0,quote
+fiji_ndp_2025-2029,"fiji|health service delivery, primary care and system resilience strengthening",Fiji,proactive,unforeseen events such as natural disasters and pandemics,0,quote
+fiji_ndp_2025-2029,"fiji|civil service reform, workforce management, and service delivery improvement",Fiji,transformative,Comprehensive Civil Service Reform Programme,1,quote
+fiji_ndp_2025-2029,fiji|climate-smart agriculture policy and land-water management,Fiji,transformative,Agricultural Legislative Reform,0,quote
+fiji_ndp_2025-2029,"fiji|child protection legislation, justice and care systems",Fiji,reactive,,0,quote
+fiji_ndp_2025-2029,fiji|aviation infrastructure and air connectivity development,Fiji,reactive,,1,quote
+fiji_ndp_2025-2029,fiji|education access and tertiary system expansion,Fiji,inactive,,-2,quote
+fiji_ndp_2025-2029,fiji|private sector plantation development and forest value addition,Fiji,proactive,women in forest related activities,-1,quote
+fiji_ndp_2025-2029,fiji|promote sustainable tourism investment and green transition,Fiji,transformative,institutionalise crisis management systems,0,quote
+fiji_ndp_2025-2029,"fiji|employment services, job matching and inclusive labour market access",Fiji,proactive,new graduates,0,quote
+fiji_ndp_2025-2029,fiji|medium-term national development plan rollout,Fiji,inactive,,-2,quote
+fiji_ndp_2025-2029,fiji|sustainable packaging and greener supply chain practices,Fiji,transformative,Implement environmental sustainability practices across the supply chain,0,quote
+fiji_ndp_2025-2029,"fiji|women's education, skills and leadership development",Fiji,proactive,improving access to education and training for women,0,quote
+fiji_ndp_2025-2029,fiji|legal aid and access to justice for rural and vulnerable communities,Fiji,proactive,rural and vulnerable communities,0,quote
+ghana_ndp_2022-2025,ghana|pandemic business relief and enterprise recovery support,Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,"ghana|national monitoring, evaluation and statistics system strengthening",Ghana,transformative,institutionalise production and utilisation of statistics at all levels,-2,quote
+ghana_ndp_2022-2025,"ghana|strengthen labour administration, industrial relations and worker protection",Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,"ghana|strengthen anti-corruption institutions, legislation and enforcement",Ghana,transformative,make corruption a felony,1,quote
+ghana_ndp_2022-2025,"ghana|guide urban growth through city-region planning, renewal and secondary city development",Ghana,transformative,establishing special growth centres and urban networks,0,quote
+ghana_ndp_2022-2025,ghana|transport infrastructure and urban mobility improvement,Ghana,reactive,,-2,quote
+ghana_ndp_2022-2025,ghana|returnee reintegration and anti-trafficking protection services,Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,ghana|implement sewerage and wastewater management systems,Ghana,transformative,develop and implement sewerage masterplans,0,quote
+ghana_ndp_2022-2025,"ghana|enforce environmental, health and safety compliance in the oil and gas sector",Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,ghana|strengthen chieftaincy governance and traditional dispute resolution,Ghana,transformative,provide an alternative framework for settling chieftaincy disputes,0,quote
+ghana_ndp_2022-2025,"ghana|support tourism enterprise recovery, hygiene and sector coordination",Ghana,reactive,,-2,quote
+ghana_ndp_2022-2025,ghana|sustainable crop protection and riparian buffer enforcement,Ghana,reactive,,-2,quote
+ghana_ndp_2022-2025,"ghana|non-formal education, literacy and library services expansion",Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,"ghana|food distribution, affordability and social support for food security",Ghana,transformative,Reform the food distribution system,0,quote
+ghana_ndp_2022-2025,"ghana|agricultural land access, local input industries and poultry value chain development",Ghana,proactive,"women, youth and migrant farmers",0,quote
+ghana_ndp_2022-2025,"ghana|strengthen sustainable mining governance, formalisation and environmental compliance",Ghana,reactive,,0,quote
+ghana_ndp_2022-2025,"ghana|public accountability, anti-corruption and transparency enforcement",Ghana,transformative,Strengthen systems and structures,1,quote
+ghana_ndp_2022-2025,ghana|health emergency preparedness and infectious disease response capacity,Ghana,proactive,health emergency preparedness,0,quote
+ghana_ndp_2022-2025,ghana|climate action coordination and environmental protection services,Ghana,inactive,,0,quote
+india_ndp_2018-2022,india|manufacturing competitiveness and technology upgrading,India,proactive,"the latest technology advancements, referred to as 'Industry 4.0'",0,quote
+india_ndp_2018-2022,"india|rail freight corridors, terminals and open access reform",India,transformative,non-discriminatory open access,0,quote
+india_ndp_2018-2022,india|primary health care expansion and universal health coverage,India,inactive,,0,quote
+india_ndp_2018-2022,india|accelerate transport and connectivity infrastructure in the north-east,India,inactive,,1,quote
+india_ndp_2018-2022,india|tax administration and revenue mobilization reform,India,transformative,improve administration of GST,0,quote
+india_ndp_2018-2022,india|horticulture diversification and regional production belts,India,transformative,wean farmers away from cereal crops to HVCs,0,quote
+india_ndp_2018-2022,india|tourism connectivity and visitor access enhancement,India,inactive,,0,quote
+india_ndp_2018-2022,india|rail technology absorption and workforce development,India,transformative,absorb new technologies,0,quote
+india_ndp_2018-2022,"india|river basin management, river rejuvenation and flood management",India,transformative,an integrated river basin management approach needs to be adopted,1,quote
+india_ndp_2018-2022,"india|apprenticeship, work-based learning and recognition of prior learning expansion",India,reactive,,0,quote
+india_ndp_2018-2022,"india|reform laws, workplace norms, and monitoring systems for gender equality",India,transformative,Establish a set of norms,0,quote
+indonesia_ndp_2025-2029,indonesia|bureaucratic and civil service reform,Indonesia,transformative,Penerapan Sistem Manajemen Kinerja ASN,0,quote
+indonesia_ndp_2025-2029,"indonesia|open government, transparency, and public participation",Indonesia,inactive,,-2,quote
+indonesia_ndp_2025-2029,"indonesia|livelihoods, entrepreneurship, and local economic empowerment for poverty reduction",Indonesia,reactive,,0,quote
+indonesia_ndp_2025-2029,"indonesia|agricultural research, technology dissemination, and farmer market access",Indonesia,transformative,"korporatisasi petani, peternak, dan nelayan",0,quote
+indonesia_ndp_2025-2029,indonesia|affordable housing and slum upgrading,Indonesia,proactive,terutama Masyarakat Berpenghasilan Rendah (MBR) termasuk generasi milenial dan generasi Z,0,quote
+indonesia_ndp_2025-2029,indonesia|basic infrastructure for poverty reduction and rural development,Indonesia,proactive,peningkatan akses listrik di daerah terpencil,1,quote
+indonesia_ndp_2025-2029,indonesia|public diplomacy and foreign policy coordination,Indonesia,inactive,,-2,quote
+indonesia_ndp_2025-2029,"indonesia|cybersecurity, cipher, and signal security strengthening",Indonesia,reactive,,0,quote
+indonesia_ndp_2025-2029,indonesia|cybersecurity and cyber resilience legal framework,Indonesia,transformative,yang saat ini masih bersifat sektoral,0,quote
+indonesia_ndp_2025-2029,indonesia|health programme monitoring and digital performance management,Indonesia,reactive,,0,quote
+indonesia_ndp_2025-2029,indonesia|priority referral hospital and specialized health service strengthening,Indonesia,proactive,pelayanan kesehatan bergerak,0,quote
+iran_ndp_2023-2027,iran|advance privatization and delegation of state economic activities,Iran,transformative,واگذاری شر کتهای قابل واگذاری,0,quote
+iran_ndp_2023-2027,iran|promoting energy and water efficiency in production and consumption,Iran,transformative,سازوکار بازار بهینهسازی انرؤى و محيطزيست در بورس انرژی,0,quote
+iran_ndp_2023-2027,"iran|development of water supply, wastewater treatment, and shared water resource projects",Iran,reactive,,1,quote
+iran_ndp_2023-2027,"iran|defense innovation, advanced technologies, and dual-use industrial capacity support",Iran,transformative,دومنظورهسازی آنها,-2,quote
+iran_ndp_2023-2027,"iran|upgrade judicial, prison and forensic infrastructure",Iran,reactive,,0,quote
+iran_ndp_2023-2027,iran|national land allocation and restoration control for approved projects,Iran,reactive,,0,quote
+iran_ndp_2023-2027,"iran|road maintenance, tolling and freight control modernization",Iran,transformative,با استفاده از ابزارهای هوشمند,0,quote
+iran_ndp_2023-2027,iran|heritage site financing and historic property rights compensation,Iran,reactive,,-2,quote
+iran_ndp_2023-2027,"iran|strengthen national security strategy, intelligence coordination and border information systems",Iran,proactive,با رویکرد مبارزه با اقدامات بیوتروریستی,1,quote
+jamaica_ndp_2024-2027,jamaica|justice system and legal reform,Jamaica,transformative,Reform and modernize the justice system,-2,quote
+jamaica_ndp_2024-2027,"jamaica|spatial planning, land administration and municipal development",Jamaica,transformative,Develop and implement Jamaica's National Spatial Plan,-2,quote
+jamaica_ndp_2024-2027,"jamaica|health system governance, infrastructure and workforce reform",Jamaica,proactive,Establish new and/or upgrade existing health facilities to increase inclusive access to care,0,quote
+jamaica_ndp_2024-2027,"jamaica|promote national values, culture and heritage preservation",Jamaica,inactive,,-2,quote
+jamaica_ndp_2024-2027,"jamaica|strengthen financial sector regulation, resolution and consumer protection",Jamaica,transformative,"creation of the ""Twin Peaks"" regulatory model",-2,quote
+jamaica_ndp_2024-2027,jamaica|develop and upgrade the arterial road network,Jamaica,reactive,,-2,quote
+jamaica_ndp_2024-2027,jamaica|build climate-resilient and secure fisheries management,Jamaica,proactive,Establish new fish sanctuaries,0,quote
+jamaica_ndp_2024-2027,"jamaica|strengthen national disaster preparedness, early warning and response systems",Jamaica,proactive,Early Warning Systems to reduce the risk of disasters from hazards,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|agribusiness modernization and food security development,Kazakhstan,transformative,Модернизация аграрно-промышленного комплекса,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|domestic pharmaceutical and biopharmaceutical industry development,Kazakhstan,proactive,обеспечит биологическую безопасность,1,quote
+kazakhstan_ndp_2024-2029,kazakhstan|research commercialization and innovation ecosystem development,Kazakhstan,reactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|mono-city and small city economic diversification,Kazakhstan,inactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|mining investment climate and taxation reform,Kazakhstan,transformative,Изменение модели налогообложения,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|export promotion for manufacturing enterprises,Kazakhstan,reactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|agricultural machinery modernization and leasing support,Kazakhstan,reactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|cybersecurity protection and resilience,Kazakhstan,reactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|investment attraction and investor services reform,Kazakhstan,transformative,комплексный пересмотр всего цикла привлечения инвестиций,1,quote
+kazakhstan_ndp_2024-2029,kazakhstan|biodiversity conservation and protected areas management,Kazakhstan,reactive,,0,quote
+kazakhstan_ndp_2024-2029,kazakhstan|asset recovery and economic deconcentration,Kazakhstan,transformative,деконцентрации экономических ресурсов,0,quote
+kenya_ndp_2023-2027,"kenya|industrial development, manufacturing infrastructure and local production",Kenya,transformative,Kenya National Seismological Network established,-2,quote
+kenya_ndp_2023-2027,"kenya|youth, women and community economic empowerment",Kenya,proactive,for the pastoralist women,0,quote
+kenya_ndp_2023-2027,"kenya|forestry restoration, tree growing and landscape rehabilitation",Kenya,reactive,,0,quote
+kenya_ndp_2023-2027,kenya|public investment management and procurement reform,Kenya,transformative,"streamlining initiation, execution, and delivery of public investment projects",-2,quote
+kenya_ndp_2023-2027,"kenya|internships, industrial attachment and work-based learning expansion",Kenya,reactive,,-2,quote
+kenya_ndp_2023-2027,"kenya|diaspora welfare, emergency response and returnee support",Kenya,proactive,diaspora evacuation plan,0,quote
+kenya_ndp_2023-2027,kenya|refugee integration and host community inclusion,Kenya,proactive,integrate both refugees and host communities in the Dadaab and Kakuma camps,0,quote
+kenya_ndp_2023-2027,kenya|export crop revitalization and agricultural export market expansion,Kenya,proactive,diversification of export markets,0,quote
+kenya_ndp_2023-2027,kenya|coffee revitalization and cooperative factory modernization,Kenya,reactive,,-2,quote
+kenya_ndp_2023-2027,kenya|service continuity and institutional resilience planning,Kenya,proactive,continuity of service delivery during crises,1,quote
+kenya_ndp_2023-2027,kenya|state-owned enterprise governance and investment oversight,Kenya,transformative,separation of roles and responsibilities among institutions that exercise oversight,0,quote
+kenya_ndp_2023-2027,"kenya|export logistics, warehousing and distribution hubs",Kenya,proactive,establishment of warehousing infrastructure in Dubai,-2,quote
+kenya_ndp_2023-2027,kenya|road maintenance and asset preservation,Kenya,inactive,,-2,quote
+kenya_ndp_2023-2027,kenya|e-mobility transition and electric vehicle manufacturing promotion,Kenya,transformative,promote development of e-mobility,0,quote
+kenya_ndp_2023-2027,kenya|universal secondary education expansion and junior-senior school transition,Kenya,proactive,every child has access to quality secondary education,-2,quote
+kenya_ndp_2023-2027,kenya|film destination marketing and production incentives,Kenya,transformative,reviewing the requisite broadcasting regulations,-2,quote
+kenya_ndp_2023-2027,"kenya|mining rehabilitation, geological information and mineral certification",Kenya,reactive,,0,quote
+kenya_ndp_2023-2027,"kenya|correctional services rehabilitation, decongestion and digital modernization",Kenya,reactive,,0,quote
+kenya_ndp_2023-2027,"kenya|livestock training, breeding and veterinary research capacity",Kenya,reactive,,-2,quote
+kenya_ndp_2023-2027,kenya|cross-border trade infrastructure and market access for msmes,Kenya,proactive,in all borders,-2,quote
+kenya_ndp_2023-2027,kenya|informal settlement upgrading and climate-related relocation housing,Kenya,reactive,,0,quote
+kenya_ndp_2023-2027,kenya|migrant worker welfare and labour migration service support,Kenya,transformative,One-Stop Centre for labour migration services established,-2,quote
+kenya_ndp_2023-2027,kenya|advance gender equality policy and implementation of the two-thirds gender principle,Kenya,inactive,,-1,quote
+kenya_ndp_2023-2027,"kenya|strengthen offender rehabilitation, probation and prison communications systems",Kenya,transformative,Kenya Prisons Enterprises transformed into a revenue generating enterprise,-2,quote
+kiribati_ndp_2024-2027,"kiribati|land administration, survey and land-use planning reform",Kiribati,inactive,,0,quote
+kiribati_ndp_2024-2027,kiribati|technical and vocational education and skills development,Kiribati,proactive,address current and future skill gaps,0,quote
+kiribati_ndp_2024-2027,"kiribati|coastal protection, land reclamation and climate-resilient marine works",Kiribati,proactive,Climate-Resilient Transport Infrastructure Development,1,quote
+kiribati_ndp_2024-2027,kiribati|road maintenance and land transport network upgrading,Kiribati,inactive,,0,quote
+malaysia_ndp_2026-2030,malaysia|technology commercialisation and innovation testing ecosystem,Malaysia,transformative,"AI-based incubation centres, research hubs and sandbox within the research, development, commercialisation and innovation (R&D&C&I) ecosystem",-2,quote
+malaysia_ndp_2026-2030,malaysia|family wellbeing and parenting support,Malaysia,inactive,,0,quote
+malaysia_ndp_2026-2030,malaysia|welfare and living conditions for security personnel,Malaysia,reactive,,0,quote
+malaysia_ndp_2026-2030,malaysia|sports participation and active living promotion,Malaysia,proactive,"all segments of society, including children, youth, women, persons with disabilities (PWDs) and older persons",-2,quote
+malaysia_ndp_2026-2030,malaysia|youth leadership and civic participation development,Malaysia,inactive,,-2,quote
+malaysia_ndp_2026-2030,"malaysia|logistics modernisation, rail freight shift and supply chain performance improvement",Malaysia,reactive,,0,quote
+malaysia_ndp_2026-2030,malaysia|industrial transformation and semiconductor development,Malaysia,inactive,,-2,quote
+malaysia_ndp_2026-2030,"malaysia|nationhood, patriotism and civic values promotion",Malaysia,transformative,reforming the education system,-2,quote
+malaysia_ndp_2026-2030,malaysia|air mobility innovation and aviation ecosystem development,Malaysia,transformative,integrating the usage within the national transportation network,-2,quote
+malaysia_ndp_2026-2030,malaysia|flood recovery financing and community disaster resilience,Malaysia,reactive,,2,quote
+malaysia_ndp_2026-2030,malaysia|indian community social mobility and local enterprise support,Malaysia,reactive,,0,quote
+malaysia_ndp_2026-2030,malaysia|civil servant wellbeing and mental health support,Malaysia,reactive,,0,quote
+malaysia_ndp_2026-2030,"malaysia|medicine, pharmaceutical and medical device security",Malaysia,transformative,strengthening the national regulatory system,0,quote
+malaysia_ndp_2026-2030,"malaysia|disaster response operations, shelters and post-disaster support",Malaysia,transformative,Existing SOPs will be streamlined,0,quote
+maldives_ndp_2019-2023,maldives|sustainable and community-linked tourism development,Maldives,reactive,,0,quote
+maldives_ndp_2019-2023,"maldives|agricultural markets, agribusiness and producer support",Maldives,reactive,,0,quote
+maldives_ndp_2019-2023,maldives|expatriate labour regulation and migration management reform,Maldives,transformative,Amend the Employment Act and Immigration Act,0,quote
+maldives_ndp_2019-2023,maldives|food safety and pharmaceutical regulation,Maldives,transformative,Enact and implement Food Act and other relevant regulations,0,quote
+maldives_ndp_2019-2023,maldives|decentralize school governance and strengthen quality assurance,Maldives,transformative,Decentralize budget spending to schools,0,quote
+maldives_ndp_2019-2023,"maldives|strengthen drug trafficking control, border surveillance and enforcement",Maldives,transformative,Review and Amend Drug Act,0,quote
+maldives_ndp_2019-2023,"maldives|promote islamic awareness, tolerance, and religious education",Maldives,reactive,,0,quote
+maldives_ndp_2019-2023,"maldives|establish integrated utility regulation, governance and service delivery systems",Maldives,proactive,new public infrastructure projects shall have provision to install renewable energy,0,quote
+maldives_ndp_2019-2023,maldives|develop disaster information systems and early warning services,Maldives,proactive,Develop an ocean weather prediction modelling and forecasting system,0,quote
+maldives_ndp_2019-2023,maldives|reform legal education and public service pay systems,Maldives,transformative,Competency-Based Public Service Pay Structure,-2,quote
+maldives_ndp_2019-2023,maldives|national intelligence and crisis coordination system,Maldives,reactive,,2,quote
+maldives_ndp_2019-2023,maldives|independent media freedom and journalist protection,Maldives,transformative,Create a legal framework identifying and remedying hate speech,0,quote
+maldives_ndp_2019-2023,"maldives|strengthen bilateral, multilateral and regional diplomacy for sovereignty and international cooperation",Maldives,inactive,,0,quote
+marshall_islands_vision_2020-2030,marshall_islands|expand preventive and quality health services,Marshall Islands,proactive,"first 1,000 days of life",1,quote
+marshall_islands_vision_2020-2030,marshall_islands|reform ict regulation and telecommunications markets,Marshall Islands,transformative,Revise ICT Policy 2012 and existing telecom laws and regulations,0,quote
+mongolia_ndp_2024-2028,mongolia|public administration reform and civil service professionalization,Mongolia,transformative,"төрийн албаны чиг үүрэг, бутэц, зохион байгуулалтыг сайжруулж",0,quote
+mongolia_ndp_2024-2028,"mongolia|urban water supply, sewerage, and flood protection",Mongolia,proactive,үерийн эрсдэлийн ерөнхий болон нарийвчилсан үнэлгээг хийж,0,quote
+mongolia_ndp_2024-2028,"mongolia|employment services, labor market inclusion, and workplace modernization",Mongolia,transformative,хеделмер эрхлэлтийн үндэсний нэгдсэн бодлогыг,0,quote
+mongolia_ndp_2024-2028,"mongolia|disaster preparedness, early warning, and strategic reserves",Mongolia,proactive,Байгалийн гамшигт үзэгдлээс урьдчилан сэргийлэх,0,quote
+mongolia_ndp_2024-2028,mongolia|health workforce development and incentives,Mongolia,proactive,алслагдсан орон нутагт ажиллаж байгаа эрүүл мэндийн ажилтанд,0,quote
+mongolia_ndp_2024-2028,mongolia|regional tourism and cultural economy development,Mongolia,proactive,Зүүн бүсийг түүхэн аялал жуулчлалын терелжсен бус болгон хөгжүүлэх,-2,quote
+mongolia_ndp_2024-2028,"mongolia|regional settlement, housing, and urban infrastructure development",Mongolia,proactive,"аймаг, сум, Улаанбаатар хотын алслагдсан дүүрэгт",0,quote
+mongolia_ndp_2024-2028,mongolia|energy-efficient and green housing transition,Mongolia,reactive,,0,quote
+mongolia_ndp_2024-2028,mongolia|alternative heat supply technology deployment,Mongolia,proactive,Төвлөрсөн дулаан хангамжийн системгуй аймгийн төвүүдэд,0,quote
+mongolia_ndp_2024-2028,"mongolia|strengthen drug control, addiction treatment, and alcohol harm prevention",Mongolia,reactive,,1,quote
+morocco_vision_2021-2035,"morocco|women's empowerment, equality and protection from violence",Morocco,transformative,Removing social constraints and discriminatory measures,0,quote
+myanmar_vision_2018-2030,myanmar|industrial and sme development for job creation,Myanmar,reactive,,0,quote
+myanmar_vision_2018-2030,"myanmar|federalism, decentralisation and conflict-affected area development",Myanmar,transformative,fiscal federalism,0,quote
+myanmar_vision_2018-2030,"myanmar|biodiversity conservation, land use and protected area management",Myanmar,transformative,Natural resource management system adopted,1,quote
+myanmar_vision_2018-2030,"myanmar|government-wide monitoring, evaluation and plan review",Myanmar,reactive,,0,quote
+nauru_vision_2005-2025,nauru|education digital connectivity and distance learning access,Nauru,reactive,,0,quote
+nauru_vision_2005-2025,nauru|sports infrastructure and coordinated community sports programmes,Nauru,reactive,,-2,quote
+nauru_vision_2005-2025,"nauru|fisheries skills, research and community participation for food production",Nauru,reactive,,0,quote
+nepal_ndp_2025-2029,nepal|agricultural transformation for food security and commercialization,Nepal,inactive,,0,quote
+nepal_ndp_2025-2029,nepal|health insurance and social health protection expansion,Nepal,transformative,"make radical changes in related policies, laws, regulations and institutional arrangements",0,quote
+nepal_ndp_2025-2029,"nepal|food security, food rights, and nutrition support systems",Nepal,proactive,food-deficit remote areas,0,quote
+nepal_ndp_2025-2029,nepal|digital connectivity and telecommunications expansion,Nepal,transformative,build a digital ecosystem,0,quote
+nepal_ndp_2025-2029,nepal|domestic resource mobilization and tax reform,Nepal,transformative,Develop a predictable fiscal system,0,quote
+nepal_ndp_2025-2029,nepal|digitalize public service delivery and administrative services,Nepal,transformative,Institutionalize Governance 4.0,0,quote
+nepal_ndp_2025-2029,"nepal|water source protection, watershed conservation, and reuse",Nepal,proactive,in every settlement,0,quote
+nepal_ndp_2025-2029,"nepal|mountain, remote area, and alternative land-based agricultural livelihoods",Nepal,transformative,Introduce collective farming system,0,quote
+nepal_ndp_2025-2029,"nepal|education infrastructure, digital learning and school environment improvement",Nepal,proactive,"to women, children, senior citizens, disabled people, gender and sexual minority",0,quote
+nepal_ndp_2025-2029,nepal|dalit and marginalized community empowerment and livelihoods,Nepal,proactive,"In places with intense settlements of certain specific groups, tribes and communities",0,quote
+nepal_ndp_2025-2029,nepal|information technology services and digital commerce development,Nepal,inactive,,0,quote
+nigeria_ndp_2021-2025,nigeria|health system development and service delivery strengthening,Nigeria,reactive,,0,quote
+nigeria_ndp_2021-2025,"nigeria|msme finance, grants, and targeted credit support",Nigeria,inactive,,0,quote
+nigeria_ndp_2021-2025,nigeria|social protection and social investment for vulnerable populations,Nigeria,reactive,,1,quote
+nigeria_ndp_2021-2025,nigeria|creative and tourism sector competitiveness and recovery support,Nigeria,reactive,,1,quote
+nigeria_ndp_2021-2025,nigeria|national broadband backbone and digital connectivity expansion,Nigeria,inactive,,-2,quote
+nigeria_ndp_2021-2025,nigeria|public expenditure efficiency and payroll control reform,Nigeria,transformative,biometric-based Integrated Personnel & Payroll Information System (IPPIS),0,quote
+nigeria_ndp_2021-2025,nigeria|immunization and communicable disease treatment scale-up,Nigeria,proactive,"people in detention, people using drugs and other key populations",1,quote
+nigeria_ndp_2021-2025,"nigeria|waste management, circular economy and pollution control",Nigeria,transformative,Circular economy,1,quote
+nigeria_ndp_2021-2025,"nigeria|social protection coordination, grievance redress and accountability systems",Nigeria,transformative,"Harmonize policy, legal and institutional frameworks",0,quote
+nigeria_ndp_2021-2025,nigeria|statistical financing and trust fund mobilization,Nigeria,transformative,Establishment of the Nigerian Statistical Trust Fund (NSTF),-2,quote
+pakistan_ndp_2024-2029,pakistan|primary and essential healthcare service strengthening,Pakistan,transformative,"Introduce health taxes (tobacco, sugar)",0,quote
+pakistan_ndp_2024-2029,"pakistan|disaster preparedness, community risk management, and resilient response systems",Pakistan,inactive,,-1,quote
+pakistan_ndp_2024-2029,"pakistan|telecom liberalization, broadband expansion, and 5g rollout",Pakistan,transformative,deregulation of 3G/ 4G license awards,-2,quote
+pakistan_ndp_2024-2029,pakistan|revenue mobilization and tax administration reform,Pakistan,transformative,end to end automation,0,quote
+pakistan_ndp_2024-2029,pakistan|clean production and carbon border compliance for export industries,Pakistan,reactive,,2,quote
+pakistan_ndp_2024-2029,"pakistan|teaching, curriculum and faculty development in higher education",Pakistan,reactive,,1,quote
+pakistan_ndp_2024-2029,"pakistan|nature-based adaptation, ecosystem services and biodiversity finance",Pakistan,transformative,Payment for Ecosystem Services (PES) schemes,0,quote
+pakistan_ndp_2024-2029,"pakistan|water sector flood protection, rehabilitation, and resilience investments",Pakistan,reactive,,0,quote
+pakistan_ndp_2024-2029,pakistan|safe city and urban security systems,Pakistan,proactive,in major urban centers,0,quote
+pakistan_ndp_2024-2029,pakistan|disaster management capacity and nature-based resilience,Pakistan,reactive,,0,quote
+pakistan_ndp_2024-2029,pakistan|healthy diet regulation and obesity prevention,Pakistan,transformative,legislation against advertisement of ultra-processed foods,1,quote
+pakistan_ndp_2024-2029,pakistan|informal economy formalization and labour market regulation,Pakistan,transformative,streamline and digitize registration processes,-1,quote
+pakistan_ndp_2024-2029,pakistan|gilgit-baltistan rock art museums and parks development,Pakistan,inactive,,-2,quote
+pakistan_ndp_2024-2029,pakistan|special area integrated development and fiscal support,Pakistan,reactive,,0,quote
+pakistan_ndp_2024-2029,pakistan|public financial management and expenditure oversight reform,Pakistan,transformative,implementation of Public Finance Management Act,0,quote
+pakistan_ndp_2024-2029,pakistan|national security policy and prosecution system strengthening,Pakistan,reactive,,0,quote
+palau_ndp_2023-2026,palau_ndp_2023-2026#s24,Palau,proactive,reduce future sediment inputs,1,quote
+palau_ndp_2023-2026,palau_ndp_2023-2026#s87,Palau,proactive,reduce future sedimentation,1,quote
+palau_ndp_2023-2026,palau_ndp_2023-2026#s102,Palau,reactive,,1,quote
+palau_ndp_2023-2026,palau_ndp_2023-2026#s116,Palau,proactive,Disaster Preparedness,0,quote
+palau_ndp_2023-2026,palau_ndp_2023-2026#s130,Palau,reactive,,0,quote
+papua_new_guinea_ndp_2023-2027,"papua_new_guinea|sme promotion, finance and venture support",Papua New Guinea,reactive,,-2,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|national development frameworks and legal basis for planning,Papua New Guinea,transformative,correct any structural disintegration and break the silos of all agencies of Government,0,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|national ict and satellite connectivity rollout,Papua New Guinea,reactive,,0,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|village courts and community justice strengthening,Papua New Guinea,proactive,accessible for the rural population,0,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|national monitoring authority and public body performance oversight,Papua New Guinea,transformative,Department of Implementation and Rural Development to be renamed as the National Monitoring Authority,0,quote
+papua_new_guinea_ndp_2023-2027,"papua_new_guinea|rubber industry rehabilitation, regulation and value addition",Papua New Guinea,reactive,,0,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|national health insurance and financial protection,Papua New Guinea,reactive,,1,quote
+papua_new_guinea_ndp_2023-2027,papua_new_guinea|disaster risk mitigation mainstreaming in sector and sub-national plans,Papua New Guinea,proactive,manage the natural disaster risks,0,quote
+papua_new_guinea_ndp_2023-2027,"papua_new_guinea|strategic trade, investment and development partner resource mobilisation",Papua New Guinea,inactive,,-2,quote
+peru_vision_2022-2050,peru|advance climate change mitigation and adaptation across sectors,Peru,proactive,generando resiliencia ante sus efectos,0,quote
+peru_vision_2022-2050,"peru|promote labor formalization, worker protection, and employment quality",Peru,transformative,Reformas estructurales orientadas a la generación de empleo formal,0,quote
+peru_vision_2022-2050,"peru|align education and skills development with work, talent, and future careers",Peru,inactive,,-2,quote
+peru_vision_2022-2050,peru|strengthen public health service infrastructure and specialized care expansion,Peru,proactive,en la Red Asistencial Piura,0,quote
+peru_vision_2022-2050,peru|expand mobile and inclusive access to public services for vulnerable populations,Peru,proactive,con énfasis en poblaciones en situación de vulnerabilidad,0,quote
+peru_vision_2022-2050,"peru|strengthen building safety, emergency response, and recovery for disaster-affected populations",Peru,proactive,para evitar poner en riesgo a las personas y sus medios de vida,0,quote
+peru_vision_2022-2050,peru|maintain macroeconomic stability and monetary sustainability,Peru,inactive,,0,quote
+peru_vision_2022-2050,peru|promote inclusive political representation and women's participation,Peru,proactive,sectores poblacionales históricamente postergados,1,quote
+philippines_ndp_2023-2028,"philippines|deepen citizen participation, feedback, and open governance mechanisms",Philippines,proactive,IP Mandatory Representatives are recognized in local legislative bodies,1,quote
+philippines_ndp_2023-2028,philippines|provide emergency assistance and repatriation support for overseas filipinos,Philippines,reactive,,2,quote
+philippines_ndp_2023-2028,"philippines|expand trade agreements, market diversification, and export promotion",Philippines,inactive,,0,quote
+philippines_ndp_2023-2028,philippines|water supply and sanitation infrastructure expansion,Philippines,inactive,,0,quote
+philippines_ndp_2023-2028,"philippines|revive and expand tourism through destination development, promotion, standards, and local governance",Philippines,reactive,,1,quote
+philippines_ndp_2023-2028,"philippines|implement peacebuilding, bangsamoro transition, and conflict-area support",Philippines,inactive,,0,quote
+philippines_ndp_2023-2028,philippines|tvet quality assurance and standards modernization,Philippines,transformative,The Philippine Qualifications Framework will be updated to incorporate the Philippine Skills Framework,0,quote
+philippines_ndp_2023-2028,philippines|transmission expansion and universal electrification,Philippines,proactive,the country's transmission network will need to be prepared,0,quote
+philippines_ndp_2023-2028,"philippines|national planning, monitoring, and evaluation system strengthening",Philippines,transformative,strengthen legal and institutional frameworks,0,quote
+philippines_ndp_2023-2028,"philippines|promote healthy lifestyles, nutrition literacy, and behavior change",Philippines,transformative,ban all forms of industrial trans fatty acids,0,quote
+philippines_ndp_2023-2028,philippines|advance energy and water sector reform,Philippines,transformative,enhance and streamline the mandate of NEA,0,quote
+philippines_ndp_2023-2028,philippines|economic sector revitalization and domestic production expansion,Philippines,inactive,,0,quote
+philippines_ndp_2023-2028,philippines|improve inclusive access and anti-discrimination in education and labor markets,Philippines,proactive,ensure inclusive participation and equitable access to education and skills development programs,0,quote
+philippines_ndp_2023-2028,"philippines|strengthen market intelligence, satellite accounts, and data systems for services and industry development",Philippines,transformative,Create mechanisms for integrating market/user information system,-2,quote
+philippines_ndp_2023-2028,philippines|develop natural gas supply security and regulatory readiness,Philippines,transformative,creating an enabling legal and regulatory framework for the natural gas industry,1,quote
+philippines_ndp_2023-2028,philippines|climate and environmental legislation development,Philippines,inactive,,0,quote
+rwanda_ndp_2024-2029,rwanda|health infrastructure and service expansion,Rwanda,reactive,,-2,quote
+rwanda_ndp_2024-2029,rwanda|clean cooking and cleaner fuel transition,Rwanda,proactive,"for large scale users (schools, health facilities, prisons, etc.)",0,quote
+rwanda_ndp_2024-2029,rwanda|justice case management and service modernization,Rwanda,transformative,Implement Alternative Dispute Resolution (ADR) and Criminal Justice Policies,0,quote
+rwanda_ndp_2024-2029,rwanda|export manufacturing and industrial investment promotion,Rwanda,reactive,,0,quote
+rwanda_ndp_2024-2029,rwanda|education digitalization and data systems strengthening,Rwanda,reactive,,-2,quote
+samoa_ndp_2027-2031,"samoa|fisheries planning, community management and ocean governance",Samoa,inactive,,-1,quote
+samoa_ndp_2027-2031,samoa|gender-based violence prevention and victim support services,Samoa,reactive,,0,quote
+serbia_ndp_2021-2023,serbia|health system development and service quality improvement,Serbia,inactive,,1,quote
+serbia_ndp_2021-2023,"serbia|fiscal consolidation, fiscal rules and crisis-response budgeting",Serbia,transformative,a fiscal rule should be adopted,2,quote
+serbia_ndp_2021-2023,"serbia|railway market reform, access charging and safety alignment",Serbia,transformative,develop Draft Law on Amendments to the Law on Interoperability of the Railway System and Draft Law on the Safety of the Railway Transport,0,quote
+serbia_ndp_2021-2023,"serbia|reform monitoring, consultation and citizen participation",Serbia,transformative,The e-participation portal should be established,0,quote
+serbia_ndp_2021-2023,"serbia|banking regulation, supervision and deposit insurance strengthening",Serbia,inactive,,0,quote
+serbia_ndp_2021-2023,serbia|sustainable health financing reform,Serbia,transformative,Ensure adequate and sustainable funding,0,quote
+serbia_ndp_2021-2023,"serbia|agricultural market regulation, quality schemes and organic production reform",Serbia,transformative,"Improvement to the legal framework in the field of regulation of agricultural products market, quality schemes for agricultural and food products and in the field of organic production",0,quote
+serbia_ndp_2021-2023,serbia|maintain and improve electricity grid reliability,Serbia,inactive,,0,quote
+serbia_ndp_2021-2023,serbia|strengthen product quality infrastructure and digital access to technical regulations,Serbia,transformative,establishment of the single digital service relating to technical regulations,0,quote
+solomon_islands_ndp_2026-2030,"solomon_islands|government and provincial office, housing, and administrative facilities construction",Solomon Islands,inactive,,-2,quote
+solomon_islands_ndp_2026-2030,solomon_islands|renewable energy development and electricity access expansion,Solomon Islands,proactive,Expand and upgrade weather resilient infrastructure and utilities,0,quote
+solomon_islands_ndp_2026-2030,solomon_islands|hospital waste management and public health laboratory upgrading,Solomon Islands,reactive,,0,quote
+solomon_islands_ndp_2026-2030,solomon_islands|postal addressing and postal network modernization,Solomon Islands,inactive,,-2,quote
+solomon_islands_ndp_2026-2030,solomon_islands|ocean governance and biodiversity market access management,Solomon Islands,proactive,Securing SI fauna and flora against invasive alien species,0,quote
+solomon_islands_ndp_2026-2030,"solomon_islands|correctional rehabilitation, reintegration, and prisoner case management",Solomon Islands,reactive,,0,quote
+solomon_islands_ndp_2026-2030,solomon_islands|petroleum-biofuel refining policy and legislation,Solomon Islands,transformative,Petroleum-Biofuel Refining Act & Petroleum- Biofuel Refining Regulation,-2,quote
+sri_lanka_ndp_2026-2030,sri_lanka|skills development and vocational training for employment,Sri Lanka,reactive,,1,quote
+sri_lanka_ndp_2026-2030,sri_lanka|fisheries harbour and aquaculture production development,Sri Lanka,reactive,,0,quote
+sri_lanka_ndp_2026-2030,sri_lanka|road network expansion and strategic road planning,Sri Lanka,reactive,,1,quote
+sri_lanka_ndp_2026-2030,sri_lanka|watershed protection and flood mitigation,Sri Lanka,proactive,reduce unexpected water induced disasters,0,quote
+sri_lanka_ndp_2026-2030,sri_lanka|digital health systems and hospital digitalization,Sri Lanka,transformative,digital health transformation,-2,quote
+sri_lanka_ndp_2026-2030,"sri_lanka|disability inclusion, accessibility and life-cycle support",Sri Lanka,proactive,children with disabilities in early childhood,0,quote
+sri_lanka_ndp_2026-2030,sri_lanka|sustainable fisheries resource management and climate resilience,Sri Lanka,proactive,resilience to climate change,0,quote
+sri_lanka_ndp_2026-2030,"sri_lanka|food safety, sps compliance and quality standards for trade",Sri Lanka,inactive,,-1,quote
+sri_lanka_ndp_2026-2030,sri_lanka|public service and broadcasting digitalisation,Sri Lanka,transformative,Modernization of SLRC Studio Complex and Outside Broadcast trucks,-2,quote
+sri_lanka_ndp_2026-2030,sri_lanka|economic support facilities in irrigated areas,Sri Lanka,inactive,,-2,quote
+thailand_ndp_2023-2027,thailand|legal and justice system modernization,Thailand,transformative,outdated and unnecessary laws shall be revoked while laws and regulations supporting national development for future growth shall be formulated,0,quote
+thailand_ndp_2023-2027,"thailand|energy transition, renewable energy and efficiency improvement",Thailand,inactive,,0,quote
+thailand_ndp_2023-2027,thailand|sme finance and alternative funding access expansion,Thailand,proactive,particularly for small and micro enterprises,0,quote
+thailand_ndp_2023-2027,thailand|carbon market and carbon management system development,Thailand,inactive,,0,quote
+thailand_ndp_2023-2027,thailand|high-value agriculture and agro-processing development,Thailand,inactive,,-2,quote
+thailand_ndp_2023-2027,thailand|area-based human capital and innovation capability development,Thailand,inactive,,0,quote
+timor_leste_vision_2011-2030,"timor_leste|land rights, cadastre and property administration reform",Timor-Leste,transformative,"An autonomous, independent body able to manage the cadastre of lands and the immovable property of the State",1,quote
+timor_leste_vision_2011-2030,timor_leste|national highway ring road and bridge connectivity development,Timor-Leste,proactive,provide all-weather access on all national and district road routes,0,quote
+timor_leste_vision_2011-2030,timor_leste|environmental education and public awareness,Timor-Leste,inactive,,0,quote
+timor_leste_vision_2011-2030,timor_leste|disaster response and humanitarian support for vulnerable families,Timor-Leste,reactive,,0,quote
+timor_leste_vision_2011-2030,timor_leste|justice sector coordination and system strengthening,Timor-Leste,transformative,Customary law and community justice mechanisms will be regulated,0,quote
+timor_leste_vision_2011-2030,"timor_leste|school water, sanitation and hygiene services",Timor-Leste,proactive,provide clean piped water to all government schools,0,quote
+timor_leste_vision_2011-2030,timor_leste|sustainable land use zoning and conservation planning,Timor-Leste,proactive,to avoid land degradation,1,quote
+timor_leste_vision_2011-2030,timor_leste|national statistics and evidence-based planning,Timor-Leste,transformative,transition into the Economic Policy and Investment Agency,-2,quote
+timor_leste_vision_2011-2030,timor_leste|health service delivery and health infrastructure expansion,Timor-Leste,proactive,very remote areas,0,quote
+tonga_vision_2015-2025,"tonga|business environment reform, investment promotion and public-private partnerships",Tonga,transformative,streamlining of rules and regulations,-2,quote
+tonga_vision_2015-2025,tonga|regional diplomacy and international cooperation,Tonga,inactive,,-2,quote
+tuvalu_vision_2021-2030,tuvalu|tourism and eco-tourism market development,Tuvalu,inactive,,-2,quote
+tuvalu_vision_2021-2030,"tuvalu|water security, storage expansion and sanitation policy implementation",Tuvalu,inactive,,0,quote
+vanuatu_vision_2016-2030,"vanuatu|early childhood, lifelong learning and post-school skills expansion",Vanuatu,transformative,within the education system,-2,quote
+vanuatu_vision_2016-2030,vanuatu|protected areas and species conservation management,Vanuatu,reactive,,0,quote
+vietnam_ndp_2016-2020,vietnam|reform monetary policy and exchange rate management,Viet Nam,transformative,Continue to restructure the financial market,0,quote
+vietnam_ndp_2016-2020,vietnam|targeted poverty reduction and social assistance,Viet Nam,proactive,areas with economic difficulties,1,quote
+vietnam_ndp_2016-2020,vietnam|agricultural restructuring and modernization,Viet Nam,transformative,agriculture restructure,0,quote
+vietnam_ndp_2016-2020,vietnam|export structure upgrading and market diversification,Viet Nam,inactive,,0,quote
+vietnam_ndp_2016-2020,vietnam|overseas labour deployment and export management,Viet Nam,inactive,,-2,quote
+vietnam_ndp_2016-2020,vietnam|water resource protection and climate-resilient water infrastructure,Viet Nam,inactive,,0,quote
+vietnam_ndp_2016-2020,vietnam|public debt and state loan management,Viet Nam,transformative,"gradually decrease loan guarantees by the government, local government borrowing and lending by state- owned enterprises",0,quote

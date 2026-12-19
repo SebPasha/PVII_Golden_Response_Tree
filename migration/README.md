@@ -23,6 +23,14 @@ To redo the paid steps as well (gpt-5.4 through Azure, keys in `workflow/.env` a
 
     ./run_migration.sh pv2_data ../data/migration_out --paid
 
+`rescore_run.py` (9 Dec 2026) re-reads each country's latest national plan, response by response with up to three of
+its passages, on the concept note's four orientation levels and on five levels of how urgently the risk is described;
+its answers are saved in `run/rescore.csv`, which `regional.py` turns into the two index cards on the Regional tab.
+The run cost $5.66 in all (gpt-5.4; 6,475 answers, dry run $11). A response with no paragraph and no quote is left out. Eight
+countries have no paragraph files and are read from quotes alone; `--quote-check` measured that such readings run
+about 0.1 lower on both indices (`run/rescore_quote_check.csv`), so they keep their own value on the page but stay
+out of the region means.
+
 Each mapping run prices itself with a dry run first and stops at its `--max-cost`. Answers are
 cached, so a run that stops can be started again and pays only for what is missing. The paid runs of
 17 to 19 November 2026 cost about $93: national plans $17, sector plans $46.56, UNGA $2.63,
@@ -39,7 +47,7 @@ budgets $17.06, instrument pass $9.51.
 | 5 | `reshape.py --mapping= --instrument=`, `sources.py --mapping=run` | none | Steps 1 and 2 again, placed by the mapping instead of the crosswalk. |
 | 5b | `budget_links.py` | none | Ties a national or sector plan response to a budget line only on a clear match: same country, the budget line's main lever is the response's main lever or one of its further placements, fiscal year inside the plan period, and a shared two-word phrase ("green building", "water supply"). Writes `budget_links.csv`; the lever panel shows the ties when budgets and plans are switched on. |
 | 5c | `regional.py` | none | The Regional messages tab: each country's latest national plan as shares, averaged by region and by group (Asia-Pacific, comparators), the four graded scales (urgency, orientation, status, basis), and the key-message chains (risks, levers, objective, instrument, target) per region and per country. The headline texts are written by hand in `regional_messages.json`; re-read them after the data changes. |
-| 6 | `viewer.py` | none | The page: `viewer_template.html` and `forest.js` (country plants) with the data, and `world_map.json` (the tab's map, drawn once by `map/make_map.js`). |
+| 6 | `platform_page.py` | none | The page (`index.html`): three tabs, Methodology, Regional overview and Country explorer, with an RHDR / SDG switch. It is `platform_template.html` with `platform.js` (data, measures, shared visuals), `platform_charts.js` (headlines, history chart, gap branch, dot cloud, storm names, the oak against its peers), `platform_tabs.js` (the tabs) and `oak.js` (the oak and its sky). It runs `viewer.py` first, which writes the team's five-tab page as `workbench.html` (`viewer_template.html`, `forest.js`, `world_map.json`). |
 
 `reshape_common.py` holds what steps 1 and 2 share (regions, country names, the tree, the columns). `country_groups.json` holds each country's World Bank income group (FY27) and UNDP human development value (2025 report) for the page's filters; add a line there for a new country.
 
@@ -85,14 +93,13 @@ source and year, and marks the periods that are guessed.
 
 The shared copy is GitHub Pages: the `gh-pages` branch of this repo serves
 https://sebpasha.github.io/PVII_Golden_Response_Tree/ (note: anyone with the link can open it). To update it, copy
-`index.html`, `rows_*.js`, `detail/`, `manifest.webmanifest`, `sw.js` and the `icon*` files from
+`index.html`, `workbench.html`, `rows_*.js`, `detail/`, `manifest.webmanifest`, `sw.js` and the `icon*` files from
 `../data/migration_out/page/` onto that branch, remove any `detail/*.js` the new build no longer writes, and push.
 
-On a phone the page works as an app: a tab bar at the bottom, the selection panel as a sheet that slides up, a tree
-and plant that pan and pinch-zoom, and the details table as cards. From the GitHub Pages link it can be added to the
+On a phone the page works as an app (the workbench keeps the phone layout: a tab bar at the bottom, the selection panel as a sheet, pinch-zoom). From the GitHub Pages link it can be added to the
 home screen (Safari: Share, then Add to Home Screen; Chrome: Install app) and then opens full screen and keeps working
-offline for whatever was already opened. The app files are in `app/`; `viewer.py` copies them beside the page and
-names the offline cache after the build, so a phone picks up a new page the next time it is opened online.
+offline for whatever was already opened. The app files are in `app/`; `viewer.py` copies them beside the page, `platform_page.py` writes `sw.js`, and the cache is
+named after the build, so a phone picks up a new page the next time it is opened online.
 
 ## What is in the folder
 

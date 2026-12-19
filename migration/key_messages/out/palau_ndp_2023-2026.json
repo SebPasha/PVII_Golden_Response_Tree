@@ -1,0 +1,2845 @@
+{
+ "plan": "palau_ndp_2023-2026",
+ "country": "Palau",
+ "slug": "palau",
+ "title": "Palau National Development Plan 2023-2026",
+ "region": "Pacific",
+ "period": "2023-2026",
+ "doc_type": "ndp",
+ "strategies": 83,
+ "mentions": 962,
+ "on_a_lever": 46,
+ "objectives": {
+  "Governance": 9,
+  "Wellbeing": 46,
+  "Growth": 28
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 71,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s109",
+     "name": "Health Workforce, Quality Improvement, and Information Systems",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s110",
+     "name": "Health Facility, Equipment, and Specialized Service Modernization",
+     "mentions": 20,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Patients",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s125",
+     "name": "Airport Safety, Certification, and Operations",
+     "mentions": 14,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s130",
+     "name": "Maritime Navigation Safety and Search-and-Rescue Services",
+     "mentions": 8,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "",
+     "target": "Inland waterways",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s79",
+     "name": "Disease Preparedness, Hospital Services and Outer Islands Connectivity",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s100",
+     "name": "Electric Mobility and Resilient Power Infrastructure",
+     "mentions": 3,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s66",
+     "name": "Public Health Prevention and Disease Control Financing",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     25
+    ],
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     20
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     24
+    ],
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     23
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     23
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     21
+    ],
+    [
+     "Patients",
+     20
+    ],
+    [
+     "Aviation sector",
+     14
+    ],
+    [
+     "Inland waterways",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.074
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 70,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s132",
+     "name": "Integrated Water Supply and Rural Water Service Expansion",
+     "mentions": 26,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Rural households",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s111",
+     "name": "Affordable Housing Supply, Finance, and Neighborhood Infrastructure",
+     "mentions": 17,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s133",
+     "name": "Wastewater and Sanitation System Rehabilitation",
+     "mentions": 17,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Households",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s4",
+     "name": "Integrated Water, Sanitation, Waste, and Pollution Management",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     43
+    ],
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     36
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     27
+    ],
+    [
+     "Resource and Energy Pressures",
+     26
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     43
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     43
+    ]
+   ],
+   "targets": [
+    [
+     "Rural households",
+     26
+    ],
+    [
+     "Households",
+     17
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.073
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 67,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s97",
+     "name": "Electricity Grid Reinforcement, Transmission, and Distribution Upgrades",
+     "mentions": 17,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Utilities",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s99",
+     "name": "Reliable Thermal Generation and Utility Financial Sustainability",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "Utilities",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s114",
+     "name": "Telecommunications Regulation, Universal Service, and Infrastructure Protection",
+     "mentions": 11,
+     "lever": "Regulation, unbundling and competition in network industries",
+     "instrument": "Law or regulation",
+     "target": "Telecommunications and postal sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s98",
+     "name": "Grid Storage, Protection, Metering, and System Management",
+     "mentions": 9,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Utilities",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s137",
+     "name": "Public Utility and ICT Sector Modernization",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "Utilities",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s8",
+     "name": "Energy Security, System Reliability, and Renewable Power Investment",
+     "mentions": 6,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s134",
+     "name": "Water Utility Reform and Emergency Supply Resilience",
+     "mentions": 4,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Tax or levy",
+     "target": "Utilities",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     32
+    ],
+    [
+     "LV-131 Regulation, unbundling and competition in network industries",
+     11
+    ],
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     45
+    ],
+    [
+     "Technological Change",
+     7
+    ],
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     32
+    ],
+    [
+     "Law or regulation",
+     11
+    ],
+    [
+     "Tax or levy",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     47
+    ]
+   ],
+   "targets": [
+    [
+     "Utilities",
+     50
+    ],
+    [
+     "Telecommunications and postal sector",
+     11
+    ],
+    [
+     "Energy sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.07
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 62,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s120",
+     "name": "Recycling, Resource Recovery, and Waste Reduction",
+     "mentions": 21,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s24",
+     "name": "Water Quality, Watershed Protection, and Environmental Quality Management",
+     "mentions": 20,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s25",
+     "name": "Integrated Solid Waste Disposal and Landfill Management",
+     "mentions": 17,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Facility or network built",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s121",
+     "name": "Waste Financing and Waste-to-Energy Development",
+     "mentions": 4,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Tax or levy",
+     "target": "Waste sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     42
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     62
+    ],
+    [
+     "Climate Change",
+     20
+    ],
+    [
+     "Biodiversity Loss",
+     20
+    ],
+    [
+     "Resource and Energy Pressures",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     17
+    ],
+    [
+     "Tax or levy",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Waste sector",
+     42
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.064
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 62,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s92",
+     "name": "Education Quality, Access, and Lifelong Learning",
+     "mentions": 30,
+     "lever": "",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s93",
+     "name": "Inclusive Education Quality, Curriculum, and Learning Pathways",
+     "mentions": 15,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s95",
+     "name": "Teacher Workforce and Tertiary Education Support",
+     "mentions": 9,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Scholarship",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s94",
+     "name": "School Infrastructure Consolidation and Rehabilitation",
+     "mentions": 5,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s77",
+     "name": "Education Sector Financing, Governance and School Quality Improvement",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s142",
+     "name": "Tertiary Education and Professional Qualification Support",
+     "mentions": 1,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "Scholarship",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     15
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     9
+    ],
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     5
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     30
+    ]
+   ],
+   "instruments": [
+    [
+     "Scholarship",
+     10
+    ],
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     47
+    ],
+    [
+     "Teachers and educators",
+     9
+    ],
+    [
+     "Schools",
+     5
+    ],
+    [
+     "Students",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.064
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 61,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s84",
+     "name": "Climate-Resilient Public Infrastructure and Settlement Development",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s112",
+     "name": "Housing Policy, Land Use Planning, and Climate-Resilient Settlement Development",
+     "mentions": 16,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "",
+     "target": "Coastal areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s23",
+     "name": "Climate Resilience Planning, Disaster Preparedness, and Resilience Financing",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics",
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s128",
+     "name": "Climate-Resilient and Sustainable Transport Planning",
+     "mentions": 8,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "",
+     "target": "Road sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s71",
+     "name": "Climate Resilience, Environmental Planning and Resource Management",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     16
+    ],
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     61
+    ],
+    [
+     "Pandemics",
+     13
+    ],
+    [
+     "Demographic Shifts",
+     13
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     19
+    ]
+   ],
+   "targets": [
+    [
+     "Coastal areas",
+     16
+    ],
+    [
+     "Road sector",
+     8
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.063
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 61,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s86",
+     "name": "Terrestrial, Freshwater, Marine, and Biodiversity Conservation",
+     "mentions": 28,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s102",
+     "name": "Biodiversity Protection, Invasive Species Control, and Protected Area Management",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s101",
+     "name": "Forest Conservation, Restoration, and Climate Adaptation",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "",
+     "target": "Forestry sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     61
+    ],
+    [
+     "Climate Change",
+     61
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     50
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     22
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     22
+    ]
+   ],
+   "targets": [
+    [
+     "Forestry sector",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.063
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Growth",
+   "mentions": 50,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s22",
+     "name": "Culture, Heritage, Traditional Knowledge, and Cultural Education",
+     "mentions": 32,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s122",
+     "name": "Sustainable Tourism Policy, Research, and Market Development",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [
+      "Pandemics",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s119",
+     "name": "Fire and Emergency Response Infrastructure",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Emergency services",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s10",
+     "name": "Infrastructure Finance and Development Bank Lending",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     32
+    ],
+    [
+     "Pandemics",
+     13
+    ],
+    [
+     "Climate Change",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Tourism sector",
+     13
+    ],
+    [
+     "Emergency services",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.052
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s87",
+     "name": "Agricultural Production, Food Systems, and Climate-Resilient Farming",
+     "mentions": 46,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     46
+    ],
+    [
+     "Biodiversity Loss",
+     46
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     46
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.048
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s113",
+     "name": "National Broadband, Mobile Coverage, and Submarine Cable Connectivity",
+     "mentions": 14,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s127",
+     "name": "Road, Bridge, and Causeway Network Upgrading",
+     "mentions": 14,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s129",
+     "name": "Maritime Transport, Port, and Vessel Services",
+     "mentions": 12,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Inland waterways",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     26
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     40
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     40
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     14
+    ],
+    [
+     "Road sector",
+     14
+    ],
+    [
+     "Inland waterways",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.042
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 37,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s21",
+     "name": "Small Business Development, Investment Facilitation, and Enterprise Support",
+     "mentions": 37,
+     "lever": "",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "MSMEs",
+     37
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.038
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s80",
+     "name": "Inclusive Social Protection, Family Support, and Care Services",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s108",
+     "name": "Universal Health Financing and Service Access",
+     "mentions": 6,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s65",
+     "name": "Health Financing and Insurance Reform",
+     "mentions": 2,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s105",
+     "name": "Pension System Sustainability Reform",
+     "mentions": 2,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "",
+     "target": "Social security funds",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s68",
+     "name": "Poverty Reduction and Essential Services Support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     8
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     19
+    ],
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Health insurance",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Patients",
+     6
+    ],
+    [
+     "Social security funds",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.031
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s89",
+     "name": "Public Finance, Fiscal Sustainability, and State-Owned Enterprise Reform",
+     "mentions": 27,
+     "lever": "",
+     "instrument": "",
+     "target": "Whole economy",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s2",
+     "name": "Fiscal Sustainability, Tax Reform, and Expenditure Management",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Whole economy",
+     27
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s106",
+     "name": "Sustainable Fisheries Management, Research, and Marine Spatial Planning",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s13",
+     "name": "Agricultural Value Chains, Market Infrastructure, and Market Access",
+     "mentions": 12,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     28
+    ],
+    [
+     "Biodiversity Loss",
+     16
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     16
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s85",
+     "name": "Land Use, Spatial Planning, and Community Development",
+     "mentions": 27,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     27
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     27
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 27,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s107",
+     "name": "Domestic Fisheries Value Chains and Fishing Fleet Development",
+     "mentions": 20,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s131",
+     "name": "Drydock, Shipyard, and Seafarer Development",
+     "mentions": 7,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     20
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     20
+    ],
+    [
+     "Maritime and ports sector",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s117",
+     "name": "Law Enforcement, Border Security, and Justice Service Capacity",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "",
+     "target": "Police and law enforcement",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s91",
+     "name": "Community Safety, Police Services, and Ranger Enforcement",
+     "mentions": 5,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s118",
+     "name": "Correctional Facility Construction and Rehabilitation",
+     "mentions": 4,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Facility or network built",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s138",
+     "name": "Justice, Public Safety, and Unexploded Ordnance Clearance",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     5
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Police and law enforcement",
+     12
+    ],
+    [
+     "Prisoners and offenders",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s104",
+     "name": "Financial Sector Modernization and Financial Inclusion",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "",
+     "target": "Financial sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s140",
+     "name": "Housing Finance and Inclusive Access to Credit",
+     "mentions": 2,
+     "lever": "Microcredit, credit scoring and access",
+     "instrument": "Loan or guarantee",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-146 Microcredit, credit scoring and access",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     22
+    ],
+    [
+     "Households",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s90",
+     "name": "Public Sector Modernization, Digital Government, and Administrative Integrity",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Public sector",
+     23
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.024
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s136",
+     "name": "Development Financing, Aid Coordination, and Public-Private Partnerships",
+     "mentions": 14,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s135",
+     "name": "Public Infrastructure Planning and Capital Project Governance",
+     "mentions": 5,
+     "lever": "Public investment management",
+     "instrument": "",
+     "target": "Infrastructure and investment projects",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s141",
+     "name": "Public Sector Recovery and Expenditure Support",
+     "mentions": 2,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Loan or guarantee",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-207 Aid coordination and use of country systems",
+     14
+    ],
+    [
+     "LV-204 Public investment management",
+     5
+    ],
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Development partners and diplomatic missions",
+     14
+    ],
+    [
+     "Infrastructure and investment projects",
+     5
+    ],
+    [
+     "Public sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s103",
+     "name": "Environmental Governance, Land Use Planning, and Climate Policy",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Government agencies",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     18
+    ],
+    [
+     "Climate Change",
+     18
+    ],
+    [
+     "Biodiversity Loss",
+     18
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Government agencies",
+     18
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s96",
+     "name": "Renewable Energy Generation and Independent Power Procurement",
+     "mentions": 13,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Public-private partnership",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     13
+    ],
+    [
+     "Resource and Energy Pressures",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Public-private partnership",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s82",
+     "name": "Healthy Aging and Older Persons Care Services",
+     "mentions": 12,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Facility or network built",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s126",
+     "name": "Airport Infrastructure Modernization and Air-Service Expansion",
+     "mentions": 12,
+     "lever": "Air routes and connectivity for business travel",
+     "instrument": "Public-private partnership",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-104 Air routes and connectivity for business travel",
+     12
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public-private partnership",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Aviation sector",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s88",
+     "name": "Tourism Development, Diversification, and Skills",
+     "mentions": 7,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s123",
+     "name": "Cultural Tourism and Destination Development",
+     "mentions": 4,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Tourism sector",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s12",
+     "name": "Sustainable Aquaculture Research, Commercial Development, and Private Sector Transition",
+     "mentions": 4,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s139",
+     "name": "Agriculture, Aquaculture, and Marine Research Investment",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Public-private partnership",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     8
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Public-private partnership",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Research and innovation sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s83",
+     "name": "Youth Development, Participation, and Protection Services",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "palau_ndp_2023-2026#s81",
+     "name": "Gender Equality and Gender-Responsive Public Policy",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Youth",
+     4
+    ],
+    [
+     "Women and girls",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s1",
+     "name": "National Development Planning, Coordination, Monitoring, and Public Engagement",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s115",
+     "name": "Digital Government and Cybersecurity Systems",
+     "mentions": 6,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s124",
+     "name": "Tourism Standards, Consultation, and Small Business Support",
+     "mentions": 4,
+     "lever": "Management training, business development services, consulting for firms",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-141 Management training, business development services, consulting for firms",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "MSMEs",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s75",
+     "name": "Agricultural Markets, Production and Food Security Development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-54",
+   "family": "Crisis and risk communication",
+   "group": "Crisis communication and public engagement",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s116",
+     "name": "Telecommunications Disaster Preparedness and Emergency Alerts",
+     "mentions": 2,
+     "lever": "Public risk communication, warning dissemination and community",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-209 Public risk communication, warning dissemination and community",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "palau_ndp_2023-2026#s5",
+     "name": "Land Administration, Titling, Leasing, and Geographic Information Systems",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 25,
+   "mentions": 384,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     5
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ],
+    [
+     "Market participation of small producers",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 6,
+   "mentions": 73,
+   "families": [
+    [
+     "Health security",
+     2
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 11,
+   "mentions": 206,
+   "families": [
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Innovation system and appropriability",
+     2
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 14,
+   "mentions": 230,
+   "families": [
+    [
+     "Environmental quality",
+     4
+    ],
+    [
+     "Living environment and basic services",
+     2
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 7,
+   "mentions": 88,
+   "families": [
+    [
+     "Infrastructure services",
+     4
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Technological Change": {
+   "strategies": 3,
+   "mentions": 35,
+   "families": [
+    [
+     "Finance for small borrowers and savers",
+     1
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Infrastructure services",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 3,
+   "mentions": 27,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Marine and biodiversity assets",
+    "evidence": [
+     "palau_ndp_2023-2026#s86",
+     "palau_ndp_2023-2026#s102",
+     "palau_ndp_2023-2026#s106",
+     "palau_ndp_2023-2026#s122"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and traditional knowledge",
+    "evidence": [
+     "palau_ndp_2023-2026#s22"
+    ]
+   },
+   {
+    "advantage": "Existing fisheries and maritime base",
+    "evidence": [
+     "palau_ndp_2023-2026#s107",
+     "palau_ndp_2023-2026#s131",
+     "palau_ndp_2023-2026#s129"
+    ]
+   },
+   {
+    "advantage": "Agricultural production and food systems base",
+    "evidence": [
+     "palau_ndp_2023-2026#s87",
+     "palau_ndp_2023-2026#s13"
+    ]
+   },
+   {
+    "advantage": "National utility and ICT platforms that can be modernized",
+    "evidence": [
+     "palau_ndp_2023-2026#s97",
+     "palau_ndp_2023-2026#s98",
+     "palau_ndp_2023-2026#s114",
+     "palau_ndp_2023-2026#s137"
+    ]
+   },
+   {
+    "advantage": "Tourism base",
+    "evidence": [
+     "palau_ndp_2023-2026#s122"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate-resilient infrastructure, settlements, farming, education, transport, and renewable power investment to modernize systems while adapting.",
+    "evidence": [
+     "palau_ndp_2023-2026#s84",
+     "palau_ndp_2023-2026#s112",
+     "palau_ndp_2023-2026#s87",
+     "palau_ndp_2023-2026#s128",
+     "palau_ndp_2023-2026#s8"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Use energy security, grid upgrades, storage, waste-to-energy, and water efficiency investments to strengthen reliability and reduce pressure.",
+    "evidence": [
+     "palau_ndp_2023-2026#s97",
+     "palau_ndp_2023-2026#s98",
+     "palau_ndp_2023-2026#s8",
+     "palau_ndp_2023-2026#s121",
+     "palau_ndp_2023-2026#s132"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use ICT and utility modernization, telecom regulation, broadband, and submarine cable connectivity to upgrade national connectivity.",
+    "evidence": [
+     "palau_ndp_2023-2026#s137",
+     "palau_ndp_2023-2026#s114",
+     "palau_ndp_2023-2026#s113"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use resilience planning, social protection, care services, and pension reform to adapt systems to population change.",
+    "evidence": [
+     "palau_ndp_2023-2026#s23",
+     "palau_ndp_2023-2026#s80",
+     "palau_ndp_2023-2026#s105"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Climate-proof homes and infrastructure",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change and pressure on exposed settlements and roads, Palau works through resilient land use and hardened infrastructure to wellbeing, using public infrastructure works and settlement development for coastal areas and the road sector.",
+    "risks": [
+     "Climate Change",
+     "Pandemics",
+     "Demographic Shifts",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "Exposed settlements and infrastructure",
+    "advantage": "",
+    "families": [
+     "F-14",
+     "F-28"
+    ],
+    "levers": [
+     "LV-069",
+     "LV-070",
+     "LV-138"
+    ],
+    "instruments": [
+     "public infrastructure works [Facility or network built]",
+     "land use planning",
+     "settlement development",
+     "transport planning"
+    ],
+    "targets": [
+     "Coastal areas",
+     "Road sector"
+    ],
+    "gap": "Climate resilience is prominent, but no group is named for households or vulnerable people directly affected by relocation and settlement decisions.",
+    "card": "Palau bets on climate-resilient infrastructure and settlements to protect people, services, and connectivity.",
+    "evidence": [
+     "palau_ndp_2023-2026#s84",
+     "palau_ndp_2023-2026#s112",
+     "palau_ndp_2023-2026#s23",
+     "palau_ndp_2023-2026#s128",
+     "palau_ndp_2023-2026#s85"
+    ],
+    "mentions": 88,
+    "share": 0.091
+   },
+   {
+    "title": "Protect nature and cut pollution",
+    "objective": "Wellbeing",
+    "sentence": "Facing Biodiversity Loss, Environmental Degradation and Pollution, and Climate Change, and building on marine and biodiversity assets, Palau works through conservation and waste management to wellbeing, using protected-area rules, invasive-species control, recycling, landfill management, and watershed protection for the forestry and waste sectors.",
+    "risks": [
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution",
+     "Climate Change",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Marine and biodiversity assets",
+    "families": [
+     "F-15",
+     "F-17"
+    ],
+    "levers": [
+     "LV-088"
+    ],
+    "instruments": [
+     "protected-area management [Law or regulation]",
+     "invasive species control [Law or regulation]",
+     "forest conservation rules [Law or regulation]",
+     "recycling systems [Facility or network built]",
+     "landfill management [Facility or network built]",
+     "waste financing [Tax or levy]"
+    ],
+    "targets": [
+     "Forestry sector",
+     "Waste sector"
+    ],
+    "gap": "The plan strongly regulates and builds systems for nature and waste, but it does not name households, communities, or firms as target groups for behavior change or compliance.",
+    "card": "Palau bets on conservation and waste systems to safeguard natural capital and living conditions.",
+    "evidence": [
+     "palau_ndp_2023-2026#s86",
+     "palau_ndp_2023-2026#s102",
+     "palau_ndp_2023-2026#s101",
+     "palau_ndp_2023-2026#s120",
+     "palau_ndp_2023-2026#s25"
+    ],
+    "mentions": 123,
+    "share": 0.128
+   },
+   {
+    "title": "Modernize utilities and connectivity",
+    "objective": "Growth",
+    "sentence": "Facing Resource and Energy Pressures, Technological Change, and Climate Change, and building on national utility and ICT platforms, Palau works through reliable network services to growth, using grid upgrades, thermal generation, storage, telecom regulation, and utility modernization for utilities, telecoms, and the energy sector.",
+    "risks": [
+     "Resource and Energy Pressures",
+     "Technological Change",
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "National utility and ICT platforms that can be modernized",
+    "families": [
+     "F-26",
+     "F-25"
+    ],
+    "levers": [
+     "LV-129",
+     "LV-131",
+     "LV-130",
+     "LV-124",
+     "LV-127"
+    ],
+    "instruments": [
+     "grid reinforcement [Facility or network built]",
+     "generation upgrades [Facility or network built]",
+     "storage and metering [Facility or network built]",
+     "telecommunications regulation [Law or regulation]",
+     "utility tariffs and cost recovery [Tax or levy]",
+     "broadband and submarine cable connectivity [Facility or network built]"
+    ],
+    "targets": [
+     "Utilities",
+     "Telecommunications and postal sector",
+     "Energy sector",
+     "Digital and ICT sector",
+     "Road sector",
+     "Inland waterways"
+    ],
+    "gap": "Technological change is addressed mainly through infrastructure and regulation; the plan says little here about digital skills or affordability for users.",
+    "card": "Palau bets on stronger utilities and digital links to keep the economy running and connected.",
+    "evidence": [
+     "palau_ndp_2023-2026#s97",
+     "palau_ndp_2023-2026#s99",
+     "palau_ndp_2023-2026#s98",
+     "palau_ndp_2023-2026#s114",
+     "palau_ndp_2023-2026#s113"
+    ],
+    "mentions": 107,
+    "share": 0.111
+   },
+   {
+    "title": "Strengthen health and basic services",
+    "objective": "Wellbeing",
+    "sentence": "Facing Pandemics, Climate Change, and pressure on service access, Palau works through stronger health, water, sanitation, and social protection systems to wellbeing, using hospital modernization, workforce support, rural water expansion, sanitation rehabilitation, insurance, and family support for patients, households, and rural households.",
+    "risks": [
+     "Pandemics",
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Resource and Energy Pressures",
+     "Demographic Shifts"
+    ],
+    "pressures": "Service access gaps",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-09",
+     "F-06"
+    ],
+    "levers": [
+     "LV-050",
+     "LV-042",
+     "LV-039",
+     "LV-041",
+     "LV-023",
+     "LV-022"
+    ],
+    "instruments": [
+     "health facility modernization [Facility or network built]",
+     "health workforce support",
+     "rural water systems [Facility or network built]",
+     "sanitation rehabilitation [Facility or network built]",
+     "housing supply [Facility or network built]",
+     "health insurance [Health insurance]",
+     "family support and care services"
+    ],
+    "targets": [
+     "Health sector",
+     "Patients",
+     "Rural households",
+     "Households",
+     "Social security funds"
+    ],
+    "gap": "Housing appears in this service package, but the family instruments are mostly construction and insurance, with limited regulatory tools visible for affordability or service quality.",
+    "card": "Palau bets on stronger health, water, sanitation, and protection systems to secure basic wellbeing.",
+    "evidence": [
+     "palau_ndp_2023-2026#s109",
+     "palau_ndp_2023-2026#s110",
+     "palau_ndp_2023-2026#s132",
+     "palau_ndp_2023-2026#s133",
+     "palau_ndp_2023-2026#s80"
+    ],
+    "mentions": 171,
+    "share": 0.178
+   },
+   {
+    "title": "Build skills and local livelihoods",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change and pressure for inclusive livelihoods, and building on agricultural, fisheries, cultural, and tourism assets, Palau works through education and local production systems to wellbeing, using curriculum reform, teacher support, climate-resilient farming, fisheries management, market access, and cultural education for students, educators, and producers.",
+    "risks": [
+     "Climate Change",
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution",
+     "Pandemics"
+    ],
+    "pressures": "Need for inclusive livelihoods",
+    "advantage": "Agricultural production and food systems base",
+    "families": [
+     "F-11",
+     "F-32",
+     "F-33",
+     "F-27",
+     "off-tree",
+     "F-24"
+    ],
+    "levers": [
+     "LV-053",
+     "LV-054",
+     "LV-052",
+     "LV-058",
+     "LV-154",
+     "LV-133",
+     "LV-135"
+    ],
+    "instruments": [
+     "curriculum and learning reform",
+     "teacher support",
+     "scholarships [Scholarship]",
+     "school rehabilitation [Facility or network built]",
+     "market information platforms [Information system or platform]",
+     "fisheries and market infrastructure [Facility or network built]",
+     "enterprise support"
+    ],
+    "targets": [
+     "Education sector",
+     "Teachers and educators",
+     "Schools",
+     "Students",
+     "Fisheries and aquaculture sector",
+     "MSMEs",
+     "Tourism sector"
+    ],
+    "gap": "This livelihood agenda is broad, but some producer support relies on information platforms and support services where finance, rules, or stronger market instruments may also be needed.",
+    "card": "Palau bets on skills, farming, fisheries, tourism, and culture to widen local livelihoods.",
+    "evidence": [
+     "palau_ndp_2023-2026#s92",
+     "palau_ndp_2023-2026#s87",
+     "palau_ndp_2023-2026#s106",
+     "palau_ndp_2023-2026#s13",
+     "palau_ndp_2023-2026#s22"
+    ],
+    "mentions": 250,
+    "share": 0.26
+   }
+  ],
+  "summary": "Palau’s plan bets on resilience: climate-proofing infrastructure and settlements, protecting natural capital, and strengthening health, water, sanitation, and utility systems. It also bets on turning local assets—nature, fisheries, agriculture, culture, tourism, and connectivity—into more secure livelihoods and growth.",
+  "to_check": [
+   "Does the plan specify budget allocations by family or year that would show whether high-mention priorities are financially backed?",
+   "What legal or institutional arrangements govern protected areas, marine spatial planning, and invasive species control under these commitments?",
+   "What baseline gaps in health coverage, water access, sanitation, housing, and education quality are these strategies responding to?",
+   "Are there existing programmes or laws on telecom regulation, universal service, utility tariffs, or SOE reform that these commitments build on?",
+   "How dependent is Palau’s economy on tourism, fisheries, fuel imports, and external financing, and how does that shape implementation risks?",
+   "Are there population trends, migration patterns, or ageing pressures behind the demographic-shifts references in resilience planning and pension reform?"
+  ]
+ }
+}

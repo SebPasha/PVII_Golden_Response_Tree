@@ -1,0 +1,1982 @@
+{
+ "plan": "nauru_vision_2005-2025",
+ "country": "Nauru",
+ "slug": "nauru",
+ "title": "National Sustainable Development Strategy 2005-2025",
+ "region": "Pacific",
+ "period": "2005-2025",
+ "doc_type": "vision",
+ "strategies": 44,
+ "mentions": 316,
+ "on_a_lever": 30,
+ "objectives": {
+  "Governance": 8,
+  "Not placed": 4,
+  "Wellbeing": 16,
+  "Growth": 16
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 30,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s2",
+     "name": "Governance, legislative and justice system reform",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s22",
+     "name": "Air transport service and aviation infrastructure maintenance",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s42",
+     "name": "Cultural heritage, handicrafts and traditional knowledge promotion",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s27",
+     "name": "Sports infrastructure and coordinated community sports programmes",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     21
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     21
+    ],
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     27
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Creative and cultural sector",
+     3
+    ],
+    [
+     "Local communities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.095
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s6",
+     "name": "Public financial management, budgeting and fiscal consolidation",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s3",
+     "name": "Development partner coordination and financing for national priorities",
+     "mentions": 12,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-207 Aid coordination and use of country systems",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     17
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     17
+    ],
+    [
+     "Organisation",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Development partners and diplomatic missions",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.092
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s12",
+     "name": "Technical and vocational skills development for employment",
+     "mentions": 12,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s41",
+     "name": "Fisheries skills, research and community participation for food production",
+     "mentions": 10,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s13",
+     "name": "Education digital connectivity and distance learning access",
+     "mentions": 2,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "Information system or platform (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     22
+    ],
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     22
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     22
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     10
+    ],
+    [
+     "Students",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.076
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s1",
+     "name": "Public sector capacity and service delivery reform",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     21
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     21
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.066
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s15",
+     "name": "Public health promotion and non-communicable disease prevention",
+     "mentions": 9,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s14",
+     "name": "Health system management and workforce strengthening",
+     "mentions": 6,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Public health service delivery (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s17",
+     "name": "Essential medicines, patient transport and health facility upgrading",
+     "mentions": 3,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     9
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     6
+    ],
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Public health service delivery (Organisation)",
+     6
+    ],
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     9
+    ],
+    [
+     "Health workers",
+     6
+    ],
+    [
+     "Health facilities and providers",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s28",
+     "name": "Private sector and SME development support",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "SME support programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s29",
+     "name": "Business enabling environment and investment framework reform",
+     "mentions": 6,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "SME support programme (Organisation)",
+     12
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "Authority",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s7",
+     "name": "Debt management and repayment planning",
+     "mentions": 9,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Debt repayment plan (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s35",
+     "name": "Trust fund establishment and long-term revenue stabilization",
+     "mentions": 8,
+     "lever": "Resource revenue funds and stabilisation rules",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     9
+    ],
+    [
+     "LV-090 Resource revenue funds and stabilisation rules",
+     8
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Debt repayment plan (Information)",
+     9
+    ],
+    [
+     "Fund",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.054
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s8",
+     "name": "Financial sector restructuring and compliance reform",
+     "mentions": 17,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Building and running bank (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     17
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running bank (Organisation)",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     17
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.054
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s32",
+     "name": "Phosphate mining rehabilitation and value-added industry development",
+     "mentions": 11,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "State-owned enterprise operation (Organisation)",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s34",
+     "name": "Commercial fisheries enterprise and infrastructure development",
+     "mentions": 6,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Facility or network built",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     17
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "State-owned enterprise operation (Organisation)",
+     11
+    ],
+    [
+     "Facility or network built",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Mining and extractives sector",
+     11
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.054
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s39",
+     "name": "Domestic crop production and kitchen garden expansion",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Agricultural production programme (Organisation)",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s40",
+     "name": "Agricultural extension, resource centres and livestock development",
+     "mentions": 6,
+     "lever": "Agricultural extension, farmer training and technology transfer",
+     "instrument": "Facility or network built",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-150 Agricultural extension, farmer training and technology transfer",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agricultural production programme (Organisation)",
+     11
+    ],
+    [
+     "Facility or network built",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Households",
+     11
+    ],
+    [
+     "Farmers",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.054
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s10",
+     "name": "Education system quality improvement and access expansion",
+     "mentions": 10,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "Building and running schools (Organisation)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s11",
+     "name": "Teacher workforce and school facilities strengthening",
+     "mentions": 4,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Public sector hiring (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     10
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Building and running schools (Organisation)",
+     10
+    ],
+    [
+     "Public sector hiring (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     10
+    ],
+    [
+     "Teachers and educators",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.044
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s33",
+     "name": "Fisheries revenue optimization and export development",
+     "mentions": 9,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Information campaign (Information)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s21",
+     "name": "Port and maritime freight infrastructure development",
+     "mentions": 4,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     9
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     9
+    ],
+    [
+     "Maritime and ports sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.041
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 12,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s26",
+     "name": "Telecommunications network expansion and digital access",
+     "mentions": 8,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s20",
+     "name": "Roads, drainage and public transport improvement",
+     "mentions": 4,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     8
+    ],
+    [
+     "LV-124 National road, rail and inland transport networks",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     12
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     8
+    ],
+    [
+     "Road sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.038
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s38",
+     "name": "Marine conservation and fisheries resource protection",
+     "mentions": 7,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Law or regulation",
+     "target": "Marine and maritime areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s36",
+     "name": "Land rehabilitation, restoration and climate resilience",
+     "mentions": 4,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     7
+    ],
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Biodiversity Loss",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     7
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Marine and maritime areas",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.035
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s23",
+     "name": "Water supply, storage and catchment improvement",
+     "mentions": 6,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s24",
+     "name": "Sewerage and wastewater management improvement",
+     "mentions": 4,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     6
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s9",
+     "name": "State-owned enterprise and corporate governance reform",
+     "mentions": 9,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Standards (Authority)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "State-owned enterprises",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s25",
+     "name": "Power supply security and renewable energy transition",
+     "mentions": 5,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "nauru_vision_2005-2025#s19",
+     "name": "National infrastructure maintenance and public works delivery",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s4",
+     "name": "Citizen participation and community engagement in governance",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     6
+    ],
+    [
+     "Increased Polarisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s5",
+     "name": "National development planning, monitoring and adaptive implementation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s16",
+     "name": "Communicable disease prevention and quarantine preparedness",
+     "mentions": 4,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "External grant funding (Money)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "External grant funding (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s18",
+     "name": "Social welfare and income support for vulnerable groups",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Cash transfer",
+     "target": "Vulnerable households",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable households",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s31",
+     "name": "Employment creation and labour mobility support",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Labour mobility programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Labour mobility programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s37",
+     "name": "Environmental policy mainstreaming and regulatory review",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.009
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s30",
+     "name": "Tourism and eco-tourism development",
+     "mentions": 2,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Research study (Information)",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Research study (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Tourism sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-54",
+   "family": "Crisis and risk communication",
+   "group": "Crisis communication and public engagement",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s43",
+     "name": "Implement national strategy outreach and public communication",
+     "mentions": 1,
+     "lever": "Public risk communication, warning dissemination and community",
+     "instrument": "Plan or strategy (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-209 Public risk communication, warning dissemination and community",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "nauru_vision_2005-2025#s44",
+     "name": "Develop government digital information and transparency platforms",
+     "mentions": 1,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 1,
+   "mentions": 6,
+   "families": [
+    [
+     "Living environment and basic services",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 1,
+   "mentions": 4,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 1,
+   "mentions": 7,
+   "families": [
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 4,
+   "mentions": 18,
+   "families": [
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 2,
+   "mentions": 11,
+   "families": [
+    [
+     "Living environment and basic services",
+     1
+    ],
+    [
+     "Infrastructure services",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 1,
+   "mentions": 12,
+   "families": [
+    [
+     "Revenue and spending systems",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 27,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Participatory decision-making",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 6,
+   "families": [
+    [
+     "Participatory decision-making",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Phosphate resources and rehabilitation potential",
+    "evidence": [
+     "nauru_vision_2005-2025#s32",
+     "nauru_vision_2005-2025#s35"
+    ]
+   },
+   {
+    "advantage": "Marine resources and fisheries base",
+    "evidence": [
+     "nauru_vision_2005-2025#s34",
+     "nauru_vision_2005-2025#s33",
+     "nauru_vision_2005-2025#s38",
+     "nauru_vision_2005-2025#s41"
+    ]
+   },
+   {
+    "advantage": "Development partner relationships",
+    "evidence": [
+     "nauru_vision_2005-2025#s3"
+    ]
+   },
+   {
+    "advantage": "Public sector as a delivery platform",
+    "evidence": [
+     "nauru_vision_2005-2025#s1",
+     "nauru_vision_2005-2025#s6"
+    ]
+   },
+   {
+    "advantage": "Existing cultural heritage and traditional knowledge",
+    "evidence": [
+     "nauru_vision_2005-2025#s42"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use development partner coordination and financing to back national priorities and strengthen country systems.",
+    "evidence": [
+     "nauru_vision_2005-2025#s3"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Stronger state, steadier finances",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding, shifts in globalisation and weak state capability, and building on development partner relationships, Nauru works through public administration and fiscal coordination to Governance, using public sector training, budgeting reform and partner coordination bodies for the public sector and development partners.",
+    "risks": [
+     "Democratic Backsliding",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "weak public sector capacity and service delivery",
+    "advantage": "Development partner relationships",
+    "families": [
+     "F-52",
+     "F-50",
+     "off-tree"
+    ],
+    "levers": [
+     "LV-207"
+    ],
+    "instruments": [
+     "public sector training programmes (Organisation)",
+     "budgeting and fiscal consolidation plans (Information)",
+     "development partner coordination bodies (Organisation)",
+     "legislative and justice reform laws and regulations"
+    ],
+    "targets": [
+     "Public sector",
+     "Development partners and diplomatic missions"
+    ],
+    "gap": "The plan names Increased Polarisation but shows no clear response beyond broad governance reform.",
+    "card": "Build a more capable state and tighter public finances to keep national priorities funded and institutions working.",
+    "evidence": [
+     "nauru_vision_2005-2025#s1",
+     "nauru_vision_2005-2025#s6",
+     "nauru_vision_2005-2025#s3",
+     "nauru_vision_2005-2025#s2"
+    ],
+    "mentions": 80,
+    "share": 0.253
+   },
+   {
+    "title": "Skills and schools for jobs",
+    "objective": "Wellbeing",
+    "sentence": "Facing limited job-ready skills, Nauru works through education quality and vocational training to Wellbeing, using school improvement, teacher hiring, technical training and distance learning access for students, teachers, and fisheries trainees.",
+    "risks": [],
+    "pressures": "limited job-ready skills and education quality",
+    "advantage": "",
+    "families": [
+     "F-12",
+     "F-11"
+    ],
+    "levers": [
+     "LV-059",
+     "LV-063",
+     "LV-053",
+     "LV-054"
+    ],
+    "instruments": [
+     "technical and vocational training programmes (Organisation)",
+     "digital connectivity and distance learning platforms (Information)",
+     "school operations and access expansion (Organisation)",
+     "teacher hiring and workforce strengthening (Organisation)"
+    ],
+    "targets": [
+     "Students",
+     "Teachers and educators",
+     "Education sector",
+     "Fisheries and aquaculture sector"
+    ],
+    "gap": "Technological Change is not treated as a megatrend risk, so digital education appears as access support rather than a broader technology transition strategy.",
+    "card": "Raise education quality and practical skills so people can work in priority sectors and adapt.",
+    "evidence": [
+     "nauru_vision_2005-2025#s12",
+     "nauru_vision_2005-2025#s41",
+     "nauru_vision_2005-2025#s10",
+     "nauru_vision_2005-2025#s11",
+     "nauru_vision_2005-2025#s13"
+    ],
+    "mentions": 38,
+    "share": 0.12
+   },
+   {
+    "title": "Health and water security",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, resource and energy pressures, pollution and public health risks, Nauru works through prevention, health system strengthening and basic water services to Wellbeing, using health campaigns, workforce support, facility upgrades, water storage and sewerage works for the general population and health providers.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "high public health burdens and weak basic services",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-09"
+    ],
+    "levers": [
+     "LV-047",
+     "LV-044",
+     "LV-042",
+     "LV-039"
+    ],
+    "instruments": [
+     "public health campaigns (Information)",
+     "health service delivery (Organisation)",
+     "health facility upgrades",
+     "water supply and storage networks built (Organisation)",
+     "sewerage and wastewater systems built (Organisation)"
+    ],
+    "targets": [
+     "General population",
+     "Health workers",
+     "Health facilities and providers",
+     "Water sector"
+    ],
+    "gap": "Pandemics is named once, but the response is folded into general health strengthening rather than a distinct preparedness package.",
+    "card": "Invest in prevention, health services and water systems to protect people from disease and service shocks.",
+    "evidence": [
+     "nauru_vision_2005-2025#s15",
+     "nauru_vision_2005-2025#s14",
+     "nauru_vision_2005-2025#s17",
+     "nauru_vision_2005-2025#s23",
+     "nauru_vision_2005-2025#s24"
+    ],
+    "mentions": 28,
+    "share": 0.089
+   },
+   {
+    "title": "Private sector and finance",
+    "objective": "Growth",
+    "sentence": "Facing a narrow domestic economy and weak business conditions, Nauru works through SME support, business rule reform and financial sector restructuring to Growth, using SME programmes, licensing reform, investment framework reform and bank restructuring for MSMEs.",
+    "risks": [],
+    "pressures": "weak business conditions and a narrow domestic economy",
+    "advantage": "",
+    "families": [
+     "F-30",
+     "F-31",
+     "F-37"
+    ],
+    "levers": [
+     "LV-144",
+     "LV-145",
+     "LV-165"
+    ],
+    "instruments": [
+     "SME support programmes (Organisation)",
+     "business registration and licensing reform (Authority)",
+     "investment framework laws and regulations (Authority)",
+     "bank restructuring and operation (Organisation)",
+     "SOE governance standards (Authority)"
+    ],
+    "targets": [
+     "MSMEs",
+     "State-owned enterprises"
+    ],
+    "gap": "No target group is named for financial sector restructuring, which makes the intended beneficiaries of finance reform unclear.",
+    "card": "Back firms with simpler rules and a functioning financial system to widen growth beyond the state.",
+    "evidence": [
+     "nauru_vision_2005-2025#s28",
+     "nauru_vision_2005-2025#s29",
+     "nauru_vision_2005-2025#s8",
+     "nauru_vision_2005-2025#s9"
+    ],
+    "mentions": 44,
+    "share": 0.139
+   },
+   {
+    "title": "Use land and sea better",
+    "objective": "Growth",
+    "sentence": "Facing environmental degradation, biodiversity loss and pressure on limited resources, and building on marine resources and phosphate assets, Nauru works through fisheries, mining rehabilitation, domestic food production and conservation to Growth, using enterprise development, export support, gardens, extension services and conservation rules for fishers, farmers and households.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "limited domestic food production and dependence on a narrow resource base",
+    "advantage": "Marine resources and fisheries base",
+    "families": [
+     "F-27",
+     "F-20",
+     "F-32",
+     "F-15",
+     "F-18"
+    ],
+    "levers": [
+     "LV-133",
+     "LV-101",
+     "LV-102",
+     "LV-150",
+     "LV-076",
+     "LV-079",
+     "LV-093",
+     "LV-090"
+    ],
+    "instruments": [
+     "commercial fisheries enterprises and infrastructure (Organisation)",
+     "export promotion and market information campaigns (Information)",
+     "port and freight infrastructure built",
+     "crop production programmes (Organisation)",
+     "agricultural extension services (Organisation)",
+     "conservation laws and regulations",
+     "land rehabilitation plans (Information)",
+     "trust fund (Fund)"
+    ],
+    "targets": [
+     "Fisheries and aquaculture sector",
+     "Mining and extractives sector",
+     "Farmers",
+     "Households",
+     "Marine and maritime areas",
+     "Government agencies",
+     "Maritime and ports sector"
+    ],
+    "gap": "Much of the environmental response relies on plans and rules; the plan shows limited direct financing instruments for restoration and conservation beyond the trust fund.",
+    "card": "Turn fisheries, land rehabilitation and local food production into more resilient sources of income and security.",
+    "evidence": [
+     "nauru_vision_2005-2025#s32",
+     "nauru_vision_2005-2025#s34",
+     "nauru_vision_2005-2025#s33",
+     "nauru_vision_2005-2025#s39",
+     "nauru_vision_2005-2025#s38"
+    ],
+    "mentions": 75,
+    "share": 0.237
+   }
+  ],
+  "summary": "The plan bets on rebuilding state capability and fiscal control while using external partnerships to keep national priorities financed and governed. It also bets on human capital, basic services, and better use of marine, land and business assets to diversify livelihoods and make a small island economy more resilient.",
+  "to_check": [
+   "Does the plan identify a specific trust fund law, governance arrangement or start date for the long-term revenue stabilization fund?",
+   "Is there a dedicated national climate adaptation programme or financing facility outside the water and land rehabilitation strategies?",
+   "Does Nauru have a specific pandemic preparedness or surveillance plan that complements the general health system strategies?",
+   "Are there annual budget allocations by sector or family in the plan document that would show which priorities are funded most heavily?",
+   "Is there a timetable or legal package for financial sector restructuring and compliance reform?",
+   "Does the plan specify export markets or trade agreements for fisheries export development?"
+  ]
+ }
+}

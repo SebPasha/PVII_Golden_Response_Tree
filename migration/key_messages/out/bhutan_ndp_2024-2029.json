@@ -1,0 +1,3043 @@
+{
+ "plan": "bhutan_ndp_2024-2029",
+ "country": "Bhutan",
+ "slug": "bhutan",
+ "title": "Thirteenth Five Year Plan",
+ "region": "South Asia",
+ "period": "2024-2029",
+ "doc_type": "ndp",
+ "strategies": 63,
+ "mentions": 362,
+ "on_a_lever": 41,
+ "objectives": {
+  "Governance": 20,
+  "Growth": 17,
+  "Wellbeing": 20,
+  "Not placed": 6
+ },
+ "budget_years": [
+  "2025",
+  "2026"
+ ],
+ "chains": [
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 36,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s38",
+     "name": "Education System Transformation and Quality Improvement",
+     "mentions": 34,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Education sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s48",
+     "name": "Education access infrastructure and service standardisation",
+     "mentions": 2,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Facility or network built",
+     "target": "Students",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     34
+    ],
+    [
+     "Demographic Shifts",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     34
+    ],
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     34
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Education sector",
+     34
+    ],
+    [
+     "Students",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2025": 21.7,
+    "2026": 27.99
+   },
+   "share": 0.099
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 34,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s18",
+     "name": "Cultural heritage preservation and religious infrastructure development",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Cultural heritage",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s41",
+     "name": "Border Security and Immigration Management Strengthening",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s60",
+     "name": "Local infrastructure and common minimum infrastructure delivery",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Fund (Money)",
+     "target": "Local communities",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s56",
+     "name": "International engagement, diaspora services and Brand Bhutan promotion",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "Diaspora and citizens abroad",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s45",
+     "name": "National Sovereignty and Security Safeguarding",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "National security programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s29",
+     "name": "Mining, Geological Survey and Mineral Resource Development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Geological survey programme (Organisation)",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     19
+    ],
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     12
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     7
+    ],
+    [
+     "Fund (Money)",
+     6
+    ],
+    [
+     "Information campaign (Information)",
+     5
+    ],
+    [
+     "National security programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     11
+    ],
+    [
+     "Money",
+     6
+    ],
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Cultural heritage",
+     12
+    ],
+    [
+     "Local communities",
+     6
+    ],
+    [
+     "Diaspora and citizens abroad",
+     5
+    ],
+    [
+     "Mining and extractives sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.094
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s35",
+     "name": "Health System Governance, Financing and Service Delivery Reform",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "Standards (Authority)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s36",
+     "name": "Health Infrastructure Rationalisation and Expansion",
+     "mentions": 3,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     23
+    ],
+    [
+     "Demographic Shifts",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Standards (Authority)",
+     23
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     23
+    ]
+   ],
+   "targets": [
+    [
+     "Health sector",
+     23
+    ],
+    [
+     "Health facilities and providers",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2025": 11.06,
+    "2026": 12.91
+   },
+   "share": 0.072
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s25",
+     "name": "Workforce Skills, TVET and Tertiary Education for Employment",
+     "mentions": 16,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s59",
+     "name": "Digital inclusion, literacy and civic participation",
+     "mentions": 4,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "Plan or strategy (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     16
+    ],
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     16
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     16
+    ],
+    [
+     "General population",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.055
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s1",
+     "name": "National Planning, Programme Coordination and Performance Management",
+     "mentions": 19,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Performance management system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     19
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Performance management system (Information)",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     19
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.052
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s4",
+     "name": "Governance Transformation and State Institutional Reform",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "State institutional reform programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s5",
+     "name": "Local Government Resourcing and Delivery Strengthening",
+     "mentions": 4,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Fund (Money)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "State institutional reform programme (Organisation)",
+     13
+    ],
+    [
+     "Fund (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ],
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     13
+    ],
+    [
+     "Local and subnational governments",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2025": 16.72,
+    "2026": 23.67
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s21",
+     "name": "Digital Government and Data Ecosystem Modernisation",
+     "mentions": 17,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     17
+    ]
+   ],
+   "budget_bn": {
+    "2025": 2.56,
+    "2026": 2.96
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s6",
+     "name": "Justice, Legal Aid and Parliamentary Oversight Strengthening",
+     "mentions": 9,
+     "lever": "Legislative oversight",
+     "instrument": "Legal aid and awareness programme (Organisation)",
+     "target": "Parliament and electoral bodies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s7",
+     "name": "Anti-corruption and audit system strengthening",
+     "mentions": 5,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-216 Legislative oversight",
+     9
+    ],
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Legal aid and awareness programme (Organisation)",
+     9
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Parliament and electoral bodies",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.039
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s8",
+     "name": "Public financial management, budgeting and procurement reform",
+     "mentions": 6,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Budget rationalisation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s19",
+     "name": "Macroeconomic, fiscal and revenue policy reform",
+     "mentions": 4,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Monitoring system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s30",
+     "name": "Public-Private Partnerships and Privatisation for Service and Infrastructure Delivery",
+     "mentions": 3,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s58",
+     "name": "Digital public finance and revenue administration systems",
+     "mentions": 1,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     7
+    ],
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     4
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Budget rationalisation (Authority)",
+     6
+    ],
+    [
+     "Monitoring system (Information)",
+     4
+    ],
+    [
+     "Public-private partnership",
+     3
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     6
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.039
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s10",
+     "name": "Manufacturing and Industrial Development Support",
+     "mentions": 7,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s46",
+     "name": "Digital industry, innovation and data economy development",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     7
+    ],
+    [
+     "Technological Change",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     14
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     14
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2025": 1.96,
+    "2026": 2.82
+   },
+   "share": 0.039
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s39",
+     "name": "Comprehensive and Shock-Responsive Social Protection System",
+     "mentions": 13,
+     "lever": "Registries, triggers and payment rails that scale support in shocks",
+     "instrument": "Insurance (Money)",
+     "target": "Vulnerable households",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-021 Registries, triggers and payment rails that scale support in shocks",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Insurance (Money)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable households",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s43",
+     "name": "Disaster Risk Management and Emergency Preparedness",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Search and rescue teams (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     13
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Pandemics",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Search and rescue teams (Organisation)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     13
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s22",
+     "name": "Private Sector Enabling Environment and Regulatory Reform",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.03
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s28",
+     "name": "Non-Hydropower Renewable Energy Development",
+     "mentions": 5,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Master plan (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s32",
+     "name": "Ecological Resilience and Low-Emission Development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     10
+    ],
+    [
+     "Resource and Energy Pressures",
+     5
+    ],
+    [
+     "Biodiversity Loss",
+     5
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Master plan (Information)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.028
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s3",
+     "name": "Citizen Participation and Accountability in Governance",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s26",
+     "name": "Tourism Product Diversification and Sustainable Destination Development",
+     "mentions": 8,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Destination marketing campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Destination marketing campaign (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-49",
+   "family": "Delegated management autonomy",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s2",
+     "name": "Public service performance, integrity, and service delivery reform",
+     "mentions": 6,
+     "lever": "Performance management, autonomy and incentives",
+     "instrument": "Monitoring and evaluation system (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-191 Performance management, autonomy and incentives",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Monitoring and evaluation system (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.017
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s11",
+     "name": "Cottage, small and medium enterprise development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s62",
+     "name": "Priority sector investment and affordable credit support",
+     "mentions": 2,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Loan or guarantee",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     3
+    ],
+    [
+     "Loan or guarantee",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     3
+    ],
+    [
+     "Priority and productive sectors",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s12",
+     "name": "Trade logistics and gateway infrastructure development",
+     "mentions": 2,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s31",
+     "name": "Export Promotion, Trade Relations and Export Product Development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s63",
+     "name": "National single window and trade facilitation automation",
+     "mentions": 1,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "Information system or platform",
+     "target": "Traders and retailers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     2
+    ],
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ],
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Trade and commerce sector",
+     2
+    ],
+    [
+     "Traders and retailers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s14",
+     "name": "Agricultural Commercialisation and Value Chain Development",
+     "mentions": 5,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s23",
+     "name": "Investment Promotion and Economic Coordination Mechanism",
+     "mentions": 5,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s24",
+     "name": "Urban Development and Liveable Human Settlements",
+     "mentions": 3,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s47",
+     "name": "National spatial planning and infrastructure optimisation",
+     "mentions": 1,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Spatial plans (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "bhutan_ndp_2024-2029#s55",
+     "name": "Gelephu Mindfulness City Support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Spatial plans (Information)",
+     1
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     3
+    ],
+    [
+     "Cities",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2025": 3.87,
+    "2026": 11.67
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s42",
+     "name": "Law Enforcement Modernisation and Community Safety",
+     "mentions": 5,
+     "lever": "Policing, sanctions and their certainty",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-033 Policing, sanctions and their certainty",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s61",
+     "name": "Economic stimulus and recovery governance",
+     "mentions": 5,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Public works programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s15",
+     "name": "Forest Conservation, Sustainable Management and Nature-Based Enterprise",
+     "mentions": 4,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Sustainable forestry standards (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Sustainable forestry standards (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s27",
+     "name": "Hydropower Expansion and Energy Storage Development",
+     "mentions": 4,
+     "lever": "Reliable electricity, gas and network supply for production",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-129 Reliable electricity, gas and network supply for production",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2025": 1.74,
+    "2026": 0.76
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s44",
+     "name": "Cybersecurity and Critical Information Infrastructure Protection",
+     "mentions": 4,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "",
+     "target": "Infrastructure and investment projects",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Infrastructure and investment projects",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s49",
+     "name": "National data, statistics and civil registration systems",
+     "mentions": 4,
+     "lever": "Civil registration, identity documents and one-stop registration",
+     "instrument": "Register",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-009 Civil registration, identity documents and one-stop registration",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Register",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s53",
+     "name": "Family-Friendly and Non-Discriminatory Labour Market Reform",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s9",
+     "name": "Adaptive policy review and anticipatory governance",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s17",
+     "name": "Urban water supply expansion",
+     "mentions": 3,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s40",
+     "name": "Cross-Cutting Inclusion Mainstreaming",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s52",
+     "name": "Circular Economy and Waste Management Improvement",
+     "mentions": 3,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s13",
+     "name": "Construction Sector Modernisation and Green Building Support",
+     "mentions": 2,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Training programme (Organisation)",
+     "target": "Construction sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Construction sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s16",
+     "name": "Hydromet, Early Warning and Climate Services Strengthening",
+     "mentions": 2,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s33",
+     "name": "Integrated Water Resources Management and Climate-Resilient Water Infrastructure",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ],
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s51",
+     "name": "Business Finance and Capital Market Deepening",
+     "mentions": 2,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s20",
+     "name": "Fiscal deficit financing and debt mobilisation",
+     "mentions": 1,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s34",
+     "name": "Climate and Environmental Monitoring Systems",
+     "mentions": 1,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s37",
+     "name": "Medicines, Food Safety and Health Product Regulation",
+     "mentions": 1,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Law or regulation",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Producers and suppliers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-55",
+   "family": "Electoral accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s50",
+     "name": "Electoral system reform and democratic participation modernisation",
+     "mentions": 1,
+     "lever": "Electoral competition and integrity",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-210 Electoral competition and integrity",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s54",
+     "name": "Strategic Supply Security for Energy, Food and Medical Essentials",
+     "mentions": 1,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "Strategic supply reserves (Organisation)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Strategic supply reserves (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.003
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "bhutan_ndp_2024-2029#s57",
+     "name": "Climate mainstreaming and resilience capacity for local planning",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.003
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 11,
+   "mentions": 74,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 3,
+   "mentions": 41,
+   "families": [
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ],
+    [
+     "Coordination across agencies and levels",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 1,
+   "mentions": 5,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 9,
+   "mentions": 43,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Tourism export destinations",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 5,
+   "mentions": 15,
+   "families": [
+    [
+     "Infrastructure services",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 3,
+   "mentions": 12,
+   "families": [
+    [
+     "Self-discovery and export upgrading",
+     1
+    ],
+    [
+     "Small-firm capability and business formalisation",
+     1
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 4,
+   "mentions": 34,
+   "families": [
+    [
+     "Delegated management autonomy",
+     1
+    ],
+    [
+     "Digital delivery and DPI",
+     1
+    ],
+    [
+     "Regulatory adaptation to technology",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 7,
+   "mentions": 77,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Skills for work",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 2,
+   "mentions": 6,
+   "families": [
+    [
+     "Personal security",
+     1
+    ],
+    [
+     "Electoral accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Education system and public commitment to education expansion",
+    "evidence": [
+     "Education System Transformation and Quality Improvement [bhutan_ndp_2024-2029#s38]",
+     "Education access infrastructure and service standardisation [bhutan_ndp_2024-2029#s48]"
+    ]
+   },
+   {
+    "advantage": "Public sector and local government institutions that can be reformed and resourced",
+    "evidence": [
+     "Governance Transformation and State Institutional Reform [bhutan_ndp_2024-2029#s4]",
+     "Local Government Resourcing and Delivery Strengthening [bhutan_ndp_2024-2029#s5]"
+    ]
+   },
+   {
+    "advantage": "Digital government and data platforms",
+    "evidence": [
+     "Digital Government and Data Ecosystem Modernisation [bhutan_ndp_2024-2029#s21]",
+     "Digital public finance and revenue administration systems [bhutan_ndp_2024-2029#s58]"
+    ]
+   },
+   {
+    "advantage": "Cultural heritage and national identity assets",
+    "evidence": [
+     "Cultural heritage preservation and religious infrastructure development [bhutan_ndp_2024-2029#s18]",
+     "International engagement, diaspora services and Brand Bhutan promotion [bhutan_ndp_2024-2029#s56]"
+    ]
+   },
+   {
+    "advantage": "Renewable energy potential beyond hydropower",
+    "evidence": [
+     "Non-Hydropower Renewable Energy Development [bhutan_ndp_2024-2029#s28]"
+    ]
+   },
+   {
+    "advantage": "Tourism destinations and brand appeal",
+    "evidence": [
+     "Tourism Product Diversification and Sustainable Destination Development [bhutan_ndp_2024-2029#s26]",
+     "International engagement, diaspora services and Brand Bhutan promotion [bhutan_ndp_2024-2029#s56]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use the climate transition to expand non-hydropower renewable energy and low-emission, ecologically resilient development.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s28",
+     "bhutan_ndp_2024-2029#s32"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Reduce energy pressure by developing non-hydropower renewable energy and using partnerships for infrastructure delivery.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s28",
+     "bhutan_ndp_2024-2029#s30"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Move into higher-value manufacturing as global trade patterns shift.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s10"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digital change to modernise government, build digital industry and raise digital skills and inclusion.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s21",
+     "bhutan_ndp_2024-2029#s46",
+     "bhutan_ndp_2024-2029#s59"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Turn demographic change into a workforce and human capital opportunity through skills, education and social protection reform.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s25",
+     "bhutan_ndp_2024-2029#s38",
+     "bhutan_ndp_2024-2029#s39"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Build people for jobs",
+    "objective": "Wellbeing",
+    "sentence": "Facing demographic shifts and climate change, and building on its education system, Bhutan works through schooling and skills to improve wellbeing, using education reform, access infrastructure, TVET and tertiary training for students, workers and the general population.",
+    "risks": [
+     "Demographic Shifts",
+     "Climate Change"
+    ],
+    "pressures": "",
+    "advantage": "Education system and public commitment to education expansion",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-052",
+     "LV-059",
+     "LV-062"
+    ],
+    "instruments": [
+     "education plans and strategies [Information]",
+     "school and access infrastructure [Facility or network built]",
+     "TVET and tertiary training programmes [Organisation]"
+    ],
+    "targets": [
+     "Students",
+     "Workers",
+     "General population",
+     "Education sector"
+    ],
+    "gap": "This large priority has budget shown for schooling but no budget shown for the skills family.",
+    "card": "Bhutan bets on education and skills to turn demographic pressure into employability and stronger human development.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s38",
+     "bhutan_ndp_2024-2029#s48",
+     "bhutan_ndp_2024-2029#s25",
+     "bhutan_ndp_2024-2029#s59"
+    ],
+    "mentions": 56,
+    "share": 0.155
+   },
+   {
+    "title": "Modernise health and protection",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics and demographic shifts, Bhutan works through health coverage and shock-responsive protection to improve wellbeing, using health standards, service delivery reform, infrastructure expansion and insurance for health providers, facilities and vulnerable households.",
+    "risks": [
+     "Pandemics",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-06"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-021"
+    ],
+    "instruments": [
+     "health standards [Authority]",
+     "health service delivery reform [Authority]",
+     "health infrastructure expansion [Authority]",
+     "insurance [Money]"
+    ],
+    "targets": [
+     "Health sector",
+     "Health facilities and providers",
+     "Vulnerable households"
+    ],
+    "gap": "The social protection response relies on insurance, with no budget shown for that family in the input.",
+    "card": "Bhutan bets on stronger health systems and shock-responsive protection to protect people from ageing and future outbreaks.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s35",
+     "bhutan_ndp_2024-2029#s36",
+     "bhutan_ndp_2024-2029#s39"
+    ],
+    "mentions": 39,
+    "share": 0.108
+   },
+   {
+    "title": "Make the state deliver",
+    "objective": "Governance",
+    "sentence": "Facing technological change and service delivery pressures, and building on public institutions and digital platforms, Bhutan works through planning, state reform and digital delivery to strengthen governance, using performance systems, institutional reform, local funds and online government platforms for public bodies and local governments.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "weak coordination and uneven local service delivery",
+    "advantage": "Public sector and local government institutions that can be reformed and resourced",
+    "families": [
+     "F-44",
+     "F-50",
+     "F-53"
+    ],
+    "levers": [
+     "LV-182",
+     "LV-194",
+     "LV-208"
+    ],
+    "instruments": [
+     "performance management systems [Information]",
+     "state institutional reform programmes [Organisation]",
+     "funds for local governments [Money]",
+     "digital government and data platforms [Information system or platform]"
+    ],
+    "targets": [
+     "Public sector",
+     "Local and subnational governments"
+    ],
+    "gap": "Citizen-facing digital delivery is prominent, but the targets named are public sector bodies rather than specific underserved groups.",
+    "card": "Bhutan bets on a more capable, digital state to improve coordination and delivery across government.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s1",
+     "bhutan_ndp_2024-2029#s4",
+     "bhutan_ndp_2024-2029#s5",
+     "bhutan_ndp_2024-2029#s21"
+    ],
+    "mentions": 53,
+    "share": 0.146
+   },
+   {
+    "title": "Protect communities and nature",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, environmental degradation, biodiversity loss and pandemics, Bhutan works through resilience, emergency preparedness and local infrastructure to improve wellbeing, using renewable energy plans, ecological resilience strategies, rescue teams and local infrastructure for communities and affected areas.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Pandemics",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Renewable energy potential beyond hydropower",
+    "families": [
+     "F-13",
+     "F-51",
+     "off-tree"
+    ],
+    "levers": [
+     "LV-065"
+    ],
+    "instruments": [
+     "renewable energy master plans [Information]",
+     "ecological resilience strategies [Information]",
+     "search and rescue teams [Organisation]",
+     "local infrastructure delivery [Facility or network built]"
+    ],
+    "targets": [
+     "Local communities"
+    ],
+    "gap": "Climate and environmental action is substantial, but the climate family uses mainly plans and strategies rather than stronger money or regulatory instruments.",
+    "card": "Bhutan bets on resilience, clean energy and preparedness to protect communities and ecosystems from climate and environmental shocks.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s28",
+     "bhutan_ndp_2024-2029#s32",
+     "bhutan_ndp_2024-2029#s43",
+     "bhutan_ndp_2024-2029#s60"
+    ],
+    "mentions": 57,
+    "share": 0.157
+   },
+   {
+    "title": "Open markets and exports",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation, technological change, resource pressures and pollution risks, and building on tourism appeal and emerging industry, Bhutan works through export upgrading and market reform to drive growth, using industrial strategies, regulatory reform, destination marketing and partnerships for firms and manufacturing.",
+    "risks": [
+     "Shifts in Globalisation",
+     "Technological Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "constraints on the private sector enabling environment",
+    "advantage": "Tourism destinations and brand appeal",
+    "families": [
+     "F-22",
+     "F-37",
+     "F-21",
+     "F-52"
+    ],
+    "levers": [
+     "LV-111",
+     "LV-206"
+    ],
+    "instruments": [
+     "industrial development strategies [Information]",
+     "digital industry and data economy strategies [Information]",
+     "business regulation reform [Authority]",
+     "destination marketing campaigns [Information]",
+     "public-private partnerships [Public-private partnership]"
+    ],
+    "targets": [
+     "Manufacturing sector",
+     "Firms and enterprises"
+    ],
+    "gap": "Growth priorities are spread across strategies, but only some have budgets shown and tourism relies mainly on marketing instruments.",
+    "card": "Bhutan bets on industry, tourism and a better business climate to create growth under changing global conditions.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s10",
+     "bhutan_ndp_2024-2029#s46",
+     "bhutan_ndp_2024-2029#s22",
+     "bhutan_ndp_2024-2029#s26",
+     "bhutan_ndp_2024-2029#s30"
+    ],
+    "mentions": 47,
+    "share": 0.13
+   },
+   {
+    "title": "Guard trust and sovereignty",
+    "objective": "Governance",
+    "sentence": "Facing demographic pressures and democratic risks, and building on cultural heritage and state institutions, Bhutan works through oversight, integrity and security functions to strengthen governance, using legal aid, parliamentary oversight, anti-corruption bodies, border management and heritage infrastructure for citizens, parliament and communities.",
+    "risks": [
+     "Demographic Shifts",
+     "Democratic Backsliding"
+    ],
+    "pressures": "",
+    "advantage": "Cultural heritage and national identity assets",
+    "families": [
+     "F-57",
+     "off-tree",
+     "F-59"
+    ],
+    "levers": [
+     "LV-216",
+     "LV-217"
+    ],
+    "instruments": [
+     "legal aid and awareness programmes [Organisation]",
+     "parliamentary oversight bodies [Organisation]",
+     "anti-corruption and audit bodies [Organisation]",
+     "border security and immigration management [Organisation]",
+     "heritage and religious infrastructure [Facility or network built]",
+     "citizen participation campaigns [Information]"
+    ],
+    "targets": [
+     "Parliament and electoral bodies",
+     "Cultural heritage",
+     "Local communities",
+     "Diaspora and citizens abroad",
+     "General population"
+    ],
+    "gap": "The plan names democratic risks, but there is no response to growing populism or increased polarisation in the input.",
+    "card": "Bhutan bets on oversight, integrity, participation and sovereignty measures to preserve trust and national cohesion.",
+    "evidence": [
+     "bhutan_ndp_2024-2029#s6",
+     "bhutan_ndp_2024-2029#s7",
+     "bhutan_ndp_2024-2029#s41",
+     "bhutan_ndp_2024-2029#s18",
+     "bhutan_ndp_2024-2029#s3"
+    ],
+    "mentions": 57,
+    "share": 0.157
+   }
+  ],
+  "summary": "Bhutan’s plan bets on human capital, a more capable digital state, and resilience systems that can absorb demographic, climate and pandemic pressures. It also commits to selective growth through industrial upgrading, tourism and private sector reform, while using cultural, oversight and security institutions to protect cohesion and sovereignty.",
+  "to_check": [
+   "What domestic service delivery problems or regional disparities does the plan explicitly diagnose behind governance transformation and local government resourcing?",
+   "Does the plan document state any specific national strengths or opportunities beyond the strategies listed here, such as hydropower, geography or institutional reputation?",
+   "Are there budget allocations elsewhere in the plan for skills, social protection, tourism or private sector reform that are not attached to these families in the input?",
+   "What specific groups are prioritised within students, workers and vulnerable households, such as youth, women, rural residents or persons with disabilities?",
+   "Does the plan include any concrete legal or institutional measures responding to democratic backsliding beyond oversight, audit and citizen participation?",
+   "How does the plan define the intended role of diaspora services and Brand Bhutan promotion in economic or social outcomes?"
+  ]
+ }
+}

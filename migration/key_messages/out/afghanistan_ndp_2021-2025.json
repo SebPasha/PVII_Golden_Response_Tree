@@ -1,0 +1,2964 @@
+{
+ "plan": "afghanistan_ndp_2021-2025",
+ "country": "Afghanistan",
+ "slug": "afghanistan",
+ "title": "National Peace and Development Framework II",
+ "region": "South Asia",
+ "period": "2021-2025",
+ "doc_type": "ndp",
+ "strategies": 71,
+ "mentions": 283,
+ "on_a_lever": 46,
+ "objectives": {
+  "Growth": 16,
+  "Governance": 24,
+  "Wellbeing": 22,
+  "Not placed": 9
+ },
+ "budget_years": [
+  "2022"
+ ],
+ "chains": [
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s34",
+     "name": "Public financial management, budgeting, procurement, and audit",
+     "mentions": 20,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Inspection and enforcement (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s65",
+     "name": "National infrastructure planning, governance, and project preparation",
+     "mentions": 13,
+     "lever": "Public investment management",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s47",
+     "name": "Aid effectiveness, donor alignment, and use of country systems",
+     "mentions": 8,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Monitoring system (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s11",
+     "name": "Private infrastructure investment and public-private partnership framework",
+     "mentions": 7,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Public-private partnership",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s55",
+     "name": "Pandemic-related programme restructuring and fiscal reprioritization",
+     "mentions": 5,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     25
+    ],
+    [
+     "LV-204 Public investment management",
+     13
+    ],
+    [
+     "LV-207 Aid coordination and use of country systems",
+     8
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Inspection and enforcement (Organisation)",
+     20
+    ],
+    [
+     "Plan or strategy (Information)",
+     18
+    ],
+    [
+     "Monitoring system (Information)",
+     8
+    ],
+    [
+     "Public-private partnership",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     26
+    ],
+    [
+     "Organisation",
+     20
+    ],
+    [
+     "unclassed",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     20
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.187
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s39",
+     "name": "Anti-corruption and public accountability reform",
+     "mentions": 22,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     22
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     22
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     22
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.078
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s31",
+     "name": "Foreign policy, diplomatic relations, and international cooperation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Trade agreement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s10",
+     "name": "Mining governance, licensing, and resource corridor integration",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Permit or licensing (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s43",
+     "name": "Defense force capability, support, and institutional efficiency",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s44",
+     "name": "Police professionalization, prison reform, and law enforcement strengthening",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Police and law enforcement",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s46",
+     "name": "Human capital development across education, health, and skills",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s64",
+     "name": "Civilian protection and humanitarian law compliance in security operations",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Conflict-affected people",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s50",
+     "name": "Security sector capability and territorial control",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Building and running security services (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s51",
+     "name": "Electoral and participatory peace process support",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Election (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s67",
+     "name": "Mineral exploration, extraction, and export-oriented resource development",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Permit or licensing (Authority)",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Permit or licensing (Authority)",
+     5
+    ],
+    [
+     "Trade agreement (Authority)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     12
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Armed forces and security sector",
+     2
+    ],
+    [
+     "Police and law enforcement",
+     2
+    ],
+    [
+     "Conflict-affected people",
+     2
+    ],
+    [
+     "Mining and extractives sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.071
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s2",
+     "name": "Civil service professionalization, government implementation capacity, and performance management",
+     "mentions": 9,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "Monitoring system (Information)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s40",
+     "name": "Subnational governance and municipal strengthening",
+     "mentions": 5,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Subnational governance structures (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s7",
+     "name": "Justice sector reform and rule of law strengthening",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Institutional strengthening programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s15",
+     "name": "Agriculture sector institutional reform",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     9
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Monitoring system (Information)",
+     9
+    ],
+    [
+     "Subnational governance structures (Organisation)",
+     5
+    ],
+    [
+     "Institutional strengthening programme (Organisation)",
+     1
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     9
+    ],
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     9
+    ],
+    [
+     "Local and subnational governments",
+     5
+    ],
+    [
+     "Agriculture sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.057
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s35",
+     "name": "Trade promotion, export development, and commercial diplomacy",
+     "mentions": 6,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s36",
+     "name": "Customs modernization and trade facilitation",
+     "mentions": 5,
+     "lever": "Customs, border procedures and transit agreements",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Traders and retailers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s5",
+     "name": "Regional economic cooperation on trade, transit, power, and labor mobility",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     6
+    ],
+    [
+     "LV-103 Customs, border procedures and transit agreements",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     6
+    ],
+    [
+     "Traders and retailers",
+     5
+    ],
+    [
+     "Development partners and diplomatic missions",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.053
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s9",
+     "name": "Industrial development, industrial parks, and special economic zones",
+     "mentions": 9,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Pandemics",
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s16",
+     "name": "Agricultural value chains, storage, and agri-processing for exports",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Subsidy (Money)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     9
+    ],
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     9
+    ],
+    [
+     "Demographic Shifts",
+     9
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     9
+    ],
+    [
+     "Subsidy (Money)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Money",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     9
+    ],
+    [
+     "Agriculture sector",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.046
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s42",
+     "name": "Peace negotiation, dialogue, and consensus-building support",
+     "mentions": 6,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s63",
+     "name": "Justice system integration, transitional justice, and local dispute resolution",
+     "mentions": 4,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "Standards review and integration (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s27",
+     "name": "Alternative livelihoods and job creation for vulnerable and conflict-affected populations",
+     "mentions": 3,
+     "lever": "Jobs and income for potential combatants",
+     "instrument": "Assistance programme (Organisation)",
+     "target": "Conflict-affected people",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-226 Reconciliation, peace processes and transitional justice",
+     10
+    ],
+    [
+     "LV-227 Jobs and income for potential combatants",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     10
+    ],
+    [
+     "Increased Polarisation",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Standards review and integration (Information)",
+     4
+    ],
+    [
+     "Assistance programme (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Conflict-affected people",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.046
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s45",
+     "name": "Justice access, legal awareness, and formal justice expansion",
+     "mentions": 6,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Legal aid and courts (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s3",
+     "name": "Counter-narcotics, anti-money laundering, and illicit trade control",
+     "mentions": 5,
+     "lever": "Enforcement against trafficking, drug markets and organised crime",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     6
+    ],
+    [
+     "LV-037 Enforcement against trafficking, drug markets and organised crime",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Legal aid and courts (Organisation)",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "Authority",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 51326317.45
+   },
+   "share": 0.039
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s54",
+     "name": "COVID-19 relief, recovery and emergency assistance",
+     "mentions": 10,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "Fund (Money)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-199 Relief delivery and victim assistance",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund (Money)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.035
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s13",
+     "name": "Agricultural infrastructure, irrigation, and natural resource management",
+     "mentions": 6,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s12",
+     "name": "Agricultural modernization, production, and market access",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Investment promotion (Information)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Pandemics",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-151 Irrigation and on-farm water management",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     6
+    ],
+    [
+     "Pandemics",
+     3
+    ],
+    [
+     "Shifts in Globalisation",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     6
+    ],
+    [
+     "Investment promotion (Information)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     9
+    ]
+   ],
+   "budget_bn": {
+    "2022": 24262877.98
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 8,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s21",
+     "name": "Education system strengthening, curriculum reform, and school access",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s19",
+     "name": "Higher education quality, autonomy, and university capacity expansion",
+     "mentions": 1,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "University cooperation plan (Information)",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "University cooperation plan (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Schools",
+     7
+    ],
+    [
+     "Universities and higher education institutions",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 49279511.09
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s33",
+     "name": "Community-driven local development and minimum service standards",
+     "mentions": 6,
+     "lever": "Community-driven development and community enterprise funds",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Local communities",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s69",
+     "name": "Civil society, media, and vulnerable group support through external financing",
+     "mentions": 1,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Fund",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-222 Community-driven development and community enterprise funds",
+     6
+    ],
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     6
+    ],
+    [
+     "Fund",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     6
+    ],
+    [
+     "Civil society organisations",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 4614037.47
+   },
+   "share": 0.025
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s4",
+     "name": "National development planning, coordination, and implementation management",
+     "mentions": 5,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s71",
+     "name": "Plan and manage rural infrastructure and safeguards",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s59",
+     "name": "Climate adaptation planning and environmental action planning",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s14",
+     "name": "Forestry, pasture management, and climate-resilient agriculture",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Climate-resilient agriculture programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s26",
+     "name": "Reintegration and resilience support for displaced and rural households",
+     "mentions": 1,
+     "lever": "Protection and recovery support aimed at poor households' assets",
+     "instrument": "Subsidy (Money)",
+     "target": "Vulnerable households",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-073 Protection and recovery support aimed at poor households' assets",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     5
+    ],
+    [
+     "Pandemics",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     3
+    ],
+    [
+     "Climate-resilient agriculture programme (Organisation)",
+     2
+    ],
+    [
+     "Subsidy (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     2
+    ],
+    [
+     "Vulnerable households",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s25",
+     "name": "Social assistance, targeting, and support for vulnerable groups",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Social assistance programme (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s56",
+     "name": "Agriculture and social protection resilience coordination",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Social assistance programme (Organisation)",
+     5
+    ],
+    [
+     "Cash transfer (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Vulnerable and marginalised groups",
+     5
+    ],
+    [
+     "Agriculture sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 18260464.69
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-05",
+   "family": "Displaced and uprooted populations",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s62",
+     "name": "Reintegration and resettlement of former fighters, returnees, and displaced people",
+     "mentions": 6,
+     "lever": "Resettlement with livelihood restoration, compensation and housing",
+     "instrument": "Reintegration programme (Organisation)",
+     "target": "Veterans and former combatants",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-017 Resettlement with livelihood restoration, compensation and housing",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Reintegration programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Veterans and former combatants",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s8",
+     "name": "Private sector development and investment climate reform",
+     "mentions": 5,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Information campaign (Information)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s17",
+     "name": "Electricity generation, transmission and regional energy integration",
+     "mentions": 5,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {
+    "2022": 19254888.52
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s18",
+     "name": "Transport infrastructure and public transport development",
+     "mentions": 3,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s37",
+     "name": "Telecommunications, digital connectivity, and ICT sector development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     3
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Transport sector",
+     3
+    ],
+    [
+     "Digital and ICT sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 36967027.85
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s41",
+     "name": "Women's economic empowerment and participation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s66",
+     "name": "Infrastructure transparency, data disclosure, and fiscal accountability",
+     "mentions": 5,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform (Information)",
+     "target": "Infrastructure and investment projects",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Infrastructure and investment projects",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s49",
+     "name": "Cabinet and inter-ministerial policy coordination for national priority programmes",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s6",
+     "name": "Public sector capacity development and inter-ministerial coordination",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Training programme (Organisation)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s53",
+     "name": "Essential goods supply chain coordination",
+     "mentions": 1,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Trade and commerce sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ],
+    [
+     "Training programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     2
+    ],
+    [
+     "Public sector",
+     1
+    ],
+    [
+     "Trade and commerce sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s22",
+     "name": "Health system strengthening and healthcare service expansion",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Stewardship and service delivery (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s23",
+     "name": "Primary health, immunization, reproductive health, and disease eradication services",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Stewardship and service delivery (Organisation)",
+     2
+    ],
+    [
+     "Facility or network built (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2022": 21201166.29
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s68",
+     "name": "Natural resource protection, control, and governance reform",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s70",
+     "name": "National reforestation and tree planting",
+     "mentions": 1,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Tree planting programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     4
+    ],
+    [
+     "Climate Change",
+     1
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     3
+    ],
+    [
+     "Tree planting programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 909074.53
+   },
+   "share": 0.014
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s20",
+     "name": "Technical and vocational skills development",
+     "mentions": 3,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 456580.48
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s32",
+     "name": "Digital government and public sector information systems",
+     "mentions": 3,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s38",
+     "name": "Employment promotion, labor-intensive programs, and poverty reduction",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s57",
+     "name": "Wage and income protection measures",
+     "mentions": 1,
+     "lever": "Minimum wages",
+     "instrument": "",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-158 Minimum wages",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Poor households",
+     2
+    ],
+    [
+     "Workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s61",
+     "name": "Women’s green skills, recycling, and renewable energy access",
+     "mentions": 2,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Training programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "afghanistan_ndp_2021-2025#s52",
+     "name": "Climate mitigation policy",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     2
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s60",
+     "name": "Environmental finance, research, and implementation capacity",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Loan or guarantee (Money)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     3
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2022": 351120.6
+   },
+   "share": 0.011
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s1",
+     "name": "Urban development, housing, land administration, and municipal reform",
+     "mentions": 2,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Capacity-building programme (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Capacity-building programme (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s24",
+     "name": "Communicable disease surveillance, outbreak prevention, and emergency health preparedness",
+     "mentions": 2,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     2
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s29",
+     "name": "Urban housing, settlement upgrading, and neighborhood improvement",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Basic service provision (Organisation)",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Basic service provision (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2022": 5636365.28
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s28",
+     "name": "Child protection and elimination of child labor",
+     "mentions": 1,
+     "lever": "Income support and schooling that take children out of work",
+     "instrument": "Cash transfer (Money)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-014 Income support and schooling that take children out of work",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2022": 203003.46
+   },
+   "share": 0.004
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s30",
+     "name": "Land administration and tenure security",
+     "mentions": 1,
+     "lever": "Tenure security and land titling",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-167 Tenure security and land titling",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s48",
+     "name": "Migration, labor mobility, and overseas employment support",
+     "mentions": 1,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Permit or licensing (Authority)",
+     "target": "Migrant workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Permit or licensing (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "afghanistan_ndp_2021-2025#s58",
+     "name": "Population policy and demographic transition management",
+     "mentions": 1,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.004
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 8,
+   "mentions": 17,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     3
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Economic security",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 7,
+   "mentions": 36,
+   "families": [
+    [
+     "Production linkages and clusters",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 2,
+   "families": [
+    [
+     "Land rights and land markets",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 8,
+   "mentions": 20,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     2
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Shifts in Globalisation": {
+   "strategies": 4,
+   "mentions": 17,
+   "families": [
+    [
+     "Cost of reaching foreign markets",
+     2
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 1,
+   "mentions": 3,
+   "families": [
+    [
+     "Digital delivery and DPI",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 4,
+   "mentions": 17,
+   "families": [
+    [
+     "Production linkages and clusters",
+     1
+    ],
+    [
+     "Labour mobility and remittances",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ],
+    [
+     "Displaced and uprooted populations",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 5,
+   "mentions": 38,
+   "families": [
+    [
+     "Social cohesion and trust",
+     2
+    ],
+    [
+     "Development planning",
+     1
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Horizontal accountability",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 6,
+   "families": [
+    [
+     "Social cohesion and trust",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Regional trade and transit position",
+    "evidence": [
+     "Trade promotion, export development, and commercial diplomacy [afghanistan_ndp_2021-2025#s35]",
+     "Regional economic cooperation on trade, transit, power, and labor mobility [afghanistan_ndp_2021-2025#s5]",
+     "Customs modernization and trade facilitation [afghanistan_ndp_2021-2025#s36]"
+    ]
+   },
+   {
+    "advantage": "Agricultural base and rural production potential",
+    "evidence": [
+     "Agricultural infrastructure, irrigation, and natural resource management [afghanistan_ndp_2021-2025#s13]",
+     "Agricultural modernization, production, and market access [afghanistan_ndp_2021-2025#s12]",
+     "Agricultural value chains, storage, and agri-processing for exports [afghanistan_ndp_2021-2025#s16]"
+    ]
+   },
+   {
+    "advantage": "Mineral resources and extractives potential",
+    "evidence": [
+     "Mining governance, licensing, and resource corridor integration [afghanistan_ndp_2021-2025#s10]"
+    ]
+   },
+   {
+    "advantage": "Scope for private infrastructure finance",
+    "evidence": [
+     "Private infrastructure investment and public-private partnership framework [afghanistan_ndp_2021-2025#s11]",
+     "National infrastructure planning, governance, and project preparation [afghanistan_ndp_2021-2025#s65]"
+    ]
+   },
+   {
+    "advantage": "Existing public systems that donors can use",
+    "evidence": [
+     "Aid effectiveness, donor alignment, and use of country systems [afghanistan_ndp_2021-2025#s47]",
+     "Public financial management, budgeting, procurement, and audit [afghanistan_ndp_2021-2025#s34]"
+    ]
+   },
+   {
+    "advantage": "Community institutions for local delivery",
+    "evidence": [
+     "Community-driven local development and minimum service standards [afghanistan_ndp_2021-2025#s33]",
+     "Subnational governance and municipal strengthening [afghanistan_ndp_2021-2025#s40]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use regional trade, transit, power and labor links to expand exports and connect agriculture and industry to foreign markets.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s35",
+     "afghanistan_ndp_2021-2025#s36",
+     "afghanistan_ndp_2021-2025#s5",
+     "afghanistan_ndp_2021-2025#s16"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Turn population pressures and displacement into jobs and reintegration through industrial zones and resettlement with livelihoods.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s9",
+     "afghanistan_ndp_2021-2025#s62"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Fix the state machinery",
+    "card": "The plan bets on tighter budgeting and project systems to keep the state functioning and finance infrastructure.",
+    "objective": "Governance",
+    "sentence": "Facing pandemic disruption and weak implementation capacity, and building on existing public systems that donors can use, Afghanistan works through stronger budget, investment and aid-management systems to Governance, using budgeting reform, project preparation, monitoring, enforcement and public-private partnerships for the public sector.",
+    "risks": [
+     "Pandemics"
+    ],
+    "pressures": "weak implementation capacity",
+    "advantage": "Existing public systems that donors can use",
+    "families": [
+     "F-52",
+     "F-50"
+    ],
+    "levers": [
+     "LV-205",
+     "LV-204",
+     "LV-207",
+     "LV-206",
+     "LV-192"
+    ],
+    "instruments": [
+     "inspection and enforcement (Organisation)",
+     "plan or strategy (Information)",
+     "monitoring system (Information)",
+     "public-private partnership",
+     "institutional strengthening programme (Organisation)",
+     "training programme (Organisation)"
+    ],
+    "targets": [
+     "Public sector",
+     "Civil servants"
+    ],
+    "gap": "This heavy governance priority shows no family budget in the input despite its scale.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s34",
+     "afghanistan_ndp_2021-2025#s65",
+     "afghanistan_ndp_2021-2025#s47",
+     "afghanistan_ndp_2021-2025#s11",
+     "afghanistan_ndp_2021-2025#s2"
+    ],
+    "mentions": 69,
+    "share": 0.244
+   },
+   {
+    "title": "Clean up public accountability",
+    "card": "The plan bets on anti-corruption and rule-based administration to restore trust in government.",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding and weak rule enforcement, Afghanistan works through anti-corruption, audit, civil service and justice reforms to Governance, using reform strategies, monitoring, institutional strengthening and training for civil servants and the wider public sector.",
+    "risks": [
+     "Democratic Backsliding"
+    ],
+    "pressures": "corruption, weak rule enforcement",
+    "advantage": "",
+    "families": [
+     "F-57",
+     "F-50"
+    ],
+    "levers": [
+     "LV-217",
+     "LV-192"
+    ],
+    "instruments": [
+     "plan or strategy (Information)",
+     "monitoring system (Information)",
+     "institutional strengthening programme (Organisation)",
+     "training programme (Organisation)"
+    ],
+    "targets": [
+     "Civil servants",
+     "Public sector"
+    ],
+    "gap": "The accountability push relies mainly on plans and organisational reform; the input shows little direct financing behind it.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s39",
+     "afghanistan_ndp_2021-2025#s2",
+     "afghanistan_ndp_2021-2025#s7"
+    ],
+    "mentions": 38,
+    "share": 0.134
+   },
+   {
+    "title": "Trade out through the region",
+    "card": "The plan bets on trade corridors, customs and export promotion to generate growth from regional links.",
+    "objective": "Growth",
+    "sentence": "Facing shifts in globalisation and building on Afghanistan's regional trade and transit position, Afghanistan works through lower trade costs and export promotion to Growth, using trade rules, customs modernization and commercial diplomacy for exporters, traders and development partners.",
+    "risks": [
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Regional trade and transit position",
+    "families": [
+     "F-20"
+    ],
+    "levers": [
+     "LV-101",
+     "LV-103"
+    ],
+    "instruments": [
+     "law or regulation (Authority)"
+    ],
+    "targets": [
+     "Exporters",
+     "Traders and retailers",
+     "Development partners and diplomatic missions"
+    ],
+    "gap": "Technological Change is barely addressed in the plan, leaving trade competitiveness without a stronger digital or technology upgrading response.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s35",
+     "afghanistan_ndp_2021-2025#s36",
+     "afghanistan_ndp_2021-2025#s5"
+    ],
+    "mentions": 15,
+    "share": 0.053
+   },
+   {
+    "title": "Build jobs from farms and industry",
+    "card": "The plan bets on irrigation, agro-processing and industrial zones to create jobs and diversify production.",
+    "objective": "Growth",
+    "sentence": "Facing climate change, environmental degradation, pandemics, demographic shifts and shifts in globalisation, and building on Afghanistan's agricultural base and rural production potential, Afghanistan works through irrigation, value chains and industrial clustering to Growth, using infrastructure, industrial parks, special economic zones, storage and subsidies for agriculture and manufacturing.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Pandemics",
+     "Demographic Shifts",
+     "Shifts in Globalisation"
+    ],
+    "pressures": "",
+    "advantage": "Agricultural base and rural production potential",
+    "families": [
+     "F-32",
+     "F-27"
+    ],
+    "levers": [
+     "LV-151",
+     "LV-135",
+     "LV-133"
+    ],
+    "instruments": [
+     "facility or network built",
+     "investment promotion (Information)",
+     "subsidy (Money)"
+    ],
+    "targets": [
+     "Agriculture sector",
+     "Manufacturing sector"
+    ],
+    "gap": "Resource and Energy Pressures are not addressed in the input, though this production push depends on water and energy.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s13",
+     "afghanistan_ndp_2021-2025#s12",
+     "afghanistan_ndp_2021-2025#s9",
+     "afghanistan_ndp_2021-2025#s16"
+    ],
+    "mentions": 22,
+    "share": 0.078
+   },
+   {
+    "title": "Hold communities together",
+    "card": "The plan bets on peace, reintegration and community programmes to reduce conflict and protect vulnerable people.",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding, increased polarisation, pandemics and displacement pressures, and building on community institutions for local delivery, Afghanistan works through reconciliation, reintegration and community-driven development to Governance, using dialogue support, local justice integration, assistance programmes, local funds and coordinating bodies for conflict-affected people and local communities.",
+    "risks": [
+     "Democratic Backsliding",
+     "Increased Polarisation",
+     "Pandemics",
+     "Demographic Shifts"
+    ],
+    "pressures": "displacement pressures",
+    "advantage": "Community institutions for local delivery",
+    "families": [
+     "F-60",
+     "F-59",
+     "F-05"
+    ],
+    "levers": [
+     "LV-226",
+     "LV-227",
+     "LV-222",
+     "LV-223",
+     "LV-017"
+    ],
+    "instruments": [
+     "plan or strategy (Information)",
+     "standards review and integration (Information)",
+     "assistance programme (Organisation)",
+     "agency or coordinating body (Organisation)",
+     "fund",
+     "reintegration programme (Organisation)"
+    ],
+    "targets": [
+     "Conflict-affected people",
+     "Local communities",
+     "Civil society organisations",
+     "Veterans and former combatants"
+    ],
+    "gap": "Support for polarisation and displacement is fragmented across small families, with only limited budget shown for community voice and none shown for peace and reintegration families.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s42",
+     "afghanistan_ndp_2021-2025#s63",
+     "afghanistan_ndp_2021-2025#s27",
+     "afghanistan_ndp_2021-2025#s33",
+     "afghanistan_ndp_2021-2025#s62"
+    ],
+    "mentions": 26,
+    "share": 0.092
+   },
+   {
+    "title": "Protect people from shocks",
+    "card": "The plan bets on relief, social assistance and climate resilience to cushion households from crisis.",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics, climate change and environmental degradation, Afghanistan works through emergency relief, social assistance and climate-resilient rural support to Wellbeing, using relief funds, cash transfers, social assistance, adaptation planning and climate-resilient agriculture programmes for vulnerable households, marginalised groups and farmers.",
+    "risks": [
+     "Pandemics",
+     "Climate Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-51",
+     "F-06",
+     "F-14"
+    ],
+    "levers": [
+     "LV-199",
+     "LV-073"
+    ],
+    "instruments": [
+     "fund (Money)",
+     "cash transfer (Money)",
+     "social assistance programme (Organisation)",
+     "plan or strategy (Information)",
+     "climate-resilient agriculture programme (Organisation)",
+     "subsidy (Money)"
+    ],
+    "targets": [
+     "Vulnerable households",
+     "Vulnerable and marginalised groups",
+     "Agriculture sector"
+    ],
+    "gap": "Biodiversity Loss is named in the plan coverage but has only minimal response in the input.",
+    "evidence": [
+     "afghanistan_ndp_2021-2025#s54",
+     "afghanistan_ndp_2021-2025#s25",
+     "afghanistan_ndp_2021-2025#s59",
+     "afghanistan_ndp_2021-2025#s14"
+    ],
+    "mentions": 22,
+    "share": 0.078
+   }
+  ],
+  "summary": "The plan bets first on rebuilding core state capability: budgeting, project preparation, aid use, accountability and administrative capacity. It pairs that governance push with a growth strategy built on regional trade, agriculture and industrial zones, while using relief, social assistance, peacebuilding and community programmes to contain conflict and repeated shocks.",
+  "to_check": [
+   "What domestic pressures does the plan explicitly name behind weak implementation capacity, corruption and displacement, beyond the megatrends coded here?",
+   "Does the plan document state any national strengths or opportunities in its own words that should be quoted directly?",
+   "Are there budget allocations for the large governance families such as revenue and spending systems, accountability and administrative capacity that are not shown in this input?",
+   "What specific technology-related programme is the single Technological Change strategy in the plan, and who does it target?",
+   "Does the plan specify any energy or water supply constraints affecting industry, irrigation or trade corridors, given no Resource and Energy Pressures strategies appear here?"
+  ]
+ }
+}

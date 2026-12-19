@@ -1,0 +1,1307 @@
+{
+ "plan": "estonia_ndp_2023-2035",
+ "country": "Estonia",
+ "slug": "estonia",
+ "title": "Estonia 2035 Action Plan of the Government (11 May 2023)",
+ "region": "Europe and Central Asia",
+ "period": "2023-2035",
+ "doc_type": "ndp",
+ "strategies": 23,
+ "mentions": 175,
+ "on_a_lever": 9,
+ "objectives": {
+  "Governance": 4,
+  "Wellbeing": 13,
+  "Growth": 6
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s15",
+     "name": "Public Health Promotion, Prevention and Environmental Health Protection",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s18",
+     "name": "Mental Health, Violence Prevention and Restorative Justice",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s16",
+     "name": "People-Centred Healthcare, Digital Health and Health Workforce Development",
+     "mentions": 8,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.149
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s6",
+     "name": "Inclusive, Climate-Resilient Spatial Development, Housing and Living Environment Renewal",
+     "mentions": 11,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change",
+      "Biodiversity Loss"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s7",
+     "name": "Integrated Sustainable Mobility, Transport Connectivity and Infrastructure",
+     "mentions": 9,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     11
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     20
+    ],
+    [
+     "Demographic Shifts",
+     11
+    ],
+    [
+     "Biodiversity Loss",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.114
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s2",
+     "name": "Higher Education, Research Talent and Knowledge Transfer",
+     "mentions": 9,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s10",
+     "name": "School Education, Curriculum and Teaching Capacity Reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.103
+  },
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s22",
+     "name": "Public Safety, Border Security and National Resilience",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Increased Polarisation"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s9",
+     "name": "Culture, Cultural Participation, Heritage and Accessibility",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     13
+    ],
+    [
+     "Increased Polarisation",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.103
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s8",
+     "name": "Public Administration, Local Government and Digital Governance Reform",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Demographic Shifts",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     14
+    ],
+    [
+     "Demographic Shifts",
+     14
+    ],
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Public sector",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.08
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s4",
+     "name": "Green Transition, Circular Economy and Resource Efficiency",
+     "mentions": 7,
+     "lever": "Cleaner production, resource efficiency and green industry programmes",
+     "instrument": "",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "estonia_ndp_2023-2035#s21",
+     "name": "Sustainable Water, Waste and Marine Environment Management",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-087 Cleaner production, resource efficiency and green industry programmes",
+     7
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     11
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     11
+    ],
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Biodiversity Loss",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.063
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s5",
+     "name": "Climate-Neutral Energy Transition and Energy Security",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Resource and Energy Pressures",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Energy sector",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s17",
+     "name": "Social Protection, Long-Term Care and Disability Inclusion",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ],
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s23",
+     "name": "Digital State, Data Infrastructure and Justice Digitisation",
+     "mentions": 9,
+     "lever": "Shared registries, data standards",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-180 Shared registries, data standards",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     9
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s20",
+     "name": "Business Finance, Regional Enterprise and Social Entrepreneurship",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Shifts in Globalisation",
+     7
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.04
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s11",
+     "name": "Vocational, Adult and Work-Based Learning Development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s19",
+     "name": "Digital Economy, E-Residency and New Business Models",
+     "mentions": 6,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s1",
+     "name": "National Development Planning, Monitoring and Strategy Coordination",
+     "mentions": 5,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s3",
+     "name": "Business Research, Innovation and Enterprise Competitiveness",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     5
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.029
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s12",
+     "name": "Labour Market Inclusion and Future Work Regulation",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change",
+      "Shifts in Globalisation",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     4
+    ],
+    [
+     "Shifts in Globalisation",
+     4
+    ],
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.023
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s13",
+     "name": "Population, Family, Migration and Integration Policy",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "",
+     "target": "Families",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Families",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.023
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 4,
+   "strategies": [
+    {
+     "id": "estonia_ndp_2023-2035#s14",
+     "name": "Child Protection, Family Support and Alternative Care Reform",
+     "mentions": 4,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "",
+     "target": "Vulnerable children",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Vulnerable children",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.023
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 4,
+   "mentions": 36,
+   "families": [
+    [
+     "Urban systems",
+     2
+    ],
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 2,
+   "mentions": 15,
+   "families": [
+    [
+     "Urban systems",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 5,
+   "mentions": 41,
+   "families": [
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Finance for small borrowers and savers",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 4,
+   "mentions": 29,
+   "families": [
+    [
+     "Environmental quality",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Urban systems",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 2,
+   "mentions": 11,
+   "families": [
+    [
+     "Jobs and job matching",
+     1
+    ],
+    [
+     "Finance for small borrowers and savers",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 9,
+   "mentions": 75,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Knowledge: schooling and higher education",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 5,
+   "mentions": 42,
+   "families": [
+    [
+     "Urban systems",
+     1
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Jobs and job matching",
+     1
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 1,
+   "mentions": 13,
+   "families": [
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Digital state and data infrastructure",
+    "evidence": [
+     "Public Administration, Local Government and Digital Governance Reform [estonia_ndp_2023-2035#s8]",
+     "Digital State, Data Infrastructure and Justice Digitisation [estonia_ndp_2023-2035#s23]",
+     "Digital Economy, E-Residency and New Business Models [estonia_ndp_2023-2035#s19]"
+    ]
+   },
+   {
+    "advantage": "Higher education and research capacity",
+    "evidence": [
+     "Higher Education, Research Talent and Knowledge Transfer [estonia_ndp_2023-2035#s2]",
+     "School Education, Curriculum and Teaching Capacity Reform [estonia_ndp_2023-2035#s10]"
+    ]
+   },
+   {
+    "advantage": "Digital and ICT sector",
+    "evidence": [
+     "Digital Economy, E-Residency and New Business Models [estonia_ndp_2023-2035#s19]"
+    ]
+   },
+   {
+    "advantage": "Public administration and local government capability",
+    "evidence": [
+     "Public Administration, Local Government and Digital Governance Reform [estonia_ndp_2023-2035#s8]",
+     "National Development Planning, Monitoring and Strategy Coordination [estonia_ndp_2023-2035#s1]"
+    ]
+   },
+   {
+    "advantage": "Urban and transport networks as platforms for development",
+    "evidence": [
+     "Inclusive, Climate-Resilient Spatial Development, Housing and Living Environment Renewal [estonia_ndp_2023-2035#s6]",
+     "Integrated Sustainable Mobility, Transport Connectivity and Infrastructure [estonia_ndp_2023-2035#s7]"
+    ]
+   },
+   {
+    "advantage": "Health and digital health capability",
+    "evidence": [
+     "People-Centred Healthcare, Digital Health and Health Workforce Development [estonia_ndp_2023-2035#s16]",
+     "Public Health Promotion, Prevention and Environmental Health Protection [estonia_ndp_2023-2035#s15]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Use digitalisation, research and ICT-based business models to raise skills, state capability and growth.",
+    "evidence": [
+     "Higher Education, Research Talent and Knowledge Transfer [estonia_ndp_2023-2035#s2]",
+     "School Education, Curriculum and Teaching Capacity Reform [estonia_ndp_2023-2035#s10]",
+     "Digital State, Data Infrastructure and Justice Digitisation [estonia_ndp_2023-2035#s23]",
+     "Digital Economy, E-Residency and New Business Models [estonia_ndp_2023-2035#s19]",
+     "Business Research, Innovation and Enterprise Competitiveness [estonia_ndp_2023-2035#s3]"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Health through prevention and digital care",
+    "objective": "Wellbeing",
+    "sentence": "Facing environmental degradation and pollution, and building on health and digital health capability, Estonia works through broader health service coverage to wellbeing, using digital health systems, prevention, mental health support and workforce development for the general population.",
+    "risks": [
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Health and digital health capability",
+    "families": [
+     "F-10"
+    ],
+    "levers": [
+     "LV-042"
+    ],
+    "instruments": [
+     "digital health systems [Information system or platform]",
+     "public health promotion",
+     "prevention",
+     "environmental health protection",
+     "mental health support",
+     "violence prevention",
+     "restorative justice",
+     "health workforce development"
+    ],
+    "targets": [
+     "General population"
+    ],
+    "gap": "Pandemics is not addressed anywhere in the plan input, despite the heavy health focus.",
+    "card": "The plan bets on prevention and digital care to protect health and extend people-centred services.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s15",
+     "estonia_ndp_2023-2035#s16",
+     "estonia_ndp_2023-2035#s18"
+    ],
+    "mentions": 26,
+    "share": 0.149
+   },
+   {
+    "title": "Greener cities and mobility",
+    "objective": "Growth",
+    "sentence": "Facing climate change, demographic shifts, biodiversity loss, and resource and energy pressures, and building on urban and transport networks as platforms for development, Estonia works through urban planning and sustainable mobility to growth, using housing renewal, spatial planning, transport connectivity and infrastructure for residents and travellers.",
+    "risks": [
+     "Climate Change",
+     "Demographic Shifts",
+     "Biodiversity Loss",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Urban and transport networks as platforms for development",
+    "families": [
+     "F-28"
+    ],
+    "levers": [
+     "LV-138",
+     "LV-136"
+    ],
+    "instruments": [
+     "spatial planning",
+     "housing renewal",
+     "living environment renewal",
+     "sustainable mobility",
+     "transport connectivity",
+     "transport infrastructure [Facility or network built]"
+    ],
+    "targets": [
+     "Residents",
+     "Travellers",
+     "Communities in cities and regions"
+    ],
+    "gap": "No specific target group is named in the family input.",
+    "card": "The plan bets on climate-resilient places and transport to keep growth connected and liveable.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s6",
+     "estonia_ndp_2023-2035#s7"
+    ],
+    "mentions": 20,
+    "share": 0.114
+   },
+   {
+    "title": "Skills and research for a digital economy",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change, and building on higher education and research capacity, Estonia works through stronger tertiary education and schooling quality to wellbeing, using higher education, research talent, knowledge transfer, curriculum reform and teaching capacity for students, teachers and researchers.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Higher education and research capacity",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-058"
+    ],
+    "instruments": [
+     "higher education expansion",
+     "research talent development",
+     "knowledge transfer",
+     "school curriculum reform",
+     "teaching capacity reform",
+     "vocational learning",
+     "adult learning",
+     "work-based learning"
+    ],
+    "targets": [
+     "Students",
+     "Teachers",
+     "Researchers",
+     "Adult learners",
+     "Workers"
+    ],
+    "gap": "The skills message has no budget shown in the input, and the work-skills family names no target group in the family input.",
+    "card": "The plan bets on education and research to prepare people for technological change.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s2",
+     "estonia_ndp_2023-2035#s10",
+     "estonia_ndp_2023-2035#s11"
+    ],
+    "mentions": 24,
+    "share": 0.137
+   },
+   {
+    "title": "Security and cohesion under strain",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and increased polarisation, Estonia works through public safety and cultural participation to wellbeing, using border security, resilience measures, safety infrastructure and cultural access for the public.",
+    "risks": [
+     "Technological Change",
+     "Increased Polarisation"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "off-tree"
+    ],
+    "levers": [],
+    "instruments": [
+     "public safety measures",
+     "border security",
+     "national resilience measures",
+     "safety infrastructure [Facility or network built]",
+     "cultural participation",
+     "heritage access"
+    ],
+    "targets": [
+     "General population"
+    ],
+    "gap": "Democratic Backsliding and Growing Populism are not answered anywhere in the plan input, even though polarisation is addressed.",
+    "card": "The plan bets on safety, resilience and culture to hold society together under stress.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s22",
+     "estonia_ndp_2023-2035#s9"
+    ],
+    "mentions": 18,
+    "share": 0.103
+   },
+   {
+    "title": "Digital government that can adapt",
+    "objective": "Governance",
+    "sentence": "Facing environmental degradation and pollution, demographic shifts and technological change, and building on digital state and data infrastructure, Estonia works through stronger administrative capacity and shared data systems to governance, using digital governance reform, local government reform, registries, data standards and justice digitisation for public institutions.",
+    "risks": [
+     "Environmental Degradation and Pollution",
+     "Demographic Shifts",
+     "Technological Change"
+    ],
+    "pressures": "",
+    "advantage": "Digital state and data infrastructure",
+    "families": [
+     "F-50",
+     "F-43",
+     "F-42"
+    ],
+    "levers": [
+     "LV-180",
+     "LV-178"
+    ],
+    "instruments": [
+     "digital governance reform",
+     "local government reform",
+     "public administration reform",
+     "shared registries [Information system or platform]",
+     "data standards [Information system or platform]",
+     "justice digitisation [Information system or platform]",
+     "development planning",
+     "monitoring",
+     "strategy coordination"
+    ],
+    "targets": [
+     "Public sector",
+     "Government agencies",
+     "Public institutions"
+    ],
+    "gap": "This governance push does not address Democratic Backsliding or Growing Populism in the plan input.",
+    "card": "The plan bets on digital administration and shared data to keep the state capable and coordinated.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s8",
+     "estonia_ndp_2023-2035#s23",
+     "estonia_ndp_2023-2035#s1"
+    ],
+    "mentions": 28,
+    "share": 0.16
+   },
+   {
+    "title": "Cleaner production and secure energy",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, resource and energy pressures, environmental degradation and pollution, and biodiversity loss, Estonia works through cleaner production and energy transition to wellbeing, using circular economy measures, resource efficiency, water and waste management and climate-neutral energy transition for firms, enterprises and the energy sector.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-17",
+     "F-13"
+    ],
+    "levers": [
+     "LV-087"
+    ],
+    "instruments": [
+     "green transition programmes",
+     "circular economy measures",
+     "resource efficiency programmes",
+     "water management",
+     "waste management",
+     "marine environment management",
+     "energy transition"
+    ],
+    "targets": [
+     "Firms and enterprises",
+     "Energy sector"
+    ],
+    "gap": "The environmental family relies mainly on built facilities in the input; no financing, pricing or regulatory instruments are shown for a broad transition.",
+    "card": "The plan bets on cleaner production and energy transition to reduce environmental and energy stress.",
+    "evidence": [
+     "estonia_ndp_2023-2035#s4",
+     "estonia_ndp_2023-2035#s21",
+     "estonia_ndp_2023-2035#s5"
+    ],
+    "mentions": 20,
+    "share": 0.114
+   }
+  ],
+  "summary": "The plan bets heavily on protecting wellbeing through health, education, safety and greener living environments, while using digital state capability as the backbone for delivery. Across the RHDR lens, Estonia’s strongest recurring bet is to turn technological change into an advantage through skills, data systems and digital services, while adapting cities, energy and environmental management to climate, demographic and resource pressures.",
+  "to_check": [
+   "Does the plan assign annual budgets by family or strategy elsewhere in the source documents, and if so which priorities are actually funded most?",
+   "Are there plan sections outside this input that address pandemic preparedness explicitly?",
+   "Are there plan measures outside this input that respond directly to democratic backsliding or growing populism?",
+   "Which specific population groups are prioritised within urban development and mobility measures?",
+   "Does the plan specify regulatory or fiscal instruments for the green transition beyond the facility-based measures shown here?"
+  ]
+ }
+}

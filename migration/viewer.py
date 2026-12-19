@@ -236,6 +236,12 @@ data["regional"] = json.load(open(_rg, encoding="utf-8")) if os.path.exists(_rg)
 # the map at the top of that tab (map/make_map.js draws it once; the file is committed)
 _wm = os.path.join(HERE, "world_map.json")
 data["wmap"] = json.load(open(_wm, encoding="utf-8")) if os.path.exists(_wm) else None
+# countries kept off the platform by decision (excluded_countries.json: slug -> why; add_country.py leaves them out of the data)
+_xc = os.path.join(HERE, "excluded_countries.json")
+XC = {k for k in json.load(open(_xc, encoding="utf-8")) if not k.startswith("_")} if os.path.exists(_xc) else set()
+if data["wmap"]:
+    for _k in ("countries", "pts"):
+        data["wmap"][_k] = {k: v for k, v in data["wmap"][_k].items() if k not in XC}
 
 # the Comparator tab: the whole-database comparison (compare.py), the hand-written case studies and, once step S has
 # run (s_run.py), each country's strengths and weaknesses; the tab works without the last two
@@ -248,8 +254,44 @@ if os.path.exists(_cp):
     data["compare"]["texts"] = json.load(open(_cs, encoding="utf-8"))["cases"] if os.path.exists(_cs) else {}
     _st = [p for p in (os.path.join(SRC, "strengths.json"), os.path.join(HERE, "run", "strengths.json")) if os.path.exists(p)]
     data["compare"]["strengths"] = json.load(open(_st[0], encoding="utf-8")) if _st else None
+    # a country kept off the platform (excluded_countries.json) has no entry, and a lesson card that names it is dropped
+    if data["compare"]["strengths"] and XC:
+        _xn = re.compile(r"\b(%s)\b" % "|".join(re.escape(k.replace("_", " ")) for k in XC), re.I)
+        _S = {k: v for k, v in data["compare"]["strengths"].items() if k not in XC}
+        for v in _S.values():
+            for sec, xs in list(v.items()):   # cards (standing, learn, offer, together) and the questions to check
+                if isinstance(xs, list):
+                    v[sec] = [c for c in xs if not _xn.search(json.dumps(c, ensure_ascii=False))]
+        data["compare"]["strengths"] = _S
 else:
     data["compare"] = None
+
+# step K (k_run.py): the key messages the model wrote for a plan, where it has been run; the country explorer shows
+# them in place of the ones assembled from the data. Evidence ids become the responses' names.
+data["kmsg"] = {}
+_km = os.path.join(HERE, "key_messages", "out", "key_messages.json")
+if os.path.exists(_km):
+    for _pid, _x in json.load(open(_km, encoding="utf-8")).items():
+        _k = _x.get("k") or {}
+        if not _k.get("messages") or _x.get("slug") in XC:
+            continue
+        _nm = {s_["id"]: s_["name"] for c_ in _x.get("chains", []) for s_ in c_.get("strategies", [])}
+
+        def _ev(xs):
+            out = []
+            for e in xs or []:
+                m = re.match(r"^(.*) \[[^\]]+\]$", e)
+                out.append(_nm.get(e) or (m.group(1) if m else e))
+            return out
+        data["kmsg"][_x["slug"]] = {
+            "plan": _pid, "title": _x.get("title", ""), "period": _x.get("period", ""), "n": _x.get("strategies"),
+            "summary": _k.get("summary", ""),
+            "messages": [{**{f: m.get(f) for f in ("title", "objective", "sentence", "risks", "advantage", "pressures", "families", "levers",
+                                                   "instruments", "targets", "gap", "card", "share")}, "evidence": _ev(m.get("evidence"))}
+                         for m in _k["messages"]],
+            "adv": [{"a": a.get("advantage", ""), "ev": _ev(a.get("evidence"))} for a in _k.get("comparative_advantages", [])],
+            "opp": [{"m": o.get("megatrend", ""), "o": o.get("opportunity", "")} for o in _k.get("opportunities", [])],
+            "check": _k.get("to_check", [])}
 
 template = open(os.path.join(HERE, "viewer_template.html"), encoding="utf-8").read()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

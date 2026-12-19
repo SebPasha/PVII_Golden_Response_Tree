@@ -1,0 +1,6979 @@
+{
+ "plan": "ghana_ndp_2022-2025",
+ "country": "Ghana",
+ "slug": "ghana",
+ "title": "Agenda for Jobs II, Medium-Term National Development Policy Framework 2022-2025",
+ "region": "Africa",
+ "period": "2022-2025",
+ "doc_type": "ndp",
+ "strategies": 267,
+ "mentions": 1530,
+ "on_a_lever": 200,
+ "objectives": {
+  "Growth": 69,
+  "Wellbeing": 109,
+  "Governance": 59,
+  "Not placed": 30
+ },
+ "budget_years": [
+  "2015",
+  "2019",
+  "2024"
+ ],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Not placed",
+   "mentions": 146,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s22",
+     "name": "Develop sports infrastructure, institutions and financing",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s222",
+     "name": "Petroleum exploration, governance and downstream infrastructure development",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s47",
+     "name": "Reform democratic governance, constitutional order and electoral systems",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s236",
+     "name": "Traditional authority and chieftaincy institution strengthening",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Traditional and religious leaders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s40",
+     "name": "Strengthen aviation safety regulation, airport infrastructure and air transport services",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Aviation sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s234",
+     "name": "Border management, refugee protection and counter-terrorism coordination",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s240",
+     "name": "Foreign service modernisation and economic diplomacy",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Organisational reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s113",
+     "name": "Develop petroleum exploration, governance and strategic infrastructure",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s132",
+     "name": "Advance regional integration and cross-border development cooperation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s231",
+     "name": "Security services modernisation and professionalisation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s5",
+     "name": "Justice and public safety service modernisation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s81",
+     "name": "Creative arts governance and industry development",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s93",
+     "name": "Strengthen youth development policy, coordination, participation and monitoring",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Youth",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s239",
+     "name": "Culture and creative arts sector development and heritage protection",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Cultural heritage",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s129",
+     "name": "Strengthen chieftaincy governance and traditional dispute resolution",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Alternative dispute resolution (Organisation)",
+     "target": "Traditional and religious leaders",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Demographic Shifts",
+     9
+    ],
+    [
+     "Democratic Backsliding",
+     6
+    ],
+    [
+     "Climate Change",
+     4
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     32
+    ],
+    [
+     "Facility or network built (Organisation)",
+     23
+    ],
+    [
+     "Facility or network built",
+     19
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     13
+    ],
+    [
+     "Law or regulation (Authority)",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     59
+    ],
+    [
+     "Information",
+     41
+    ],
+    [
+     "unclassed",
+     26
+    ],
+    [
+     "Authority",
+     20
+    ]
+   ],
+   "targets": [
+    [
+     "Traditional and religious leaders",
+     12
+    ],
+    [
+     "Creative and cultural sector",
+     8
+    ],
+    [
+     "Aviation sector",
+     7
+    ],
+    [
+     "General population",
+     6
+    ],
+    [
+     "Youth",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.095
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 98,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s53",
+     "name": "Prevent non-communicable diseases and promote healthy diets and lifestyles",
+     "mentions": 20,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s26",
+     "name": "Expand universal health coverage, primary care and health service delivery",
+     "mentions": 13,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Public health service delivery (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s36",
+     "name": "Improve road safety, axle load control and emergency response systems",
+     "mentions": 12,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Road sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s183",
+     "name": "Communicable disease prevention and treatment services",
+     "mentions": 10,
+     "lever": "Control of infectious diseases",
+     "instrument": "Nutrition counselling programme (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s179",
+     "name": "Inclusive and specialised health service delivery",
+     "mentions": 9,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Health service delivery (Organisation)",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s27",
+     "name": "Strengthen maternal, child, adolescent and reproductive health services",
+     "mentions": 8,
+     "lever": "Maternal, newborn and child health programmes, including immunisation",
+     "instrument": "Service delivery programme (Organisation)",
+     "target": "Women and children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s182",
+     "name": "Health workforce training, regulation and equitable deployment",
+     "mentions": 5,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Training programme (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s19",
+     "name": "Mental health financing and service support",
+     "mentions": 4,
+     "lever": "Mental health services, counselling, suicide prevention",
+     "instrument": "Fund",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s95",
+     "name": "Control communicable diseases, immunisation and epidemic preparedness",
+     "mentions": 4,
+     "lever": "Control of infectious diseases",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s103",
+     "name": "Strengthen health service delivery through workforce expansion, telemedicine and traditional medicine support",
+     "mentions": 3,
+     "lever": "Train, recruit, deploy and retain health workers",
+     "instrument": "Training programme (Organisation)",
+     "target": "Health workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s178",
+     "name": "Pharmaceutical, diagnostics and medical supply system strengthening",
+     "mentions": 3,
+     "lever": "Procurement, pricing, regulation and supply of medicines",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s70",
+     "name": "Health financing and hospital infrastructure expansion",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s102",
+     "name": "Invest in health infrastructure and local production of medical supplies",
+     "mentions": 2,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s252",
+     "name": "Mental health and health service delivery strengthening",
+     "mentions": 2,
+     "lever": "Mental health services, counselling, suicide prevention",
+     "instrument": "Health service delivery (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s88",
+     "name": "School inspection and supervision reform",
+     "mentions": 1,
+     "lever": "Clinical guidelines, accreditation, supervision",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Schools",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     26
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     20
+    ],
+    [
+     "LV-048 Control of infectious diseases",
+     14
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     12
+    ],
+    [
+     "LV-046 Maternal, newborn and child health programmes, including immunisation",
+     8
+    ],
+    [
+     "LV-044 Train, recruit, deploy and retain health workers",
+     8
+    ],
+    [
+     "LV-051 Mental health services, counselling, suicide prevention",
+     6
+    ],
+    [
+     "LV-045 Procurement, pricing, regulation and supply of medicines",
+     3
+    ],
+    [
+     "LV-043 Clinical guidelines, accreditation, supervision",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     8
+    ],
+    [
+     "Pandemics",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     20
+    ],
+    [
+     "Public health service delivery (Organisation)",
+     13
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     13
+    ],
+    [
+     "Health service delivery (Organisation)",
+     11
+    ],
+    [
+     "Nutrition counselling programme (Organisation)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     57
+    ],
+    [
+     "Information",
+     20
+    ],
+    [
+     "Authority",
+     13
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     53
+    ],
+    [
+     "Road sector",
+     12
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     9
+    ],
+    [
+     "Women and children",
+     8
+    ],
+    [
+     "Health workers",
+     8
+    ]
+   ],
+   "budget_bn": {
+    "2024": 15691916.36
+   },
+   "share": 0.064
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 76,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s2",
+     "name": "Pandemic business relief and enterprise recovery support",
+     "mentions": 25,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Loan or guarantee (Money)",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s11",
+     "name": "Social protection and disability inclusion",
+     "mentions": 25,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s24",
+     "name": "Expand social assistance delivery, targeting and coordination for vulnerable households",
+     "mentions": 12,
+     "lever": "Unconditional cash transfers and allowances",
+     "instrument": "Cash transfer (Money)",
+     "target": "Vulnerable households",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s193",
+     "name": "Social protection, labour market support and shock-responsive assistance",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Cash transfer (Money)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s208",
+     "name": "Strengthen social protection law, targeting, financing and coverage",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s180",
+     "name": "National Health Insurance and patient protection strengthening",
+     "mentions": 2,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s209",
+     "name": "Strengthen pensions administration, enrolment and support for uncovered older persons",
+     "mentions": 2,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "Information campaign (Information)",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     25
+    ],
+    [
+     "LV-025 Unconditional cash transfers and allowances",
+     12
+    ],
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     2
+    ],
+    [
+     "LV-022 Pensions and old-age allowances",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     30
+    ],
+    [
+     "Climate Change",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Cash transfer (Money)",
+     42
+    ],
+    [
+     "Loan or guarantee (Money)",
+     25
+    ],
+    [
+     "Law or regulation",
+     5
+    ],
+    [
+     "Health insurance",
+     2
+    ],
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     67
+    ],
+    [
+     "unclassed",
+     7
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Firms and enterprises",
+     25
+    ],
+    [
+     "Persons with disabilities",
+     25
+    ],
+    [
+     "Vulnerable households",
+     12
+    ],
+    [
+     "Patients",
+     2
+    ],
+    [
+     "Older persons",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2015": 3320110.28,
+    "2019": 5094081.54,
+    "2024": 15840159.76
+   },
+   "share": 0.05
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 72,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s3",
+     "name": "Public sector performance and civil service reform",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "Public sector reform programme (Organisation)",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s43",
+     "name": "Advance decentralization, regional reorganisation and local government reform",
+     "mentions": 19,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s214",
+     "name": "Strengthen sustainable mining governance, formalisation and environmental compliance",
+     "mentions": 12,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s176",
+     "name": "Education governance, decentralisation and accountability systems",
+     "mentions": 5,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Decentralised service delivery (Organisation)",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s181",
+     "name": "Health governance, decentralisation, data and monitoring reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Organisational reform (Organisation)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s223",
+     "name": "Oil and gas environmental compliance and community coexistence management",
+     "mentions": 3,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Oil, gas and coal sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s115",
+     "name": "Enforce environmental, health and safety compliance in the oil and gas sector",
+     "mentions": 2,
+     "lever": "Regulatory and enforcement capacity",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Oil, gas and coal sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s122",
+     "name": "Strengthen district performance assessment and fiscal responsiveness in local government",
+     "mentions": 2,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Assessment tool (Information)",
+     "target": "Provinces and districts",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s227",
+     "name": "Municipal finance, intergovernmental transfers and local revenue mobilisation",
+     "mentions": 1,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "Training programme (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s263",
+     "name": "Government machinery efficiency improvement",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Organisational reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-193 Decentralisation and local accountability",
+     24
+    ],
+    [
+     "LV-195 Regulatory and enforcement capacity",
+     17
+    ],
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     19
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     14
+    ],
+    [
+     "Biodiversity Loss",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Public sector reform programme (Organisation)",
+     22
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     19
+    ],
+    [
+     "Law or regulation (Authority)",
+     12
+    ],
+    [
+     "Organisational reform (Organisation)",
+     6
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     53
+    ],
+    [
+     "Authority",
+     17
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     22
+    ],
+    [
+     "Local and subnational governments",
+     20
+    ],
+    [
+     "Mining and extractives sector",
+     12
+    ],
+    [
+     "Oil, gas and coal sector",
+     5
+    ],
+    [
+     "Education sector",
+     5
+    ]
+   ],
+   "budget_bn": {
+    "2015": 1900120.11,
+    "2019": 3336959.14,
+    "2024": 10789488.98
+   },
+   "share": 0.047
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 71,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s17",
+     "name": "Development planning, budgeting and coordination reform",
+     "mentions": 32,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Procurement reform (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s149",
+     "name": "Strengthen public financial management, procurement and fiscal coordination",
+     "mentions": 11,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s248",
+     "name": "Development finance, investment and PPP legal framework reform",
+     "mentions": 7,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s112",
+     "name": "Reform energy sector procurement, contracts and financial recovery",
+     "mentions": 6,
+     "lever": "Procurement reform and transparency",
+     "instrument": "Procurement reform (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s83",
+     "name": "Public-private partnership and corporate governance reform",
+     "mentions": 5,
+     "lever": "Public-private partnerships and private infrastructure investment",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s148",
+     "name": "Implement Ghana Beyond Aid and strengthen development cooperation",
+     "mentions": 5,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s123",
+     "name": "Strengthen public financial management, accountability and parliamentary oversight",
+     "mentions": 2,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "Financial management information system (Information)",
+     "target": "Public sector",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s151",
+     "name": "Strengthen domestic revenue mobilisation and tax administration",
+     "mentions": 1,
+     "lever": "Third-party reporting, data matching and tax enforcement",
+     "instrument": "Tax or levy",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s195",
+     "name": "Inclusive tax policy reform",
+     "mentions": 1,
+     "lever": "Tax reform: rates, bases, equity and the fiscal contract",
+     "instrument": "Tax or levy",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s250",
+     "name": "Development cooperation, aid effectiveness and external resource mobilisation",
+     "mentions": 1,
+     "lever": "Aid coordination and use of country systems",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     45
+    ],
+    [
+     "LV-206 Public-private partnerships and private infrastructure investment",
+     12
+    ],
+    [
+     "LV-203 Procurement reform and transparency",
+     6
+    ],
+    [
+     "LV-207 Aid coordination and use of country systems",
+     6
+    ],
+    [
+     "LV-201 Third-party reporting, data matching and tax enforcement",
+     1
+    ],
+    [
+     "LV-202 Tax reform: rates, bases, equity and the fiscal contract",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     6
+    ],
+    [
+     "Democratic Backsliding",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Procurement reform (Organisation)",
+     32
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     11
+    ],
+    [
+     "Law or regulation",
+     7
+    ],
+    [
+     "Procurement reform (Authority)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     32
+    ],
+    [
+     "Authority",
+     17
+    ],
+    [
+     "unclassed",
+     9
+    ],
+    [
+     "Information",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     32
+    ],
+    [
+     "Public sector",
+     13
+    ]
+   ],
+   "budget_bn": {
+    "2015": 816355.7,
+    "2024": 5033973.86
+   },
+   "share": 0.046
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 59,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s35",
+     "name": "Develop and maintain the national road network",
+     "mentions": 17,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Road sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s41",
+     "name": "Expand digital infrastructure, broadband access and digital inclusion",
+     "mentions": 14,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s37",
+     "name": "Rehabilitate, modernize and expand the railway network and services",
+     "mentions": 11,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Rail sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s14",
+     "name": "Broadband access and digital public service platforms",
+     "mentions": 10,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s39",
+     "name": "Develop inland water transport, safety and multimodal logistics on the Volta Lake",
+     "mentions": 7,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Ecosystems and natural resources",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     35
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     24
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ],
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     42
+    ],
+    [
+     "Information system or platform",
+     10
+    ],
+    [
+     "Facility or network built (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     52
+    ],
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Road sector",
+     17
+    ],
+    [
+     "Rail sector",
+     11
+    ],
+    [
+     "General population",
+     10
+    ],
+    [
+     "Ecosystems and natural resources",
+     7
+    ]
+   ],
+   "budget_bn": {
+    "2015": 1293310.12,
+    "2019": 2221238.95,
+    "2024": 12468406.59
+   },
+   "share": 0.039
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 54,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s187",
+     "name": "Maternal, infant and child nutrition interventions",
+     "mentions": 17,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "School feeding programme (Organisation)",
+     "target": "Mothers and young children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s96",
+     "name": "Transform food systems through production, storage, processing, distribution and nutrition governance",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s159",
+     "name": "Post-harvest storage, logistics and commodity market systems",
+     "mentions": 7,
+     "lever": "Storage, cold chains and post-harvest handling",
+     "instrument": "Standards (Authority)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s186",
+     "name": "Food distribution, affordability and social support for food security",
+     "mentions": 5,
+     "lever": "Food access and food price measures",
+     "instrument": "Procurement reform (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s184",
+     "name": "Food safety, fortification and healthy food regulation",
+     "mentions": 4,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Law or regulation",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s185",
+     "name": "Food systems resilience, early warning and evidence systems",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Resilience programme (Organisation)",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s78",
+     "name": "Quality infrastructure, standards and consumer safety enforcement",
+     "mentions": 3,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Standards",
+     "target": "Consumers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s85",
+     "name": "Nutrition improvement and food fortification",
+     "mentions": 3,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "Standards (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s253",
+     "name": "Nutrition and reproductive health improvement",
+     "mentions": 2,
+     "lever": "Maternal and infant nutrition programmes, breastfeeding",
+     "instrument": "Programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s86",
+     "name": "National food safety policy and regulation",
+     "mentions": 1,
+     "lever": "Food safety standards, inspection, certification and traceability",
+     "instrument": "Law or regulation",
+     "target": "Producers and suppliers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-029 Maternal and infant nutrition programmes, breastfeeding",
+     22
+    ],
+    [
+     "LV-030 Food safety standards, inspection, certification and traceability",
+     8
+    ],
+    [
+     "LV-031 Storage, cold chains and post-harvest handling",
+     7
+    ],
+    [
+     "LV-028 Food access and food price measures",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "School feeding programme (Organisation)",
+     17
+    ],
+    [
+     "Standards (Authority)",
+     10
+    ],
+    [
+     "Public works programme (Organisation)",
+     8
+    ],
+    [
+     "Law or regulation",
+     5
+    ],
+    [
+     "Procurement reform (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     36
+    ],
+    [
+     "Authority",
+     10
+    ],
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Mothers and young children",
+     17
+    ],
+    [
+     "Food and agro-processing sector",
+     12
+    ],
+    [
+     "Agriculture sector",
+     7
+    ],
+    [
+     "Producers and suppliers",
+     5
+    ],
+    [
+     "Consumers",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 1395659.2
+   },
+   "share": 0.035
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s10",
+     "name": "Education quality, access and teacher development",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s172",
+     "name": "Non-formal education, literacy and library services expansion",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Library services (Organisation)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s52",
+     "name": "Secondary education access and quality improvement",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Fee waiver (Money)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s169",
+     "name": "Basic education access, learning outcomes and foundational skills",
+     "mentions": 5,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Information campaign (Information)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s170",
+     "name": "Teacher management, professional development and equitable deployment",
+     "mentions": 5,
+     "lever": "Teacher recruitment, training, pay, incentives and accountability",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s171",
+     "name": "Gender, STEM and tertiary participation improvement",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Scholarship (Money)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s174",
+     "name": "Inclusive education for learners with disabilities",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Curriculum reform (Authority)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s175",
+     "name": "School re-entry and retention support for out-of-school children",
+     "mentions": 3,
+     "lever": "Build schools and places, keep children enrolled, prevent dropout",
+     "instrument": "Support services (Organisation)",
+     "target": "Out-of-school children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s203",
+     "name": "Advance inclusive early childhood and special needs education",
+     "mentions": 2,
+     "lever": "Early childhood development centres, pre-school, parenting support",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-052 Build schools and places, keep children enrolled, prevent dropout",
+     8
+    ],
+    [
+     "LV-054 Teacher recruitment, training, pay, incentives and accountability",
+     5
+    ],
+    [
+     "LV-055 Early childhood development centres, pre-school, parenting support",
+     2
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     18
+    ],
+    [
+     "Library services (Organisation)",
+     8
+    ],
+    [
+     "Fee waiver (Money)",
+     6
+    ],
+    [
+     "Information campaign (Information)",
+     5
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     31
+    ],
+    [
+     "Information",
+     10
+    ],
+    [
+     "Money",
+     9
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Teachers and educators",
+     23
+    ],
+    [
+     "Students",
+     11
+    ],
+    [
+     "General population",
+     8
+    ],
+    [
+     "Persons with disabilities",
+     5
+    ],
+    [
+     "Women and girls",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2015": 843899.22,
+    "2019": 1206763.54,
+    "2024": 33496748.2
+   },
+   "share": 0.035
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 52,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s49",
+     "name": "Strengthen seismic risk reduction, geological services and resilient land-use planning",
+     "mentions": 9,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s216",
+     "name": "Strengthen climate governance, adaptation planning, finance and mainstreaming",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s42",
+     "name": "Strengthen coastal and marine governance, planning and blue economy development",
+     "mentions": 8,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Coastal areas",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s265",
+     "name": "Disaster risk reduction and resilient city planning",
+     "mentions": 8,
+     "lever": "Hazard mapping, land-use zoning and relocation out of exposed areas",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Urban areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s242",
+     "name": "Urban flood control, drainage and resilient building regulation",
+     "mentions": 7,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s136",
+     "name": "Build flood control, drainage and coastal protection infrastructure",
+     "mentions": 4,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "Hazard-prone areas",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s106",
+     "name": "Protect coasts and settlements through flood, erosion and drainage management",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Coastal areas",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s259",
+     "name": "Railway modernisation and climate-resilient transport infrastructure",
+     "mentions": 2,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "Rail sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s145",
+     "name": "Reform transport infrastructure delivery for shock resilience",
+     "mentions": 1,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Procurement reform (Authority)",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s146",
+     "name": "Implement innovative flood resilience schemes in high-risk areas",
+     "mentions": 1,
+     "lever": "Resilient building codes, protective works and hardened infrastructure",
+     "instrument": "Facility or network built",
+     "target": "Hazard-prone areas",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s199",
+     "name": "Climate-resilient and agroecological crop production transformation",
+     "mentions": 1,
+     "lever": "Climate-resilient farming practices, zoning of crops to suitability",
+     "instrument": "Training programme (Organisation)",
+     "target": "Producers and suppliers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-069 Hazard mapping, land-use zoning and relocation out of exposed areas",
+     17
+    ],
+    [
+     "LV-070 Resilient building codes, protective works and hardened infrastructure",
+     17
+    ],
+    [
+     "LV-072 Climate-resilient farming practices, zoning of crops to suitability",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     30
+    ],
+    [
+     "Biodiversity Loss",
+     8
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     14
+    ],
+    [
+     "Training programme (Organisation)",
+     10
+    ],
+    [
+     "Information campaign (Information)",
+     9
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     8
+    ],
+    [
+     "Plan or strategy (Information)",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     20
+    ],
+    [
+     "Information",
+     17
+    ],
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     15
+    ],
+    [
+     "Coastal areas",
+     10
+    ],
+    [
+     "Hazard-prone areas",
+     5
+    ],
+    [
+     "Rail sector",
+     2
+    ],
+    [
+     "Transport sector",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 49,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s1",
+     "name": "Agricultural production support and food crop modernisation",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Subsidy (Money)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change",
+      "Technological Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s51",
+     "name": "Livestock development and ranching systems",
+     "mentions": 10,
+     "lever": "",
+     "instrument": "Programme (Organisation)",
+     "target": "Livestock and dairy sector",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s68",
+     "name": "Fisheries and aquaculture development",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s137",
+     "name": "Manage agricultural pests and strengthen food production resilience",
+     "mentions": 5,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s80",
+     "name": "Agro-input regulation and safe farming practices",
+     "mentions": 2,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Law or regulation",
+     "target": "Farmers",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s157",
+     "name": "Irrigation expansion, rehabilitation and inclusive access",
+     "mentions": 2,
+     "lever": "Irrigation and on-farm water management",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s97",
+     "name": "Strengthen agricultural production systems, irrigation and fisheries infrastructure",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s158",
+     "name": "Sustainable crop protection and riparian buffer enforcement",
+     "mentions": 1,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Standards (Authority)",
+     "target": "River basins and deltas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s162",
+     "name": "Veterinary and livestock regulatory reform",
+     "mentions": 1,
+     "lever": "Plant and animal pest and disease control, biosecurity on farms",
+     "instrument": "Law or regulation",
+     "target": "Livestock and dairy sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-153 Plant and animal pest and disease control, biosecurity on farms",
+     9
+    ],
+    [
+     "LV-151 Irrigation and on-farm water management",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     24
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ],
+    [
+     "Technological Change",
+     21
+    ],
+    [
+     "Demographic Shifts",
+     10
+    ],
+    [
+     "Biodiversity Loss",
+     1
+    ]
+   ],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     21
+    ],
+    [
+     "Programme (Organisation)",
+     10
+    ],
+    [
+     "Law or regulation (Authority)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Law or regulation",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     21
+    ],
+    [
+     "Organisation",
+     12
+    ],
+    [
+     "Authority",
+     7
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     29
+    ],
+    [
+     "Livestock and dairy sector",
+     11
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     6
+    ],
+    [
+     "Farmers",
+     2
+    ],
+    [
+     "River basins and deltas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 3599020.88
+   },
+   "share": 0.032
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 43,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s34",
+     "name": "Expand affordable housing supply and housing finance for low- and middle-income households",
+     "mentions": 12,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Low-income households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s12",
+     "name": "Water supply expansion for universal and pro-poor access",
+     "mentions": 4,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Poor households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s196",
+     "name": "Water supply expansion and universal access",
+     "mentions": 4,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s198",
+     "name": "Decentralised water and sanitation planning, management and financing",
+     "mentions": 4,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s110",
+     "name": "Expand rural electrification and basic rural service infrastructure",
+     "mentions": 3,
+     "lever": "Household electrification and affordable connections",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s201",
+     "name": "Expand water and sanitation service delivery through partnerships, universal access and sector systems",
+     "mentions": 3,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Public-private partnership",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s226",
+     "name": "Zongo, inner-city and slum upgrading",
+     "mentions": 3,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Informal settlements",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s254",
+     "name": "Water supply, sanitation and wastewater service expansion",
+     "mentions": 3,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s72",
+     "name": "Housing and community infrastructure development",
+     "mentions": 2,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s100",
+     "name": "Expand sanitation services, hygiene behaviour change and sector monitoring",
+     "mentions": 2,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Public sanitation service (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s101",
+     "name": "Implement sewerage and wastewater management systems",
+     "mentions": 2,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Sewerage and wastewater facilities (Organisation)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s120",
+     "name": "Implement water supply infrastructure for universal access",
+     "mentions": 1,
+     "lever": "Water supply and sanitation for households",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-039 Water supply and sanitation for households",
+     23
+    ],
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     17
+    ],
+    [
+     "LV-038 Household electrification and affordable connections",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Public-private partnership (Organisation)",
+     12
+    ],
+    [
+     "Facility or network built",
+     11
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     6
+    ],
+    [
+     "Plan or strategy (Information)",
+     4
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     25
+    ],
+    [
+     "unclassed",
+     14
+    ],
+    [
+     "Information",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     14
+    ],
+    [
+     "Low-income households",
+     12
+    ],
+    [
+     "Poor households",
+     4
+    ],
+    [
+     "Rural areas",
+     3
+    ],
+    [
+     "Informal settlements",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2015": 463103.42,
+    "2019": 511075.83,
+    "2024": 3337857.96
+   },
+   "share": 0.028
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s6",
+     "name": "Disaster risk management and hydrological preparedness",
+     "mentions": 29,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s139",
+     "name": "Strengthen pandemic preparedness, surveillance and emergency health infrastructure",
+     "mentions": 6,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Fund",
+     "target": "General population",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s75",
+     "name": "Public health emergency surveillance and response capacity",
+     "mentions": 3,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Training programme (Organisation)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s266",
+     "name": "Health emergency preparedness and surveillance strengthening",
+     "mentions": 2,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "Information system or platform (Information)",
+     "target": "Health sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     29
+    ],
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     29
+    ],
+    [
+     "Pandemics",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     29
+    ],
+    [
+     "Fund",
+     6
+    ],
+    [
+     "Training programme (Organisation)",
+     3
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     31
+    ],
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     6
+    ],
+    [
+     "Health sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.026
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 40,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s59",
+     "name": "Develop the construction industry through regulation, standards, skills and maintenance systems",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "Standards",
+     "target": "Construction sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s94",
+     "name": "Strengthen technical and vocational education, skills development and teacher capacity",
+     "mentions": 7,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Teachers and educators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s25",
+     "name": "Expand digital learning platforms and connectivity for education",
+     "mentions": 6,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "Information system or platform",
+     "target": "Education sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s65",
+     "name": "Industrial skills, apprenticeship and workforce development",
+     "mentions": 5,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Apprenticeship programme (Organisation)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s173",
+     "name": "TVET quality, coordination and work-based learning",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s161",
+     "name": "Youth agribusiness employment and skills development",
+     "mentions": 3,
+     "lever": "Vocational and technical training institutions and programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s152",
+     "name": "Reform apprenticeship systems and skills databases for enterprise development",
+     "mentions": 2,
+     "lever": "Apprenticeships, dual systems, internships, cooperative education",
+     "instrument": "Information system or platform",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-059 Vocational and technical training institutions and programmes",
+     15
+    ],
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     6
+    ],
+    [
+     "LV-060 Apprenticeships, dual systems, internships, cooperative education",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     14
+    ],
+    [
+     "Standards",
+     13
+    ],
+    [
+     "Information system or platform",
+     8
+    ],
+    [
+     "Apprenticeship programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ],
+    [
+     "Organisation",
+     19
+    ]
+   ],
+   "targets": [
+    [
+     "Construction sector",
+     13
+    ],
+    [
+     "Teachers and educators",
+     7
+    ],
+    [
+     "Education sector",
+     6
+    ],
+    [
+     "Workers",
+     5
+    ],
+    [
+     "Youth",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 220405.0
+   },
+   "share": 0.026
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s163",
+     "name": "Aquaculture investment, infrastructure and youth development",
+     "mentions": 15,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s135",
+     "name": "Attract investment, expand exports and position Ghana as a regional trade hub",
+     "mentions": 13,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "Tax incentive (Money)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s251",
+     "name": "Agricultural production, investment and agribusiness development",
+     "mentions": 6,
+     "lever": "Investment attraction, promotion and facilitation",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s46",
+     "name": "Strengthen diaspora engagement and welfare support",
+     "mentions": 4,
+     "lever": "Diaspora engagement for trade, investment and knowledge",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Diaspora and citizens abroad",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-120 Investment attraction, promotion and facilitation",
+     34
+    ],
+    [
+     "LV-123 Diaspora engagement for trade, investment and knowledge",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Tax incentive (Money)",
+     13
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     13
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     15
+    ],
+    [
+     "Agriculture sector",
+     6
+    ],
+    [
+     "Diaspora and citizens abroad",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 35,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s9",
+     "name": "MSME finance, entrepreneurship and business development",
+     "mentions": 12,
+     "lever": "Loans, guarantees and credit lines for small firms",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s66",
+     "name": "Business environment reform and enterprise formalisation",
+     "mentions": 12,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s218",
+     "name": "Promote digital enterprise, e-commerce and ICT innovation ecosystems",
+     "mentions": 6,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Entrepreneurship programme (Organisation)",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s143",
+     "name": "Streamline business regulation, insolvency and investment climate reforms",
+     "mentions": 5,
+     "lever": "Business registration, licensing and permit simplification",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-144 Business registration, licensing and permit simplification",
+     17
+    ],
+    [
+     "LV-142 Loans, guarantees and credit lines for small firms",
+     12
+    ],
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     17
+    ],
+    [
+     "Facility or network built (Organisation)",
+     12
+    ],
+    [
+     "Entrepreneurship programme (Organisation)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     18
+    ],
+    [
+     "Authority",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     12
+    ],
+    [
+     "Firms and enterprises",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2024": 283158.34
+   },
+   "share": 0.023
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s50",
+     "name": "Promote domestic production, industrial clustering and local consumption linkages",
+     "mentions": 13,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s79",
+     "name": "Commercial agriculture value chain and market systems development",
+     "mentions": 5,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Public works programme (Organisation)",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s67",
+     "name": "Post-harvest infrastructure and agro-processing development",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Facility or network built",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s114",
+     "name": "Promote local content, downstream value addition and universal petroleum product access",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s160",
+     "name": "Agro-processing and food processing enterprise development",
+     "mentions": 4,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Subsidy (Money)",
+     "target": "Food and agro-processing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s200",
+     "name": "Agricultural land access, local input industries and poultry value chain development",
+     "mentions": 3,
+     "lever": "Supply-chain linkages, local processing and local content",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Livestock and dairy sector",
+     "risks": [
+      "Shifts in Globalisation",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-133 Supply-chain linkages, local processing and local content",
+     33
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     3
+    ],
+    [
+     "Climate Change",
+     3
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     13
+    ],
+    [
+     "Public works programme (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Subsidy (Money)",
+     4
+    ],
+    [
+     "Law or regulation (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     13
+    ],
+    [
+     "Organisation",
+     5
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Money",
+     4
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Agriculture sector",
+     9
+    ],
+    [
+     "Food and agro-processing sector",
+     4
+    ],
+    [
+     "Livestock and dairy sector",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2024": 7017.48
+   },
+   "share": 0.022
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s20",
+     "name": "Child protection and alternative care system strengthening",
+     "mentions": 22,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Information campaign (Information)",
+     "target": "Children",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s91",
+     "name": "Prevent child labour and strengthen child labour monitoring and enforcement",
+     "mentions": 3,
+     "lever": "Income support and schooling that take children out of work",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Children",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s92",
+     "name": "Strengthen response systems for domestic violence, sexual and gender-based violence, and juvenile justice",
+     "mentions": 3,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Victim support service (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s87",
+     "name": "Returnee reintegration and anti-trafficking protection services",
+     "mentions": 2,
+     "lever": "Child protection services and parenting programmes against abuse",
+     "instrument": "Information system or platform (Information)",
+     "target": "Returning migrants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s126",
+     "name": "Strengthen domestic violence response and victim support services",
+     "mentions": 1,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s189",
+     "name": "Child marriage elimination and protection of girls",
+     "mentions": 1,
+     "lever": "Laws, incentives and schooling that delay marriage",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-016 Child protection services and parenting programmes against abuse",
+     24
+    ],
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     4
+    ],
+    [
+     "LV-014 Income support and schooling that take children out of work",
+     3
+    ],
+    [
+     "LV-015 Laws, incentives and schooling that delay marriage",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     22
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     3
+    ],
+    [
+     "Victim support service (Organisation)",
+     3
+    ],
+    [
+     "Information system or platform (Information)",
+     2
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     24
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     25
+    ],
+    [
+     "Victims and survivors",
+     4
+    ],
+    [
+     "Returning migrants",
+     2
+    ],
+    [
+     "Women and girls",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 2700.0
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s213",
+     "name": "Conserve forests and biodiversity through restoration, protection and community management",
+     "mentions": 23,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s119",
+     "name": "Protect biodiversity, wildlife and conservation areas through enforcement and mainstreaming",
+     "mentions": 4,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s118",
+     "name": "Restore forests, reduce deforestation and implement REDD+ and plantation strategies",
+     "mentions": 3,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s89",
+     "name": "Marine conservation and fisheries protection",
+     "mentions": 1,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Marine and maritime areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s256",
+     "name": "Forest conservation and protected area expansion",
+     "mentions": 1,
+     "lever": "Protected areas, conservation zoning and enforcement against",
+     "instrument": "Protected area designation (Authority)",
+     "target": "Protected areas",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     26
+    ],
+    [
+     "LV-076 Protected areas, conservation zoning and enforcement against",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     32
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     32
+    ],
+    [
+     "Climate Change",
+     27
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     26
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     4
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ],
+    [
+     "Protected area designation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     26
+    ],
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Marine and maritime areas",
+     1
+    ],
+    [
+     "Protected areas",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 276234.72,
+    "2019": 625787.69,
+    "2024": 3395046.84
+   },
+   "share": 0.021
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 31,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s64",
+     "name": "Trade promotion and export market expansion",
+     "mentions": 15,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "Trade promotion programme (Organisation)",
+     "target": "Exporters",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s153",
+     "name": "Trade facilitation, standards and market formalisation",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Standards",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s38",
+     "name": "Expand port infrastructure, logistics and operational efficiency",
+     "mentions": 6,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s258",
+     "name": "Port and inland water transport development",
+     "mentions": 2,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Inland waterways",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s130",
+     "name": "Host and leverage the AfCFTA secretariat for trade integration",
+     "mentions": 1,
+     "lever": "Trade agreements, blocs and preferences",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     15
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     8
+    ],
+    [
+     "LV-105 Trade agreements, blocs and preferences",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     15
+    ]
+   ],
+   "instruments": [
+    [
+     "Trade promotion programme (Organisation)",
+     15
+    ],
+    [
+     "Facility or network built",
+     8
+    ],
+    [
+     "Standards",
+     7
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ],
+    [
+     "unclassed",
+     15
+    ]
+   ],
+   "targets": [
+    [
+     "Exporters",
+     15
+    ],
+    [
+     "Maritime and ports sector",
+     6
+    ],
+    [
+     "Inland waterways",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 13500.0
+   },
+   "share": 0.02
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s108",
+     "name": "Reform housing regulation, rental systems and mortgage institutions",
+     "mentions": 7,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s58",
+     "name": "Guide urban growth through city-region planning, renewal and secondary city development",
+     "mentions": 6,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Cities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s33",
+     "name": "Strengthen spatial planning, land use regulation and human settlements management",
+     "mentions": 5,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Law or regulation",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s111",
+     "name": "Expand public road transport services, standards and digital licensing systems",
+     "mentions": 5,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Public transport service provision (Organisation)",
+     "target": "Public transport",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s261",
+     "name": "Built environment regulation and land administration reform",
+     "mentions": 5,
+     "lever": "Land-use and building regulation affecting housing supply",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s73",
+     "name": "Transport infrastructure and urban mobility improvement",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built",
+     "target": "Urban areas",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-137 Land-use and building regulation affecting housing supply",
+     17
+    ],
+    [
+     "LV-138 Urban planning and serviced expansion",
+     6
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     17
+    ],
+    [
+     "Plan or strategy (Information)",
+     6
+    ],
+    [
+     "Public transport service provision (Organisation)",
+     5
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     18
+    ],
+    [
+     "Information",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Urban areas",
+     6
+    ],
+    [
+     "Cities",
+     6
+    ],
+    [
+     "Public transport",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s32",
+     "name": "Strengthen pollution control, hazardous waste management and circular economy regulation",
+     "mentions": 21,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s105",
+     "name": "Promote sustainable mineral extraction, regulation and value addition",
+     "mentions": 4,
+     "lever": "Pollution standards, permits, levies and toxic substance control",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s197",
+     "name": "Water quality management, loss reduction and household water safety",
+     "mentions": 2,
+     "lever": "Measures that cut people's exposure to polluted air and water",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Water sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s202",
+     "name": "Develop wastewater, sewerage and faecal sludge management systems",
+     "mentions": 1,
+     "lever": "Waste collection, recycling, treatment, disposal and circular economy",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Water sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-088 Waste collection, recycling, treatment, disposal and circular economy",
+     22
+    ],
+    [
+     "LV-085 Pollution standards, permits, levies and toxic substance control",
+     4
+    ],
+    [
+     "LV-086 Measures that cut people's exposure to polluted air and water",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     26
+    ],
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Resource and Energy Pressures",
+     21
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     21
+    ],
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Water sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 28,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s48",
+     "name": "Prevent crime, strengthen border control and improve emergency response",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Reintegration programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s246",
+     "name": "Organized crime, financial crime and law enforcement strengthening",
+     "mentions": 5,
+     "lever": "Enforcement against trafficking, drug markets and organised crime",
+     "instrument": "Law enforcement operations (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s232",
+     "name": "Community safety, policing and maritime security",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Community policing programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s233",
+     "name": "Corrections, rehabilitation and anti-narcotics management",
+     "mentions": 4,
+     "lever": "Prisons, parole, rehabilitation and reintegration",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Prisoners and offenders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s141",
+     "name": "Strengthen cybercrime, organised crime and whistleblower enforcement",
+     "mentions": 2,
+     "lever": "Enforcement against trafficking, drug markets and organised crime",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s142",
+     "name": "Prevent local conflicts through land administration, pastoral policy and community dispute resolution",
+     "mentions": 1,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-037 Enforcement against trafficking, drug markets and organised crime",
+     7
+    ],
+    [
+     "LV-036 Prisons, parole, rehabilitation and reintegration",
+     4
+    ],
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Reintegration programme (Organisation)",
+     12
+    ],
+    [
+     "Law or regulation (Authority)",
+     7
+    ],
+    [
+     "Law enforcement operations (Organisation)",
+     5
+    ],
+    [
+     "Community policing programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     21
+    ],
+    [
+     "Authority",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Prisoners and offenders",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2024": 35564.96
+   },
+   "share": 0.018
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 26,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s44",
+     "name": "Strengthen anti-corruption institutions, legislation and enforcement",
+     "mentions": 19,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation",
+     "target": "Civil servants",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s229",
+     "name": "Public accountability, anti-corruption and transparency enforcement",
+     "mentions": 4,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s264",
+     "name": "Anti-corruption, civic values and citizen participation strengthening",
+     "mentions": 3,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     26
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     22
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     19
+    ],
+    [
+     "Information system or platform (Information)",
+     4
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     19
+    ],
+    [
+     "Information",
+     4
+    ],
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Civil servants",
+     19
+    ]
+   ],
+   "budget_bn": {
+    "2015": 335151.44,
+    "2019": 798951.26,
+    "2024": 2161119.22
+   },
+   "share": 0.017
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s4",
+     "name": "Renewable energy generation and enabling reforms",
+     "mentions": 17,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s107",
+     "name": "Implement national climate policy, NDCs and adaptation planning systems",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s221",
+     "name": "Energy efficiency and demand-side management",
+     "mentions": 4,
+     "lever": "Efficiency standards, labels, audits and conservation incentives",
+     "instrument": "Market development programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-065 Clean technology support and deployment",
+     17
+    ],
+    [
+     "LV-066 Efficiency standards, labels, audits and conservation incentives",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Resource and Energy Pressures",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     17
+    ],
+    [
+     "Programme (Organisation)",
+     4
+    ],
+    [
+     "Market development programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     17
+    ],
+    [
+     "Organisation",
+     8
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 23,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s28",
+     "name": "Strengthen population management, civil registration and demographic data systems",
+     "mentions": 8,
+     "lever": "Civil registration, identity documents and one-stop registration",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s56",
+     "name": "Promote inclusive community sports participation and disability-friendly recreation",
+     "mentions": 7,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Building and running facilities (Organisation)",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s210",
+     "name": "Expand disability-accessible education, rehabilitation and built environment standards",
+     "mentions": 4,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Standards",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s241",
+     "name": "Migration, diaspora engagement and reintegration management",
+     "mentions": 4,
+     "lever": "Civil registration, identity documents and one-stop registration",
+     "instrument": "Register",
+     "target": "Migrants",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-009 Civil registration, identity documents and one-stop registration",
+     12
+    ],
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     8
+    ],
+    [
+     "Building and running facilities (Organisation)",
+     7
+    ],
+    [
+     "Standards",
+     4
+    ],
+    [
+     "Register",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     16
+    ],
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     11
+    ],
+    [
+     "General population",
+     8
+    ],
+    [
+     "Migrants",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.015
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s7",
+     "name": "COVID-19 health emergency response and household support",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "Households",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s61",
+     "name": "Provide disaster relief, humanitarian assistance and community resilience support",
+     "mentions": 6,
+     "lever": "Relief delivery and victim assistance",
+     "instrument": "In-kind relief distribution (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s243",
+     "name": "Health emergency preparedness and infectious disease response capacity",
+     "mentions": 6,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Preparedness programme (Organisation)",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s177",
+     "name": "Health emergency preparedness, surveillance and contingency supplies",
+     "mentions": 4,
+     "lever": "Emergency operations centres, surge staff, beds and stockpiles",
+     "instrument": "Emergency medical service (Organisation)",
+     "target": "Health facilities and providers",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-197 Emergency operations centres, surge staff, beds and stockpiles",
+     10
+    ],
+    [
+     "LV-199 Relief delivery and victim assistance",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     10
+    ],
+    [
+     "Climate Change",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "In-kind relief distribution (Organisation)",
+     6
+    ],
+    [
+     "Preparedness programme (Organisation)",
+     6
+    ],
+    [
+     "Emergency medical service (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     16
+    ]
+   ],
+   "targets": [
+    [
+     "Households",
+     6
+    ],
+    [
+     "Health sector",
+     6
+    ],
+    [
+     "Health facilities and providers",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s191",
+     "name": "Labour migration governance and international cooperation",
+     "mentions": 7,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s98",
+     "name": "Strengthen migration governance, labour mobility and migrant protection",
+     "mentions": 6,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Migrants",
+     "risks": [
+      "Shifts in Globalisation",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s29",
+     "name": "Reform remittance markets and expand financial inclusion for migrants and households",
+     "mentions": 4,
+     "lever": "Lower remittance costs and channels to productive use",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Migrants",
+     "risks": [
+      "Shifts in Globalisation",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s190",
+     "name": "Migration awareness, refugee policy and migrant worker protection",
+     "mentions": 4,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Information campaign (Information)",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     17
+    ],
+    [
+     "LV-161 Lower remittance costs and channels to productive use",
+     4
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     10
+    ],
+    [
+     "Climate Change",
+     6
+    ],
+    [
+     "Technological Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     13
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Information campaign (Information)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     17
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     11
+    ],
+    [
+     "Migrants",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.014
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s18",
+     "name": "Innovation, research commercialisation and industrial technology development",
+     "mentions": 6,
+     "lever": "University-industry collaboration, commercialisation, spin-offs",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s116",
+     "name": "Mainstream science, technology and innovation and strengthen research systems",
+     "mentions": 5,
+     "lever": "R&D funding, public and private",
+     "instrument": "Research funding (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s156",
+     "name": "Agricultural research, innovation and extension systems strengthening",
+     "mentions": 4,
+     "lever": "Agricultural research, breeding and farm technology development",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s219",
+     "name": "Industrial technology upgrading and machine tooling development",
+     "mentions": 3,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s167",
+     "name": "Creative arts regulation, institutions and intellectual property development",
+     "mentions": 2,
+     "lever": "Intellectual property systems and enforcement",
+     "instrument": "Law or regulation",
+     "target": "Creative and cultural sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-117 University-industry collaboration, commercialisation, spin-offs",
+     6
+    ],
+    [
+     "LV-114 R&D funding, public and private",
+     5
+    ],
+    [
+     "LV-119 Agricultural research, breeding and farm technology development",
+     4
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     3
+    ],
+    [
+     "LV-116 Intellectual property systems and enforcement",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     6
+    ],
+    [
+     "Climate Change",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     6
+    ],
+    [
+     "Research funding (Information)",
+     5
+    ],
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Law or regulation",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Information",
+     5
+    ],
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     9
+    ],
+    [
+     "Agriculture sector",
+     4
+    ],
+    [
+     "Creative and cultural sector",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 132191.5
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s55",
+     "name": "Promote gender equality, women's leadership and protection from discrimination and violence",
+     "mentions": 6,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s31",
+     "name": "Promote gender equality and disability inclusion in public institutions and the built environment",
+     "mentions": 5,
+     "lever": "Quotas, reserved seats and leadership programmes",
+     "instrument": "Quota (Authority)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s211",
+     "name": "Strengthen disability rights law, access to justice and political participation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s206",
+     "name": "Expand protection, services and economic opportunities for vulnerable women",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Support programme (Organisation)",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-011 Quotas, reserved seats and leadership programmes",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Quota (Authority)",
+     5
+    ],
+    [
+     "Law or regulation",
+     5
+    ],
+    [
+     "Support programme (Organisation)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     5
+    ],
+    [
+     "unclassed",
+     5
+    ],
+    [
+     "Organisation",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     10
+    ],
+    [
+     "Government agencies",
+     5
+    ],
+    [
+     "Persons with disabilities",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s69",
+     "name": "Industrial transformation and local production development",
+     "mentions": 17,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s215",
+     "name": "Promote mineral value addition, diversification and strategic mineral investment",
+     "mentions": 2,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Mining and extractives sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s84",
+     "name": "Private sector tax incentives and industrial stimulus",
+     "mentions": 1,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Tax incentive",
+     "target": "Firms and enterprises",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     18
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ],
+    [
+     "Tax incentive",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Manufacturing sector",
+     17
+    ],
+    [
+     "Mining and extractives sector",
+     2
+    ],
+    [
+     "Firms and enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 183831.36,
+    "2019": 306641.87,
+    "2024": 2097946.1
+   },
+   "share": 0.013
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s99",
+     "name": "Promote local economic development, inclusive taxation and jobs in rural and deprived areas",
+     "mentions": 4,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s109",
+     "name": "Promote inclusive development and basic services in Zongo and inner-city communities",
+     "mentions": 4,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Concessional loan (Money)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s224",
+     "name": "Rural development, service centres and local enterprise support",
+     "mentions": 4,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Facility or network built",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s133",
+     "name": "Strengthen spatial planning, local economic development and municipal revenue systems",
+     "mentions": 3,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Capacity building programme (Organisation)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s121",
+     "name": "Promote integrated rural development, enterprise growth and service centres",
+     "mentions": 2,
+     "lever": "Rural non-farm enterprise and job creation",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Rural areas",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s194",
+     "name": "Local economic development and regional development authority strengthening",
+     "mentions": 2,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     10
+    ],
+    [
+     "LV-140 Rural non-farm enterprise and job creation",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     6
+    ],
+    [
+     "Concessional loan (Money)",
+     4
+    ],
+    [
+     "Facility or network built",
+     4
+    ],
+    [
+     "Capacity building programme (Organisation)",
+     3
+    ],
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     9
+    ],
+    [
+     "Money",
+     4
+    ],
+    [
+     "unclassed",
+     4
+    ],
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     10
+    ],
+    [
+     "Local and subnational governments",
+     5
+    ],
+    [
+     "Local communities",
+     4
+    ]
+   ],
+   "budget_bn": {
+    "2019": 1554273.39,
+    "2024": 513721.07
+   },
+   "share": 0.012
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s23",
+     "name": "Improve youth employability, entrepreneurship and labour market transition",
+     "mentions": 14,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "Training programme (Organisation)",
+     "target": "Youth",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s212",
+     "name": "Promote MSME job creation, informal sector formalisation and inclusive employment",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Training programme (Organisation)",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     14
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     14
+    ],
+    [
+     "Climate Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     18
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     18
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     14
+    ],
+    [
+     "MSMEs",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-44",
+   "family": "Monitoring and corrective feedback",
+   "group": "Organisational learning and feedback",
+   "objective": "Governance",
+   "mentions": 16,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s16",
+     "name": "National monitoring, evaluation and statistics system strengthening",
+     "mentions": 10,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s147",
+     "name": "Strengthen monitoring, evaluation and participatory reporting systems",
+     "mentions": 6,
+     "lever": "Monitoring and evaluation systems and their use",
+     "instrument": "Information system or platform",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-182 Monitoring and evaluation systems and their use",
+     16
+    ]
+   ],
+   "risks": [
+    [
+     "Pandemics",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     10
+    ],
+    [
+     "Information system or platform",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ],
+    [
+     "unclassed",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     6
+    ]
+   ],
+   "budget_bn": {
+    "2019": 3161.35
+   },
+   "share": 0.01
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s237",
+     "name": "Religious tolerance, values promotion and social cohesion",
+     "mentions": 8,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s207",
+     "name": "Promote youth civic participation, service and institutional coordination",
+     "mentions": 3,
+     "lever": "Structured contact and cooperation across groups",
+     "instrument": "Curriculum standards (Authority)",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s127",
+     "name": "Promote civic values, patriotism and national identity",
+     "mentions": 2,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Information campaign (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s230",
+     "name": "Media development and national cohesion communication",
+     "mentions": 1,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Media and broadcasting sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     11
+    ],
+    [
+     "LV-229 Structured contact and cooperation across groups",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     10
+    ],
+    [
+     "Curriculum standards (Authority)",
+     3
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ],
+    [
+     "Authority",
+     3
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     3
+    ],
+    [
+     "General population",
+     2
+    ],
+    [
+     "Media and broadcasting sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 29356.5,
+    "2019": 46693.15,
+    "2024": 167547.19
+   },
+   "share": 0.009
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s45",
+     "name": "Strengthen judicial capacity and digital case management",
+     "mentions": 12,
+     "lever": "Commercial courts, contract enforcement, dispute settlement",
+     "instrument": "Information system or platform",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s154",
+     "name": "State-owned enterprise corporate governance reform",
+     "mentions": 1,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "State-owned enterprises",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-166 Commercial courts, contract enforcement, dispute settlement",
+     12
+    ],
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     12
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Courts and justice sector",
+     12
+    ],
+    [
+     "State-owned enterprises",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 50000.0
+   },
+   "share": 0.008
+  },
+  {
+   "family_id": "F-43",
+   "family": "Statistics and data sharing",
+   "group": "Data sharing",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s188",
+     "name": "Food systems governance, financing and accountability",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "Capacity building programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s192",
+     "name": "Youth policy evidence, advocacy and dialogue systems",
+     "mentions": 4,
+     "lever": "Statistical systems, surveys, censuses and analysis for decisions",
+     "instrument": "Information system or platform (Information)",
+     "target": "Youth",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s8",
+     "name": "Government records and archives digitisation",
+     "mentions": 2,
+     "lever": "Build, digitise and maintain the registries",
+     "instrument": "Information system or platform (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-179 Statistical systems, surveys, censuses and analysis for decisions",
+     4
+    ],
+    [
+     "LV-181 Build, digitise and maintain the registries",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     6
+    ],
+    [
+     "Capacity building programme (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ],
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     4
+    ],
+    [
+     "Government agencies",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s54",
+     "name": "Promote wellbeing, care and social protection for older persons",
+     "mentions": 10,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s204",
+     "name": "Strengthen geriatric health care and insurance access",
+     "mentions": 1,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "Health insurance",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     10
+    ]
+   ],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     10
+    ],
+    [
+     "Health insurance",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     10
+    ],
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s13",
+     "name": "National digital identity and addressing systems",
+     "mentions": 6,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s117",
+     "name": "Promote digital economy growth, e-government and ICT capabilities",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     6
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     6
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2024": 743783.81
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-38",
+   "family": "Land rights and land markets",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s15",
+     "name": "Land administration and spatial data modernisation",
+     "mentions": 10,
+     "lever": "Land registries, rental markets and transaction rules",
+     "instrument": "Information system or platform (Information)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-168 Land registries, rental markets and transaction rules",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-18",
+   "family": "Public wealth: resource rents and the balance sheet",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s63",
+     "name": "Fiscal sustainability and macroeconomic management",
+     "mentions": 10,
+     "lever": "Debt management and fiscal sustainability",
+     "instrument": "Fiscal rule or target (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-093 Debt management and fiscal sustainability",
+     10
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Fiscal rule or target (Authority)",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     10
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2015": 13059419.67,
+    "2019": 25264469.56,
+    "2024": 92005920.07
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s90",
+     "name": "Strengthen cyber security governance and child online protection systems",
+     "mentions": 3,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Children",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s217",
+     "name": "Strengthen cybersecurity, data protection and secure digital public infrastructure",
+     "mentions": 3,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Information system or platform (Information)",
+     "target": "Service users",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s267",
+     "name": "Cybersecurity and counter-terrorism coordination",
+     "mentions": 2,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Preparedness programme (Organisation)",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s138",
+     "name": "Establish and enforce the national cybersecurity framework",
+     "mentions": 1,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s244",
+     "name": "Cybersecurity and digital threat management",
+     "mentions": 1,
+     "lever": "Cybersecurity standards, agencies and incident response",
+     "instrument": "Law or regulation (Authority)",
+     "target": "Digital and ICT sector",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-186 Cybersecurity standards, agencies and incident response",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     8
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     4
+    ],
+    [
+     "Information system or platform (Information)",
+     3
+    ],
+    [
+     "Preparedness programme (Organisation)",
+     2
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ],
+    [
+     "Information",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Children",
+     3
+    ],
+    [
+     "Service users",
+     3
+    ],
+    [
+     "Digital and ICT sector",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2024": 30504.8
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-42",
+   "family": "Development planning",
+   "group": "Long-term planning",
+   "objective": "Governance",
+   "mentions": 10,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s140",
+     "name": "Plan resilient recovery across productive sectors",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Priority and productive sectors",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s249",
+     "name": "Plan implementation, public investment management and project tracking",
+     "mentions": 4,
+     "lever": "National, sector and investment plans that coordinate investment",
+     "instrument": "Procurement reform (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s125",
+     "name": "Standardize public policy formulation and strengthen policy coordination tools",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s225",
+     "name": "Infrastructure maintenance and asset management",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Maintenance programme (Organisation)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-178 National, sector and investment plans that coordinate investment",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Procurement reform (Authority)",
+     4
+    ],
+    [
+     "Maintenance programme (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     4
+    ],
+    [
+     "Government agencies",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 972782.0,
+    "2019": 9980.56,
+    "2024": 3593466.81
+   },
+   "share": 0.007
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s21",
+     "name": "Tourism destination development and visitor safety",
+     "mentions": 8,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s165",
+     "name": "Tourism security and preventive protection measures",
+     "mentions": 1,
+     "lever": "Diversification of source markets and tourism crisis measures",
+     "instrument": "Inspection and enforcement (Authority)",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     8
+    ],
+    [
+     "LV-109 Diversification of source markets and tourism crisis measures",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     8
+    ],
+    [
+     "Inspection and enforcement (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     8
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Tourists and visitors",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 9,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s150",
+     "name": "Deepen financial sector stability, capital markets and treasury risk management",
+     "mentions": 5,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Financial sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s82",
+     "name": "Financial sector deepening and capital market development",
+     "mentions": 4,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     9
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     5
+    ],
+    [
+     "Law or regulation (Authority)",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     5
+    ],
+    [
+     "Authority",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-16",
+   "family": "Water resources",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s57",
+     "name": "Protect river basins, wetlands and water bodies through integrated water resources management",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Public works programme (Organisation)",
+     "target": "River basins and deltas",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     7
+    ],
+    [
+     "Climate Change",
+     7
+    ],
+    [
+     "Resource and Energy Pressures",
+     7
+    ]
+   ],
+   "instruments": [
+    [
+     "Public works programme (Organisation)",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     7
+    ]
+   ],
+   "targets": [
+    [
+     "River basins and deltas",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-59",
+   "family": "Client power and community voice",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s235",
+     "name": "Civil society and media watchdog strengthening",
+     "mentions": 4,
+     "lever": "Support for civil society and volunteer networks",
+     "instrument": "Subsidy (Money)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s134",
+     "name": "Strengthen civil society, media and social cohesion partnerships",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "Public-private partnership (Organisation)",
+     "target": "Civil society organisations",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-223 Support for civil society and volunteer networks",
+     4
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Subsidy (Money)",
+     4
+    ],
+    [
+     "Public-private partnership (Organisation)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Money",
+     4
+    ],
+    [
+     "Organisation",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Civil society organisations",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s60",
+     "name": "Migration governance, data and diaspora engagement",
+     "mentions": 4,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Trade agreement (Authority)",
+     "target": "Diaspora and citizens abroad",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s257",
+     "name": "Climate action coordination and environmental protection services",
+     "mentions": 2,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     4
+    ],
+    [
+     "Climate Change",
+     2
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Trade agreement (Authority)",
+     4
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     4
+    ],
+    [
+     "Organisation",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "Diaspora and citizens abroad",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 6,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s228",
+     "name": "Citizen participation, local accountability and civic oversight",
+     "mentions": 6,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Consultation process (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     6
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Consultation process (Information)",
+     6
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     6
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s30",
+     "name": "Strengthen labour administration, industrial relations and worker protection",
+     "mentions": 4,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Training programme (Organisation)",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s205",
+     "name": "Reduce unpaid care burdens and expand care support services",
+     "mentions": 1,
+     "lever": "Childcare, elder care and care leave that free women's time",
+     "instrument": "Plan or strategy (Information)",
+     "target": "Unpaid carers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-005 Collective bargaining rights, labour standards and their enforcement",
+     4
+    ],
+    [
+     "LV-002 Childcare, elder care and care leave that free women's time",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Training programme (Organisation)",
+     4
+    ],
+    [
+     "Plan or strategy (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     4
+    ],
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     4
+    ],
+    [
+     "Unpaid carers",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 2700.48,
+    "2019": 5315.36,
+    "2024": 21021.67
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s164",
+     "name": "Fisheries logistics, premix fuel and regulatory enforcement",
+     "mentions": 3,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built (Organisation)",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "ghana_ndp_2022-2025#s155",
+     "name": "Agricultural marketing, chambers and district export commodity development",
+     "mentions": 2,
+     "lever": "",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Provinces and districts",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built (Organisation)",
+     3
+    ],
+    [
+     "Agency or coordinating body (Organisation)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Fisheries and aquaculture sector",
+     3
+    ],
+    [
+     "Provinces and districts",
+     2
+    ]
+   ],
+   "budget_bn": {
+    "2024": 102036.8
+   },
+   "share": 0.003
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s77",
+     "name": "Banking sector liquidity and monetary stability measures",
+     "mentions": 3,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Tax or levy (Authority)",
+     "target": "Central bank and financial regulators",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Tax or levy (Authority)",
+     3
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     3
+    ]
+   ],
+   "targets": [
+    [
+     "Central bank and financial regulators",
+     3
+    ]
+   ],
+   "budget_bn": {
+    "2015": 236686.5,
+    "2019": 204770.63,
+    "2024": 2117464.91
+   },
+   "share": 0.002
+  },
+  {
+   "family_id": "F-54",
+   "family": "Crisis and risk communication",
+   "group": "Crisis communication and public engagement",
+   "objective": "Governance",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s62",
+     "name": "Bushfire prevention and non-toxic environmental health protection",
+     "mentions": 2,
+     "lever": "Public risk communication, warning dissemination and community",
+     "instrument": "Information campaign (Information)",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-209 Public risk communication, warning dissemination and community",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Information campaign (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.001
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 2,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s260",
+     "name": "Utility financial sustainability and petroleum development",
+     "mentions": 2,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "Plan or strategy (Information)",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     2
+    ]
+   ],
+   "instruments": [
+    [
+     "Plan or strategy (Information)",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     2
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {
+    "2015": 367789.14,
+    "2019": 1240112.84,
+    "2024": 9450976.86
+   },
+   "share": 0.001
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "ghana_ndp_2022-2025#s124",
+     "name": "Implement right to information systems and public access compliance mechanisms",
+     "mentions": 1,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {
+    "2015": 2899.65,
+    "2019": 5032.21,
+    "2024": 46432.74
+   },
+   "share": 0.001
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 30,
+   "mentions": 249,
+   "families": [
+    [
+     "Climate risk to assets and people",
+     6
+    ],
+    [
+     "Smallholder productivity",
+     3
+    ],
+    [
+     "Living natural capital",
+     3
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 9,
+   "mentions": 61,
+   "families": [
+    [
+     "Economic security",
+     2
+    ],
+    [
+     "Surge, continuity and relief",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     2
+    ],
+    [
+     "Health security",
+     2
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 10,
+   "mentions": 69,
+   "families": [
+    [
+     "Living natural capital",
+     5
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 23,
+   "mentions": 144,
+   "families": [
+    [
+     "Living natural capital",
+     5
+    ],
+    [
+     "Smallholder productivity",
+     3
+    ],
+    [
+     "Environmental quality",
+     3
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     2
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 5,
+   "mentions": 53,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     1
+    ],
+    [
+     "Environmental quality",
+     1
+    ],
+    [
+     "Water resources",
+     1
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 5,
+   "mentions": 30,
+   "families": [
+    [
+     "Labour mobility and remittances",
+     2
+    ],
+    [
+     "Cost of reaching foreign markets",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ],
+    [
+     "Self-discovery and export upgrading",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 8,
+   "mentions": 59,
+   "families": [
+    [
+     "Regulatory adaptation to technology",
+     3
+    ],
+    [
+     "Smallholder productivity",
+     1
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Skills for work",
+     1
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 9,
+   "mentions": 67,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Jobs and job matching",
+     1
+    ],
+    [
+     "Health security",
+     1
+    ],
+    [
+     "Exclusion from services and entitlements",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 6,
+   "mentions": 49,
+   "families": [
+    [
+     "Horizontal accountability",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Revenue and spending systems",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Regional trade hub position",
+    "evidence": [
+     "Attract investment, expand exports and position Ghana as a regional trade hub [ghana_ndp_2022-2025#s135]",
+     "Foreign service modernisation and economic diplomacy [ghana_ndp_2022-2025#s240]"
+    ]
+   },
+   {
+    "advantage": "Volta Lake inland transport platform",
+    "evidence": [
+     "Develop inland water transport, safety and multimodal logistics on the Volta Lake [ghana_ndp_2022-2025#s39]"
+    ]
+   },
+   {
+    "advantage": "Petroleum resources and downstream potential",
+    "evidence": [
+     "Petroleum exploration, governance and downstream infrastructure development [ghana_ndp_2022-2025#s222]",
+     "Promote local content, downstream value addition and universal petroleum product access [ghana_ndp_2022-2025#s114]"
+    ]
+   },
+   {
+    "advantage": "Coastal and marine assets",
+    "evidence": [
+     "Strengthen coastal and marine governance, planning and blue economy development [ghana_ndp_2022-2025#s42]",
+     "Fisheries and aquaculture development [ghana_ndp_2022-2025#s68]"
+    ]
+   },
+   {
+    "advantage": "Agricultural base and agribusiness potential",
+    "evidence": [
+     "Agricultural production support and food crop modernisation [ghana_ndp_2022-2025#s1]",
+     "Commercial agriculture value chain and market systems development [ghana_ndp_2022-2025#s79]",
+     "Agricultural production, investment and agribusiness development [ghana_ndp_2022-2025#s251]"
+    ]
+   },
+   {
+    "advantage": "Diaspora networks",
+    "evidence": [
+     "Strengthen diaspora engagement and welfare support [ghana_ndp_2022-2025#s46]"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use climate adaptation and coastal planning to build a blue economy and more resilient cities, transport and food systems.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s42",
+     "ghana_ndp_2022-2025#s216",
+     "ghana_ndp_2022-2025#s265",
+     "ghana_ndp_2022-2025#s96"
+    ]
+   },
+   {
+    "megatrend": "Biodiversity Loss",
+    "opportunity": "Use coastal and marine governance and aquaculture investment to grow blue-economy activity while managing ecological pressure.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s42",
+     "ghana_ndp_2022-2025#s163"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Expand broadband, digital public platforms, digital learning and ICT enterprise ecosystems to raise inclusion and productivity.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s41",
+     "ghana_ndp_2022-2025#s14",
+     "ghana_ndp_2022-2025#s25",
+     "ghana_ndp_2022-2025#s218"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use domestic production, local content and trade-hub positioning to capture more value from regional and external markets.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s50",
+     "ghana_ndp_2022-2025#s200",
+     "ghana_ndp_2022-2025#s135"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Turn population change into labour supply and market demand through livestock, youth agribusiness, education and reproductive health services.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s51",
+     "ghana_ndp_2022-2025#s161",
+     "ghana_ndp_2022-2025#s27",
+     "ghana_ndp_2022-2025#s10"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Health and shock protection",
+    "objective": "Wellbeing",
+    "sentence": "Facing pandemics, climate shocks and pressure on vulnerable households, Ghana works through health coverage and shock-responsive protection to wellbeing, using health services, cash transfers, insurance, nutrition counselling and enforcement for the general population, vulnerable households, women and children, persons with disabilities, older persons and firms.",
+    "risks": [
+     "Pandemics",
+     "Climate Change",
+     "Demographic Shifts"
+    ],
+    "pressures": "vulnerable households needing social assistance and patient protection",
+    "advantage": "",
+    "families": [
+     "F-10",
+     "F-06"
+    ],
+    "levers": [
+     "LV-042",
+     "LV-047",
+     "LV-048",
+     "LV-046",
+     "LV-044",
+     "LV-020",
+     "LV-025",
+     "LV-023",
+     "LV-022"
+    ],
+    "instruments": [
+     "public health service delivery (Organisation)",
+     "health service delivery (Organisation)",
+     "nutrition counselling programme (Organisation)",
+     "inspection and enforcement (Authority)",
+     "cash transfer (Money)",
+     "loan or guarantee (Money)",
+     "health insurance",
+     "law or regulation"
+    ],
+    "targets": [
+     "general population",
+     "vulnerable households",
+     "women and children",
+     "vulnerable and marginalised groups",
+     "persons with disabilities",
+     "older persons",
+     "patients",
+     "firms and enterprises",
+     "health workers"
+    ],
+    "gap": "",
+    "card": "Ghana bets on broader health coverage and shock-responsive protection to keep people and firms secure through crises.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s53",
+     "ghana_ndp_2022-2025#s26",
+     "ghana_ndp_2022-2025#s11",
+     "ghana_ndp_2022-2025#s24",
+     "ghana_ndp_2022-2025#s2"
+    ],
+    "mentions": 174,
+    "share": 0.114
+   },
+   {
+    "title": "State capacity and fiscal discipline",
+    "objective": "Governance",
+    "sentence": "Facing democratic backsliding, environmental harm and weak public-sector performance, Ghana works through decentralisation, civil service reform, regulation and budgeting systems to governance, using public sector reform, laws, enforcement, procurement reform and planning systems for civil servants, local governments and government agencies.",
+    "risks": [
+     "Democratic Backsliding",
+     "Environmental Degradation and Pollution",
+     "Biodiversity Loss",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "weak public-sector performance, fiscal coordination needs and local government responsiveness",
+    "advantage": "",
+    "families": [
+     "F-50",
+     "F-52"
+    ],
+    "levers": [
+     "LV-193",
+     "LV-195",
+     "LV-194",
+     "LV-205",
+     "LV-206",
+     "LV-203",
+     "LV-207",
+     "LV-201",
+     "LV-202"
+    ],
+    "instruments": [
+     "public sector reform programme (Organisation)",
+     "organisational reform (Organisation)",
+     "agency or coordinating body (Organisation)",
+     "law or regulation (Authority)",
+     "inspection and enforcement (Authority)",
+     "procurement reform (Organisation)",
+     "procurement reform (Authority)",
+     "plan or strategy (Information)"
+    ],
+    "targets": [
+     "civil servants",
+     "local and subnational governments",
+     "government agencies",
+     "public sector",
+     "mining and extractives sector",
+     "oil, gas and coal sector"
+    ],
+    "gap": "Resource and Energy Pressures are named, but the response shown here is concentrated in procurement and financial recovery rather than broader demand or supply measures.",
+    "card": "Ghana bets on a more capable, decentralised and fiscally disciplined state to make delivery and oversight work.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s3",
+     "ghana_ndp_2022-2025#s43",
+     "ghana_ndp_2022-2025#s17",
+     "ghana_ndp_2022-2025#s149",
+     "ghana_ndp_2022-2025#s112"
+    ],
+    "mentions": 143,
+    "share": 0.093
+   },
+   {
+    "title": "Roads, broadband and rail",
+    "objective": "Growth",
+    "sentence": "Facing technological change and pollution pressures, and building on the Volta Lake inland transport platform, Ghana works through transport and digital connectivity to growth, using road building, railway rehabilitation, broadband expansion, digital public platforms and inland water transport for the general population, road and rail sectors.",
+    "risks": [
+     "Technological Change",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Volta Lake inland transport platform",
+    "families": [
+     "F-25"
+    ],
+    "levers": [
+     "LV-124",
+     "LV-127"
+    ],
+    "instruments": [
+     "facility or network built",
+     "facility or network built (Organisation)",
+     "information system or platform (Information)"
+    ],
+    "targets": [
+     "general population",
+     "road sector",
+     "rail sector"
+    ],
+    "gap": "",
+    "card": "Ghana bets on roads, rail, broadband and lake transport to connect people, services and markets.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s35",
+     "ghana_ndp_2022-2025#s41",
+     "ghana_ndp_2022-2025#s37",
+     "ghana_ndp_2022-2025#s14",
+     "ghana_ndp_2022-2025#s39"
+    ],
+    "mentions": 59,
+    "share": 0.039
+   },
+   {
+    "title": "Food systems and farm resilience",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, environmental degradation and food insecurity, and building on an agricultural base and agribusiness potential, Ghana works through farm support, storage, food distribution and nutrition programmes to wellbeing, using subsidies, programmes, standards, school feeding, regulation and logistics systems for farmers, mothers and young children, producers and consumers.",
+    "risks": [
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Technological Change",
+     "Biodiversity Loss",
+     "Demographic Shifts"
+    ],
+    "pressures": "food insecurity and post-harvest losses",
+    "advantage": "Agricultural base and agribusiness potential",
+    "families": [
+     "F-07",
+     "F-32"
+    ],
+    "levers": [
+     "LV-029",
+     "LV-030",
+     "LV-031",
+     "LV-028",
+     "LV-153",
+     "LV-151"
+    ],
+    "instruments": [
+     "subsidy (Money)",
+     "programme (Organisation)",
+     "school feeding programme (Organisation)",
+     "standards (Authority)",
+     "law or regulation (Authority)",
+     "procurement reform (Organisation)",
+     "public works programme (Organisation)",
+     "plan or strategy (Information)"
+    ],
+    "targets": [
+     "farmers",
+     "agriculture sector",
+     "livestock and dairy sector",
+     "fisheries and aquaculture sector",
+     "mothers and young children",
+     "food and agro-processing sector",
+     "producers and suppliers",
+     "consumers"
+    ],
+    "gap": "",
+    "card": "Ghana bets on more resilient farming, storage and nutrition systems to protect food security and rural livelihoods.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s1",
+     "ghana_ndp_2022-2025#s187",
+     "ghana_ndp_2022-2025#s96",
+     "ghana_ndp_2022-2025#s159",
+     "ghana_ndp_2022-2025#s157"
+    ],
+    "mentions": 103,
+    "share": 0.067
+   },
+   {
+    "title": "Learning, skills and inclusion",
+    "objective": "Wellbeing",
+    "sentence": "Facing technological change and pressure on learning access and retention, Ghana works through schooling, TVET, digital learning and teacher development to wellbeing, using training, fee waivers, digital platforms, apprenticeships and library services for students, youth, teachers, women and girls and persons with disabilities.",
+    "risks": [
+     "Technological Change"
+    ],
+    "pressures": "dropout, unequal access and weak foundational skills",
+    "advantage": "",
+    "families": [
+     "F-11",
+     "F-12"
+    ],
+    "levers": [
+     "LV-052",
+     "LV-054",
+     "LV-055",
+     "LV-059",
+     "LV-063",
+     "LV-060"
+    ],
+    "instruments": [
+     "training programme (Organisation)",
+     "fee waiver (Money)",
+     "information system or platform",
+     "apprenticeship programme (Organisation)",
+     "library services (Organisation)",
+     "information campaign (Information)",
+     "plan or strategy (Information)",
+     "standards"
+    ],
+    "targets": [
+     "students",
+     "youth",
+     "teachers and educators",
+     "workers",
+     "women and girls",
+     "persons with disabilities",
+     "general population"
+    ],
+    "gap": "Skills for work carries a much smaller 2024 budget than schooling, despite the plan's emphasis on workforce development and technological change.",
+    "card": "Ghana bets on better schooling, TVET and digital learning to prepare people for work and inclusion.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s10",
+     "ghana_ndp_2022-2025#s94",
+     "ghana_ndp_2022-2025#s25",
+     "ghana_ndp_2022-2025#s170",
+     "ghana_ndp_2022-2025#s173"
+    ],
+    "mentions": 93,
+    "share": 0.061
+   },
+   {
+    "title": "Climate resilience and blue economy",
+    "objective": "Wellbeing",
+    "sentence": "Facing climate change, biodiversity loss and pollution, and building on coastal and marine assets, Ghana works through adaptation planning, flood control, resilient land use and coastal governance to wellbeing, using protective infrastructure, planning, training, agencies and early-warning systems for coastal areas, urban areas and hazard-prone communities.",
+    "risks": [
+     "Climate Change",
+     "Biodiversity Loss",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "flood risk and exposure of settlements and infrastructure",
+    "advantage": "Coastal and marine assets",
+    "families": [
+     "F-14",
+     "F-39"
+    ],
+    "levers": [
+     "LV-069",
+     "LV-070",
+     "LV-072",
+     "LV-170",
+     "LV-171"
+    ],
+    "instruments": [
+     "facility or network built",
+     "plan or strategy (Information)",
+     "training programme (Organisation)",
+     "agency or coordinating body (Organisation)",
+     "information system or platform (Information)",
+     "fund"
+    ],
+    "targets": [
+     "coastal areas",
+     "urban areas",
+     "hazard-prone areas",
+     "general population",
+     "transport sector",
+     "rail sector",
+     "health sector"
+    ],
+    "gap": "The sensing family relies heavily on information and planning instruments; some risks may need clearer financing or regulatory commitments in the same chain.",
+    "card": "Ghana bets on adaptation, flood control and early warning to protect coasts, cities and exposed communities.",
+    "evidence": [
+     "ghana_ndp_2022-2025#s216",
+     "ghana_ndp_2022-2025#s42",
+     "ghana_ndp_2022-2025#s265",
+     "ghana_ndp_2022-2025#s6",
+     "ghana_ndp_2022-2025#s242"
+    ],
+    "mentions": 92,
+    "share": 0.06
+   }
+  ],
+  "summary": "The plan bets on protecting people through health, social protection, food systems, education and climate resilience while improving the state's ability to budget, regulate and deliver. On growth, it leans on connectivity, agriculture and selected trade, petroleum and blue-economy opportunities rather than a single industrial push.",
+  "to_check": [
+   "What domestic pressures on learning outcomes, dropout or youth unemployment does the plan text itself quantify?",
+   "Does the plan document state any national strengths or opportunities beyond the strategy titles, such as location, natural resources or institutions?",
+   "What explains the budget years shown for some families as 2015 and 2019 within a 2022-2025 framework?",
+   "Are there plan commitments outside these families that respond to Growing Populism or Increased Polarisation, or are these megatrends entirely absent?",
+   "What specific programmes or laws sit behind the social protection and disability inclusion commitment?"
+  ]
+ }
+}

@@ -1,0 +1,5097 @@
+{
+ "plan": "south_korea_ndp_2025-2030",
+ "country": "South Korea",
+ "slug": "south_korea",
+ "title": "State Administration Plan 2025-2030",
+ "region": "East Asia",
+ "period": "2025-2030",
+ "doc_type": "ndp",
+ "strategies": 204,
+ "mentions": 2962,
+ "on_a_lever": 132,
+ "objectives": {
+  "Governance": 57,
+  "Growth": 77,
+  "Wellbeing": 70
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "off-tree",
+   "family": "Not on a lever family",
+   "group": "",
+   "objective": "Wellbeing",
+   "mentions": 519,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s49",
+     "name": "Veterans Affairs, Welfare and National Merit Support",
+     "mentions": 44,
+     "lever": "",
+     "instrument": "Cash transfer",
+     "target": "Veterans and former combatants",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s17",
+     "name": "Animal Welfare and Pet Care Services",
+     "mentions": 37,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s379",
+     "name": "Capital Market Integrity and Digital Asset Innovation",
+     "mentions": 32,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s58",
+     "name": "Multilateral Diplomacy and International Development Cooperation",
+     "mentions": 25,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s402",
+     "name": "Consumer Protection and Collective Redress Reform",
+     "mentions": 24,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s445",
+     "name": "Cultural Participation, Regional Culture, and Heritage Preservation",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s461",
+     "name": "Inter-Korean Exchange, Humanitarian Cooperation and Civil Society Engagement",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "",
+     "target": "Civil society organisations",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s455",
+     "name": "Advanced Defense Capability and Cybersecurity Modernization",
+     "mentions": 19,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s27",
+     "name": "Regional and Strategic Diplomacy",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Development partners and diplomatic missions",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s51",
+     "name": "Defense Personnel Welfare and Service Conditions",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s416",
+     "name": "Maritime Safety, Surveillance, and Marine Environmental Protection",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Biodiversity Loss"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s24",
+     "name": "Korean Peninsula Denuclearization and Peace Dialogue",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Increased Polarisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s403",
+     "name": "Financial Consumer Protection and Financial Crime Prevention",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s468",
+     "name": "Economic Security, Trade and Technology Diplomacy",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Shifts in Globalisation",
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s456",
+     "name": "Defense Force Structure and Personnel Reform",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "",
+     "target": "Armed forces and security sector",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Technological Change",
+     72
+    ],
+    [
+     "Shifts in Globalisation",
+     67
+    ],
+    [
+     "Biodiversity Loss",
+     55
+    ],
+    [
+     "Climate Change",
+     46
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     36
+    ],
+    [
+     "Increased Polarisation",
+     33
+    ],
+    [
+     "Demographic Shifts",
+     32
+    ],
+    [
+     "Pandemics",
+     21
+    ],
+    [
+     "Democratic Backsliding",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     91
+    ],
+    [
+     "Fund",
+     49
+    ],
+    [
+     "Cash transfer",
+     44
+    ],
+    [
+     "Facility or network built",
+     19
+    ],
+    [
+     "Information system or platform",
+     18
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     221
+    ]
+   ],
+   "targets": [
+    [
+     "Armed forces and security sector",
+     92
+    ],
+    [
+     "Development partners and diplomatic missions",
+     46
+    ],
+    [
+     "Consumers",
+     45
+    ],
+    [
+     "Veterans and former combatants",
+     44
+    ],
+    [
+     "Civil society organisations",
+     21
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.175
+  },
+  {
+   "family_id": "F-23",
+   "family": "Innovation system and appropriability",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 166,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s371",
+     "name": "Industrial Innovation, SME Growth and Regulatory Reform",
+     "mentions": 34,
+     "lever": "",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s45",
+     "name": "Basic Research, Research Infrastructure and Science Talent",
+     "mentions": 29,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund",
+     "target": "Research and innovation sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s361",
+     "name": "Strategic Technology, Space and Aerospace Innovation",
+     "mentions": 27,
+     "lever": "Mission-oriented programmes in frontier fields",
+     "instrument": "Fund",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s9",
+     "name": "Science and Technology System Reform",
+     "mentions": 25,
+     "lever": "R&D funding, public and private",
+     "instrument": "",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s37",
+     "name": "Innovative SME Growth and Digital Transformation",
+     "mentions": 15,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Loan or guarantee",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s405",
+     "name": "Smart Agriculture and Agricultural Distribution Reform",
+     "mentions": 13,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "",
+     "target": "Agriculture sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s355",
+     "name": "AI Foundation Model and Core Technology Development",
+     "mentions": 12,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund",
+     "target": "Research and innovation sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s357",
+     "name": "AI Industrial Transformation and Startup Development",
+     "mentions": 8,
+     "lever": "Technology adoption and absorptive capacity of firms",
+     "instrument": "Subsidy",
+     "target": "Firms and enterprises",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s364",
+     "name": "Vaccine Technology and Health Security Development",
+     "mentions": 3,
+     "lever": "R&D funding, public and private",
+     "instrument": "Fund",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-114 R&D funding, public and private",
+     69
+    ],
+    [
+     "LV-115 Technology adoption and absorptive capacity of firms",
+     36
+    ],
+    [
+     "LV-118 Mission-oriented programmes in frontier fields",
+     27
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     94
+    ],
+    [
+     "Climate Change",
+     34
+    ],
+    [
+     "Shifts in Globalisation",
+     27
+    ],
+    [
+     "Pandemics",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     71
+    ],
+    [
+     "Loan or guarantee",
+     15
+    ],
+    [
+     "Subsidy",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     94
+    ]
+   ],
+   "targets": [
+    [
+     "Research and innovation sector",
+     93
+    ],
+    [
+     "MSMEs",
+     49
+    ],
+    [
+     "Agriculture sector",
+     13
+    ],
+    [
+     "Firms and enterprises",
+     8
+    ],
+    [
+     "Pharmaceutical sector",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.056
+  },
+  {
+   "family_id": "F-22",
+   "family": "Self-discovery and export upgrading",
+   "group": "Upgrading and innovation",
+   "objective": "Growth",
+   "mentions": 150,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s363",
+     "name": "Biohealth Industry and Medical Innovation Development",
+     "mentions": 24,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Fund",
+     "target": "Pharmaceutical sector",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s36",
+     "name": "Service Industry Innovation and Export Promotion",
+     "mentions": 22,
+     "lever": "Modern and digital services as an export and growth sector",
+     "instrument": "",
+     "target": "Services sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s365",
+     "name": "Advanced Industry Competitiveness and Supply Chain Resilience",
+     "mentions": 22,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy",
+     "target": "Priority and productive sectors",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Shifts in Globalisation",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s57",
+     "name": "K-Content Industry Innovation and Global Expansion",
+     "mentions": 21,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Fund",
+     "target": "Creative and cultural sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s459",
+     "name": "Defense Exports, Supply Chains and Venture Development",
+     "mentions": 14,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s310",
+     "name": "Advanced Industries, Research, and National Innovation",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "Whole economy",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s362",
+     "name": "Industrial AI, Robotics and New Growth Engine Development",
+     "mentions": 9,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy",
+     "target": "Manufacturing sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s389",
+     "name": "Green Shipping and Shipbuilding Innovation",
+     "mentions": 9,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Subsidy",
+     "target": "Aviation sector",
+     "risks": [
+      "Climate Change",
+      "Shifts in Globalisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s458",
+     "name": "Defense Industry Innovation and Acquisition Reform",
+     "mentions": 8,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "Law or regulation",
+     "target": "Mining and extractives sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s329",
+     "name": "Export Diversification and Industrial Decarbonization",
+     "mentions": 5,
+     "lever": "Diversification into higher-value products and sectors",
+     "instrument": "",
+     "target": "Exporters",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s370",
+     "name": "Defense, Aerospace and Drone Industry Development",
+     "mentions": 4,
+     "lever": "Time-bound protection or support for a new industry",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-112 Time-bound protection or support for a new industry",
+     111
+    ],
+    [
+     "LV-113 Modern and digital services as an export and growth sector",
+     22
+    ],
+    [
+     "LV-111 Diversification into higher-value products and sectors",
+     5
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     65
+    ],
+    [
+     "Shifts in Globalisation",
+     45
+    ],
+    [
+     "Resource and Energy Pressures",
+     27
+    ],
+    [
+     "Demographic Shifts",
+     24
+    ],
+    [
+     "Climate Change",
+     14
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     57
+    ],
+    [
+     "Subsidy",
+     40
+    ],
+    [
+     "Law or regulation",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     105
+    ]
+   ],
+   "targets": [
+    [
+     "Pharmaceutical sector",
+     24
+    ],
+    [
+     "Services sector",
+     22
+    ],
+    [
+     "Priority and productive sectors",
+     22
+    ],
+    [
+     "Creative and cultural sector",
+     21
+    ],
+    [
+     "MSMEs",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.051
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 147,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s348",
+     "name": "Public Service Professionalization, Integrity and Workforce Reform",
+     "mentions": 29,
+     "lever": "Civil service recruitment, pay, careers and HR reform",
+     "instrument": "",
+     "target": "Civil servants",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s380",
+     "name": "Regional Innovation, Autonomous Governance and Balanced Urban Development",
+     "mentions": 27,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "Law or regulation",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s349",
+     "name": "Citizen-Centred Public Service, Participation and Information Access",
+     "mentions": 25,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Information system or platform",
+     "target": "Service users",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s34",
+     "name": "Regulatory Innovation and Public-Service Improvement",
+     "mentions": 21,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "",
+     "target": "Service users",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s1",
+     "name": "Decentralization and Local Self-Government Reform",
+     "mentions": 15,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s2",
+     "name": "Local Fiscal Decentralization and Accountability",
+     "mentions": 9,
+     "lever": "Intergovernmental transfers and local revenue",
+     "instrument": "",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s32",
+     "name": "Public Administration and Civil Service Reform",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s316",
+     "name": "Local Autonomy, Fiscal Decentralization, and Community Governance",
+     "mentions": 6,
+     "lever": "Decentralisation and local accountability",
+     "instrument": "",
+     "target": "Local and subnational governments",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s352",
+     "name": "Regulatory Rationalization for Livelihoods, SMEs and Consumers",
+     "mentions": 6,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Law or regulation",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     52
+    ],
+    [
+     "LV-193 Decentralisation and local accountability",
+     48
+    ],
+    [
+     "LV-192 Civil service recruitment, pay, careers and HR reform",
+     29
+    ],
+    [
+     "LV-194 Intergovernmental transfers and local revenue",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     21
+    ],
+    [
+     "Technological Change",
+     21
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     33
+    ],
+    [
+     "Information system or platform",
+     25
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     58
+    ]
+   ],
+   "targets": [
+    [
+     "Local and subnational governments",
+     57
+    ],
+    [
+     "Service users",
+     46
+    ],
+    [
+     "Civil servants",
+     29
+    ],
+    [
+     "Public sector",
+     9
+    ],
+    [
+     "MSMEs",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.05
+  },
+  {
+   "family_id": "F-06",
+   "family": "Economic security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 131,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s417",
+     "name": "Basic Livelihood Security and Digital Welfare Delivery",
+     "mentions": 19,
+     "lever": "Targeting systems, poverty registries and eligibility rules",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s421",
+     "name": "People-Centered Health System and Medical Payment Reform",
+     "mentions": 18,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s407",
+     "name": "Farm Income Protection and Agricultural Workforce Renewal",
+     "mentions": 16,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Insurance",
+     "target": "Farmers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s427",
+     "name": "National Pension and Basic Old-Age Income Reform",
+     "mentions": 16,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s424",
+     "name": "Health Insurance Coverage and Medical Cost Relief",
+     "mentions": 14,
+     "lever": "Health insurance, fee exemptions and benefit packages",
+     "instrument": "Health insurance",
+     "target": "Patients",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s29",
+     "name": "Income Security and Social Safety Nets",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "Vulnerable households",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s324",
+     "name": "Care, Income, Housing, and Employment Support for Older Persons",
+     "mentions": 10,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s335",
+     "name": "Social Protection and Life-Cycle Income Security",
+     "mentions": 9,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s436",
+     "name": "Employment Insurance and Income Security for Workers",
+     "mentions": 9,
+     "lever": "Insurance and income replacement in shocks",
+     "instrument": "Cash transfer",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s428",
+     "name": "Retirement Pension and Housing Pension Expansion",
+     "mentions": 7,
+     "lever": "Pensions and old-age allowances",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-022 Pensions and old-age allowances",
+     33
+    ],
+    [
+     "LV-023 Health insurance, fee exemptions and benefit packages",
+     32
+    ],
+    [
+     "LV-020 Insurance and income replacement in shocks",
+     25
+    ],
+    [
+     "LV-024 Targeting systems, poverty registries and eligibility rules",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     39
+    ]
+   ],
+   "instruments": [
+    [
+     "Health insurance",
+     32
+    ],
+    [
+     "Insurance",
+     16
+    ],
+    [
+     "Cash transfer",
+     9
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     57
+    ]
+   ],
+   "targets": [
+    [
+     "Patients",
+     32
+    ],
+    [
+     "Older persons",
+     26
+    ],
+    [
+     "Farmers",
+     16
+    ],
+    [
+     "Vulnerable households",
+     13
+    ],
+    [
+     "Workers",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.044
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 131,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s439",
+     "name": "National AI Education and Talent Development",
+     "mentions": 25,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Students",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s440",
+     "name": "Humanities, Civic, Climate, and Financial Education",
+     "mentions": 24,
+     "lever": "Curriculum, pedagogy, assessment and learning standards",
+     "instrument": "",
+     "target": "Students",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s441",
+     "name": "Inclusive Schooling, Childcare, and Foundational Learning",
+     "mentions": 22,
+     "lever": "",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s386",
+     "name": "Regional University Competitiveness and Lifelong Skills Development",
+     "mentions": 19,
+     "lever": "Expand universities and raise tertiary quality and research skills",
+     "instrument": "",
+     "target": "Universities and higher education institutions",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s322",
+     "name": "Public Education, School Inclusion, and Student Development",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Education sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s399",
+     "name": "Housing Affordability, Vulnerable Household Support and Residential Safety",
+     "mentions": 17,
+     "lever": "Scholarships, fee abolition, stipends and student loans",
+     "instrument": "Tax incentive",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s337",
+     "name": "Employment, Skills and Education Innovation",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Demographic Shifts",
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-053 Curriculum, pedagogy, assessment and learning standards",
+     49
+    ],
+    [
+     "LV-058 Expand universities and raise tertiary quality and research skills",
+     19
+    ],
+    [
+     "LV-056 Scholarships, fee abolition, stipends and student loans",
+     17
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     31
+    ],
+    [
+     "Climate Change",
+     24
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ],
+    [
+     "Demographic Shifts",
+     6
+    ]
+   ],
+   "instruments": [
+    [
+     "Tax incentive",
+     17
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     17
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     49
+    ],
+    [
+     "Education sector",
+     40
+    ],
+    [
+     "Universities and higher education institutions",
+     19
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.044
+  },
+  {
+   "family_id": "F-01",
+   "family": "Exclusion from markets: labour, informality and workers' rights",
+   "group": "Markets",
+   "objective": "Wellbeing",
+   "mentions": 110,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s321",
+     "name": "Labour Rights, Occupational Safety, and Fair Work Reform",
+     "mentions": 26,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Law or regulation",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s18",
+     "name": "Work-Family Balance and Working-Time Reform",
+     "mentions": 24,
+     "lever": "Rules on hiring, dismissal and contract types",
+     "instrument": "Law or regulation",
+     "target": "Workers",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s41",
+     "name": "Occupational Safety, Health and Workers' Compensation Reform",
+     "mentions": 21,
+     "lever": "Workplace safety rules and inspection",
+     "instrument": "Law or regulation",
+     "target": "Workers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s432",
+     "name": "Universal Labour Rights and Enforcement Reform",
+     "mentions": 20,
+     "lever": "Collective bargaining rights, labour standards and their enforcement",
+     "instrument": "Law or regulation",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s346",
+     "name": "Human Rights Protection and National Human Rights Commission Reform",
+     "mentions": 19,
+     "lever": "Non-discrimination rules and their enforcement in hiring",
+     "instrument": "Law or regulation",
+     "target": "Vulnerable and marginalised groups",
+     "risks": [
+      "Increased Polarisation",
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-005 Collective bargaining rights, labour standards and their enforcement",
+     46
+    ],
+    [
+     "LV-003 Rules on hiring, dismissal and contract types",
+     24
+    ],
+    [
+     "LV-006 Workplace safety rules and inspection",
+     21
+    ],
+    [
+     "LV-001 Non-discrimination rules and their enforcement in hiring",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     24
+    ],
+    [
+     "Technological Change",
+     21
+    ],
+    [
+     "Increased Polarisation",
+     19
+    ],
+    [
+     "Democratic Backsliding",
+     19
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     110
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     110
+    ]
+   ],
+   "targets": [
+    [
+     "Workers",
+     91
+    ],
+    [
+     "Vulnerable and marginalised groups",
+     19
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.037
+  },
+  {
+   "family_id": "F-13",
+   "family": "Climate stabilisation and just transition",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 106,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s375",
+     "name": "Carbon Neutrality and Industrial Decarbonization",
+     "mentions": 39,
+     "lever": "Price emissions through carbon taxes or emissions trading",
+     "instrument": "Carbon pricing or market",
+     "target": "Priority and productive sectors",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s53",
+     "name": "Circular Economy and Resource Recovery",
+     "mentions": 25,
+     "lever": "Circular-economy and producer-responsibility regulation",
+     "instrument": "Law or regulation",
+     "target": "Manufacturing sector",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s374",
+     "name": "Renewable Energy Deployment and Regional Energy Hubs",
+     "mentions": 25,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s315",
+     "name": "Energy Transition, Grid Infrastructure, and Circular Economy",
+     "mentions": 7,
+     "lever": "",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s409",
+     "name": "Rural Renewable Energy and Energy-Self-Reliant Villages",
+     "mentions": 7,
+     "lever": "Clean technology support and deployment",
+     "instrument": "Subsidy",
+     "target": "Rural areas",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s366",
+     "name": "Climate Technology and Low-Carbon Industrial Transition",
+     "mentions": 3,
+     "lever": "Clean technology support and deployment",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-064 Price emissions through carbon taxes or emissions trading",
+     39
+    ],
+    [
+     "LV-065 Clean technology support and deployment",
+     35
+    ],
+    [
+     "LV-N02 Circular-economy and producer-responsibility regulation",
+     25
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     99
+    ],
+    [
+     "Climate Change",
+     81
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     64
+    ]
+   ],
+   "instruments": [
+    [
+     "Carbon pricing or market",
+     39
+    ],
+    [
+     "Law or regulation",
+     25
+    ],
+    [
+     "Facility or network built",
+     7
+    ],
+    [
+     "Subsidy",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     78
+    ]
+   ],
+   "targets": [
+    [
+     "Priority and productive sectors",
+     39
+    ],
+    [
+     "Manufacturing sector",
+     25
+    ],
+    [
+     "Energy sector",
+     7
+    ],
+    [
+     "Rural areas",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.036
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 102,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s46",
+     "name": "Constitutional and Democratic Institutional Reform",
+     "mentions": 32,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s344",
+     "name": "Independent Public Audit and Administrative Accountability Reform",
+     "mentions": 21,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s343",
+     "name": "Democratic Policing and Investigation Accountability Reform",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Police and law enforcement",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s342",
+     "name": "Prosecution and Criminal Investigation System Reform",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Courts and justice sector",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s6",
+     "name": "Anti-Corruption and Public Integrity Reform",
+     "mentions": 15,
+     "lever": "Audit institutions, anti-corruption bodies and integrity systems",
+     "instrument": "",
+     "target": "Public sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-217 Audit institutions, anti-corruption bodies and integrity systems",
+     36
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     71
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     87
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     87
+    ]
+   ],
+   "targets": [
+    [
+     "Police and law enforcement",
+     18
+    ],
+    [
+     "Courts and justice sector",
+     16
+    ],
+    [
+     "Public sector",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.034
+  },
+  {
+   "family_id": "F-37",
+   "family": "Competition, contracts and state ownership",
+   "group": "Market rules and property rights",
+   "objective": "Growth",
+   "mentions": 96,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s33",
+     "name": "Public Institution Governance and Innovation",
+     "mentions": 26,
+     "lever": "SOE reform, hard budget constraints, privatisation",
+     "instrument": "",
+     "target": "State-owned enterprises",
+     "risks": [
+      "Democratic Backsliding"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s38",
+     "name": "Large-Small Business Shared Growth and Technology Protection",
+     "mentions": 24,
+     "lever": "Commercial courts, contract enforcement, dispute settlement",
+     "instrument": "Fund",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s401",
+     "name": "Fair Competition and Protection for Small Market Participants",
+     "mentions": 20,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s314",
+     "name": "Fair Markets, Investor Protection, and Technology Rights",
+     "mentions": 14,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Consumers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s328",
+     "name": "Small Business Market Access, Platform Fairness, and Commercial Resilience",
+     "mentions": 12,
+     "lever": "Competition law and removal of firm-specific distortions",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-164 Competition law and removal of firm-specific distortions",
+     32
+    ],
+    [
+     "LV-165 SOE reform, hard budget constraints, privatisation",
+     26
+    ],
+    [
+     "LV-166 Commercial courts, contract enforcement, dispute settlement",
+     24
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     26
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     34
+    ],
+    [
+     "Fund",
+     24
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     58
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     36
+    ],
+    [
+     "State-owned enterprises",
+     26
+    ],
+    [
+     "Consumers",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.032
+  },
+  {
+   "family_id": "F-30",
+   "family": "Small-firm capability and business formalisation",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 79,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s368",
+     "name": "Venture Investment and Deep-Tech Startup Scale-Up",
+     "mentions": 25,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Fund",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s419",
+     "name": "Social Solidarity Economy and Inclusive Finance Development",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Cooperatives and social enterprises",
+     "risks": [
+      "Increased Polarisation",
+      "Demographic Shifts"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s313",
+     "name": "Venture, Startup, and Innovation Finance Ecosystem",
+     "mentions": 20,
+     "lever": "Start-up funding, incubation and venture support",
+     "instrument": "Fund",
+     "target": "Startups and innovators",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s397",
+     "name": "Small Business Recovery, Modernization and Market Access",
+     "mentions": 13,
+     "lever": "",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-143 Start-up funding, incubation and venture support",
+     45
+    ]
+   ],
+   "risks": [
+    [
+     "Increased Polarisation",
+     21
+    ],
+    [
+     "Demographic Shifts",
+     21
+    ],
+    [
+     "Technological Change",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     45
+    ],
+    [
+     "Law or regulation",
+     21
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     66
+    ]
+   ],
+   "targets": [
+    [
+     "Startups and innovators",
+     45
+    ],
+    [
+     "Cooperatives and social enterprises",
+     21
+    ],
+    [
+     "MSMEs",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.027
+  },
+  {
+   "family_id": "F-10",
+   "family": "Health security",
+   "group": "Long and healthy life",
+   "objective": "Wellbeing",
+   "mentions": 75,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s422",
+     "name": "Regional Essential and Public Healthcare Strengthening",
+     "mentions": 20,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s442",
+     "name": "Student Mental Health, School Safety, and Teacher Protection",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s423",
+     "name": "Community Primary Care, Digital Health, and Mental Health Services",
+     "mentions": 16,
+     "lever": "Build and run health facilities and services that extend coverage",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s413",
+     "name": "Transport, Construction, and Fire Safety Improvement",
+     "mentions": 10,
+     "lever": "Road and transport safety, injury prevention, emergency medical response",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s448",
+     "name": "Community Sports Participation and Fitness Promotion",
+     "mentions": 7,
+     "lever": "Health promotion, nutrition and exercise programmes, health literacy",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s336",
+     "name": "Healthcare System and Essential Care Reform",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "Health sector",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-042 Build and run health facilities and services that extend coverage",
+     36
+    ],
+    [
+     "LV-050 Road and transport safety, injury prevention, emergency medical response",
+     10
+    ],
+    [
+     "LV-047 Health promotion, nutrition and exercise programmes, health literacy",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Facility or network built",
+     20
+    ],
+    [
+     "Law or regulation",
+     10
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     30
+    ]
+   ],
+   "targets": [
+    [
+     "Regions",
+     20
+    ],
+    [
+     "Students",
+     17
+    ],
+    [
+     "General population",
+     7
+    ],
+    [
+     "Health sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-19",
+   "family": "Human and demographic capital",
+   "group": "Economic and human wealth",
+   "objective": "Wellbeing",
+   "mentions": 73,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s418",
+     "name": "Community Integrated Care and Aging-in-Place Services",
+     "mentions": 18,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "",
+     "target": "Older persons",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s11",
+     "name": "Older Persons' Income, Employment and Care",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s320",
+     "name": "Health Service Expansion, Integrated Care, and Essential Healthcare",
+     "mentions": 17,
+     "lever": "Long-term care systems, financing and family caregiver support",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s430",
+     "name": "Later-Life Employment and Just Industrial Transition",
+     "mentions": 12,
+     "lever": "Retirement age, incentives and support for older workers",
+     "instrument": "Law or regulation",
+     "target": "Older workers",
+     "risks": [
+      "Technological Change",
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s438",
+     "name": "Women's Health Rights and Historical Justice",
+     "mentions": 9,
+     "lever": "Family planning, reproductive health and fertility policy",
+     "instrument": "Law or regulation",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-100 Long-term care systems, financing and family caregiver support",
+     35
+    ],
+    [
+     "LV-099 Retirement age, incentives and support for older workers",
+     12
+    ],
+    [
+     "LV-097 Family planning, reproductive health and fertility policy",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     17
+    ],
+    [
+     "Technological Change",
+     12
+    ],
+    [
+     "Climate Change",
+     12
+    ],
+    [
+     "Resource and Energy Pressures",
+     12
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     21
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     21
+    ]
+   ],
+   "targets": [
+    [
+     "Older persons",
+     35
+    ],
+    [
+     "Older workers",
+     12
+    ],
+    [
+     "Women and girls",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.025
+  },
+  {
+   "family_id": "F-04",
+   "family": "Violence, coercion and denial of dignity",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 69,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s56",
+     "name": "Child Protection, Childcare and Family Support",
+     "mentions": 41,
+     "lever": "",
+     "instrument": "",
+     "target": "Women and children",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s325",
+     "name": "Gender Equality, Family Support, and Protection from Sexual and Dating Violence",
+     "mentions": 14,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s437",
+     "name": "Gender-Based Violence Prevention and Victim Support",
+     "mentions": 14,
+     "lever": "Protection services, shelters, legal response and economic options",
+     "instrument": "",
+     "target": "Victims and survivors",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-013 Protection services, shelters, legal response and economic options",
+     28
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     41
+    ],
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Women and children",
+     41
+    ],
+    [
+     "Women and girls",
+     14
+    ],
+    [
+     "Victims and survivors",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.023
+  },
+  {
+   "family_id": "F-31",
+   "family": "Finance for small borrowers and savers",
+   "group": "Enterprise and finance",
+   "objective": "Growth",
+   "mentions": 66,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s378",
+     "name": "Growth Finance, Venture Capital and Green Investment",
+     "mentions": 17,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "Fund",
+     "target": "Financial sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s393",
+     "name": "Enterprise Finance and Inclusive Credit Access",
+     "mentions": 16,
+     "lever": "Financial sector development, capital markets, supervision",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s420",
+     "name": "Household Asset Building, Financial Capability, and Housing Security",
+     "mentions": 14,
+     "lever": "Savings products and financial literacy",
+     "instrument": "",
+     "target": "Households",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s317",
+     "name": "Inclusive Finance, Household Debt Relief, and Small Business Recovery",
+     "mentions": 13,
+     "lever": "Microcredit, credit scoring and access",
+     "instrument": "Loan or guarantee",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s394",
+     "name": "Debt Relief and Financial Recovery for Vulnerable Borrowers",
+     "mentions": 6,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-145 Financial sector development, capital markets, supervision",
+     33
+    ],
+    [
+     "LV-147 Savings products and financial literacy",
+     14
+    ],
+    [
+     "LV-146 Microcredit, credit scoring and access",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     17
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     17
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     17
+    ],
+    [
+     "Loan or guarantee",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     30
+    ]
+   ],
+   "targets": [
+    [
+     "Financial sector",
+     17
+    ],
+    [
+     "Households",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-34",
+   "family": "Jobs and job matching",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 65,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s425",
+     "name": "Youth Employment, Housing, Assets, and Participation Support",
+     "mentions": 23,
+     "lever": "",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s433",
+     "name": "Fair Wages and Sectoral Worker Protection",
+     "mentions": 19,
+     "lever": "Minimum wages",
+     "instrument": "Law or regulation",
+     "target": "Workers",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s435",
+     "name": "Regional Employment Services, Training, and Job Creation",
+     "mentions": 14,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "",
+     "target": "Jobseekers and unemployed",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s323",
+     "name": "Youth Opportunity, Employment, Education, and Savings Support",
+     "mentions": 9,
+     "lever": "Employment services and active labour-market programmes",
+     "instrument": "",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-157 Employment services and active labour-market programmes",
+     23
+    ],
+    [
+     "LV-158 Minimum wages",
+     19
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     19
+    ]
+   ],
+   "targets": [
+    [
+     "Youth",
+     32
+    ],
+    [
+     "Workers",
+     19
+    ],
+    [
+     "Jobseekers and unemployed",
+     14
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.022
+  },
+  {
+   "family_id": "F-29",
+   "family": "Lagging regions and place-based development",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 62,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s382",
+     "name": "Public Institution Relocation and Regional Growth Hubs",
+     "mentions": 22,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Lagging regions",
+     "risks": [
+      "Climate Change",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s42",
+     "name": "Rural Regeneration, Settlement and Community Services",
+     "mentions": 17,
+     "lever": "",
+     "instrument": "",
+     "target": "Rural communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s54",
+     "name": "Regional Depopulation Response and Balanced Development",
+     "mentions": 11,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "Fund",
+     "target": "Lagging regions",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s39",
+     "name": "Urban Regeneration and Regional Growth Hubs",
+     "mentions": 7,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Regions",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s384",
+     "name": "Local Gift Certificate and Hometown Donation Activation",
+     "mentions": 5,
+     "lever": "Place-based support for lagging regions",
+     "instrument": "",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-139 Place-based support for lagging regions",
+     45
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     22
+    ],
+    [
+     "Resource and Energy Pressures",
+     22
+    ],
+    [
+     "Demographic Shifts",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Lagging regions",
+     33
+    ],
+    [
+     "Rural communities",
+     17
+    ],
+    [
+     "Regions",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.021
+  },
+  {
+   "family_id": "F-47",
+   "family": "Participatory decision-making",
+   "group": "Participatory governance and budgeting",
+   "objective": "Governance",
+   "mentions": 60,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s465",
+     "name": "Public Participation and Peace Diplomacy for Unification",
+     "mentions": 17,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s347",
+     "name": "Collaborative Governance and Deliberative Democracy",
+     "mentions": 14,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s426",
+     "name": "Integrated Youth Inclusion, Participation, and Independence Support",
+     "mentions": 12,
+     "lever": "",
+     "instrument": "Information system or platform",
+     "target": "Youth",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s443",
+     "name": "Democratic Education Governance and Public Participation",
+     "mentions": 10,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "",
+     "target": "Stakeholders",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s383",
+     "name": "Resident Autonomy and Participatory Local Governance",
+     "mentions": 7,
+     "lever": "Participatory planning and budgeting",
+     "instrument": "Law or regulation",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-189 Participatory planning and budgeting",
+     48
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform",
+     26
+    ],
+    [
+     "Law or regulation",
+     7
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     33
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     31
+    ],
+    [
+     "Youth",
+     12
+    ],
+    [
+     "Stakeholders",
+     10
+    ],
+    [
+     "Local communities",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.02
+  },
+  {
+   "family_id": "F-25",
+   "family": "Internal connectivity",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 57,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s381",
+     "name": "Administrative Capital Development and Chungcheong Transport Integration",
+     "mentions": 21,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Provinces and districts",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s353",
+     "name": "National AI Infrastructure and Data Ecosystem Development",
+     "mentions": 17,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s390",
+     "name": "National and Regional Transport Network Expansion",
+     "mentions": 10,
+     "lever": "National road, rail and inland transport networks",
+     "instrument": "Facility or network built",
+     "target": "Transport sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s311",
+     "name": "Artificial Intelligence Infrastructure, Technology, and Talent Development",
+     "mentions": 9,
+     "lever": "Broadband and digital infrastructure for firms and places",
+     "instrument": "Facility or network built",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-124 National road, rail and inland transport networks",
+     31
+    ],
+    [
+     "LV-127 Broadband and digital infrastructure for firms and places",
+     26
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     26
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     57
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     57
+    ]
+   ],
+   "targets": [
+    [
+     "Digital and ICT sector",
+     26
+    ],
+    [
+     "Provinces and districts",
+     21
+    ],
+    [
+     "Transport sector",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.019
+  },
+  {
+   "family_id": "F-60",
+   "family": "Social cohesion and trust",
+   "group": "Citizen voice and social trust",
+   "objective": "Governance",
+   "mentions": 53,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s460",
+     "name": "Inter-Korean Dialogue, Reconciliation and Peace Institutions",
+     "mentions": 23,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s4",
+     "name": "Truth, Reconciliation and Historical Justice",
+     "mentions": 18,
+     "lever": "Reconciliation, peace processes and transitional justice",
+     "instrument": "",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s464",
+     "name": "Peace, Unification and Democratic Citizenship Education",
+     "mentions": 7,
+     "lever": "National identity, shared values, culture and civic education",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s309",
+     "name": "Public Participation, Social Dialogue, and Historical Reconciliation",
+     "mentions": 5,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-226 Reconciliation, peace processes and transitional justice",
+     41
+    ],
+    [
+     "LV-225 National identity, shared values, culture and civic education",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Victims and survivors",
+     18
+    ],
+    [
+     "General population",
+     12
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.018
+  },
+  {
+   "family_id": "F-08",
+   "family": "Personal security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 48,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s415",
+     "name": "Crime Prevention, Investigation, and Victim Protection",
+     "mentions": 26,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s345",
+     "name": "Judicial Fairness, Access and Citizen Participation Reform",
+     "mentions": 18,
+     "lever": "Legal aid, alternative dispute resolution, access to justice",
+     "instrument": "",
+     "target": "Victims and survivors",
+     "risks": [],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s331",
+     "name": "Life Safety and Disaster Protection",
+     "mentions": 4,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-035 Legal aid, alternative dispute resolution, access to justice",
+     18
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     26
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     4
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     4
+    ]
+   ],
+   "targets": [
+    [
+     "Victims and survivors",
+     18
+    ],
+    [
+     "General population",
+     4
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-39",
+   "family": "Hazard and exposure sensing",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 47,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s372",
+     "name": "Trade Diversification and Economic Security",
+     "mentions": 31,
+     "lever": "Reducing concentration and dependence in trade and supply",
+     "instrument": "",
+     "target": "Whole economy",
+     "risks": [
+      "Shifts in Globalisation",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s414",
+     "name": "Climate and Forest Disaster Risk Management",
+     "mentions": 9,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s408",
+     "name": "Agricultural Disaster Risk Management and Early Warning",
+     "mentions": 4,
+     "lever": "Forecasting, early-warning systems and hazard monitoring",
+     "instrument": "Information system or platform",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s12",
+     "name": "Public Healthcare and Pandemic Preparedness",
+     "mentions": 3,
+     "lever": "Disease surveillance, laboratories and outbreak response",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-173 Reducing concentration and dependence in trade and supply",
+     31
+    ],
+    [
+     "LV-170 Forecasting, early-warning systems and hazard monitoring",
+     13
+    ],
+    [
+     "LV-171 Disease surveillance, laboratories and outbreak response",
+     3
+    ]
+   ],
+   "risks": [
+    [
+     "Shifts in Globalisation",
+     31
+    ],
+    [
+     "Resource and Energy Pressures",
+     31
+    ],
+    [
+     "Climate Change",
+     13
+    ],
+    [
+     "Pandemics",
+     3
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Whole economy",
+     31
+    ],
+    [
+     "General population",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-46",
+   "family": "Regulatory adaptation to technology",
+   "group": "Safe-to-fail innovation",
+   "objective": "Governance",
+   "mentions": 46,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s360",
+     "name": "Personal Information Protection and Trusted Data Use",
+     "mentions": 22,
+     "lever": "Data protection law and rights",
+     "instrument": "Law or regulation",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s354",
+     "name": "AI Governance, Regulation and Safety Framework",
+     "mentions": 12,
+     "lever": "Rules and incentives steering AI and automation",
+     "instrument": "Law or regulation",
+     "target": "Digital and ICT sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s454",
+     "name": "Digital User Safety and Rights Protection",
+     "mentions": 10,
+     "lever": "Digital consumer protection oversight",
+     "instrument": "Law or regulation",
+     "target": "Consumers",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s312",
+     "name": "Data Protection and Public Data Access",
+     "mentions": 2,
+     "lever": "Data protection law and rights",
+     "instrument": "Law or regulation",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-185 Data protection law and rights",
+     24
+    ],
+    [
+     "LV-188 Rules and incentives steering AI and automation",
+     12
+    ],
+    [
+     "LV-N10 Digital consumer protection oversight",
+     10
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     44
+    ]
+   ],
+   "instruments": [
+    [
+     "Law or regulation",
+     46
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     46
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     24
+    ],
+    [
+     "Digital and ICT sector",
+     12
+    ],
+    [
+     "Consumers",
+     10
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.016
+  },
+  {
+   "family_id": "F-28",
+   "family": "Urban systems",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 38,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s367",
+     "name": "Future Mobility, Drones and AI City Development",
+     "mentions": 21,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s391",
+     "name": "Accessible Public Transport and Rural Mobility",
+     "mentions": 11,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "Facility or network built",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s385",
+     "name": "Compact Cities and Regional Settlement Development",
+     "mentions": 5,
+     "lever": "Urban planning and serviced expansion",
+     "instrument": "",
+     "target": "Lagging regions",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s333",
+     "name": "Affordable Public Transport Access",
+     "mentions": 1,
+     "lever": "Urban public transport, demand management and congestion pricing",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-138 Urban planning and serviced expansion",
+     26
+    ],
+    [
+     "LV-136 Urban public transport, demand management and congestion pricing",
+     12
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     21
+    ],
+    [
+     "Demographic Shifts",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     11
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     11
+    ]
+   ],
+   "targets": [
+    [
+     "Lagging regions",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.013
+  },
+  {
+   "family_id": "F-51",
+   "family": "Surge, continuity and relief",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 35,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s15",
+     "name": "National Disaster Risk Management and Emergency Response",
+     "mentions": 35,
+     "lever": "",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Climate Change",
+      "Pandemics"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     35
+    ],
+    [
+     "Pandemics",
+     35
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "General population",
+     35
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.012
+  },
+  {
+   "family_id": "F-26",
+   "family": "Infrastructure services",
+   "group": "Infrastructure and connectivity",
+   "objective": "Growth",
+   "mentions": 33,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s373",
+     "name": "National Power Grid and Energy System Modernization",
+     "mentions": 24,
+     "lever": "Grid interconnection, pooling and regional energy links",
+     "instrument": "Facility or network built",
+     "target": "Energy sector",
+     "risks": [
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s395",
+     "name": "Cost-of-Living and Communications Affordability Support",
+     "mentions": 9,
+     "lever": "Utility tariffs, subsidies and cost recovery",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-132 Grid interconnection, pooling and regional energy links",
+     24
+    ],
+    [
+     "LV-130 Utility tariffs, subsidies and cost recovery",
+     9
+    ]
+   ],
+   "risks": [
+    [
+     "Resource and Energy Pressures",
+     24
+    ],
+    [
+     "Climate Change",
+     24
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     24
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     24
+    ]
+   ],
+   "targets": [
+    [
+     "Energy sector",
+     24
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-02",
+   "family": "Exclusion from services and entitlements",
+   "group": "Services",
+   "objective": "Wellbeing",
+   "mentions": 32,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s55",
+     "name": "Disability Rights and Independent Living",
+     "mentions": 32,
+     "lever": "Accessible buildings, transport, information and services",
+     "instrument": "Law or regulation",
+     "target": "Persons with disabilities",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-008 Accessible buildings, transport, information and services",
+     32
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     32
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     32
+    ]
+   ],
+   "targets": [
+    [
+     "Persons with disabilities",
+     32
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.011
+  },
+  {
+   "family_id": "F-15",
+   "family": "Living natural capital",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s47",
+     "name": "River Restoration and Biodiversity Recovery",
+     "mentions": 23,
+     "lever": "Reforestation, land and watershed restoration",
+     "instrument": "Facility or network built",
+     "target": "Ecosystems and natural resources",
+     "risks": [
+      "Biodiversity Loss",
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s410",
+     "name": "Fisheries Innovation, Sustainable Harvesting and Aquaculture",
+     "mentions": 6,
+     "lever": "Catch shares, quotas and harvest limits",
+     "instrument": "",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-079 Reforestation, land and watershed restoration",
+     23
+    ],
+    [
+     "LV-075 Catch shares, quotas and harvest limits",
+     6
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     29
+    ],
+    [
+     "Biodiversity Loss",
+     23
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     23
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     23
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     23
+    ]
+   ],
+   "targets": [
+    [
+     "Ecosystems and natural resources",
+     23
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     6
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 29,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s52",
+     "name": "Public Housing Supply and Urban Redevelopment",
+     "mentions": 13,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "Households",
+     "risks": [
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s400",
+     "name": "Age-Friendly Housing and Rental Fraud Protection",
+     "mentions": 9,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "Facility or network built",
+     "target": "Older persons",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s318",
+     "name": "Housing Supply, Housing Support, and Rental Affordability",
+     "mentions": 7,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     29
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     13
+    ],
+    [
+     "Demographic Shifts",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     22
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     22
+    ]
+   ],
+   "targets": [
+    [
+     "Households",
+     13
+    ],
+    [
+     "Older persons",
+     9
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.01
+  },
+  {
+   "family_id": "F-07",
+   "family": "Food security",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 25,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s319",
+     "name": "Food Security, Agricultural Development, and Rural Revitalization",
+     "mentions": 18,
+     "lever": "",
+     "instrument": "",
+     "target": "Rural areas",
+     "risks": [
+      "Demographic Shifts",
+      "Climate Change"
+     ],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s411",
+     "name": "Fisheries Distribution, Cold Chain and Price Stabilization",
+     "mentions": 5,
+     "lever": "Storage, cold chains and post-harvest handling",
+     "instrument": "Facility or network built",
+     "target": "Fisheries and aquaculture sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s396",
+     "name": "Food Price Stabilization and Essential Supplies Management",
+     "mentions": 2,
+     "lever": "Food access and food price measures",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-031 Storage, cold chains and post-harvest handling",
+     5
+    ],
+    [
+     "LV-028 Food access and food price measures",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     20
+    ],
+    [
+     "Demographic Shifts",
+     18
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Rural areas",
+     18
+    ],
+    [
+     "Fisheries and aquaculture sector",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-17",
+   "family": "Environmental quality",
+   "group": "Natural capital",
+   "objective": "Wellbeing",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s377",
+     "name": "Environmental Health, Water Safety and Pollution Control",
+     "mentions": 24,
+     "lever": "Measures that cut people's exposure to polluted air and water",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Environmental Degradation and Pollution",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-086 Measures that cut people's exposure to polluted air and water",
+     24
+    ]
+   ],
+   "risks": [
+    [
+     "Environmental Degradation and Pollution",
+     24
+    ],
+    [
+     "Resource and Energy Pressures",
+     24
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "General population",
+     24
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-40",
+   "family": "Contingency buffers and pre-arranged finance",
+   "group": "Risk sensing and early warning",
+   "objective": "Governance",
+   "mentions": 24,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s392",
+     "name": "Household Debt and Mortgage Lending Reform",
+     "mentions": 13,
+     "lever": "Macro-financial buffers: reserves, debt composition, bank supervision",
+     "instrument": "Law or regulation",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s404",
+     "name": "Food Security, Agricultural Supply Management and Nutrition Support",
+     "mentions": 11,
+     "lever": "Strategic capacity and stocks of critical goods",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-174 Macro-financial buffers: reserves, debt composition, bank supervision",
+     13
+    ],
+    [
+     "LV-175 Strategic capacity and stocks of critical goods",
+     11
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.008
+  },
+  {
+   "family_id": "F-52",
+   "family": "Revenue and spending systems",
+   "group": "Rapid resource mobilisation",
+   "objective": "Governance",
+   "mentions": 22,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s351",
+     "name": "Fiscal Governance, Budget Accountability and Public Finance Literacy",
+     "mentions": 22,
+     "lever": "Budget preparation, execution and results-based budgeting",
+     "instrument": "",
+     "target": "Public procurement and spending",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-205 Budget preparation, execution and results-based budgeting",
+     22
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Public procurement and spending",
+     22
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-14",
+   "family": "Climate risk to assets and people",
+   "group": "Climate",
+   "objective": "Wellbeing",
+   "mentions": 21,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s376",
+     "name": "Climate Adaptation, Risk Information and Resilient Infrastructure",
+     "mentions": 21,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Climate Change",
+      "Biodiversity Loss",
+      "Resource and Energy Pressures"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [],
+   "risks": [
+    [
+     "Climate Change",
+     21
+    ],
+    [
+     "Biodiversity Loss",
+     21
+    ],
+    [
+     "Resource and Energy Pressures",
+     21
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-03",
+   "family": "Exclusion from social and political spaces",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 20,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s59",
+     "name": "Gender Equality Governance and Women's Empowerment",
+     "mentions": 20,
+     "lever": "",
+     "instrument": "Law or regulation",
+     "target": "Women and girls",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     20
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     20
+    ]
+   ],
+   "targets": [
+    [
+     "Women and girls",
+     20
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.007
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s359",
+     "name": "AI Government and Digital Public-Service Innovation",
+     "mentions": 19,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform",
+     "target": "Public sector",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     19
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     19
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     19
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     19
+    ]
+   ],
+   "targets": [
+    [
+     "Public sector",
+     19
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-20",
+   "family": "Cost of reaching foreign markets",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 19,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s406",
+     "name": "Agricultural Export and Eco-Friendly Production",
+     "mentions": 9,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "",
+     "target": "Food and agro-processing sector",
+     "risks": [
+      "Climate Change",
+      "Environmental Degradation and Pollution"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s387",
+     "name": "Arctic Maritime Logistics and Global Hub Port Development",
+     "mentions": 8,
+     "lever": "Ports, logistics corridors and freight services",
+     "instrument": "Facility or network built",
+     "target": "Maritime and ports sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s369",
+     "name": "K-Content and K-Food Export Promotion",
+     "mentions": 2,
+     "lever": "Export promotion, standards certification and market information",
+     "instrument": "",
+     "target": "Exporters",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-101 Export promotion, standards certification and market information",
+     11
+    ],
+    [
+     "LV-102 Ports, logistics corridors and freight services",
+     8
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     9
+    ],
+    [
+     "Environmental Degradation and Pollution",
+     9
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     8
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     8
+    ]
+   ],
+   "targets": [
+    [
+     "Food and agro-processing sector",
+     9
+    ],
+    [
+     "Maritime and ports sector",
+     8
+    ],
+    [
+     "Exporters",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-56",
+   "family": "Information and transparency",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s5",
+     "name": "Media Freedom, Public Broadcasting and Information Integrity",
+     "mentions": 16,
+     "lever": "",
+     "instrument": "",
+     "target": "",
+     "risks": [
+      "Democratic Backsliding",
+      "Increased Polarisation"
+     ],
+     "orientation": "transformative"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s308",
+     "name": "Regional Pledge Implementation and Participatory Governance",
+     "mentions": 2,
+     "lever": "Open government, disclosure and citizen monitoring of budgets",
+     "instrument": "Information system or platform",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-214 Open government, disclosure and citizen monitoring of budgets",
+     2
+    ]
+   ],
+   "risks": [
+    [
+     "Democratic Backsliding",
+     16
+    ],
+    [
+     "Increased Polarisation",
+     16
+    ]
+   ],
+   "instruments": [
+    [
+     "Information system or platform",
+     2
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     2
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-12",
+   "family": "Skills for work",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 18,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s356",
+     "name": "AI Adoption, Literacy and Workforce Development",
+     "mentions": 14,
+     "lever": "Digital skills training for workers, students and firms",
+     "instrument": "",
+     "target": "General population",
+     "risks": [
+      "Technological Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s334",
+     "name": "Science and Technology Workforce Development",
+     "mentions": 3,
+     "lever": "",
+     "instrument": "",
+     "target": "Researchers",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s332",
+     "name": "Digital Connectivity and Affordable Communications",
+     "mentions": 1,
+     "lever": "Affordable connectivity, devices and public access points for households",
+     "instrument": "",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-062 Digital skills training for workers, students and firms",
+     14
+    ],
+    [
+     "LV-063 Affordable connectivity, devices and public access points for households",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Technological Change",
+     14
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "General population",
+     15
+    ],
+    [
+     "Researchers",
+     3
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-27",
+   "family": "Production linkages and clusters",
+   "group": "Linkages, clusters and cities",
+   "objective": "Growth",
+   "mentions": 17,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s412",
+     "name": "Marine Regional Development, Tourism, and Blue Industry Promotion",
+     "mentions": 11,
+     "lever": "",
+     "instrument": "Fund",
+     "target": "",
+     "risks": [
+      "Biodiversity Loss",
+      "Resource and Energy Pressures",
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s398",
+     "name": "Commercial District Revitalization and Small Business Exports",
+     "mentions": 5,
+     "lever": "Cluster development and shared facilities for a sector",
+     "instrument": "",
+     "target": "MSMEs",
+     "risks": [
+      "Shifts in Globalisation"
+     ],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s306",
+     "name": "Regional Innovation, Industry, and Employment Development",
+     "mentions": 1,
+     "lever": "Special economic zones, industrial estates, corridors",
+     "instrument": "Facility or network built",
+     "target": "Regions",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-134 Cluster development and shared facilities for a sector",
+     5
+    ],
+    [
+     "LV-135 Special economic zones, industrial estates, corridors",
+     1
+    ]
+   ],
+   "risks": [
+    [
+     "Biodiversity Loss",
+     11
+    ],
+    [
+     "Resource and Energy Pressures",
+     11
+    ],
+    [
+     "Climate Change",
+     11
+    ],
+    [
+     "Shifts in Globalisation",
+     5
+    ]
+   ],
+   "instruments": [
+    [
+     "Fund",
+     11
+    ],
+    [
+     "Facility or network built",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     12
+    ]
+   ],
+   "targets": [
+    [
+     "MSMEs",
+     5
+    ],
+    [
+     "Regions",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.006
+  },
+  {
+   "family_id": "F-58",
+   "family": "Reform commitment and coalitions",
+   "group": "Coalitions and commitment",
+   "objective": "Governance",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s434",
+     "name": "Collective Bargaining, Social Dialogue, and Labour Participation",
+     "mentions": 15,
+     "lever": "Tripartite social dialogue and wage bargaining",
+     "instrument": "",
+     "target": "Trade unions",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-220 Tripartite social dialogue and wage bargaining",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Trade unions",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-24",
+   "family": "Foreign capital, knowledge and networks",
+   "group": "Foreign capital and networks",
+   "objective": "Growth",
+   "mentions": 15,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s469",
+     "name": "Diaspora Inclusion, Education and Economic Networks",
+     "mentions": 15,
+     "lever": "Diaspora engagement for trade, investment and knowledge",
+     "instrument": "",
+     "target": "Diaspora and citizens abroad",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-123 Diaspora engagement for trade, investment and knowledge",
+     15
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Diaspora and citizens abroad",
+     15
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-21",
+   "family": "Tourism export destinations",
+   "group": "Reaching foreign markets",
+   "objective": "Growth",
+   "mentions": 14,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s451",
+     "name": "Regional Tourism Development and Visitor Access",
+     "mentions": 7,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "Tourism sector",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "south_korea_ndp_2025-2030#s452",
+     "name": "Inbound Tourism Marketing and Industry Competitiveness",
+     "mentions": 7,
+     "lever": "Destination development, secondary destinations",
+     "instrument": "",
+     "target": "Tourists and visitors",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-107 Destination development, secondary destinations",
+     14
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Tourism sector",
+     7
+    ],
+    [
+     "Tourists and visitors",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.005
+  },
+  {
+   "family_id": "F-33",
+   "family": "Market participation of small producers",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 13,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s330",
+     "name": "Fisheries Development, Marine Conservation, and Offshore Wind Coexistence",
+     "mentions": 13,
+     "lever": "Collection points, rural market infrastructure and transport to market",
+     "instrument": "Facility or network built",
+     "target": "Fishers",
+     "risks": [
+      "Climate Change"
+     ],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-154 Collection points, rural market infrastructure and transport to market",
+     13
+    ]
+   ],
+   "risks": [
+    [
+     "Climate Change",
+     13
+    ]
+   ],
+   "instruments": [
+    [
+     "Facility or network built",
+     13
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     13
+    ]
+   ],
+   "targets": [
+    [
+     "Fishers",
+     13
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 11,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s350",
+     "name": "National and Local Sustainable Development Governance",
+     "mentions": 11,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "",
+     "target": "Government agencies",
+     "risks": [
+      "Demographic Shifts"
+     ],
+     "orientation": "proactive"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     11
+    ]
+   ],
+   "risks": [
+    [
+     "Demographic Shifts",
+     11
+    ]
+   ],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Government agencies",
+     11
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.004
+  },
+  {
+   "family_id": "F-05",
+   "family": "Displaced and uprooted populations",
+   "group": "Spaces",
+   "objective": "Wellbeing",
+   "mentions": 7,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s462",
+     "name": "North Korean Defector Settlement and Social Inclusion",
+     "mentions": 7,
+     "lever": "Work permits, services and integration programmes",
+     "instrument": "",
+     "target": "Refugees and displaced people",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-019 Work permits, services and integration programmes",
+     7
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Refugees and displaced people",
+     7
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-36",
+   "family": "Labour mobility and remittances",
+   "group": "Jobs, places and mobility",
+   "objective": "Growth",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s431",
+     "name": "Migrant Worker Employment and Settlement Support",
+     "mentions": 5,
+     "lever": "Legal migration pathways and recruitment regulation",
+     "instrument": "Law or regulation",
+     "target": "Migrant workers",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-163 Legal migration pathways and recruitment regulation",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "unclassed",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Migrant workers",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.002
+  },
+  {
+   "family_id": "F-32",
+   "family": "Smallholder productivity",
+   "group": "Rural producers",
+   "objective": "Growth",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "south_korea_ndp_2025-2030#s44",
+     "name": "Fishing Village and Coastal Fisheries Revitalization",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "",
+     "target": "Fishers",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [
+    [
+     "Fishers",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.0
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 26,
+   "mentions": 425,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Living natural capital",
+     2
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Food security",
+     2
+    ]
+   ]
+  },
+  "Pandemics": {
+   "strategies": 4,
+   "mentions": 62,
+   "families": [
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Surge, continuity and relief",
+     1
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Not on a lever family",
+     1
+    ]
+   ]
+  },
+  "Biodiversity Loss": {
+   "strategies": 5,
+   "mentions": 110,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Living natural capital",
+     1
+    ],
+    [
+     "Climate risk to assets and people",
+     1
+    ],
+    [
+     "Production linkages and clusters",
+     1
+    ]
+   ]
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 11,
+   "mentions": 231,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Climate stabilisation and just transition",
+     2
+    ],
+    [
+     "Administrative, local and regulatory capacity",
+     1
+    ],
+    [
+     "Living natural capital",
+     1
+    ]
+   ]
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 14,
+   "mentions": 271,
+   "families": [
+    [
+     "Climate stabilisation and just transition",
+     5
+    ],
+    [
+     "Self-discovery and export upgrading",
+     2
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ],
+    [
+     "Infrastructure services",
+     1
+    ]
+   ]
+  },
+  "Shifts in Globalisation": {
+   "strategies": 10,
+   "mentions": 175,
+   "families": [
+    [
+     "Not on a lever family",
+     4
+    ],
+    [
+     "Self-discovery and export upgrading",
+     3
+    ],
+    [
+     "Innovation system and appropriability",
+     1
+    ],
+    [
+     "Hazard and exposure sensing",
+     1
+    ]
+   ]
+  },
+  "Technological Change": {
+   "strategies": 28,
+   "mentions": 493,
+   "families": [
+    [
+     "Innovation system and appropriability",
+     5
+    ],
+    [
+     "Not on a lever family",
+     4
+    ],
+    [
+     "Self-discovery and export upgrading",
+     3
+    ],
+    [
+     "Regulatory adaptation to technology",
+     3
+    ]
+   ]
+  },
+  "Demographic Shifts": {
+   "strategies": 19,
+   "mentions": 265,
+   "families": [
+    [
+     "Economic security",
+     4
+    ],
+    [
+     "Not on a lever family",
+     3
+    ],
+    [
+     "Lagging regions and place-based development",
+     2
+    ],
+    [
+     "Human and demographic capital",
+     1
+    ]
+   ]
+  },
+  "Democratic Backsliding": {
+   "strategies": 8,
+   "mentions": 148,
+   "families": [
+    [
+     "Horizontal accountability",
+     3
+    ],
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Information and transparency",
+     1
+    ],
+    [
+     "Competition, contracts and state ownership",
+     1
+    ]
+   ]
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 5,
+   "mentions": 89,
+   "families": [
+    [
+     "Not on a lever family",
+     2
+    ],
+    [
+     "Information and transparency",
+     1
+    ],
+    [
+     "Exclusion from markets: labour, informality and workers' rights",
+     1
+    ],
+    [
+     "Small-firm capability and business formalisation",
+     1
+    ]
+   ]
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Strong science and technology base",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s45",
+     "south_korea_ndp_2025-2030#s9",
+     "south_korea_ndp_2025-2030#s361"
+    ]
+   },
+   {
+    "advantage": "Advanced industrial and manufacturing capabilities",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s365",
+     "south_korea_ndp_2025-2030#s375",
+     "south_korea_ndp_2025-2030#s362"
+    ]
+   },
+   {
+    "advantage": "Globally marketable cultural industries",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s57"
+    ]
+   },
+   {
+    "advantage": "Shipbuilding and shipping capabilities",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s389"
+    ]
+   },
+   {
+    "advantage": "Regional public and university platforms",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s386",
+     "south_korea_ndp_2025-2030#s380",
+     "south_korea_ndp_2025-2030#s374"
+    ]
+   },
+   {
+    "advantage": "Digital and AI capability",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s355",
+     "south_korea_ndp_2025-2030#s357",
+     "south_korea_ndp_2025-2030#s439"
+    ]
+   }
+  ],
+  "opportunities": [
+   {
+    "megatrend": "Climate Change",
+    "opportunity": "Use decarbonisation and clean energy as industrial upgrading opportunities through carbon neutrality, renewable energy, green investment and green shipping.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s375",
+     "south_korea_ndp_2025-2030#s374",
+     "south_korea_ndp_2025-2030#s378",
+     "south_korea_ndp_2025-2030#s389"
+    ]
+   },
+   {
+    "megatrend": "Resource and Energy Pressures",
+    "opportunity": "Turn energy and resource constraints into new energy hubs, circular economy activity and cleaner industrial competitiveness.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s374",
+     "south_korea_ndp_2025-2030#s53",
+     "south_korea_ndp_2025-2030#s375",
+     "south_korea_ndp_2025-2030#s365"
+    ]
+   },
+   {
+    "megatrend": "Shifts in Globalisation",
+    "opportunity": "Use supply-chain change to move into strategic technologies, advanced industries, defence exports and greener shipping.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s361",
+     "south_korea_ndp_2025-2030#s365",
+     "south_korea_ndp_2025-2030#s459",
+     "south_korea_ndp_2025-2030#s389"
+    ]
+   },
+   {
+    "megatrend": "Technological Change",
+    "opportunity": "Treat AI and digital change as growth engines by backing frontier R&D, industrial transformation, services exports and AI education.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s355",
+     "south_korea_ndp_2025-2030#s357",
+     "south_korea_ndp_2025-2030#s36",
+     "south_korea_ndp_2025-2030#s439"
+    ]
+   },
+   {
+    "megatrend": "Demographic Shifts",
+    "opportunity": "Use ageing pressures to expand biohealth, medical innovation and later-life employment and care services.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s363",
+     "south_korea_ndp_2025-2030#s430",
+     "south_korea_ndp_2025-2030#s418"
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "title": "Bet on frontier industry",
+    "objective": "Growth",
+    "sentence": "Facing Technological Change, Shifts in Globalisation, Climate Change and Resource and Energy Pressures, and building on strong science and advanced industry, South Korea works through innovation and export upgrading to Growth, using R&D funds, subsidies, loans and regulatory reform for firms, MSMEs, startups and researchers.",
+    "risks": [
+     "Technological Change",
+     "Shifts in Globalisation",
+     "Climate Change",
+     "Resource and Energy Pressures"
+    ],
+    "pressures": "",
+    "advantage": "Strong science and technology base",
+    "families": [
+     "F-23",
+     "F-22",
+     "F-30"
+    ],
+    "levers": [
+     "LV-114",
+     "LV-115",
+     "LV-118",
+     "LV-112",
+     "LV-113",
+     "LV-111",
+     "LV-143"
+    ],
+    "instruments": [
+     "R&D funds [Fund]",
+     "innovation and scale-up finance [Fund]",
+     "credit support [Loan or guarantee]",
+     "industry subsidies [Subsidy]",
+     "regulatory reform [Law or regulation]"
+    ],
+    "targets": [
+     "Research and innovation sector",
+     "Firms and enterprises",
+     "MSMEs",
+     "Startups and innovators",
+     "Services sector",
+     "Priority and productive sectors"
+    ],
+    "gap": "The plan names Technological Change heavily, but much of the response is producer support; it says less here about worker displacement from automation.",
+    "card": "South Korea bets on frontier technology and advanced industries to keep growth competitive and exportable.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s371",
+     "south_korea_ndp_2025-2030#s361",
+     "south_korea_ndp_2025-2030#s365",
+     "south_korea_ndp_2025-2030#s368",
+     "south_korea_ndp_2025-2030#s36"
+    ],
+    "mentions": 395,
+    "share": 0.133
+   },
+   {
+    "title": "Make the state work",
+    "objective": "Governance",
+    "sentence": "Facing domestic pressure for more capable, responsive and cleaner administration, South Korea works through civil service reform, decentralisation and simpler procedures to Governance, using laws and digital public-service platforms for local governments, civil servants, service users and MSMEs.",
+    "risks": [],
+    "pressures": "fragmented administration, weak local autonomy, cumbersome procedures, need for more citizen-centred services",
+    "advantage": "Regional public and university platforms",
+    "families": [
+     "F-50",
+     "F-57"
+    ],
+    "levers": [
+     "LV-196",
+     "LV-193",
+     "LV-192",
+     "LV-194",
+     "LV-217"
+    ],
+    "instruments": [
+     "administrative and decentralisation reform [Law or regulation]",
+     "integrity and accountability reform [Law or regulation]",
+     "digital service and information platforms [Information system or platform]"
+    ],
+    "targets": [
+     "Local and subnational governments",
+     "Civil servants",
+     "Service users",
+     "Public sector",
+     "MSMEs",
+     "Courts and justice sector",
+     "Police and law enforcement"
+    ],
+    "gap": "This governance push relies mainly on rules and systems; no budget is shown here for implementation capacity or local financing beyond the reform commitments.",
+    "card": "South Korea bets on a more capable, decentralised and accountable state to deliver better services and trust.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s348",
+     "south_korea_ndp_2025-2030#s380",
+     "south_korea_ndp_2025-2030#s349",
+     "south_korea_ndp_2025-2030#s46",
+     "south_korea_ndp_2025-2030#s344"
+    ],
+    "mentions": 249,
+    "share": 0.084
+   },
+   {
+    "title": "Protect incomes in ageing",
+    "objective": "Wellbeing",
+    "sentence": "Facing Demographic Shifts, South Korea works through pensions, health insurance, income protection and integrated care to Wellbeing, using cash transfers, insurance and health coverage reforms for older persons, patients, workers, farmers and vulnerable households.",
+    "risks": [
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-06",
+     "F-19",
+     "F-10"
+    ],
+    "levers": [
+     "LV-022",
+     "LV-023",
+     "LV-020",
+     "LV-024",
+     "LV-100",
+     "LV-099",
+     "LV-097",
+     "LV-042",
+     "LV-050",
+     "LV-047"
+    ],
+    "instruments": [
+     "pensions and old-age income [Cash transfer]",
+     "health insurance expansion [Health insurance]",
+     "income protection and social insurance [Insurance]",
+     "integrated care rules [Law or regulation]",
+     "health facilities and services [Facility or network built]"
+    ],
+    "targets": [
+     "Older persons",
+     "Patients",
+     "Workers",
+     "Farmers",
+     "Vulnerable households",
+     "Older workers",
+     "Women and girls",
+     "Regions"
+    ],
+    "gap": "The plan strongly addresses ageing through protection and care, but it names few instruments here to raise fertility or manage migration pressures.",
+    "card": "South Korea bets on stronger pensions, health cover and care to cushion ageing and protect living standards.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s427",
+     "south_korea_ndp_2025-2030#s421",
+     "south_korea_ndp_2025-2030#s424",
+     "south_korea_ndp_2025-2030#s418",
+     "south_korea_ndp_2025-2030#s11"
+    ],
+    "mentions": 279,
+    "share": 0.094
+   },
+   {
+    "title": "Train people for AI",
+    "objective": "Wellbeing",
+    "sentence": "Facing Technological Change, Climate Change and Environmental Degradation and Pollution, and building on digital and university capability, South Korea works through curriculum reform, AI education and stronger regional universities to Wellbeing, using education incentives for students, schools and higher education institutions.",
+    "risks": [
+     "Technological Change",
+     "Climate Change",
+     "Environmental Degradation and Pollution",
+     "Demographic Shifts"
+    ],
+    "pressures": "",
+    "advantage": "Digital and AI capability",
+    "families": [
+     "F-11"
+    ],
+    "levers": [
+     "LV-053",
+     "LV-058",
+     "LV-056"
+    ],
+    "instruments": [
+     "education incentives [Tax incentive]"
+    ],
+    "targets": [
+     "Students",
+     "Education sector",
+     "Universities and higher education institutions"
+    ],
+    "gap": "This priority is sizeable, but the listed instruments are only tax incentives; skills and schooling reform usually also need direct spending, staffing or rules.",
+    "card": "South Korea bets on AI-ready education and stronger universities to prepare people for technological change.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s439",
+     "south_korea_ndp_2025-2030#s440",
+     "south_korea_ndp_2025-2030#s386",
+     "south_korea_ndp_2025-2030#s441"
+    ],
+    "mentions": 131,
+    "share": 0.044
+   },
+   {
+    "title": "Decarbonise industry and energy",
+    "objective": "Wellbeing",
+    "sentence": "Facing Climate Change, Resource and Energy Pressures and Environmental Degradation and Pollution, and building on advanced industrial capability, South Korea works through carbon pricing, renewable energy and circular economy measures to Wellbeing, using markets, regulations, infrastructure and subsidies for industry, energy producers and rural areas.",
+    "risks": [
+     "Climate Change",
+     "Resource and Energy Pressures",
+     "Environmental Degradation and Pollution"
+    ],
+    "pressures": "",
+    "advantage": "Advanced industrial and manufacturing capabilities",
+    "families": [
+     "F-13",
+     "F-31"
+    ],
+    "levers": [
+     "LV-064",
+     "LV-065",
+     "LV-N02",
+     "LV-145",
+     "LV-147",
+     "LV-146"
+    ],
+    "instruments": [
+     "carbon pricing [Carbon pricing or market]",
+     "clean-energy and industrial rules [Law or regulation]",
+     "renewable and grid infrastructure [Facility or network built]",
+     "clean transition subsidies [Subsidy]",
+     "green investment finance [Fund]",
+     "credit support [Loan or guarantee]"
+    ],
+    "targets": [
+     "Priority and productive sectors",
+     "Manufacturing sector",
+     "Energy sector",
+     "Rural areas",
+     "Financial sector",
+     "Households"
+    ],
+    "gap": "Biodiversity Loss is named elsewhere in the plan, but this climate and energy package does not show a broader nature strategy beyond animal welfare.",
+    "card": "South Korea bets on cleaner industry, renewable energy and circular use of resources to manage climate and energy risks.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s375",
+     "south_korea_ndp_2025-2030#s374",
+     "south_korea_ndp_2025-2030#s53",
+     "south_korea_ndp_2025-2030#s378"
+    ],
+    "mentions": 172,
+    "share": 0.058
+   },
+   {
+    "title": "Fairer work and markets",
+    "objective": "Wellbeing",
+    "sentence": "Facing Demographic Shifts, Technological Change, Increased Polarisation and Democratic Backsliding, South Korea works through labour rights, safer workplaces, fair wages and competition rules to Wellbeing, using laws and enforcement for workers, vulnerable groups, MSMEs and consumers.",
+    "risks": [
+     "Demographic Shifts",
+     "Technological Change",
+     "Increased Polarisation",
+     "Democratic Backsliding"
+    ],
+    "pressures": "",
+    "advantage": "",
+    "families": [
+     "F-01",
+     "F-37",
+     "F-34"
+    ],
+    "levers": [
+     "LV-005",
+     "LV-003",
+     "LV-006",
+     "LV-001",
+     "LV-164",
+     "LV-165",
+     "LV-166",
+     "LV-157",
+     "LV-158"
+    ],
+    "instruments": [
+     "labour standards and rights reform [Law or regulation]",
+     "workplace safety rules [Law or regulation]",
+     "competition and market fairness rules [Law or regulation]",
+     "employment service rules [Law or regulation]"
+    ],
+    "targets": [
+     "Workers",
+     "Vulnerable and marginalised groups",
+     "MSMEs",
+     "Consumers",
+     "Youth",
+     "Jobseekers and unemployed"
+    ],
+    "gap": "The plan commits strongly on rules for fair work and fair markets, but this package shows little direct financing for enforcement, retraining or transition support.",
+    "card": "South Korea bets on fairer labour and market rules to protect workers and smaller firms under social strain.",
+    "evidence": [
+     "south_korea_ndp_2025-2030#s321",
+     "south_korea_ndp_2025-2030#s18",
+     "south_korea_ndp_2025-2030#s432",
+     "south_korea_ndp_2025-2030#s401",
+     "south_korea_ndp_2025-2030#s425"
+    ],
+    "mentions": 271,
+    "share": 0.091
+   }
+  ],
+  "summary": "The plan bets on keeping South Korea competitive through frontier technology, advanced industry, export upgrading and a cleaner energy base, while using state reform to make delivery more capable and accountable. It pairs that growth push with protection against ageing and social strain through pensions, health coverage, care, education, labour rights and fairer market rules.",
+  "to_check": [
+   "Does the plan assign annual budgets by family or ministry that would show whether education, climate and governance reforms are financially backed?",
+   "Are there plan commitments on migration or foreign labour to address demographic shifts that are not visible in the strategy tree?",
+   "Does the plan include a broader biodiversity or nature-restoration programme beyond animal welfare and heritage-related measures?",
+   "What specific legal or institutional timetable is attached to constitutional, policing, prosecution and audit reforms?",
+   "Are there quantified targets for emissions, renewable energy, AI talent, startup scale-up or pension reform in the plan document?",
+   "Does the plan contain a dedicated pandemic preparedness or health emergency programme beyond the few strategies tagged for pandemics?",
+   "Is there any response to Growing Populism in the plan text, given that the megatrend has no tagged strategies?"
+  ]
+ }
+}

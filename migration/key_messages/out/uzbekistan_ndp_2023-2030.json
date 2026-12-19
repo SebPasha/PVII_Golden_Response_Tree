@@ -1,0 +1,513 @@
+{
+ "plan": "uzbekistan_ndp_2023-2030",
+ "country": "Uzbekistan",
+ "slug": "uzbekistan",
+ "title": "Uzbekistan 2030 Strategy",
+ "region": "Europe and Central Asia",
+ "period": "2023-2030",
+ "doc_type": "ndp",
+ "strategies": 7,
+ "mentions": 12,
+ "on_a_lever": 6,
+ "objectives": {
+  "Wellbeing": 2,
+  "Governance": 5
+ },
+ "budget_years": [],
+ "chains": [
+  {
+   "family_id": "F-48",
+   "family": "Coordination across agencies and levels",
+   "group": "Cross-government coordination",
+   "objective": "Governance",
+   "mentions": 5,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s7",
+     "name": "Coordinate, monitor and enforce implementation of the national strategy",
+     "mentions": 5,
+     "lever": "Coordinating bodies, integrated mechanisms and whole-of-government",
+     "instrument": "Agency or coordinating body (Organisation)",
+     "target": "Government agencies",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-190 Coordinating bodies, integrated mechanisms and whole-of-government",
+     5
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Agency or coordinating body (Organisation)",
+     5
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     5
+    ]
+   ],
+   "targets": [
+    [
+     "Government agencies",
+     5
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.417
+  },
+  {
+   "family_id": "F-50",
+   "family": "Administrative, local and regulatory capacity",
+   "group": "Authorised flexibility",
+   "objective": "Governance",
+   "mentions": 3,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s4",
+     "name": "Strengthen mahalla-based local service delivery and participatory budgeting",
+     "mentions": 2,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "One-stop service centres (Organisation)",
+     "target": "Local communities",
+     "risks": [],
+     "orientation": "BAU"
+    },
+    {
+     "id": "uzbekistan_ndp_2023-2030#s6",
+     "name": "Reduce regulatory burdens on the economy",
+     "mentions": 1,
+     "lever": "Simplify procedures, cut steps and time",
+     "instrument": "Law or regulation (Authority)",
+     "target": "",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-196 Simplify procedures, cut steps and time",
+     3
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "One-stop service centres (Organisation)",
+     2
+    ],
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     2
+    ],
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Local communities",
+     2
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.25
+  },
+  {
+   "family_id": "F-11",
+   "family": "Knowledge: schooling and higher education",
+   "group": "Knowledge",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s1",
+     "name": "Expand early childhood and higher education access and quality",
+     "mentions": 1,
+     "lever": "",
+     "instrument": "Education service expansion (Organisation)",
+     "target": "Students",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [],
+   "risks": [],
+   "instruments": [
+    [
+     "Education service expansion (Organisation)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Organisation",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "Students",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.083
+  },
+  {
+   "family_id": "F-09",
+   "family": "Living environment and basic services",
+   "group": "Decent standard of living",
+   "objective": "Wellbeing",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s2",
+     "name": "Scale up affordable housing provision",
+     "mentions": 1,
+     "lever": "Housing upgrades, slum improvement, building standards for dwellings",
+     "instrument": "",
+     "target": "",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-041 Housing upgrades, slum improvement, building standards for dwellings",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [],
+   "instrument_classes": [],
+   "targets": [],
+   "budget_bn": {},
+   "share": 0.083
+  },
+  {
+   "family_id": "F-57",
+   "family": "Horizontal accountability",
+   "group": "Accountability",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s3",
+     "name": "Strengthen judicial safeguards and habeas corpus protections",
+     "mentions": 1,
+     "lever": "Judicial independence and safeguards of checks and balances",
+     "instrument": "Law or regulation (Authority)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "transformative"
+    }
+   ],
+   "levers": [
+    [
+     "LV-215 Judicial independence and safeguards of checks and balances",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Law or regulation (Authority)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Authority",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.083
+  },
+  {
+   "family_id": "F-53",
+   "family": "Digital delivery and DPI",
+   "group": "Digitally-enabled delivery",
+   "objective": "Governance",
+   "mentions": 1,
+   "strategies": [
+    {
+     "id": "uzbekistan_ndp_2023-2030#s5",
+     "name": "Digitalize public services and administrative procedures",
+     "mentions": 1,
+     "lever": "Digital identity, digital payments and online service delivery",
+     "instrument": "Information system or platform (Information)",
+     "target": "General population",
+     "risks": [],
+     "orientation": "BAU"
+    }
+   ],
+   "levers": [
+    [
+     "LV-208 Digital identity, digital payments and online service delivery",
+     1
+    ]
+   ],
+   "risks": [],
+   "instruments": [
+    [
+     "Information system or platform (Information)",
+     1
+    ]
+   ],
+   "instrument_classes": [
+    [
+     "Information",
+     1
+    ]
+   ],
+   "targets": [
+    [
+     "General population",
+     1
+    ]
+   ],
+   "budget_bn": {},
+   "share": 0.083
+  }
+ ],
+ "risk_coverage": {
+  "Climate Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Pandemics": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Biodiversity Loss": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Environmental Degradation and Pollution": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Resource and Energy Pressures": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Shifts in Globalisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Technological Change": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Demographic Shifts": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Democratic Backsliding": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Growing Populism": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  },
+  "Increased Polarisation": {
+   "strategies": 0,
+   "mentions": 0,
+   "families": []
+  }
+ },
+ "context": null,
+ "k": {
+  "comparative_advantages": [
+   {
+    "advantage": "Mahalla-based local institutions",
+    "evidence": [
+     "Strengthen mahalla-based local service delivery and participatory budgeting [uzbekistan_ndp_2023-2030#s4]"
+    ]
+   }
+  ],
+  "opportunities": [],
+  "messages": [
+   {
+    "title": "State coordination first",
+    "objective": "Governance",
+    "sentence": "Facing implementation fragmentation across government, Uzbekistan works through whole-of-government coordination to strengthen governance, using a coordinating body for government agencies.",
+    "risks": [],
+    "pressures": "Fragmented implementation across agencies and levels.",
+    "advantage": "",
+    "families": [
+     "F-48"
+    ],
+    "levers": [
+     "LV-190"
+    ],
+    "instruments": [
+     "coordinating body for strategy implementation (Organisation)"
+    ],
+    "targets": [
+     "Government agencies"
+    ],
+    "gap": "The plan names no megatrend response here, despite major global risks being listed elsewhere.",
+    "card": "Uzbekistan bets on tighter state coordination to make the strategy deliver.",
+    "evidence": [
+     "uzbekistan_ndp_2023-2030#s7"
+    ],
+    "mentions": 5,
+    "share": 0.417
+   },
+   {
+    "title": "Local services and simpler rules",
+    "objective": "Governance",
+    "sentence": "Facing weak local service delivery and burdensome procedures, and building on mahalla-based local institutions, Uzbekistan works through simpler procedures and local administrative flexibility to strengthen governance, using one-stop service centres, participatory budgeting and regulatory changes for local communities.",
+    "risks": [],
+    "pressures": "Weak local service delivery, cumbersome procedures and regulatory burdens on the economy.",
+    "advantage": "Mahalla-based local institutions",
+    "families": [
+     "F-50"
+    ],
+    "levers": [
+     "LV-196"
+    ],
+    "instruments": [
+     "one-stop service centres (Organisation)",
+     "participatory budgeting",
+     "laws or regulations to cut burdens (Authority)"
+    ],
+    "targets": [
+     "Local communities"
+    ],
+    "gap": "This priority carries no budget information, and its economic reform arm names no specific groups beyond local communities.",
+    "card": "The plan bets on stronger mahallas and simpler rules to improve delivery and ease everyday economic activity.",
+    "evidence": [
+     "uzbekistan_ndp_2023-2030#s4",
+     "uzbekistan_ndp_2023-2030#s6"
+    ],
+    "mentions": 3,
+    "share": 0.25
+   },
+   {
+    "title": "Education access expands",
+    "objective": "Wellbeing",
+    "sentence": "Facing domestic pressure for broader learning access and quality, Uzbekistan works through education expansion to improve wellbeing, using expanded education services for students.",
+    "risks": [],
+    "pressures": "Limited access and quality in early childhood and higher education.",
+    "advantage": "",
+    "families": [
+     "F-11"
+    ],
+    "levers": [],
+    "instruments": [
+     "expanded early childhood education services (Organisation)",
+     "expanded higher education services (Organisation)"
+    ],
+    "targets": [
+     "Students"
+    ],
+    "gap": "The plan names no megatrend response, no budget and only a broad target group for this education commitment.",
+    "card": "Uzbekistan bets on wider education access to raise wellbeing.",
+    "evidence": [
+     "uzbekistan_ndp_2023-2030#s1"
+    ],
+    "mentions": 1,
+    "share": 0.083
+   },
+   {
+    "title": "Housing for living standards",
+    "objective": "Wellbeing",
+    "sentence": "Facing pressure for affordable housing, Uzbekistan works through housing provision to improve wellbeing, using affordable housing measures for households needing better living conditions.",
+    "risks": [],
+    "pressures": "Need for more affordable housing.",
+    "advantage": "",
+    "families": [
+     "F-09"
+    ],
+    "levers": [
+     "LV-041"
+    ],
+    "instruments": [
+     "affordable housing provision"
+    ],
+    "targets": [
+     "Households needing affordable housing"
+    ],
+    "gap": "The plan names no specific target group in the input, no budget and no link to climate or resource pressures.",
+    "card": "The plan bets on affordable housing to improve living standards.",
+    "evidence": [
+     "uzbekistan_ndp_2023-2030#s2"
+    ],
+    "mentions": 1,
+    "share": 0.083
+   },
+   {
+    "title": "Rights and digital access",
+    "objective": "Governance",
+    "sentence": "Facing pressure for fairer justice and easier access to services, Uzbekistan works through judicial safeguards and digital service delivery to strengthen governance, using legal protections and online public service platforms for the general population.",
+    "risks": [],
+    "pressures": "Need for stronger legal protections and easier administrative access.",
+    "advantage": "",
+    "families": [
+     "F-57",
+     "F-53"
+    ],
+    "levers": [
+     "LV-215",
+     "LV-208"
+    ],
+    "instruments": [
+     "laws or regulations on judicial safeguards and habeas corpus (Authority)",
+     "digital public service platforms and administrative systems (Information)"
+    ],
+    "targets": [
+     "General population"
+    ],
+    "gap": "Digitalization relies only on information systems in the input; the plan does not show complementary funding, access support or rules for inclusion.",
+    "card": "Uzbekistan bets on stronger rights and digital services to improve how the state treats people.",
+    "evidence": [
+     "uzbekistan_ndp_2023-2030#s3",
+     "uzbekistan_ndp_2023-2030#s5"
+    ],
+    "mentions": 2,
+    "share": 0.167
+   }
+  ],
+  "summary": "Uzbekistan 2030 bets primarily on governance reform: tighter cross-government coordination, stronger local delivery through mahallas, simpler procedures, judicial safeguards and digital public services. Its smaller wellbeing commitments focus on expanding education and affordable housing, while the input shows no direct response to any of the eleven RHDR megatrends.",
+  "to_check": [
+   "Does the full Uzbekistan 2030 Strategy assign budgets by priority or family that are not shown in this input?",
+   "Does the plan elsewhere identify specific beneficiary groups for affordable housing beyond the general commitment shown here?",
+   "Does the strategy contain climate, energy, environmental or demographic measures that are absent from this extracted policy tree?",
+   "Does the plan specify implementation timelines, lead agencies or legal reforms for judicial safeguards and habeas corpus protections?",
+   "Does the digital public services agenda include measures for connectivity, affordability or digital skills that are not captured in this input?"
+  ]
+ }
+}
