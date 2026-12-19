@@ -76,6 +76,13 @@ To put a country it has run on this page:
    and the reason column says so.
 5. Commit `migration/added/<country>/` on a branch and open a pull request, then publish the page (below).
 
+The documents collected in December 2026 (2015–2025 national plans, 2020–2025 sector plans) went in this way on
+19 December 2026: 415 plan editions from 67 countries, run on 15–19 December (about $1,900). The G7 countries
+other than Japan sit in a region of their own, Western Europe and North America; Australia, the Cook Islands and
+Micronesia in the Pacific; Bolivia, Chile and Mexico in Latin America and the Caribbean; South Africa in Africa;
+Moldova, Tajikistan and Türkiye in Europe and Central Asia. Two editions gave no responses and are left out (Iran's
+national plan 2017–2024, the Maldives Climate Emergency Act 2021).
+
 ## Corrections
 
 - `excluded_plans.json`: plan editions taken off the page (plan id → why), for example China 2030 (a

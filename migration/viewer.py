@@ -92,7 +92,7 @@ NM = {p["slug"]: p["country"] for p in plans}
 excluded += [{"country": NM.get(d["slug"], d["slug"]), "title": "file %s, merged into %s" % (d["file"], d["edition"]), "why": d["why"]}
              for d in (json.load(open(XD, encoding="utf-8")) if os.path.exists(XD) else [])]
 REG_ORDER = ["South-East Asia", "South Asia", "East Asia", "Pacific", "Europe and Central Asia", "Arab States",
-             "Africa", "Latin America and the Caribbean"]
+             "Africa", "Latin America and the Caribbean", "Western Europe and North America"]
 # income group (World Bank) and human development value (UNDP) of each country, for the page's filters
 CGRP = json.load(open(os.path.join(HERE, "country_groups.json"), encoding="utf-8"))
 countries, cidx = [], {}

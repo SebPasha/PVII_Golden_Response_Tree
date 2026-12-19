@@ -32,7 +32,7 @@ PLAN_COLS = ["plan_id", "country", "slug", "region", "doc_type", "edition", "pla
 PASS_COLS = ["strategy_id", "country", "plan_id", "document", "page", "paragraph", "intervention", "evidence",
              "agencies", "primary_risk"]
 REGIONS = ["South-East Asia", "South Asia", "East Asia", "Pacific", "Europe and Central Asia", "Arab States",
-           "Africa", "Latin America and the Caribbean"]
+           "Africa", "Latin America and the Caribbean", "Western Europe and North America"]
 csv.field_size_limit(10 ** 9)
 
 

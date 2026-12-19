@@ -26,7 +26,7 @@ const INC = { HIC: "High income", UMIC: "Upper-middle income", LMIC: "Lower-midd
 const hdGroup = c => c.hd == null ? "" : c.hd >= 0.8 ? "Very high" : c.hd >= 0.7 ? "High" : c.hd >= 0.55 ? "Medium" : "Low";
 const SRC_LABEL = Object.fromEntries(SET.sources.map(s => [s.k, s.label]));
 const REGCOL = { "South-East Asia": "var(--people)", "South Asia": "var(--economy)", "East Asia": "var(--gov)", "Pacific": "var(--g-partner)",
-  "Europe and Central Asia": "var(--gov)", "Arab States": "var(--economy)", "Africa": "var(--people)", "Latin America and the Caribbean": "var(--g-people)" };
+  "Europe and Central Asia": "var(--gov)", "Arab States": "var(--economy)", "Africa": "var(--people)", "Latin America and the Caribbean": "var(--g-people)", "Western Europe and North America": "var(--gov)" };
 // income per person (GDP per person, PPP) in a year, or the latest year there is
 function gdpOf(c, year) { const g = P.gdp[c.slug]; if (!g) return null; const ys = Object.keys(g).map(Number).filter(y => !year || y <= year); if (!ys.length) return null; const y = Math.max(...ys); return [g[y], y]; }
 const money = v => v == null ? "–" : "$" + (v >= 10000 ? Math.round(v / 1000) + "k" : (v / 1000).toFixed(1) + "k");
