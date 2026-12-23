@@ -51,6 +51,8 @@ echo "== 6e. regional messages and comparability checks"
 python3 regional.py "$OUT"
 echo "== 6f. country comparison over the whole database (case studies, strengths, peers; no model calls)"
 python3 compare.py "$OUT"
+echo "== 6g. the tree as an index with three components, and the four indices, as csv (no model calls)"
+python3 tree_index.py "$OUT"
 echo "== 7. the page"
 python3 platform_page.py "$OUT" "$OUT/page/index.html"   # the platform page; it runs viewer.py for workbench.html
 echo "done: open $OUT/page/index.html (keep rows_*.js and detail/ beside it when you publish it)"
