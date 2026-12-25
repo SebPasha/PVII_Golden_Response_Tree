@@ -56,6 +56,8 @@ IND = {
     "GOV_WGI_RQ.EST": "wgi_rq",        # Worldwide Governance Indicators: Regulatory Quality, about -2.5 to 2.5
     "GOV_WGI_GE.EST": "wgi_ge",        # Government Effectiveness
     "GOV_WGI_VA.EST": "wgi_va",        # Voice and Accountability
+    # the last two areas without a series until 9 Dec 2026 (Sebastian: every theme scored evenly)
+    "TX.VAL.MANF.ZS.UN": "manf_exp",   # manufactures, % of merchandise exports (Export-led; low = commodity-dependent)
 }
 # series from other publishers, same layout (one value per country and year); the source id prefix tells step S
 # and the page where a number comes from
@@ -65,6 +67,8 @@ OTHER = {
     "rli": "Red List Index, SDG 15.5.1 (IUCN and BirdLife International via the UN SDG database), read from ourworldindata.org",
     "ldi": "V-Dem Liberal Democracy Index (V-Dem Institute, v16), read from ourworldindata.org",
     "polar": "V-Dem political polarisation, v2cacamps (higher is more polarised), read from ourworldindata.org",
+    "popul": "V-Party populism index v2xpa_popul (V-Dem Institute, V-Party v2, elections to 2019), averaged over the parties "
+             "weighted by their vote share at each national election; read from the vdemdata package on GitHub (needs pyreadr)",
 }
 
 
@@ -99,6 +103,22 @@ def fetch_other(col):
         for x in d["value"]:
             if x.get("Dim1", "").endswith("_TOTL") and x.get("Dim2", "").endswith("_TOTL") and x["NumericValue"] is not None:
                 yield x["SpatialDim"], int(x["TimeDim"]), x["NumericValue"]
+    elif col == "popul":
+        import pyreadr  # only for this series: V-Party ships as an R data file
+        import tempfile
+        with tempfile.NamedTemporaryFile(suffix=".RData") as f:
+            f.write(get("https://raw.githubusercontent.com/vdeminstitute/vdemdata/master/data/vparty.RData"))
+            f.flush()
+            df = next(iter(pyreadr.read_r(f.name).values()))
+        acc = {}
+        for iso, y, vote, seat, pop in zip(df["country_text_id"], df["year"], df["v2pavote"], df["v2paseatshare"], df["v2xpa_popul"]):
+            w = vote if vote == vote else seat          # vote share, else seat share where the vote is not known
+            if pop == pop and w == w and w > 0:
+                a = acc.setdefault((iso, int(y)), [0.0, 0.0])
+                a[0] += w * pop
+                a[1] += w
+        for (iso, y), (num, den) in acc.items():
+            yield iso, y, num / den
     else:
         g = {"rli": "red-list-index", "ldi": "liberal-democracy-index", "polar": "political-polarization-score"}[col]
         rows = csv.reader(io.StringIO(get("https://ourworldindata.org/grapher/%s.csv?v=1&csvType=full&useColumnShortNames=true" % g).decode("utf-8")))
