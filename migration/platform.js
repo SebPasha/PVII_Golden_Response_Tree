@@ -64,8 +64,11 @@ function prep(r, k) {
 }
 // the three general (standard) branches are left off this page (his call, 16 Dec): their responses fit no family of the
 // tree, so every share is a share of the responses placed on the tree's families and levers
-const DROPPED = { n: 0 };
-function addRows(k, Y) { DS[k] = Y; Y.rows = Y.rows.filter(r => { prep(r, k); if (r.rl && HNAME[r.rl]) { if (k === "plans") DROPPED.n++; return false; } return true; });
+// A plan's own general-branch responses are still part of the plan, so they stay in GEN: they count towards the
+// plan's size (the 30-response rule) and towards the two scored indices, which are means over all of a plan's
+// responses in the methodology. Shares and every chart of the tree leave them out as before.
+const DROPPED = { n: 0 }, GEN = new Map();
+function addRows(k, Y) { DS[k] = Y; Y.rows = Y.rows.filter(r => { prep(r, k); if (r.rl && HNAME[r.rl]) { if (k === "plans") { DROPPED.n++; let a = GEN.get(r[0]); if (!a) GEN.set(r[0], a = []); a.push(r); } return false; } return true; });
   Y.rows.forEach(r => { let a = BYPLAN.get(r[0]); if (!a) BYPLAN.set(r[0], a = []); a.push(r); }); }
 addRows("plans", SET);
 window.PVR = (k, Y) => { if (LOADED[k]) return; addRows(k, Y); LOADED[k] = true; LOADING[k] = false; VIEW.clear(); redraw(); };
@@ -121,14 +124,15 @@ function openCountry(slug, plan) { S.tab = "country"; S.c = slug; S.plan = plan 
 // development plans (ndp) and long-term visions are both national strategies; the Documents filter can keep to one kind.
 // A country is read from its latest development plan, or from its vision when it has no development plan to read.
 const natRows = p => BYPLAN.get(p.i) || [];
+const genRows = p => GEN.get(p.i) || [], planN = p => natRows(p).length + genRows(p).length;   // every response of the plan
 const docOK = p => S.doc === "all" || p.doc_type === S.doc;
 const LATEST = c => { const b = PID[P.latest[c.slug]] || null; if (!b || docOK(b)) return b;
-  const ps = c.plans.filter(p => isNat(p) && docOK(p) && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end), ok = ps.filter(p => natRows(p).length >= P.min_n);
+  const ps = c.plans.filter(p => isNat(p) && docOK(p) && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end), ok = ps.filter(p => planN(p) >= P.min_n);
   return (ok.length ? ok : ps).pop() || null; };
 function planIn(c, year) {
   let ps = c.plans.filter(p => isNat(p) && docOK(p) && p.start <= year && year <= p.end && natRows(p).length).sort((a, b) => a.start - b.start || a.end - b.end);
-  const nd = ps.filter(p => p.doc_type === "ndp" && natRows(p).length >= P.min_n); if (nd.length) ps = nd;   // a development plan in force wins over a vision
-  const ok = ps.filter(p => natRows(p).length >= P.min_n);
+  const nd = ps.filter(p => p.doc_type === "ndp" && planN(p) >= P.min_n); if (nd.length) ps = nd;   // a development plan in force wins over a vision
+  const ok = ps.filter(p => planN(p) >= P.min_n);
   return (ok.length ? ok : ps).pop() || null;
 }
 const VIEW = new Map();
@@ -152,7 +156,7 @@ const NOF = { storm: null, sel: null, q: "" }, MEMO = new Map();
 function stat(p, flt) {
   flt = flt || S; const mk = (flt === S ? "s" : "n") + p.i; if (MEMO.has(mk)) return MEMO.get(mk);
   const V = viewRows(p), w = FW[S.fw].w, q = (flt.q || "").toLowerCase(), cross = flt.sel && flt.sel.fw !== S.fw;
-  const st = { p, c: CTY[p.c], n: V.length, nat: natRows(p).length, comp: {}, part: {}, M: [] }; st.thin = st.nat < P.min_n;
+  const st = { p, c: CTY[p.c], n: V.length, nat: natRows(p).length, comp: {}, part: {}, M: [] }; st.thin = planN(p) < P.min_n;
   const sn = RISKS.map(() => 0); let cw = 0, f2 = 0, o = 0, on = 0, u = 0, un = 0;
   for (const r of V) {
     if (!passQ(r, q) || (cross && !passSel(r, flt.sel))) continue;
@@ -162,6 +166,10 @@ function stat(p, flt) {
     f2++; for (const i of r[9]) sn[i]++;
     if (!ps) continue;
     st.M.push(r);
+    if (r[16]) { o += r[16]; on++; } if (r[17] != null) { u += r[17]; un++; }
+  }
+  if (!flt.sel && S.src.has("plans")) for (const r of genRows(p)) {   // the two indices read the whole plan
+    if (!passQ(r, q) || (flt.storm != null && !r[9].includes(flt.storm))) continue;
     if (r[16]) { o += r[16]; on++; } if (r[17] != null) { u += r[17]; un++; }
   }
   for (const k in st.comp) { st.comp[k] /= cw; st.part[k] = (st.part[k] || 0) / cw; }
@@ -216,7 +224,7 @@ function pressing(st, i) { let n = 0, h = 0; for (const r of natRows(st.p)) if (
 const BASE = {};
 function baseComp(fw) {   // every country's latest plan, national plans only, nothing selected: the tree in full bloom
   if (BASE[fw]) return BASE[fw];
-  const out = {}, ps = CTY.map(LATEST).filter(p => p && natRows(p).length >= P.min_n);
+  const out = {}, ps = CTY.map(LATEST).filter(p => p && planN(p) >= P.min_n);
   ps.forEach(p => { const m = {}; let t = 0; natRows(p).forEach(r => FW[fw].w(r).forEach(([k, x]) => { m[k] = (m[k] || 0) + x; t += x; })); for (const k in m) out[k] = (out[k] || 0) + m[k] / t / ps.length; });
   return BASE[fw] = out;
 }

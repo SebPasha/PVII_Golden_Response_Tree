@@ -305,7 +305,7 @@
    "family": "F-28",
    "full": "Developing, upgrading and maintaining urban parks, green networks, plazas and other shared public spaces.",
    "id": "LV-N05",
-   "joins_not": "it does not regulate land-use or building rules (LV-137), plan serviced urban expansion (LV-138), or manage transport demand (LV-136).",
+   "joins_not": "it regulates land use or building rules (LV-137), plans serviced urban expansion (LV-138), or manages transport demand (LV-136).",
    "joins_not_original": "it does not regulate land-use or building rules (LV-137), plan serviced urban expansion (LV-138), or manage transport demand (LV-136).",
    "joins_when": "it provides green infrastructure or publicly accessible urban spaces for residents.",
    "label": "Urban green and public-space provision",

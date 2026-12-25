@@ -31,6 +31,14 @@ countries have no paragraph files and are read from quotes alone; `--quote-check
 about 0.1 lower on both indices (`run/rescore_quote_check.csv`), so they keep their own value on the page but stay
 out of the region means.
 
+`loop_run.py` (25 Dec 2026, not yet run with a model) is the fix loop: a runner model answers a sample with a
+prompt from `loop/`, two critic models list what is wrong, a decision owner accepts or rejects each point, and an
+editor turns accepted points into rules that are added to the prompt for the next cycle. It has two tasks, `risk`
+(which risks a response is tied to, as a threat or an opportunity, and over what horizon; all three plan sources)
+and `variables` (target group and instrument where they are blank). `--dry-run` prices the loop and the full run,
+`--full` reads every response with the final rules, and `--apply` writes the result into the tables with no model
+calls. It is not a step of `run_migration.sh` until a full run has been saved in `run/loop/`.
+
 Each mapping run prices itself with a dry run first and stops at its `--max-cost`. Answers are
 cached, so a run that stops can be started again and pays only for what is missing. The paid runs of
 17 to 19 November 2026 cost about $93: national plans $17, sector plans $46.56, UNGA $2.63,

@@ -1,0 +1,29 @@
+Role
+
+Second reader checking a first reader's answers. You list only what is wrong.
+
+Task
+
+Below are the rules the first reader was given, then RESPONSES with the words the first reader saw and the ANSWER
+the first reader gave for each. Judge each answer by the rules as written and by the words shown, nothing else.
+
+List a point only when an answer is wrong:
+  remove  a part of the answer the words do not support (name it in "unit")
+  set     a part that is missing or has the wrong value: give the right value in "value", in the same shape the
+          first reader uses, with its copied phrases. A point with no copied phrase is not accepted.
+
+Where the answer is right, or where two readings are about equally good, list nothing. Do not restyle a correct
+answer. At most %(max_points)d points in all, the clearest first. If nothing is wrong, return [].
+
+%(units)s
+
+Output
+
+A valid JSON array only, no markdown and no commentary:
+
+[{"id": 3, "unit": "...", "do": "remove", "why": "at most 20 words"},
+ {"id": 5, "unit": "...", "do": "set", "value": {}, "why": "at most 20 words"}]
+
+THE RULES THE FIRST READER WAS GIVEN
+
+%(rules)s
