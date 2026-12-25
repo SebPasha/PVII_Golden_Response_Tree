@@ -679,7 +679,7 @@ def main():
         s_input[c] = {
             "country": countries[c] | {"twins": out["countries"][c]["twins"]},
             "scores": {t: score[c][t] for t in theme_ids}, "raw": {t: raw[c][t] for t in theme_ids},
-            "time": {t: [edition_view(p, t) | {"nodes": None} for p in by_c[c]] for t in set(strong + weak + demo)},
+            "time": {t: [edition_view(p, t) | {"nodes": None} for p in by_c[c]] for t in sorted(set(strong + weak + demo))},
             "milestones": ms_by_c.get(c, []),
             "strong": [{"theme": t, "learners": [{**L, "lessons": slim(lessons(c, L["c"], t)), "at_stage": stage_on(c, L["c"], t),
                                                    "same_region": countries[L["c"]]["region"] == countries[c]["region"]}

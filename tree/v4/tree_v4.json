@@ -17018,7 +17018,7 @@
    "subpillar_code": "DOM",
    "pillar": "Smarter Growth",
    "joins_when": "it provides green infrastructure or publicly accessible urban spaces for residents.",
-   "joins_not": "it does not regulate land-use or building rules (LV-137), plan serviced urban expansion (LV-138), or manage transport demand (LV-136).",
+   "joins_not": "it regulates land use or building rules (LV-137), plans serviced urban expansion (LV-138), or manages transport demand (LV-136).",
    "joins_not_pathways": "",
    "pathway_ids": [],
    "n_pathways": 0,

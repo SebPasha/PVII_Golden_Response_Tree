@@ -132,3 +132,73 @@ def test_a_dry_run_writes_nothing(world, data):
     run.run_plan(P.find("testland_ndp_2017-2021"), client)
     d = P.plan_dir("testland_ndp_2017-2021")
     assert not [f for f in os.listdir(d) if f.endswith((".csv", ".json"))]
+
+
+def test_the_fix_loop_learns_a_rule_tests_it_and_stops(tmp_path):
+    """migration/loop_run.py with stand-in models: the code checks drop a phrase that is not in the words, the
+    owner's accepted points become one general rule (a rule naming a country is refused), the next cycle tests
+    the corrected responses with that rule, and the loop stops when the owner accepts nothing."""
+    import csv
+    import json
+    import re
+    import sys
+    sys.path.insert(0, os.path.join(config.ROOT, "migration"))
+    import loop_run as L
+
+    out = tmp_path / "out"
+    out.mkdir()
+    cols = ["strategy_id", "plan_id", "country", "slug", "doc_type", "period_start", "period_end", "name", "objective",
+            "target_group", "instrument", "related_risks", "quote", "source_strategy_key"]
+    rows, passages = [], []
+    for i in range(1, 11):
+        slug = "testland" if i % 2 else "otherland"
+        words = "Deliver permits through a digital platform" if i <= 4 else "Raise embankments against the floods expected by 2050"
+        rows.append([f"{slug}_ndp_2026-2030#s{i}", f"{slug}_ndp_2026-2030", slug.title(), slug, "ndp", 2026, 2030,
+                     f"Response {i}", "", "", "", "[]", "", f"{slug}|response {i}"])
+        passages.append([rows[-1][0], slug.title(), rows[-1][1], "Plan", 1, i, f"Response {i}", words, "", ""])
+    for name, head, body in (("strategies.csv", cols, rows),
+                             ("passages.csv", ["strategy_id", "country", "plan_id", "document", "page", "paragraph",
+                                               "intervention", "evidence", "agencies", "primary_risk"], passages)):
+        with open(out / name, "w", newline="", encoding="utf-8") as f:
+            csv.writer(f).writerows([head] + body)
+
+    blocks = lambda prompt: re.findall(r"RESPONSE (\d+) \| (.*?)(?=\n\nRESPONSE \d+ \| |\Z)", prompt.rsplit("RESPONSES\n\n", 1)[1], re.S)
+
+    def runner(prompt):
+        learned, ans = "LEARNED RULES" in prompt, []
+        for n, b in blocks(prompt):
+            risks = []
+            if "floods" in b:   # the year decides the class: 2050 is after the plan ends in 2030
+                risks.append({"risk": "Climate Change", "link": "answers", "phrase": "against the floods", "horizon": "open",
+                              "horizon_phrase": "expected by 2050", "horizon_year": 2050})
+                risks.append({"risk": "Pandemics", "link": "answers", "phrase": "words from another page", "horizon": "none"})
+            if "digital platform" in b and not learned:
+                risks.append({"risk": "Technological Change", "link": "uses", "phrase": "digital platform", "horizon": "none"})
+            ans.append({"id": int(n), "risks": risks})
+        return ans
+
+    def critic(prompt):
+        return [{"id": int(n), "unit": "Technological Change", "do": "remove", "why": "a tool for delivery, not the risk"}
+                for n, b in blocks(prompt) if '"risk": "Technological Change"' in b] + \
+               [{"id": 1, "unit": "Growing Populism", "do": "set", "why": "invented",
+                 "value": {"link": "answers", "phrase": "words that are not there", "horizon": "none"}}]
+
+    owner = lambda prompt: [{"n": int(n), "accept": True, "why": "the words name a tool"} for n in re.findall(r"POINT (\d+) \(", prompt)]
+    rule = "A digital tool used to deliver a service is not Technological Change."
+    editor = lambda prompt: [{"rule": rule, "from": [1, 2]}, {"rule": "In Testland keep every risk.", "from": [1, 2]}]
+    client = FakeClient({"L-runner": runner, "L-critic-1": critic, "L-critic-2": critic, "L-owner": owner, "L-editor": editor})
+
+    items = L.build_items(str(out), L.TASKS["risk"])
+    assert len(items) == 10
+    state = L.loop(client, "risk", items, str(tmp_path / "loop"), sample=6, audit=4, cycles=4)
+    first, second = state["stats"]
+    assert state["rules"][-1] == [rule]                                   # the rule naming a country was refused
+    assert first["accepted"] == first["points"] > 0                       # the invented "set" never became a point
+    assert first["code_checks"]["phrase not found in the words shown"] > 0
+    assert second["test_pass"] == 1.0 and second["accepted"] == 0         # the rule now gets the corrected ones right
+    assert state["stopped"].startswith("the owner accepted nothing in cycle 2")
+    flood = next(json.loads(r["answer"]) for r in csv.DictReader(open(tmp_path / "loop" / "c01_answers.csv", encoding="utf-8"))
+                 if "Climate Change" in r["answer"])
+    assert [(x["risk"], x["horizon"], x["horizon_year"]) for x in flood] == [("Climate Change", "beyond", 2050)]
+    sheet = list(csv.DictReader(open(tmp_path / "loop" / "people_sheet.csv", encoding="utf-8")))
+    assert sheet and "loop_answer" not in sheet[0] and all(not r["risk 1"] for r in sheet)   # blind: the key is apart

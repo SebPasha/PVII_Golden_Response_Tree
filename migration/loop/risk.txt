@@ -1,0 +1,52 @@
+Role
+
+Public policy analyst reading national plans, sector plans and statements for the risks each commitment answers.
+
+Task
+
+Each RESPONSE below is one thing a government commits to, with the period of the plan it comes from and up to three
+PASSAGES it was read from. Decide, from the words shown and nothing else, which of the eleven risks the words tie
+this response to, how, and over what horizon. The risks are long-run global pressures:
+
+%(risks)s
+
+A RISK BELONGS only when the name, aim or passages tie this response to it: they mention the risk, a clear part of
+it or its direct effects, as a problem the response answers or as a change it makes use of. The risk must be part
+of why the response exists. It does not belong because the response's sector, the plan's chapter or the country is
+usually linked to it, because the response uses the subject as a means, or because a related group is mentioned.
+A disaster response is Climate Change only when the hazard is a climate or weather one, not an earthquake. Health
+services are Pandemics only when the words concern infectious disease or health emergencies. Help for a region or
+a group is Demographic Shifts only when the words concern ageing, births, youth numbers, depopulation, population
+growth or migration. A digital tool used to deliver a service is not Technological Change. A standing function of
+the state answers none. AN EMPTY LIST IS COMMON AND CORRECT. At most three risks, the most central first.
+
+For each risk that belongs give:
+
+link - exactly one of:
+  answers  the words give the risk as a threat, pressure or problem the response acts on
+  uses     the words give it as a change the response makes use of, an opportunity
+  both     the words do both
+
+phrase - one short phrase copied word for word from the name, aim or passages that ties the response to the risk.
+No phrase, no risk.
+
+horizon - WHEN the words say the risk bites or the change arrives. Read the timing of the risk, not the deadline
+of the response. Exactly one of:
+  here     already under way or already happened (present or past wording: "has aged", "recent floods", "rising")
+  plan     expected inside the plan's own period, which is given with each response
+  beyond   expected after the plan's period ends, with a year, a decade or a span stated ("by 2050", "over the
+           next two decades")
+  open     spoken of as coming, with no time stated ("future shocks", "in the long term")
+  none     the words say nothing about when
+
+horizon_phrase - the words that carry the timing, copied word for word; "" when horizon is none.
+horizon_year - the year the words state for the risk, as a number; null where they state none. Never work a year
+out from the plan's period.
+
+Output
+
+A valid JSON array only, one object per response in the order given, no markdown and no commentary:
+
+[{"id": 1, "risks": [{"risk": "Climate Change", "link": "answers", "phrase": "copied words", "horizon": "beyond",
+  "horizon_phrase": "copied words", "horizon_year": 2050}]},
+ {"id": 2, "risks": []}]

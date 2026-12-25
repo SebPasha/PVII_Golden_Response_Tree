@@ -280,6 +280,29 @@ WRONG_TOTAL = {
     ("maldives", 2015): "the stated total (25 million) comes from another table, not the budget's total",
     ("nigeria", 2025): "the stated total is the Ministry of Defence's (3.1 trillion naira), not the national budget's",
 }
+# Stated totals that are not the national budget's, found against IMF general government spending (23 Dec 2026):
+# the year stays on the page, but is not counted as comparable until the full budget book is read
+PARTIAL = {
+    ("india", 2021): "the stated total (2.24 lakh crore rupees) is the Health and Wellbeing annexure of the budget "
+                     "speech, about 6% of the Union budget",
+    ("marshall_islands", 2021): "the stated total (16.4 million US dollars) is a supplemental appropriation, about "
+                                "9% of government spending",
+    ("maldives", 2007): "the stated total (1.2 million) comes from the functional classification table in other "
+                        "units; the ministry lines are in rufiyaa",
+}
+# Years whose amounts were all read in the wrong unit: (multiplier, why). The digits are the document's own; the
+# unit is the one the document's table states, and the corrected total is set against IMF general government
+# spending for the year (ratio in brackets; before the fix every one of these was off by 100,000 times or more).
+UNIT_FIX = {
+    ("rwanda", 2017): (1e-12, "amounts were read a thousand times too large and then as billions; the total is "
+                              "1,949.4 billion francs (IMF ratio 1.01)"),
+    ("rwanda", 2020): (1e6, "the table is in million francs; the total is 2,876.9 billion francs (0.90)"),
+    ("rwanda", 2025): (1e6, "the table is in million francs; the total is 5,690.1 billion francs (1.05)"),
+    ("afghanistan", 2022): (1e-6, "amounts are in afghanis, not millions; the total is 473.0 billion afghanis (2.29, "
+                                  "still outside the 0.5 to 2 band: the year the book covers needs checking)"),
+    ("nepal", 2022): (1e5, "the tables are in lakh rupees (Rs. in '00000); the total is 1,793.8 billion rupees "
+                           "(1.38)"),
+}
 UNREADABLE = re.compile(r"[\u0E00-\u0E7F]")   # Thai script: Khmer text the earlier run read in the wrong script
 EXTRA = os.path.join(HERE, "thai_budget_extra_items.csv")
 # One complete table per country-year, read by hand from an official budget book (Dec 2026), with the printed total it
@@ -401,6 +424,11 @@ def prep_budget():
         years.setdefault(k, [])
     for (slug, y), rows in sorted(years.items()):
         resolve(rows)
+        if (slug, y) in UNIT_FIX:
+            for r in rows:
+                if r.get("_base") is not None:
+                    r["_base"] *= UNIT_FIX[(slug, y)][0]
+                    r["_unit_rule"] = "unit corrected for the year"
         grand = next((r["_base"] for r in rows if r["line_type"] == "grand_total" and r["_base"]), None)
         tot = TOTALS.get((slug, y))
         book_total = ""
@@ -458,7 +486,7 @@ def prep_budget():
         for r in lines:
             if r["_kind"] in COUNTED:
                 tables[r["source_location"]] += r["_base"] or 0
-        wrong = (slug, y) in WRONG_TOTAL and not (tot and tot["_total"])
+        wrong = (slug, y) in PARTIAL or ((slug, y) in WRONG_TOTAL and not (tot and tot["_total"]))
         if not book and grand and cnt() > 1.02 * grand and len(tables) > 1 and not wrong:
             fit = sorted((abs(1 - v / grand), t) for t, v in tables.items() if 0.90 <= v / grand <= 1.02)
             if fit:
@@ -485,8 +513,12 @@ def prep_budget():
                 "lines cover almost none of the stated total (the total or the units are likely wrong)"
         if removed["name unreadable (Khmer read as Thai script)"] and not cnt():
             cause = "every line with an amount has an unreadable name"
-        if wrong:
+        if (slug, y) in PARTIAL:   # the lines may add up to the stated total; it is the total that is not the budget's
+            cause = PARTIAL[(slug, y)]
+        elif wrong:
             cause = "; ".join(x for x in (cause, WRONG_TOTAL[(slug, y)]) if x)
+        if (slug, y) in UNIT_FIX:
+            cause = "; ".join(x for x in (cause, "unit corrected: " + UNIT_FIX[(slug, y)][1]) if x)
         if book and not comparable:
             cause = "; ".join(x for x in (cause, flag) if x)
         if tot and not book:

@@ -8,6 +8,7 @@ The page is platform_template.html with platform.js, platform_charts.js, platfor
 No model calls. Plan: https://claude.ai/artifact/5w6wuDeW1UrivfCEHGTmho (14 December 2026).
 """
 import csv
+import datetime
 import hashlib
 import json
 import os
@@ -137,6 +138,8 @@ data["plat"] = {
     # the plan each country is read from (regional.py: its latest national edition with at least 30 responses)
     "latest": {v["slug"]: v["plan_id"] for v in (rg.get("countries") or {}).values()},
     "min_n": (rg.get("checks") or {}).get("min_n_rule", 30),
+    # the day the page was built (the footer shows it beside the tree's own date); PVII_BUILD_DATE pins it
+    "built": os.environ.get("PVII_BUILD_DATE") or datetime.date.today().isoformat(),
     "regions": rg.get("regions", []), "subs": rg.get("subs", {}),
     "messages": {k: v for k, v in (rg.get("messages") or {}).items() if not k.startswith("_")},
     "budget": ind, "sub_pillar": rg.get("sub_pillar", {}),
