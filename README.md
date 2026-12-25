@@ -8,7 +8,7 @@ It reads a country's national development plans and sector plans. From each one 
 
 It then places every strategy on the **PV II mother tree**, a shared classification of policy mechanisms. That makes plans comparable across countries and across successive editions of the same plan.
 
-The work is for UNDP's PV II project. This repo replaces the earlier PV2 prompt pipeline. It keeps PV2's data guards and drops its sprawl. Thailand was run end to end on 21 October 2026. China and India are configured but not yet run.
+The work is for UNDP's PV II project. This repo replaces the earlier PV2 prompt pipeline. It keeps PV2's data guards and drops its sprawl. Thailand was run end to end on 21 October 2026, and ten more countries were added later from newer runs. Most countries on the platform come from the earlier 45-country run, moved onto the tree by the scripts in `migration/`. China and India are configured in the workflow but have not been run through it.
 
 ## Quick start
 
