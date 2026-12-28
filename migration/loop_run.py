@@ -119,6 +119,8 @@ def var_check(item, unit, v):
         return dict(BLANK), ""
     if unit == "target_group" and val.lower() in NOT_A_GROUP:
         return dict(BLANK), "the people is not a group"
+    if val.lower() in ("money", "authority", "information", "organisation", "organization"):
+        return dict(BLANK), "a type of tool, not a tool, left blank"
     if len(val.split()) > 12 or not found(v.get("phrase"), item["shown"]):
         return dict(BLANK), "value too long or its phrase not found, left blank"
     return {"value": val, "phrase": clean(v["phrase"])}, ""
