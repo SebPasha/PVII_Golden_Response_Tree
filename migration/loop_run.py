@@ -519,14 +519,14 @@ def main():
         if not os.path.exists(full_csv):
             print("no run/loop/%s/full.csv: nothing to apply" % a.task)
             return 0
-        got = {r["id"]: json.loads(r["answer"]) for r in csv.DictReader(open(full_csv, encoding="utf-8"))}
+        got = {(r["id"], r["name"]): json.loads(r["answer"]) for r in csv.DictReader(open(full_csv, encoding="utf-8"))}
         for sub in task["sources"]:
             path = os.path.join(a.folder, sub, "strategies.csv")
             if not os.path.exists(path):
                 continue
             rows, n = read(os.path.join(a.folder, sub), "strategies.csv"), 0
             for r in rows:
-                units = got.get("%s:%s" % (sub or "plans", r["strategy_id"]))
+                units = got.get(("%s:%s" % (sub or "plans", r["strategy_id"]), r["name"]))   # the name guards against a renumbered plan
                 if units is not None:
                     task["apply"](r, units)
                     n += 1
