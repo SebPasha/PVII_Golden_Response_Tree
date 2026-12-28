@@ -17,8 +17,12 @@ usually linked to it, because the response uses the subject as a means, or becau
 A disaster response is Climate Change only when the hazard is a climate or weather one, not an earthquake. Health
 services are Pandemics only when the words concern infectious disease or health emergencies. Help for a region or
 a group is Demographic Shifts only when the words concern ageing, births, youth numbers, depopulation, population
-growth or migration. A digital tool used to deliver a service is not Technological Change. A standing function of
-the state answers none. AN EMPTY LIST IS COMMON AND CORRECT. At most three risks, the most central first.
+growth or migration. Technological Change belongs when the words treat new technology as a force on work, the economy
+or society: a threat to answer, or a change to gain from, such as building a digital, AI or automation industry or
+moving firms onto these technologies. A digital tool, system or platform that only delivers one service does not
+count. Democratic Backsliding and Increased Polarisation belong only when the words name a weakening or a division as
+a problem; better governance or social cohesion as an aim is not enough. A risk that is one item in a list of
+unrelated subjects does not belong. A standing function of the state answers none. AN EMPTY LIST IS COMMON AND CORRECT. At most three risks, the most central first.
 
 For each risk that belongs give:
 
@@ -30,16 +34,23 @@ link - exactly one of:
 phrase - one short phrase copied word for word from the name, aim or passages that ties the response to the risk.
 No phrase, no risk.
 
-horizon - WHEN the words say the risk bites or the change arrives. Read the timing of the risk, not the deadline
-of the response. Exactly one of:
-  here     already under way or already happened (present or past wording: "has aged", "recent floods", "rising")
-  plan     expected inside the plan's own period, which is given with each response
-  beyond   expected after the plan's period ends, with a year, a decade or a span stated ("by 2050", "over the
-           next two decades")
-  open     spoken of as coming, with no time stated ("future shocks", "in the long term")
-  none     the words say nothing about when
+horizon - WHEN the words say the risk bites or the change arrives. Exactly one of:
+  none     the words name the risk and say nothing about when it bites. THIS IS THE USUAL ANSWER.
+  here     the words state that the risk is under way or has happened: "the population has aged", "recent floods",
+           "erosion is worsening", "the COVID-19 crisis"
+  plan     the words expect the risk to bite, or the change to arrive, at a stated time inside the plan's own period,
+           which is given with each response
+  beyond   the same, at a stated time after the plan's period ends: "by 2050", "over the next two decades"
+  open     the words expect the risk in the future and state no time: "future shocks", "likely to intensify"
 
-horizon_phrase - the words that carry the timing, copied word for word; "" when horizon is none.
+The timing must be the RISK'S. Ask what the verb or the date is about. If it is about what the government, the
+programme or the response does, or by when, it is not the timing of the risk and the horizon is none, whatever its
+tense: "adaptation will be strengthened", "digitalisation will be accelerated", "by 2030 build 40 shelters", "the
+ministry is protecting forests" are all none. Naming the risk is not timing either: "resilience to climate change",
+"care for older persons", "an ageing population", "water security" are none. Silence is none, never open.
+
+horizon_phrase - the words that carry the timing of the risk, copied word for word, with the risk they speak of; ""
+when horizon is none.
 horizon_year - the year the words state for the risk, as a number; null where they state none. Never work a year
 out from the plan's period.
 

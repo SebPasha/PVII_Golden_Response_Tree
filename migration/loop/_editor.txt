@@ -5,17 +5,22 @@ right by itself.
 
 Task
 
-Below are the RULES IN FORCE (they may be empty) and the ACCEPTED POINTS of this cycle: each shows the words, what
-the first reader answered and the correction that was accepted. Return the full list of rules to use next.
+Below are the TASK the first reader was given, the numbered RULES IN FORCE added to it so far (there may be none) and
+the ACCEPTED POINTS of this cycle: each shows the words, what the first reader answered and the correction that was
+accepted. Return only the rules to ADD.
 
 - Add a rule only for a pattern that at least two accepted points show. Name the points it rests on.
+- A rule makes the task clearer. It never contradicts the task, changes what one of its values means or widens it.
+  If accepted points go against the task, write no rule from them.
+- Write no rule that the task or a rule in force already states.
 - A rule is general. It never names a country, a ministry, a programme or a plan.
 - A rule says what to do with a kind of wording, in at most 45 words.
-- Keep a rule in force unless the points show it is wrong or a new rule replaces it. Merge rules that say the same.
-- At most %(max_rules)d rules. If the points show no pattern, return the rules in force unchanged.
+- Every rule in force stays, unless your new rule says the same thing better or corrects it: then give the numbers
+  it replaces.
+- If the points show no new pattern, return [].
 
 Output
 
-A valid JSON array only, the full list, no markdown and no commentary:
+A valid JSON array only, no markdown and no commentary:
 
-[{"rule": "...", "from": [3, 8]}]
+[{"rule": "...", "from": [3, 8], "replaces": []}]

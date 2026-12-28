@@ -34,6 +34,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -68,6 +69,8 @@ def tokens(s):
 
 
 # ---------- task: risk ----------
+# words that state a time: "plan" and "beyond" need one, a future tense alone is not one
+TIMED = re.compile(r"\d|year|decade|century|generation|period|term\b|month|coming|next|horizon", re.I)
 LINKS, HORIZONS = ("answers", "uses", "both"), ("here", "plan", "beyond", "open", "none")
 
 
@@ -82,6 +85,8 @@ def risk_check(item, unit, v):
     hz, hp, yr, why = v.get("horizon"), str(v.get("horizon_phrase") or ""), v.get("horizon_year"), ""
     if hz not in HORIZONS or (hz != "none" and not found(hp, item["shown"])):
         hz, hp, yr, why = "none", "", None, "timing phrase not found, horizon set to none"
+    if hz in ("plan", "beyond") and not TIMED.search(hp):
+        hz, hp, yr, why = "none", "", None, "plan or beyond with no time in its phrase, horizon set to none"
     try:
         yr = int(yr) if yr not in (None, "") else None
     except (TypeError, ValueError):
@@ -224,7 +229,7 @@ def batches_of(xs, n):
 def rules_block(rules):
     if not rules:
         return ""
-    return "\n\nLEARNED RULES (they refine the rules above; where the two differ, these win)\n\n" + "\n".join(
+    return "\n\nLEARNED RULES (they make the rules above clearer; where the two differ, the rules above stand)\n\n" + "\n".join(
         "%d. %s" % (i + 1, r) for i, r in enumerate(rules))
 
 
@@ -343,19 +348,20 @@ def run_editor(client, task, accepted, answers, rules, names):
     pts = "\n".join("POINT %d | %s\n  first answer: %s\n%s" % (
         n, p["item"]["block"][:900], json.dumps(task["show"](answers[p["item"]["id"]]), ensure_ascii=False), point_line(n, p))
         for n, p in enumerate(accepted[:60], 1))
-    prompt = "%s%sRULES IN FORCE\n%s\n\nACCEPTED POINTS\n%s\n" % (
-        text("_editor.txt") % {"max_rules": MAX_RULES}, steps.SEP, "\n".join("- " + r for r in rules) or "(none)", pts)
+    prompt = "%s%sTASK\n%s%sRULES IN FORCE\n%s\n\nACCEPTED POINTS\n%s\n" % (
+        text("_editor.txt"), steps.SEP, task["prompt"](), steps.SEP,
+        "\n".join("%d. %s" % (i, r) for i, r in enumerate(rules, 1)) or "(none)", pts)
     res = client.call("L-editor", prompt, model=ROLES["owner"], expect="array", max_tokens=3000)
     if not isinstance(res, list):
         return rules
-    new = []
+    new, gone = [], set()   # a rule in force stays unless an accepted new rule names it as replaced
     for x in res:
         r = clean(x.get("rule")) if isinstance(x, dict) else ""
-        ok = r in rules or (len(x.get("from") or []) >= 2 and len(r.split()) <= RULE_WORDS
-                            and not any(nm in r.lower() for nm in names) and "ministry of" not in r.lower())
-        if r and ok and r not in new:
+        if r and r not in rules + new and len(set(x.get("from") or [])) >= 2 and len(r.split()) <= RULE_WORDS \
+                and not any(nm in r.lower() for nm in names) and "ministry of" not in r.lower():
             new.append(r)
-    return new[:MAX_RULES]
+            gone |= {str(n) for n in x.get("replaces") or []}
+    return ([r for i, r in enumerate(rules, 1) if str(i) not in gone] + new)[:MAX_RULES]
 
 
 # ---------- the loop ----------
@@ -380,11 +386,13 @@ def loop(client, task_name, items, out_dir, sample=400, audit=300, cycles=4, see
         test = [byid[i] for i in reversed(list(state["decided"])) if i in byid][:TEST_CAP]   # newest corrections first
         fresh = spread(items, sample if c == 1 else audit, seed, skip=set(state["seen"]) | set(state["decided"]))
         answers, notes = run_answers(client, task, test + fresh, rules)
-        t_n = t_ok = 0   # the test: the prompt and its rules against what the owner decided
+        t_n = t_ok = t_there = 0   # the test: the prompt and its rules against what the owner decided
         for it in test:
             for u, want in state["decided"][it["id"]].items():
                 t_n += 1
-                t_ok += bool(task["same"](answers.get(it["id"], {}).get(u), want))
+                got = answers.get(it["id"], {}).get(u)
+                t_ok += bool(task["same"](got, want))
+                t_there += (got in (None, task["blank"])) == (want in (None, task["blank"]))   # there or not, whatever its value
         settled = {(i, u) for i, d in state["decided"].items() for u in d}
         points = run_critics(client, task, fresh, answers, rules, settled)
         run_owner(client, task, points, answers, rules)
@@ -399,7 +407,8 @@ def loop(client, task_name, items, out_dir, sample=400, audit=300, cycles=4, see
         read_n = sum(1 for it in fresh if it["id"] in answers)
         stat = dict(cycle=c, test_responses=len(test), audit_responses=len(fresh), answered=read_n, points=len(points),
                     accepted=len(accepted), audit_rate=round(len({p["item"]["id"] for p in accepted}) / read_n, 4) if read_n else None,
-                    test_units=t_n, test_pass=round(t_ok / t_n, 4) if t_n else None, rules=len(new_rules),
+                    test_units=t_n, test_pass=round(t_ok / t_n, 4) if t_n else None,
+                    test_there=round(t_there / t_n, 4) if t_n else None, rules=len(new_rules),
                     rules_changed=len(set(new_rules) ^ set(rules)), code_checks=dict(notes), cost_usd=round(client.ledger.cost, 2))
         test_ids = {it["id"] for it in test}
         tag = lambda it: "test" if it["id"] in test_ids else "audit"
@@ -447,12 +456,12 @@ def report(task_name, state, out_dir):
     pc = lambda x: "" if x is None else "%.1f%%" % (100 * x)
     lines = ["# Fix loop: %s" % task_name, "",
              "Runner %s, critics %s, owner and editor %s." % (ROLES["runner"], " and ".join(ROLES["critics"]), ROLES["owner"]), "",
-             "| cycle | audit responses | points raised | accepted | audit responses corrected | test passed | rules | rules changed | spent so far |",
-             "|---|---|---|---|---|---|---|---|---|"]
+             "| cycle | audit responses | points raised | accepted | audit responses corrected | test passed | right on there or not | rules | rules changed | spent so far |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
     for s in state["stats"]:
-        lines.append("| %d | %d | %d | %d | %s | %s | %d | %d | $%.2f |" % (
+        lines.append("| %d | %d | %d | %d | %s | %s | %s | %d | %d | $%.2f |" % (
             s["cycle"], s["answered"], s["points"], s["accepted"], pc(s["audit_rate"]),
-            pc(s["test_pass"]) + (" of %d" % s["test_units"] if s["test_units"] else ""), s["rules"], s["rules_changed"], s["cost_usd"]))
+            pc(s["test_pass"]) + (" of %d" % s["test_units"] if s["test_units"] else ""), pc(s.get("test_there")), s["rules"], s["rules_changed"], s["cost_usd"]))
     lines += ["", "Stopped: %s." % (state["stopped"] or "not yet (cycle cap or a stopped run)"), "", "## Rules in force", ""]
     lines += ["%d. %s" % (i + 1, r) for i, r in enumerate(state["rules"][-1])] or ["None yet."]
     if state["stats"]:
