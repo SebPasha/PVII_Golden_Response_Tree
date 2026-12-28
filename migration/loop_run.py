@@ -8,8 +8,8 @@
 
 Each cycle has five steps. A runner model answers a sample with the task's prompt (loop/<task>.txt) and the rules
 learned so far. Code checks every answer: allowed values only, and every phrase found word for word in the words
-shown. Two critic models, different from the runner, list only what is wrong. A decision owner accepts or rejects
-each point and rejects in doubt. An editor turns accepted points into general rules, which are appended to the
+shown. Two critic models, different from the runner, list only what is wrong, and only what both list goes on. A
+decision owner accepts or rejects each point and rejects in doubt. An editor turns accepted points into general rules, which are appended to the
 prompt; the prompt file itself is never edited.
 
 The next cycle reads the responses that were corrected (the test: does the prompt now get them right by itself) and
@@ -356,7 +356,8 @@ def run_editor(client, task, accepted, answers, rules, names):
     for x in res:
         r = clean(x.get("rule")) if isinstance(x, dict) else ""
         if r and r not in rules + new and len(set(x.get("from") or [])) >= 2 and len(r.split()) <= RULE_WORDS \
-                and not any(nm in r.lower() for nm in names) and "ministry of" not in r.lower():
+                and not any(nm in r.lower() for nm in names) and "ministry of" not in r.lower() \
+                and not re.search(r"\b(accepted|correction|critic)", r.lower()):   # a rule speaks to the reader
             new.append(r)
             gone |= {str(n) for n in x.get("replaces") or []}
     return ([r for i, r in enumerate(rules, 1) if str(i) not in gone] + new)[:MAX_RULES]
@@ -393,6 +394,11 @@ def loop(client, task_name, items, out_dir, sample=400, audit=300, cycles=4, see
                 t_there += (got in (None, task["blank"])) == (want in (None, task["blank"]))   # there or not, whatever its value
         settled = {(i, u) for i, d in state["decided"].items() for u in d}
         points = run_critics(client, task, fresh, answers, rules, settled)
+        # a correction needs every critic: one critic alone, with the owner, was wrong too often to learn from
+        raised, ask = len(points), collections.defaultdict(set)
+        for p in points:
+            ask[(p["item"]["id"], p["unit"], p["do"])] |= set(p["by"])
+        points = [p for p in points if len(ask[(p["item"]["id"], p["unit"], p["do"])]) == len(ROLES["critics"])]
         run_owner(client, task, points, answers, rules)
         accepted, taken = [], set()
         for p in sorted(points, key=lambda p: -len(p["by"])):   # where two points change one answer, both critics' first
@@ -403,7 +409,7 @@ def loop(client, task_name, items, out_dir, sample=400, audit=300, cycles=4, see
                 state["decided"].setdefault(k[0], {})[k[1]] = p["value"]
         new_rules = run_editor(client, task, accepted, answers, rules, names)
         read_n = sum(1 for it in fresh if it["id"] in answers)
-        stat = dict(cycle=c, test_responses=len(test), audit_responses=len(fresh), answered=read_n, points=len(points),
+        stat = dict(cycle=c, test_responses=len(test), audit_responses=len(fresh), answered=read_n, raised=raised, points=len(points),
                     accepted=len(accepted), audit_rate=round(len({p["item"]["id"] for p in accepted}) / read_n, 4) if read_n else None,
                     test_units=t_n, test_pass=round(t_ok / t_n, 4) if t_n else None,
                     test_there=round(t_there / t_n, 4) if t_n else None, rules=len(new_rules),
@@ -454,11 +460,11 @@ def report(task_name, state, out_dir):
     pc = lambda x: "" if x is None else "%.1f%%" % (100 * x)
     lines = ["# Fix loop: %s" % task_name, "",
              "Runner %s, critics %s, owner and editor %s." % (ROLES["runner"], " and ".join(ROLES["critics"]), ROLES["owner"]), "",
-             "| cycle | audit responses | points raised | accepted | audit responses corrected | test passed | right on there or not | rules | rules changed | spent so far |",
-             "|---|---|---|---|---|---|---|---|---|---|"]
+             "| cycle | audit responses | points raised | raised by both critics | accepted | audit responses corrected | test passed | right on there or not | rules | rules changed | spent so far |",
+             "|---|---|---|---|---|---|---|---|---|---|---|"]
     for s in state["stats"]:
-        lines.append("| %d | %d | %d | %d | %s | %s | %s | %d | %d | $%.2f |" % (
-            s["cycle"], s["answered"], s["points"], s["accepted"], pc(s["audit_rate"]),
+        lines.append("| %d | %d | %d | %d | %d | %s | %s | %s | %d | %d | $%.2f |" % (
+            s["cycle"], s["answered"], s.get("raised", s["points"]), s["points"], s["accepted"], pc(s["audit_rate"]),
             pc(s["test_pass"]) + (" of %d" % s["test_units"] if s["test_units"] else ""), pc(s.get("test_there")), s["rules"], s["rules_changed"], s["cost_usd"]))
     lines += ["", "Stopped: %s." % (state["stopped"] or "not yet (cycle cap or a stopped run)"), "", "## Rules in force", ""]
     lines += ["%d. %s" % (i + 1, r) for i, r in enumerate(state["rules"][-1])] or ["None yet."]
