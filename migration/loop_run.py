@@ -121,9 +121,6 @@ def var_check(item, unit, v):
         return dict(BLANK), "the people is not a group"
     if len(val.split()) > 12 or not found(v.get("phrase"), item["shown"]):
         return dict(BLANK), "value too long or its phrase not found, left blank"
-    aim = tokens(item["row"].get("objective"))
-    if unit == "instrument" and aim and len(tokens(val) & aim) >= 0.8 * len(tokens(val) or {1}):
-        return dict(BLANK), "instrument restates the aim"
     return {"value": val, "phrase": clean(v["phrase"])}, ""
 
 
@@ -162,7 +159,8 @@ TASKS = {
         check=var_check, blank=BLANK, apply=var_apply, same=var_same, core=lambda v: sorted(tokens(v["value"])),
         show=lambda u: u,
         critic_units='In "unit" give target_group or instrument. A "set" value has the keys value and phrase. Use '
-                     '"remove" for a value the words do not state.',
+                     '"remove" for a value the words do not state or that is not the kind of thing asked for. A value that is '
+                     'right is not wrong because another one would also do.',
         people=["target group (blank if not stated)", "instrument (blank if not stated)"]),
 }
 
