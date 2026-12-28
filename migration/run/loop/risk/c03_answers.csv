@@ -1,0 +1,312 @@
+id,read_as,country,name,answer
+plans:maldives_ndp_2019-2023#s122,test,Maldives,"Scale up nature-based adaptation, tree planting and coastal ecosystem protection","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""reduce effects of increase in temperatures"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:brunei_sector_climate-change-policy-2020-2035#s23,test,Brunei Darussalam,Electric vehicle education and awareness programmes,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""long-term societal change towards the use of EV"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:bangladesh_sector_bgd-national-adaptation-plan-2023-2050#s46,test,Bangladesh,Adaptive fish harvesting and flood-affected pond culture,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""extreme flood or storm surge"", ""horizon"": ""open"", ""horizon_phrase"": ""before any extreme flood or storm surge"", ""horizon_year"": null}]"
+plans:south_korea_ndp_2022-2027#s266,test,South Korea,Digital Infrastructure and Network Expansion,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""AI, data, and cloud that underpin national and social digital innovation"", ""horizon"": ""open"", ""horizon_phrase"": ""future networks"", ""horizon_year"": null}]"
+sector:tonga_sector_to-e-commerce-strategy-and-roadmap-2021-to-2026#s5,test,Tonga,Airport logistics infrastructure for export-oriented e-commerce,[]
+unga:vietnam_unga_2022#s3,test,Viet Nam,The climate crisis and other non-traditional security risks threaten our very existence.,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""The climate crisis"", ""horizon"": ""here"", ""horizon_phrase"": ""The climate crisis"", ""horizon_year"": null}]"
+plans:sri_lanka_vision_2019-2030#s92,test,Sri Lanka,Community oversight of transport infrastructure projects,"[{""risk"": ""Increased Polarisation"", ""link"": ""answers"", ""phrase"": ""community tensions"", ""horizon"": ""open"", ""horizon_phrase"": ""potential for community tensions to arise"", ""horizon_year"": null}]"
+unga:mongolia_unga_2024#s12,test,Mongolia,"global warming and climate change have transcended natural and economic boundaries, exacerbating sensitive social issues and disputes over resources, and triggering migration","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""global warming and climate change"", ""horizon"": ""here"", ""horizon_phrase"": ""have transcended natural and economic boundaries"", ""horizon_year"": null}, {""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""disputes over resources"", ""horizon"": ""here"", ""horizon_phrase"": ""exacerbating sensitive social issues and disputes over resources"", ""horizon_year"": null}, {""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""triggering migration"", ""horizon"": ""here"", ""horizon_phrase"": ""triggering migration"", ""horizon_year"": null}]"
+unga:tuvalu_unga_2024#s10,test,Tuvalu,Sea level rise is a global and a multi-dimensional phenomenon that requires immediate global actions.,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Sea level rise"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:serbia_ndp_2021-2023#s54,test,Serbia,Dinarization and foreign exchange risk management,[]
+unga:bhutan_unga_2024#s11,test,Bhutan,"it will enable human innovation and natural ecosystems to thrive together, while fostering human well-being, environmental sustainability and mindful living.",[]
+sector:pakistan_sector_pk-national-sme-policy-2021#s45,audit,Pakistan,SMEDA representation in skills governance bodies,[]
+sector:iran_sector_irn-womens-health-report#s22,audit,Iran,Marriage and family support promotion,[]
+plans:pakistan_ndp_2024-2029#s196,audit,Pakistan,Special area integrated development and fiscal support,[]
+sector:fiji_sector_fj-low-emission-development-strategy-2018-2050#s216,audit,Fiji,Farmer training on synthetic fertiliser application,[]
+unga:marshall_islands_unga_2025#s10,audit,Marshall Islands,"""only urgent action - at scale - can reduce vulnerability across all key sectors""",[]
+plans:nepal_ndp_2016-2018#s86,audit,Nepal,Multi-sector nutrition improvement and coordination,[]
+plans:china_ndp_2011-2015#s47,audit,China,Housing system reform and affordable housing support,[]
+sector:afghanistan_sector_afg-national-export-strategy-2018-22#s54,audit,Afghanistan,Input dealer extension training,[]
+plans:nigeria_ndp_2021-2025#s126,audit,Nigeria,National social protection and safety net delivery,[]
+plans:bangladesh_ndp_2011-2015#s60,audit,Bangladesh,Industrial pollution control and cleaner industrial compliance,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""stop degradation of crop land by industries"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:brunei_unga_2023#s7,audit,Brunei Darussalam,Brunei Darussalam is ready to forge a new global consensus that preserves these values while addressing emerging issues and resolving existing challenges.,[]
+unga:papua_new_guinea_unga_2025#s9,audit,Papua New Guinea,"We also honour the churches who, alongside the State, deliver education, health, and community services that hold our nation together.",[]
+sector:brunei_sector_climate-change-policy-2020-2035#s75,audit,Brunei Darussalam,Mandatory greenhouse gas reporting directive,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""greenhouse gas data"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:vanuatu_vision_2016-2030#s28,audit,Vanuatu,Business environment and investment climate reform,[]
+sector:thailand_sector_national-action-plan-for-health-security-2023-2027#s129,audit,Thailand,National immunization coverage expansion,[]
+plans:peru_vision_2011-2021#s4,audit,Peru,Reform and modernize the justice system,[]
+unga:bhutan_unga_2024#s1,audit,Bhutan,"The international community must intensify its efforts to ensure no nation is left behind, and that all LDC countries achieve graduation.",[]
+plans:vietnam_ndp_2006-2010#s182,audit,Viet Nam,Export Standards and Enterprise Upgrading for International Markets,[]
+plans:kazakhstan_ndp_2024-2029#s57,audit,Kazakhstan,Mining licensing and regulatory simplification,[]
+plans:south_korea_ndp_2025-2030#s368,audit,South Korea,Venture Investment and Deep-Tech Startup Scale-Up,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""deep-tech startup package"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:fiji_ndp_2017-2021#s90,audit,Fiji,Strengthen climate-resilient energy infrastructure and standards,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate change resilient"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:papua_new_guinea_ndp_2011-2015#s17,audit,Papua New Guinea,Tourism industry institutional strengthening and workforce development,[]
+sector:china_sector_cn-national-health-plan-2026-30#s22,audit,China,Major infectious disease joint prevention and control mechanism,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""重大传染病疫情联防联控机制"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:nauru_unga_2024#s6,audit,Nauru,"""we adapt, we innovate, and we persevere. We are exploring new frontiers""",[]
+sector:india_sector_ind-reimagining-the-senior-care-paradigm-2024#s104,audit,India,National programme for health care of the elderly,"[{""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""health service delivery to seniors"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:nauru_vision_2005-2025#s7,audit,Nauru,Debt management and repayment planning,[]
+sector:myanmar_sector_myanmar-national-education-strategic-plan-2016-21#s33,audit,Myanmar,Teacher education institution improvement,[]
+plans:sri_lanka_vision_2019-2030#s131,audit,Sri Lanka,Coastal construction and sand mining regulation reform,[]
+unga:timor_leste_unga_2022#s13,audit,Timor-Leste,"UN agencies - UNDP, WHO, UNICEF, WFP and others - performed admirably in close coordination among them and in partnership with Government sectoral agencies",[]
+plans:solomon_islands_vision_2016-2035#s54,audit,Solomon Islands,"Health sector policy, governance, financing, and system reform",[]
+unga:fiji_unga_2024#s8,audit,Fiji,"Strong international cooperation, diplomacy, and a commitment to upholding the principles of the United Nations are not only important but indispensable.",[]
+plans:kenya_ndp_2023-2027#s86,audit,Kenya,"Education access, curriculum reform and school infrastructure","[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""regional centre for research and development in new technologies"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:philippines_unga_2024#s8,audit,Philippines,We must lose no time to implement the Global Digital Compact.,[]
+plans:bhutan_ndp_2024-2029#s51,audit,Bhutan,Business Finance and Capital Market Deepening,[]
+unga:vietnam_unga_2025#s1,audit,Viet Nam,"To ensure that no one is left behind, developed countries must take responsibility in sharing and transferring technology to developing and under-developed countries.",[]
+sector:vietnam_sector_vn-national-adaptation-plan-2021-30-2025-update#s211,audit,Viet Nam,"Priority species breeding, habitat restoration, and release","[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""habitat restoration"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:tonga_vision_2015-2025#s22,audit,Tonga,"Community development, local governance and outer island inclusion",[]
+sector:indonesia_sector_indo-national-adaptation-plan-2026-30#s150,audit,Indonesia,Climate-responsive standards update,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Climate-responsive standards update"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:sri_lanka_sector_lk-social-protection-strategy-2025#s163,audit,Sri Lanka,Returnee health screening and sexual and reproductive health services,[]
+plans:iran_ndp_2017-2021#s137,audit,Iran,Implement a comprehensive dust storm response program,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Dust Storm Response Program"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:ethiopia_vision_2021-2030#s15,audit,Ethiopia,Affordable housing development and access expansion,[]
+plans:colombia_ndp_2022-2026#s45,audit,Colombia,Cultural heritage conservation policy,[]
+unga:bangladesh_unga_2022#s3,audit,Bangladesh,"thirdly, we have secured people's livelihood. These initiatives have helped reduce the number of deaths due to pandemic as well as reduce public sufferings.","[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""reduce the number of deaths due to pandemic"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:tuvalu_unga_2022#s4,audit,Tuvalu,"People everywhere, across all ages and walks of life, are demanding leadership on climate change","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""demanding leadership on climate change"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:estonia_ndp_2023-2035#s15,audit,Estonia,"Public Health Promotion, Prevention and Environmental Health Protection",[]
+plans:maldives_ndp_2019-2023#s126,audit,Maldives,"Modernise ICT governance, institutions and digital regulation","[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""prepare Maldives for a digital economy"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:india_unga_2023#s11,audit,India,"One Earth, One Family, One Future",[]
+sector:philippines_sector_phl-national-r-d-agenda-2022-to-2028#s409,audit,Philippines,Smart energy systems research center establishment,[]
+plans:marshall_islands_ndp_2015-2017#s19,audit,Marshall Islands,Transition to low-carbon energy and resource-efficient development,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""reducing global greenhouse gas emissions"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""Transition to low-carbon energy"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:cambodia_ndp_2014-2018#s58,audit,Cambodia,Industrial development and export-oriented production policy,[]
+plans:malaysia_ndp_2011-2015#s160,audit,Malaysia,Rural road connectivity expansion,[]
+sector:tuvalu_sector_tv-ndc-2022#s3,audit,Tuvalu,Renewable electricity generation expansion,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""renewable energy for electricity generation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:tonga_sector_to-energy-road-map-2021-to-2035#s127,audit,Tonga,Laguna emergency water transport system,[]
+sector:kiribati_sector_kir-trade-policy-framework-2017-27#s125,audit,Kiribati,Consumer protection and awareness measures,[]
+sector:bangladesh_sector_bgd-national-adaptation-plan-2023-2050#s635,audit,Bangladesh,Climate adaptation research and awareness programmes in educational institutions,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Climate adaptation research and awareness programmes"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:palau_ndp_2023-2026#s84,audit,Palau,Climate-Resilient Public Infrastructure and Settlement Development,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate change impacts"", ""horizon"": ""open"", ""horizon_phrase"": ""future climate change scenarios"", ""horizon_year"": null}]"
+plans:myanmar_vision_2018-2030#s21,audit,Myanmar,"National Planning, Project Prioritisation and SDG Coordination",[]
+plans:poland_ndp_2026-2035#s44,audit,Poland,"Migrant Return, Repatriation and Diaspora Engagement","[{""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""Increasing the scale of return migration"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:brazil_ndp_2024-2027#s37,audit,Brazil,Sustainable forest management and forest-based value chains,"[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""uso sustentável da biodiversidade"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:malaysia_unga_2023#s4,audit,Malaysia,They are also profoundly detrimental to the future of Afghanistan.,[]
+unga:vanuatu_unga_2024#s7,audit,Vanuatu,"""to galvanize genuine transformational change to achieve the Sustainable Development Goals""",[]
+plans:indonesia_ndp_2020-2024#s84,audit,Indonesia,Urban Mass Transit and Metropolitan Mobility,[]
+plans:timor_leste_vision_2011-2030#s80,audit,Timor-Leste,"School water, sanitation and hygiene services",[]
+plans:mongolia_ndp_2024-2028#s51,audit,Mongolia,Urban service networks and social infrastructure expansion,[]
+plans:japan_ndp_2024-2024#s49,audit,Japan,University Research and Science System Strengthening,[]
+unga:china_unga_2023#s2,audit,China,"It is important to follow the vision of common, comprehensive, cooperative and sustainable security",[]
+sector:nauru_sector_nau-digital-transformation-strategy-2025-30#s15,audit,Nauru,Digital platforms for showcasing local products and services,[]
+sector:solomon_islands_sector_sb-agriculture-sector-growth-strategy-and-investment-plan-2021-to-2030#s197,audit,Solomon Islands,Producer group goat unit establishment,[]
+plans:jamaica_ndp_2024-2027#s117,audit,Jamaica,Strengthen civil registration and legal identity systems,[]
+unga:sri_lanka_unga_2025#s3,audit,Sri Lanka,We want to work collaboratively with the United Nations and member states to ensure sustainable peace and collective security through multilateral efforts.,[]
+plans:rwanda_ndp_2017-2024#s17,audit,Rwanda,Tourism destination development and conservation financing,[]
+unga:maldives_unga_2025#s11,audit,Maldives,"The Maldives will continue to champion core human rights values, including climate justice, gender equality, and the voices of youth.","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate justice"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:indonesia_unga_2024#s4,audit,Indonesia,Let us work together to build a legacy of peace for future generations.,[]
+unga:tonga_unga_2022#s11,audit,Tonga,There are areas which need immediate action to rescue the SDGs and deliver meaningful progress for people and the planet by 2030.,[]
+unga:pakistan_unga_2025#s1,audit,Pakistan,"""The Interim Afghan Government must, however, uphold human rights, including women's rights.""",[]
+sector:nepal_sector_nep-national-population-policy-2025#s28,audit,Nepal,"Institutional, legal, and financial arrangements for accountable population management",[]
+plans:thailand_ndp_2012-2016#s42,audit,Thailand,Startup and social enterprise ecosystem development,[]
+plans:uae_vision_2023-2031#s9,audit,United Arab Emirates,Infrastructure for Emerging Economic Sectors,[]
+unga:solomon_islands_unga_2025#s2,audit,Solomon Islands,"These priorities are supported by reforms, responsible investments, climate-resilient infrastructure and human resource development.","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate-resilient infrastructure"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:bhutan_sector_bhutan-industrial-roadmap-2025#s78,audit,Bhutan,Niche export market identification and product-market fit studies,[]
+unga:kiribati_unga_2022#s7,audit,Kiribati,efforts undertaken by Kiribati to prepare for its graduation from the Least Developed Country status as recommended by the UN are scrutinized.,[]
+sector:malaysia_sector_health-2024-2039#s26,audit,Malaysia,Regional and international health collaboration platforms,[]
+sector:marshall_islands_sector_marsh-national-energy-policy-and-energy-action-plan-2016#s35,audit,Marshall Islands,Ocean energy feasibility study technical assistance,[]
+sector:vanuatu_sector_vu-trade-policy-framework-update-2019-to-2025#s568,audit,Vanuatu,Priority national catalogue adoption,[]
+unga:mongolia_unga_2023#s2,audit,Mongolia,"they will be reflected as well in the national program ""Healthy Mongolian"" implemented at my own initiative",[]
+plans:uruguay_vision_2019-2050#s40,audit,Uruguay,Inclusive Social Protection and Income Support,[]
+unga:thailand_unga_2024#s2,audit,Thailand,"We support technology cross-flows and transfers, capacity-building, as well as digital literacy development",[]
+plans:morocco_vision_2021-2035#s9,audit,Morocco,"Higher education, vocational training and research reform",[]
+sector:mongolia_sector_mon-education-2021-30#s202,audit,Mongolia,Inclusive early childhood education for children with disabilities,[]
+sector:cambodia_sector_cmb-national-employment-policy-2015-25#s34,audit,Cambodia,Labour market relevance monitoring for education and TVET,[]
+unga:laos_unga_2025#s5,audit,Lao PDR,"For the Lao PDR, infrastructure development for connectivity has been a top priority.",[]
+plans:egypt_vision_2016-2030#s74,audit,Egypt,Pharmaceutical and Vaccine Manufacturing Modernization,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""in response to the COVID-19 crisis"", ""horizon"": ""here"", ""horizon_phrase"": ""COVID-19 crisis"", ""horizon_year"": null}]"
+plans:samoa_ndp_2027-2031#s7,audit,Samoa,Economy-wide growth and reform roadmap,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate resilience"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:maldives_sector_mld-education-sector-plan-2019-23#s5,audit,Maldives,Education sector coordination through the National Education Consultative Committee,[]
+sector:samoa_sector_sam-education-sector-plan-2025-30#s25,audit,Samoa,Education sector disaster preparedness and continuity planning,[]
+unga:samoa_unga_2022#s1,audit,Samoa,My government will continue to safeguard the rights of all its citizens especially the most vulnerable,[]
+plans:brunei_ndp_2012-2017#s4,audit,Brunei,"Education system integration, inclusion and quality improvement","[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""technological advances in generating high and sustainable productivity"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:ghana_ndp_2022-2025#s4,audit,Ghana,Renewable energy generation and enabling reforms,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""Expand renewable energy generation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:afghanistan_ndp_2008-2013#s38,audit,Afghanistan,"Higher education quality, autonomy, and university capacity expansion",[]
+plans:serbia_ndp_2021-2023#s126,audit,Serbia,"Expand state digital infrastructure, data centres, and broadband connectivity",[]
+plans:kiribati_ndp_2016-2019#s24,audit,Kiribati,"Climate adaptation, disaster risk reduction and resilience planning","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""impacts of climate change"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:cambodia_unga_2024#s6,audit,Cambodia,"peace is the key prerequisite for development, especially development that is sustainable and inclusive.",[]
+sector:papua_new_guinea_sector_png-sme-policy-2016#s8,audit,Papua New Guinea,SME export incentives and trade office development,[]
+plans:saudi_arabia_vision_2016-2030#s21,audit,Saudi Arabia,"Trade, Logistics and International Economic Partnerships",[]
+plans:tuvalu_vision_2021-2030#s5,audit,Tuvalu,Cybersecurity and digital legal framework development,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""promote investment in, and use of, digital technology"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:palau_unga_2022#s4,audit,Palau,We are committed because our planet and our children need us ALL to be committed.,[]
+plans:philippines_ndp_2011-2016#s80,audit,Philippines,School infrastructure completion and resilient education facilities upgrading,[]
+plans:india_ndp_2012-2017#s92,audit,India,Cleaner coal technology transition and advanced thermal power research,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""India's coal shortage"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""specific CO2 emission"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:iran_unga_2025#s2,audit,Iran,"A vision that guarantees collective security through real mechanisms of defensive cooperation and joint responses to threats,",[]
+sector:pakistan_sector_pk-national-sme-policy-2021#s51,audit,Pakistan,SME technology acquisition and local replication support,[]
+sector:iran_sector_irn-healthcare-report#s26,audit,Iran,Universal basic health insurance expansion,[]
+plans:pakistan_ndp_2024-2029#s93,audit,Pakistan,Integrated solid waste management and circular economy transition,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""solid waste management"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:fiji_sector_fiji-national-adaptation-plan-2018#s39,audit,Fiji,Decision-support tools for climate adaptation and disaster management,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate adaptation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:marshall_islands_unga_2023#s6,audit,Marshall Islands,"""The Marshall Islands believes that the time for speeches and eloquence of talk is over. It is time for eloquence of actions.""",[]
+plans:nepal_ndp_2020-2024#s115,audit,Nepal,Macroeconomic risk management and financial sector stability,[]
+plans:china_ndp_2016-2020#s91,audit,China,"Public health services, disease prevention, and health promotion",[]
+sector:afghanistan_sector_afg-national-export-strategy-2018-22#s100,audit,Afghanistan,Organic agriculture certification system development,[]
+plans:nigeria_ndp_2021-2025#s85,audit,Nigeria,Justice sector legal reform and anti-corruption enforcement,[]
+plans:bangladesh_ndp_2011-2015#s220,audit,Bangladesh,"Governance, institutional strengthening and anti-corruption reform","[{""risk"": ""Democratic Backsliding"", ""link"": ""answers"", ""phrase"": ""Institutional capacity is limited to ensure effective law enforcement"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:brunei_unga_2022#s4,audit,Brunei Darussalam,through forest preservation as well as transition to clean energy to shape a low carbon and climate resilient future.,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""low carbon and climate resilient future"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:papua_new_guinea_unga_2023#s10,audit,Papua New Guinea,We therefore welcome genuine and durable partnerships from all stakeholders at all levels in supporting our development priorities and aspirations,[]
+sector:brunei_sector_social-blueprint-2035#s25,audit,Brunei Darussalam,Affordable housing construction through public-private partnership,[]
+plans:vanuatu_vision_2016-2030#s19,audit,Vanuatu,Community-based natural resource management,[]
+sector:thailand_sector_national-action-plan-for-health-security-2023-2027#s33,audit,Thailand,Regional health security training centers and communities of practice,[]
+plans:peru_vision_2022-2050#s102,audit,Peru,Strengthen penitentiary services and social reintegration,[]
+unga:bhutan_unga_2022#s10,audit,Bhutan,"""with full solidarity and confidence of our people behind us, Bhutan was fortunate to fare better than many others.""",[]
+plans:vietnam_ndp_2006-2010#s161,audit,Viet Nam,Develop urban housing and slum upgrading,[]
+plans:kazakhstan_ndp_2024-2029#s71,audit,Kazakhstan,"Quality Infrastructure, Laboratories and Technical Regulation","[{""risk"": ""Shifts in Globalisation"", ""link"": ""answers"", ""phrase"": ""Рост экологических требований к казахстанским производствам создает дополнительное давление на их ценовую конкурентоспособность относительно зарубежных аналогов"", ""horizon"": ""here"", ""horizon_phrase"": ""Рост экологических требований к казахстанским производствам создает дополнительное давление"", ""horizon_year"": null}]"
+plans:south_korea_ndp_2025-2030#s383,audit,South Korea,Resident Autonomy and Participatory Local Governance,[]
+plans:fiji_ndp_2025-2029#s164,audit,Fiji,Multi-ethnic inclusion and social harmony promotion,[]
+plans:papua_new_guinea_ndp_2023-2027#s23,audit,Papua New Guinea,"Sports infrastructure, school sports and athlete development",[]
+sector:china_sector_cn-national-informatization-plan-2021-25#s24,audit,China,China Science and Technology Cloud application innovation demonstration,[]
+unga:nauru_unga_2023#s8,audit,Nauru,"""We call on all States to take ambitious action in their implementation of the Paris Agreement""","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""implementation of the Paris Agreement"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:india_sector_ind-roadmap-for-job-creation-in-the-ai-economy-2025#s6,audit,India,Data centre capacity expansion for AI infrastructure,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""AI infrastructure"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:nauru_vision_2005-2025#s9,audit,Nauru,State-owned enterprise and corporate governance reform,[]
+sector:myanmar_sector_myanmar-national-education-strategic-plan-2016-21#s48,audit,Myanmar,"Education reform sequencing, coordination and systems approach",[]
+plans:sri_lanka_vision_2019-2030#s86,audit,Sri Lanka,"Fisheries investment, export diversification and value chain development","[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""approaching the maximum limit from our coastal fish production"", ""horizon"": ""here"", ""horizon_phrase"": ""are approaching the maximum limit"", ""horizon_year"": null}]"
+unga:timor_leste_unga_2024#s10,audit,Timor-Leste,"Timor-Leste, being a half-island, is currently focused on diversifying its economy, with particular emphasis on agriculture and the blue economy.",[]
+plans:solomon_islands_ndp_2026-2030#s48,audit,Solomon Islands,Fisher cooperative infrastructure and market linkage development,[]
+unga:fiji_unga_2025#s10,audit,Fiji,"A Truth and Reconciliation Commission has been established to provide a platform for all voices to be heard, particularly those affected by past upheavals.",[]
+plans:kenya_ndp_2023-2027#s187,audit,Kenya,Government supply chain and common user item reform,[]
+unga:philippines_unga_2022#s9,audit,Philippines,Multilateralism and international cooperation make a difference.,[]
+plans:bhutan_ndp_2018-2023#s91,audit,Bhutan,Satellite and Emergency Communications Development,[]
+unga:vietnam_unga_2024#s4,audit,Viet Nam,"These unprecedented challenges to peace, cooperation, sustainable development and human dignity affect this generation and the next.",[]
+sector:vietnam_sector_vn-national-adaptation-plan-2021-30-2025-update#s243,audit,Viet Nam,Natural disaster prevention and control planning,[]
+plans:tonga_vision_2015-2025#s5,audit,Tonga,"Integrated government planning, budgeting and performance management",[]
+sector:indonesia_sector_indo-national-industry-development-master-plan-ripin-2015-2035-bahasa#s5,audit,Indonesia,Planned national industrial development promotion,[]
+sector:sri_lanka_sector_lk-export-development-plan-2026-30#s88,audit,Sri Lanka,Customs procedure review for value-added re-exports,[]
+plans:iran_ndp_2023-2027#s61,audit,Iran,"Plan monitoring, indicator reporting and preparation of future plans",[]
+plans:ethiopia_vision_2021-2030#s13,audit,Ethiopia,Government information systems and implementation capacity strengthening,[]
+plans:colombia_ndp_2022-2026#s121,audit,Colombia,Territorial reporting and fiscal information standardization,[]
+unga:bangladesh_unga_2025#s7,audit,Bangladesh,"""a spirit of renewal and transformation is needed in how we respond to present challenges.""",[]
+unga:tuvalu_unga_2023#s4,audit,Tuvalu,all for the sake of the sustainable and secure future we envision to have for our young generation and their children.,[]
+plans:estonia_ndp_2023-2035#s21,audit,Estonia,"Sustainable Water, Waste and Marine Environment Management","[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""maritime pollution response capabilities"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""using resources sustainably and efficiently"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:maldives_ndp_2019-2023#s97,audit,Maldives,Strengthen halal certification and standards systems,[]
+unga:india_unga_2023#s10,audit,India,"It has facilitated scaling up, it has enhanced efficiency and it has combated corruption.",[]
+sector:philippines_sector_phl-national-r-d-agenda-2022-to-2028#s207,audit,Philippines,Integrated intelligent transport systems deployment,[]
+plans:marshall_islands_ndp_2015-2017#s21,audit,Marshall Islands,Strengthen solid and hazardous waste management systems,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""Hazardous Waste on the Environment"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:cambodia_ndp_2019-2023#s146,audit,Cambodia,Ethnic minority community inclusion and governance support,[]
+plans:malaysia_ndp_2026-2030#s114,audit,Malaysia,"Diplomacy, international relations and athlete excellence",[]
+sector:tuvalu_sector_tuv-national-adaptation-plan-2025#s249,audit,Tuvalu,National tangible cultural heritage protection system and register,[]
+sector:tonga_sector_to-trade-policy-framework-2017-to-2025#s42,audit,Tonga,Horizontal export development and trade facilitation measures,[]
+sector:kiribati_sector_kir-climate-change-policy-2018#s25,audit,Kiribati,Natural resource conservation and sustainable use,[]
+sector:bangladesh_sector_bgd-export-policy-2024-27#s122,audit,Bangladesh,Global promotion of Bagda Chingri as a national brand,[]
+plans:palau_ndp_2023-2026#s125,audit,Palau,"Airport Safety, Certification, and Operations",[]
+plans:myanmar_vision_2018-2030#s39,audit,Myanmar,Sustainable Natural Resource Governance and Extractives Transparency,"[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""rapid degradation of essential ecosystems"", ""horizon"": ""here"", ""horizon_phrase"": ""rapid degradation"", ""horizon_year"": null}, {""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""rapid degradation of essential ecosystems"", ""horizon"": ""here"", ""horizon_phrase"": ""rapid degradation"", ""horizon_year"": null}]"
+plans:poland_ndp_2026-2035#s161,audit,Poland,Court Caseload Reform and Alternative Dispute Resolution,[]
+plans:brazil_ndp_2024-2027#s76,audit,Brazil,Environmental Enforcement and Cybercrime Response in Public Security,"[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""redução do desmatamento"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:malaysia_unga_2024#s10,audit,Malaysia,Our Chairmanship will focus on the region's drive for future-readiness.,[]
+unga:vanuatu_unga_2022#s11,audit,Vanuatu,"As soon as the vaccines rates reached 70% of the total population, the borders were reopened.",[]
+plans:indonesia_ndp_2025-2029#s31,audit,Indonesia,"Livelihoods, Entrepreneurship, and Local Economic Empowerment for Poverty Reduction",[]
+plans:timor_leste_vision_2011-2030#s16,audit,Timor-Leste,"Conserve forests, watersheds, coasts and biodiversity","[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""depletion of our forests"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:mongolia_ndp_2024-2028#s15,audit,Mongolia,Digital transformation of labour and social protection services,[]
+plans:japan_ndp_2024-2024#s35,audit,Japan,National Disaster Risk Reduction and Resilience Planning,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""floods"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:china_unga_2025#s3,audit,China,we must work together for peace and shared security,[]
+sector:nauru_sector_nau-social-protection-strategy-2022-32#s34,audit,Nauru,Voluntary contribution withdrawal provision,[]
+sector:solomon_islands_sector_sb-national-e-commerce-strategy-and-roadmap-2022-to-2027#s139,audit,Solomon Islands,Cross-border remittance payment platforms for e-commerce,[]
+plans:jamaica_ndp_2024-2027#s32,audit,Jamaica,"Youth development policy, services and participation",[]
+unga:sri_lanka_unga_2025#s13,audit,Sri Lanka,"To fulfil this historic mandate, we have focused on creating an administration free of corruption, on eradicating poverty, digitalization, and a clean country.",[]
+plans:rwanda_ndp_2017-2024#s43,audit,Rwanda,"Research, development and innovation ecosystem strengthening",[]
+unga:maldives_unga_2024#s14,audit,Maldives,"We can't keep meeting, talking, pledging but not doing.",[]
+unga:indonesia_unga_2025#s4,audit,Indonesia,"We are now self-sufficient in rice and we have exported rice to other nations in need, including providing rice to Palestine.",[]
+unga:tonga_unga_2024#s12,audit,Tonga,we must establish more efficient and swift means of accessing standard operating procedures.,[]
+unga:pakistan_unga_2024#s8,audit,Pakistan,"Through the apex Special Investment Facilitation Council (SIFC), we are mobilizing investments",[]
+sector:nepal_sector_nep-school-education-sector-plan-2022-2032#s38,audit,Nepal,Non-formal and lifelong learning programmes,[]
+plans:thailand_ndp_2012-2016#s82,audit,Thailand,Marine and coastal ecosystem management,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""cushion impacts from climate change and disasters"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""safeguarding and restoring forest and conservation areas"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:uae_vision_2023-2031#s14,audit,United Arab Emirates,Future-Ready Legislative Framework,[]
+unga:solomon_islands_unga_2023#s9,audit,Solomon Islands,"""If we are to rebuild trust and reignite solidarity then let us start by changing how we engage and reforming our international financial architecture.""",[]
+sector:bhutan_sector_bhutan-industrial-roadmap-2025#s100,audit,Bhutan,Local talent mandate and certified talent registry for foreign productions,[]
+unga:kiribati_unga_2025#s7,audit,Kiribati,"We support initiatives that foster youth leadership and women's full participation in economic, political, and social spheres.",[]
+sector:malaysia_sector_industrial-masterplan-2030#s58,audit,Malaysia,Industrial waste recycling and reuse as secondary feedstock,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""recycling and reusing wastes"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:marshall_islands_sector_marsh-national-energy-policy-and-energy-action-plan-2016#s55,audit,Marshall Islands,Energy sector management act and governance reforms,[]
+sector:vanuatu_sector_vu-productive-sector-policy-2012-to-2017#s58,audit,Vanuatu,Regulatory strengthening and enforcement for sustainable farming and fishing,[]
+unga:mongolia_unga_2022#s4,audit,Mongolia,"The policy focuses on improvement of road, railway, and border point infrastructure, increase of energy sources, intensification of industrialization, as well as urban and…",[]
+plans:uruguay_vision_2019-2050#s39,audit,Uruguay,Inclusive Culture and Civic Participation,[]
+unga:thailand_unga_2022#s10,audit,Thailand,Thailand has adopted the Bio-Circular-Green Economy Model (BCG) as a means to achieve a more balanced development in this recovery phase.,[]
+plans:morocco_vision_2021-2035#s23,audit,Morocco,"Diaspora engagement for skills, investment and cultural ties",[]
+sector:mongolia_sector_mon-sustainable-development-vision-2016-30#s21,audit,Mongolia,Rural electrification and productive technology support for herders and farmers,[]
+sector:cambodia_sector_cmb-health-strategic-plan-2025-34#s15,audit,Cambodia,Hospital-based primary health care integration,[]
+unga:laos_unga_2025#s9,audit,Lao PDR,in line with the upcoming 10th Five-Year National Socio-Economic Development Plan for 2026-2030.,[]
+plans:egypt_vision_2016-2030#s39,audit,Egypt,Pandemic preparedness and critical care capacity,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""Increasing preparedness for pandemics"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:samoa_ndp_2027-2031#s12,audit,Samoa,Health service delivery and system strengthening,[]
+sector:maldives_sector_mld-creative-economy-strategic-action-plan-2024-28#s39,audit,Maldives,STEAM education enhancement,[]
+sector:samoa_sector_sam-national-ict-policy-2025-30#s29,audit,Samoa,Cross-ministry e-waste management plan,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""measurable reductions in e-waste"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:samoa_unga_2022#s6,audit,Samoa,We have focused on people centred development as pivotal to the implementation of our development agenda,[]
+plans:brunei_ndp_2024-2029#s35,audit,Brunei,Employment matching and apprenticeship pathways,[]
+plans:ghana_ndp_2022-2025#s64,audit,Ghana,Trade promotion and export market expansion,"[{""risk"": ""Shifts in Globalisation"", ""link"": ""uses"", ""phrase"": ""promote international trade and investment"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:afghanistan_ndp_2008-2013#s67,audit,Afghanistan,Customs modernization and trade facilitation,"[{""risk"": ""Shifts in Globalisation"", ""link"": ""uses"", ""phrase"": ""better integrated as a 'trading hub' in the region"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:serbia_ndp_2021-2023#s80,audit,Serbia,Trade integration and regional economic area implementation,"[{""risk"": ""Shifts in Globalisation"", ""link"": ""uses"", ""phrase"": ""WTO accession process"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:kiribati_ndp_2016-2019#s14,audit,Kiribati,Water supply and sanitation service expansion,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""Prevent the introduction and spread of communicable diseases"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:cambodia_unga_2023#s9,audit,Cambodia,Over 8.2 million people casted their ballots - a turnout rate of 84.59 percent.,[]
+sector:papua_new_guinea_sector_png-national-sovereign-ai-and-digital-transformation-strategy-2026#s16,audit,Papua New Guinea,Digital identity and trust legal framework,[]
+plans:saudi_arabia_vision_2016-2030#s11,audit,Saudi Arabia,Food Security and Sustainable Agriculture,[]
+plans:tuvalu_vision_2021-2030#s8,audit,Tuvalu,Macroeconomic and fiscal resilience management,[]
+unga:palau_unga_2023#s1,audit,Palau,"We also advocate for change regarding the Republic of China (Taiwan), unjustly excluded from UN processes","[{""risk"": ""Shifts in Globalisation"", ""link"": ""answers"", ""phrase"": ""unjustly excluded from UN processes"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:philippines_ndp_2017-2022#s132,audit,Philippines,"Support halal industry development, compliance, market intelligence, and promotion","[{""risk"": ""Shifts in Globalisation"", ""link"": ""uses"", ""phrase"": ""penetrate the global Halal market"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:india_ndp_2012-2017#s78,audit,India,Social sector PPP financing and viability support for underserved groups,[]
+unga:iran_unga_2022#s13,audit,Iran,"Iran's negotiation logic based on a fair analysis of developments is only one sentence: ""adherence to commitments"".",[]
+sector:pakistan_sector_pk-national-health-vision-2016-25#s2,audit,Pakistan,Health allocation reprioritization for essential health services,[]
+sector:iran_sector_irn-womens-health-report#s55,audit,Iran,Legal protection against online crimes affecting women,[]
+plans:pakistan_ndp_2024-2029#s222,audit,Pakistan,Nuclear safety regulation and international compliance strengthening,[]
+sector:fiji_sector_fiji-national-adaptation-plan-2018#s8,audit,Fiji,Climate-resilient health systems and infrastructure,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""negative impacts caused by future climate variability and change"", ""horizon"": ""open"", ""horizon_phrase"": ""future climate variability and change"", ""horizon_year"": null}]"
+unga:marshall_islands_unga_2022#s8,audit,Marshall Islands,including registration procedures for civil society access,[]
+plans:nepal_ndp_2025-2029#s124,audit,Nepal,Provincial and specialized hospital infrastructure development,[]
+plans:china_ndp_2021-2025#s102,audit,China,"Civic morality, family education, and community civility",[]
+sector:afghanistan_sector_afg-national-export-strategy-2018-22#s76,audit,Afghanistan,Food safety management systems capacity-building for firms,[]
+plans:nigeria_ndp_2021-2025#s13,audit,Nigeria,Health system development and service delivery strengthening,"[{""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""health needs of ageing population effectively taken care of"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""respond to public health crises such as the COVID-19 pandemic or the Ebola virus"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:bangladesh_ndp_2026-2031#s543,audit,Bangladesh,National water resources planning and basin-based management,[]
+unga:brunei_unga_2023#s11,audit,Brunei Darussalam,"our country is actively working towards addressing this issue, including by working together more closely through our regional mechanisms, namely ASEAN.",[]
+unga:papua_new_guinea_unga_2022#s2,audit,Papua New Guinea,"provide free-education for all, up to Grade 12 and beyond and also providing opportunities to children, youth and adults through Flexible Open and Distance Education",[]
+sector:brunei_sector_climate-change-policy-2020-2035#s5,audit,Brunei Darussalam,National long-term industrial emission reduction target,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""industrial emission reduction target"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:vanuatu_vision_2016-2030#s32,audit,Vanuatu,"Government planning, budgeting and machinery reform",[]
+sector:thailand_sector_20-year-thailand-digital-economy-and-society-development-plan-2016#s76,audit,Thailand,Participatory public sector process and service delivery reform,[]
+plans:peru_vision_2022-2050#s89,audit,Peru,"Promote agricultural productivity, value addition, and producer capacities","[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""innovación agraria y tecnificación"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:bhutan_unga_2025#s11,audit,Bhutan,"Powered by renewable energy, built with sustainable materials, and designed for low-carbon living, it will offer inclusive housing, green public spaces, and meaningful jobs.","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""low-carbon living"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:vietnam_ndp_2016-2020#s96,audit,Viet Nam,Regional Planning and Development Coordination,[]
+plans:kazakhstan_ndp_2024-2029#s109,audit,Kazakhstan,SME Development and Business Scaling Support,[]
+plans:south_korea_ndp_2022-2027#s249,audit,South Korea,"Cultural Heritage, Cultural Access, and Regional Cultural Development",[]
+plans:fiji_ndp_2025-2029#s3,audit,Fiji,"Youth-friendly health, mental health and substance abuse services",[]
+plans:papua_new_guinea_ndp_2011-2015#s97,audit,Papua New Guinea,Independent Power Producer and Feed-in Tariff Framework,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""meet growing demand"", ""horizon"": ""here"", ""horizon_phrase"": ""growing demand"", ""horizon_year"": null}]"
+sector:china_sector_cn-made-in-china-2025#s129,audit,China,Made in China 2025 implementation monitoring and evaluation mechanism,[]
+unga:nauru_unga_2024#s12,audit,Nauru,"""peace and development are not separate entities but intertwined pillars of human progress""",[]
+sector:india_sector_ind-reimagining-the-senior-care-paradigm-2024#s44,audit,India,Public-private-community senior care governance,"[{""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""senior care"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:nauru_vision_2005-2025#s43,audit,Nauru,Implement national strategy outreach and public communication,[]
+sector:myanmar_sector_myanmar-climate-change-strategy-2018-30#s9,audit,Myanmar,Environmentally sound town development,[]
+plans:sri_lanka_vision_2019-2030#s122,audit,Sri Lanka,Pollution control and ecological agriculture for health and water safety,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""pollution of water bodies"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:timor_leste_unga_2025#s4,audit,Timor-Leste,"it is in multilateralism, in respect for international law, and in inclusive dialogue among all of us that hope resides - for a better world for generations to come.",[]
+plans:solomon_islands_ndp_2026-2030#s9,audit,Solomon Islands,"Mining sector governance, geological development, and revenue reform",[]
+unga:fiji_unga_2025#s14,audit,Fiji,"Our approach must be holistic, combining law enforcement with mental health support, community-based recovery programs, and trauma-informed care for those affected.",[]
+plans:kenya_ndp_2023-2027#s92,audit,Kenya,Youth wellbeing and substance abuse prevention,[]
+unga:philippines_unga_2024#s6,audit,Philippines,Transforming the international financial architecture is also imperative if we are to realize just and inclusive growth worldwide.,[]
+plans:bhutan_ndp_2018-2023#s28,audit,Bhutan,Cultural heritage preservation and religious infrastructure development,[]
+unga:vietnam_unga_2022#s7,audit,Viet Nam,And key to such an approach is international solidarity and partnerships at all levels.,[]
+sector:vietnam_sector_vn-national-adaptation-plan-2021-30-2025-update#s147,audit,Viet Nam,Coastal energy infrastructure upgrading,[]
+plans:tonga_vision_2015-2025#s20,audit,Tonga,Preventive health and non-communicable disease control,[]
+sector:indonesia_sector_indo-national-adaptation-plan-2026-30#s73,audit,Indonesia,Integrated ecosystem restoration and livelihood diversification programmes,"[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""Integrated ecosystem restoration"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:sri_lanka_sector_lk-hr-and-employment-policy-2017#s84,audit,Sri Lanka,National human resources and employment policy framework,[]
+plans:iran_ndp_2011-2015#s57,audit,Iran,Strengthen environmental assessment and strategic oversight of development projects,[]
+plans:ethiopia_vision_2021-2030#s28,audit,Ethiopia,Universal health coverage and health service competitiveness,[]
+plans:colombia_ndp_2022-2026#s2,audit,Colombia,Women's autonomy services and interinstitutional care coordination,[]
+unga:bangladesh_unga_2023#s7,audit,Bangladesh,"As part of Vision 2041, my government is heavily investing in building a 'Smart Bangladesh' to transform the country into a high-income, poverty-free, developed nation,…","[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""proper utilization of science and technology"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:tuvalu_unga_2024#s2,audit,Tuvalu,achieving equitable and adequate essential health care services for all must remained a common priority.,[]
+plans:estonia_vision_2021-2035#s16,audit,Estonia,"People-Centred Healthcare, Digital Health and Health Workforce Development",[]
+plans:maldives_ndp_2019-2023#s29,audit,Maldives,Tourism workforce development and local employment,[]
+unga:india_unga_2024#s6,audit,India,"We, the members of the United Nations, must now seriously and purposefully address ourselves to that task.",[]
+sector:philippines_sector_phl-education-development-plan-2030#s82,audit,Philippines,Revision of retention strategies for high-dropout grade levels,[]
+plans:marshall_islands_vision_2020-2030#s22,audit,Marshall Islands,Expand outer island transport and communications connectivity,[]
+plans:cambodia_ndp_2019-2023#s83,audit,Cambodia,"Civilian nuclear governance, safety, and capacity development","[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""adequate, reliable, quality, and affordable electricity supply"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:malaysia_ndp_2011-2015#s168,audit,Malaysia,Youth prevention and rehabilitation programmes,[]
+sector:tuvalu_sector_tv-ict-policy-2021#s23,audit,Tuvalu,ICT-specialized industry incentives,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""industries with ICT specializations"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+sector:tonga_sector_to-education-sector-plan-2019-to-2022#s80,audit,Tonga,New school registration standards development,[]
+sector:kiribati_sector_kir-trade-policy-framework-2017-27#s116,audit,Kiribati,Domestic air transport capacity improvement,[]
+sector:bangladesh_sector_bgd-national-ai-policy-2026-30-draft-v2#s16,audit,Bangladesh,AI project outcome evaluation framework,"[{""risk"": ""Technological Change"", ""link"": ""answers"", ""phrase"": ""AI projects in sectors to measure effectiveness, equity of access, and societal impact"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:palau_ndp_2023-2026#s141,audit,Palau,Public Sector Recovery and Expenditure Support,[]
+plans:myanmar_vision_2018-2030#s41,audit,Myanmar,Sustainable Urban Transport and Priority Infrastructure Modernisation,[]
+plans:poland_ndp_2026-2035#s204,audit,Poland,Building Energy Efficiency and Low-Emission Heating Transition,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""reducing the emissions intensity of heat and cooling sources"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""Low-Emission Heating and Cooling Sources"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:brazil_ndp_2024-2027#s114,audit,Brazil,Military Civic and Sports Inclusion Projects,[]
+unga:malaysia_unga_2022#s12,audit,Malaysia,"Peace and stability are crucial in overcoming every major challenge of today; whether it is the climate change crisis, global poverty or the lasting effects of the pandemic.","[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""the climate change crisis"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""the lasting effects of the pandemic"", ""horizon"": ""here"", ""horizon_phrase"": ""lasting effects of the pandemic"", ""horizon_year"": null}]"
+unga:vanuatu_unga_2024#s3,audit,Vanuatu,"""We need peace to advance sustainable development and human dignity for present and future generations.""",[]
+plans:indonesia_ndp_2015-2019#s97,audit,Indonesia,"Food quality, nutrition, and biofortification improvement",[]
+plans:timor_leste_vision_2011-2030#s32,audit,Timor-Leste,"Museums, archives, libraries and cultural centres development",[]
+plans:mongolia_ndp_2021-2025#s47,audit,Mongolia,Urban service networks and social infrastructure expansion,[]
+plans:japan_ndp_2026-2026#s157,audit,Japan,"National Skills, Education and Reskilling Development",[]
+unga:china_unga_2023#s1,audit,China,development benefit should reach every country and individual in a fairer way.,[]
+sector:nauru_sector_nau-energy-roadmap-2018-20#s6,audit,Nauru,NUC staff development and protection,[]
+sector:solomon_islands_sector_sb-national-health-strategic-plan-2016-to-2020#s24,audit,Solomon Islands,Mental health services provision,[]
+plans:jamaica_ndp_2024-2027#s110,audit,Jamaica,Strengthen substance abuse control and tobacco regulation,[]
+unga:sri_lanka_unga_2023#s5,audit,Sri Lanka,the universal rules-based multilateral trading system with the WTO at its core must be preserved.,"[{""risk"": ""Shifts in Globalisation"", ""link"": ""answers"", ""phrase"": ""the universal rules-based multilateral trading system with the WTO at its core must be preserved"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:rwanda_ndp_2024-2029#s61,audit,Rwanda,Climate-Resilient and Low-Emission Transport Transition,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Climate-Resilient and Low-Emission Transport Transition"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:maldives_unga_2024#s3,audit,Maldives,"We need the international system to anticipate and address these threats. Threats, such as armed conflict, terrorism, violent extremism, transnational organized crimes, climate…",[]
+unga:indonesia_unga_2025#s10,audit,Indonesia,Indonesia is shifting decisively from fossil fuel based development towards renewable based development.,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""shifting decisively from fossil fuel based development towards renewable based development"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+unga:tonga_unga_2022#s1,audit,Tonga,We must keep our promises especially to the vulnerable populations such as those of small island developing states.,[]
+unga:pakistan_unga_2025#s13,audit,Pakistan,"""Infrastructure, energy, industry, agriculture, mining and technology are priority areas for us.""",[]
+sector:nepal_sector_nep-education-policy-2019#s23,audit,Nepal,School access and transport support for children with disabilities,[]
+plans:thailand_ndp_2023-2027#s49,audit,Thailand,"Circular material flow, waste recovery and food loss reduction systems","[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""waste recovery and food loss reduction systems"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+plans:uae_vision_2023-2031#s12,audit,United Arab Emirates,Development Knowledge Sharing and International Cooperation,[]
+unga:solomon_islands_unga_2024#s2,audit,Solomon Islands,"Education empowers the nation, let me thank Cuba for the training of Solomon Islands medical students.",[]
+sector:bhutan_sector_bhutan-industrial-roadmap-2025#s50,audit,Bhutan,Agricultural land access and leasing reform for commercial farming,[]
+unga:kiribati_unga_2025#s11,audit,Kiribati,"Gospel Day, now celebrated across Kiribati, unites faith-based groups to worship together, fostering respect, unity, and peace.",[]
+sector:malaysia_sector_health-2024-2039#s1,audit,Malaysia,Health White Paper development and governance,[]
