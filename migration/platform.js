@@ -53,7 +53,8 @@ const leafCol = (fw, k) => GRP[fw][LEAF[fw][k].g].col;
 // ---------- responses ----------
 // a row: [plan, name, objective, level, family, lever, framework family or standard branch, sector, orientation, storms,
 //  objective label, target, instrument, passages, source key, [number, quote, chapter, urgency, status, basis, flags,
-//  SDG targets, agencies, lead, editions, note, budget amount, further levers], re-scored orientation 1-4, urgency -2..2]
+//  SDG targets, agencies, lead, editions, note, budget amount, further levers], re-scored orientation 1-4, urgency -2..2,
+//  1 where it answers Democratic Backsliding as an opportunity]
 const DS = { plans: SET }, BYPLAN = new Map(), LOADED = { plans: true }, LOADING = {};
 function prep(r, k) {
   r.src = k;
@@ -205,14 +206,18 @@ function pool(region, year, filt) {
 function framing(st, i) {
   const K = D.kmsg[st.c.slug]; if (!K || K.plan !== st.p.id) return null;
   // read on the whole plan, so a branch or a search does not change how the plan reads the storm
-  const named = stat(st.p, NOF).stormN[i] > 0, opp = K.opp.some(o => o.m === RISKS[i]);
+  const named = stat(st.p, NOF).stormN[i] > 0, opp = K.opp.some(o => o.m === RISKS[i]) || (i === DEMO && demoOpp(st).length > 0);
   return opp ? "opp" : named ? "risk" : "none";
 }
-const oppText = (st, i) => { const K = D.kmsg[st.c.slug], o = K && K.plan === st.p.id && K.opp.find(x => x.m === RISKS[i]); return o ? o.o : ""; };
+// Democratic Backsliding is framed response by response: a reform that strengthens a safeguard is an opportunity, one
+// that names a weakening or narrows a safeguard is a risk (backsliding.py), so a plan can hold it as an opportunity only
+const DEMO = RISKS.indexOf("Democratic Backsliding"), demoOpp = st => natRows(st.p).filter(r => r[18]);
+const asRisk = (st, i) => stat(st.p, NOF).stormN[i] > (i === DEMO ? demoOpp(st).length : 0);
+const oppText = (st, i) => { const K = D.kmsg[st.c.slug], o = K && K.plan === st.p.id && K.opp.find(x => x.m === RISKS[i]); return o ? o.o : i === DEMO && demoOpp(st).length ? demoOpp(st)[0][1] : ""; };
 function frameCount(sts, i) {   // N: plans read by step K; risk: those that name the storm; o: those that also see an opportunity in it
   // step K read latest plans only: under a plan year the few plans that happen to be latest would stand for the year
   const L = S.year && S.tab === "regional" ? [] : live(sts).filter(s => framing(s, i)), N = L.length, o = L.filter(s => framing(s, i) === "opp").length, k = L.filter(s => framing(s, i) === "risk").length;
-  return { N, o, k, none: N - o - k, risk: L.filter(s => stat(s.p, NOF).stormN[i] > 0).length };
+  return { N, o, k, none: N - o - k, risk: L.filter(s => asRisk(s, i)).length };
 }
 // the storms in the concept note's three clusters of risk; the nature and resource storms sit with the existential threats
 const RGRP = [["Existential threats", ["Climate Change", "Pandemics", "Biodiversity Loss", "Environmental Degradation and Pollution", "Resource and Energy Pressures"]],
@@ -278,12 +283,12 @@ function framePop(i, ctx) {
   const L = live(own ? [own].concat(sts.filter(s => s !== own)) : sts).filter(s => framing(s, i) && framing(s, i) !== "none");
   const cut = (t, n) => { t = String(t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s\S*$/, "") + "…" : t; };
   const sc = s => (framing(s, i) === "opp" ? 1 : -1) * s.storms[i], o = [...L].sort((a, b) => sc(b) - sc(a));
-  const quote = s => { const rs = natRows(s.p).filter(r => r[9].includes(i) && r[15] && r[15][1]); const r = rs.find(r => r[17] != null && r[17] >= 1) || rs[0]; return r ? r[15][1] : ""; };
+  const quote = s => { const rs = natRows(s.p).filter(r => r[9].includes(i) && !(i === DEMO && r[18]) && r[15] && r[15][1]); const r = rs.find(r => r[17] != null && r[17] >= 1) || rs[0]; return r ? r[15][1] : ""; };
   const top = o.filter(s => sc(s) > 0).slice(0, 5), bot = o.filter(s => sc(s) < 0).reverse().slice(0, 5);
   const li = (xs, opp) => xs.map(s => `<li><button type="button" class="lk" data-go="${s.c.slug}">${esc(s.c.name)}</button>${own && s === own ? " (this plan)" : ""} <span class="muted">${pct(s.storms[i], 0)} of its plan</span><br>${opp ? esc(cut(oppText(s, i), 160)) : "“" + esc(cut(quote(s), 160)) + "”"}</li>`).join("");
   pop(`<h3>${esc(RISKS[i])}</h3><div class="frp"><div><span class="eyebrow">Most opportunity-minded · ${top.length} of ${L.length}</span>${top.length ? `<ol>${li(top, true)}</ol>` : `<p class="muted">No plan here sees an opportunity in it.</p>`}</div>
     <div><span class="eyebrow">Most risk-minded · ${bot.length} of ${L.length}</span>${bot.length ? `<ol>${li(bot, false)}</ol>` : `<p class="muted">No plan here names it only as a risk.</p>`}</div></div>
-    <p class="note">Ranked by share of the plan on the storm. Left: plans that also see an opportunity (step K's reading). Right: plans that name it only as a risk (their own words).</p>
+    <p class="note">Ranked by share of the plan on the storm. Left: plans that ${i === DEMO ? "see an opportunity (step K's reading, or a reform that strengthens a safeguard)" : "also see an opportunity (step K's reading)"}. Right: plans that name it only as a risk (their own words).</p>
     ${frMap(own ? [own].concat(sts.filter(s => s !== own)) : sts, i)}
     <button type="button" class="lk" data-storm="${i}" data-close>Filter the page to ${esc(RISKS[i])}</button>`);
 }
@@ -292,7 +297,7 @@ function framingHtml(sts, groups, own, what) {
   const attOf = (ss, i) => ss.length === 1 ? ss[0].storms[i] : gmean(ss, s => s.storms[i]) || 0;
   const sides = (ss, i, f) => { const a = attOf(ss, i); return f.N ? [a * f.risk / f.N, a * f.o / f.N] : [a, null]; };
   const row = i => { const f = frameCount(sts, i), ow = own ? framing(own, i) : undefined, att = own ? own.storms[i] : attOf(sts, i);
-    const [rv, ov] = own ? (ow ? [ow === "none" ? 0 : att, ow === "opp" ? att : 0] : [att, null]) : sides(sts, i, f);
+    const [rv, ov] = own ? (ow ? [ow === "none" || !asRisk(own, i) ? 0 : att, ow === "opp" ? att : 0] : [att, null]) : sides(sts, i, f);
     return { i, name: RISKS[i], ...f, att, rv, ov, net: own ? null : netOf(f), own: ow, press: own ? pressing(own, i) : gmean(sts, s => pressing(s, i)) }; };
   const all = RISKS.map((_, i) => row(i)), anyK = all.some(r => r.N || r.own);
   const gv = groups.filter(g => g.sts.length).map(g => ({ g, v: RISKS.map((_, i) => { const f = frameCount(g.sts, i); return { f, sd: sides(g.sts, i, f) }; }) }));
@@ -309,7 +314,7 @@ function framingHtml(sts, groups, own, what) {
       return `<i class="dot${go}" style="left:${x}%;margin-left:${dx - 5}px;background:${g.col}"${at} data-tip="${esc(g.name)}: ${side} (${f.risk} of ${f.N} plans name it as a risk, ${f.o} also see an opportunity).${cl}"></i>`; }).join("");
     const tip = `${pct(r.att)} of the responses in view answer it.` + (r.N && !own ? ` Of ${r.N} plans: ${r.risk} name it as a risk, ${r.o} also see an opportunity, ${r.none} do not name it (net ${sgn(r.net)}).` : "") + (r.press != null ? " Pressing: share of its responses described as pressing or a crisis." : "");
     return `<button type="button" class="fr-row${S.storm === r.i ? " sel" : ""}${S.storm != null && S.storm !== r.i ? " off" : ""}" data-frpop="${r.i}|${own ? "ct" : "rg"}" ${own && r.own === "opp" ? `data-tip="${esc(oppText(own, r.i))}"` : ""}>
-      <div class="fr-l">${own && r.own ? `<em class="${r.own}">${lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
+      <div class="fr-l">${own && r.own ? `<em class="${r.own}">${r.own === "opp" && r.i === DEMO && !asRisk(own, r.i) ? "opportunity" : lab[r.own]}</em>` : ""}<span>${esc(r.name)}</span></div>
       <div class="fr-bar"><span class="neg${r.ov == null ? " grey" : ""}" style="width:${w(r.rv)}%"></span>${r.ov ? `<span class="pos" style="width:${w(r.ov)}%"></span>` : ""}${dots}</div>
       <div class="fr-n" data-tip="${esc(tip)}"><b>${pct(r.att, 0)}</b>${r.N && !own ? ` · ${r.risk} risk · ${r.o} opp. · <b class="${r.net < -0.05 ? "nr" : r.net > 0.05 ? "no" : ""}">net ${sgn(r.net)}</b>` : ""}${r.press != null ? ` · ${pct(r.press, 0)} pressing` : ""}</div></button>`; };
   return `<div class="fr"><div class="fr-ax"><div></div><div><span>← risk</span><span>opportunity →</span></div><div>${esc(what)}: share of responses · plans · net</div></div>`

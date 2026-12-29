@@ -38,6 +38,8 @@ editor turns accepted points into rules that are added to the prompt for the nex
 and `variables` (target group and instrument where they are blank). `--dry-run` prices the loop and the full run,
 `--full` reads every response with the final rules, and `--apply` writes the result into the tables with no model
 calls; `run_migration.sh` runs `--apply` as step 6b3 and leaves the tables as they are where no full run is saved.
+Step 6b4 (`backsliding.py`, no model calls) then keeps Democratic Backsliding on anti-corruption, court and similar
+reforms, each framed as a risk or an opportunity in `run/backsliding_frames.csv`.
 
 Each mapping run prices itself with a dry run first and stops at its `--max-cost`. Answers are
 cached, so a run that stops can be started again and pays only for what is missing. The paid runs of

@@ -40,10 +40,15 @@ if os.path.exists(_rp):
         RES[(r["plan_id"], r["source_strategy_key"])] = r
 sids = data["set"]["sids"]
 quote_only = {}
+# responses that answer Democratic Backsliding as an opportunity: reforms that strengthen a safeguard (backsliding.py)
+csv.field_size_limit(10 ** 9)
+OPP = {(r["plan_id"], int(r["strategy_id"].split("#s")[1])) for r in csv.DictReader(open(os.path.join(SRC, "strategies.csv"), encoding="utf-8"))
+       if json.loads(r.get("risk_links") or "{}").get("Democratic Backsliding", {}).get("link") == "uses"}
 for row in data["set"]["rows"]:
     x = RES.get((plans[row[0]]["id"], sids[row[14]]))
     ok = x and (x["basis"] == "paragraph" or row[15][1])
     row.extend([ORI.get(x["orientation"], 0), int(x["risk_urgency"])] if ok else [0, None])
+    row.append(int((plans[row[0]]["id"], row[15][0]) in OPP))
     if ok:
         q = quote_only.setdefault(plans[row[0]]["c"], [0, 0])
         q[0] += x["basis"] == "quote"

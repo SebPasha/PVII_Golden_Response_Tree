@@ -105,7 +105,7 @@ function sideCountry(c, own, peers, psts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
   const rows = [own, ...live(psts)].sort((a, b) => b.att - a.att), mx = Math.max(0.01, ...rows.map(s => s.att));
   POL.side = own.M.slice(0, 6);
-  let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? "also sees an opportunity in it" : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
+  let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? (S.storm !== DEMO || asRisk(own, S.storm) ? "also sees an opportunity in it" : "names it as an opportunity") : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
   return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr + sideLevers([own])
     + `<span class="eyebrow">Against its peers · share of each plan on ${esc(selText())}</span><table>${rows.map(s => `<tr class="${s === own ? "me" : ""}" data-go="${s.c.slug}"${s.p !== LATEST(s.c) ? ` data-plan="${s.p.id}"` : ""}><td>${esc(s.c.name)}</td><td class="num">${pct(s.att)}</td><td class="b"><span class="mbar" style="width:${100 * s.att / mx}%"></span></td></tr>`).join("")}</table>` + `<p class="note">How much of each plan answers it, which is attention in the plan. It says nothing on how the country is doing.</p>`
     + (POL.side.length ? `<span class="eyebrow">In the plan (${own.M.length})</span><table>${POL.side.map((r, i) => `<tr data-row="side:${i}"><td>${esc(r[1])}</td></tr>`).join("")}</table>` : "");
