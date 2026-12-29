@@ -1,0 +1,61 @@
+n,id,loop_answer
+1,sector:pakistan_sector_pk-national-adaptation-plan-2023#s87,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate resilience"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+2,sector:iran_sector_irn-womens-health-report#s43,[]
+3,plans:pakistan_ndp_2024-2029#s195,[]
+4,sector:fiji_sector_fj-health-strategic-plan-2026-31#s70,[]
+5,unga:marshall_islands_unga_2024#s5,[]
+6,plans:nepal_ndp_2025-2029#s99,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""protect surface and underground water resources"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+7,plans:china_ndp_2021-2025#s230,[]
+8,sector:afghanistan_sector_afg-national-export-strategy-2018-22#s88,[]
+9,plans:nigeria_ndp_2021-2025#s29,"[{""risk"": ""Shifts in Globalisation"", ""link"": ""answers"", ""phrase"": ""rebalance imports to support increased manufacturing activities"", ""horizon"": ""plan"", ""horizon_phrase"": ""are expected to stimulate exports"", ""horizon_year"": null}]"
+10,plans:bangladesh_ndp_2020-2025#s273,[]
+11,unga:brunei_unga_2025#s5,[]
+12,unga:papua_new_guinea_unga_2024#s1,[]
+13,sector:brunei_sector_social-blueprint-2035#s66,[]
+14,plans:vanuatu_vision_2016-2030#s25,[]
+15,sector:thailand_sector_national-action-plan-for-health-security-2023-2027#s278,[]
+16,plans:peru_vision_2011-2021#s39,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""Planificación ante el Cambio Climático"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""manejar adecuadamente los bosques"", ""horizon"": ""beyond"", ""horizon_phrase"": ""hacia el 2050"", ""horizon_year"": 2050}]"
+17,unga:bhutan_unga_2024#s3,[]
+18,plans:vietnam_ndp_2006-2010#s130,[]
+19,plans:kazakhstan_ndp_2024-2029#s48,"[{""risk"": ""Demographic Shifts"", ""link"": ""answers"", ""phrase"": ""увеличению уровня урбанизации"", ""horizon"": ""plan"", ""horizon_phrase"": ""К 2029 году"", ""horizon_year"": 2029}]"
+20,plans:south_korea_ndp_2017-2022#s10,[]
+21,plans:fiji_ndp_2025-2029#s101,[]
+22,plans:papua_new_guinea_ndp_2018-2022#s20,"[{""risk"": ""Democratic Backsliding"", ""link"": ""answers"", ""phrase"": ""too many election related violence"", ""horizon"": ""here"", ""horizon_phrase"": ""The current systems of elections are very costly"", ""horizon_year"": null}]"
+23,sector:china_sector_cn-employment-promotion-plan-2021-25#s6,[]
+24,unga:nauru_unga_2023#s9,[]
+25,sector:india_sector_ind-ai-for-viksit-bharat-2047#s56,[]
+26,plans:nauru_vision_2005-2025#s10,[]
+27,sector:myanmar_sector_myanmar-digital-economy-roadmap-2030#s21,[]
+28,plans:sri_lanka_vision_2019-2030#s130,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""large scale oil spills"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+29,unga:timor_leste_unga_2025#s2,[]
+30,plans:solomon_islands_ndp_2016-2020#s25,[]
+31,unga:fiji_unga_2023#s10,[]
+32,plans:kenya_ndp_2023-2027#s183,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""flooding and erosion"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+33,unga:philippines_unga_2022#s8,[]
+34,plans:bhutan_ndp_2013-2018#s9,[]
+35,unga:vietnam_unga_2022#s5,[]
+36,sector:vietnam_sector_vn-national-adaptation-plan-2021-30-2025-update#s236,[]
+37,plans:tonga_vision_2015-2025#s12,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""ongoing climate change"", ""horizon"": ""here"", ""horizon_phrase"": ""ongoing climate change"", ""horizon_year"": null}]"
+38,sector:indonesia_sector_indo-national-industry-development-master-plan-ripin-2015-2035-bahasa#s55,[]
+39,sector:sri_lanka_sector_lk-hr-and-employment-policy-2017#s245,[]
+40,plans:iran_ndp_2023-2027#s95,[]
+41,plans:ethiopia_vision_2021-2030#s17,[]
+42,plans:colombia_ndp_2022-2026#s40,[]
+43,unga:bangladesh_unga_2024#s1,[]
+44,unga:tuvalu_unga_2024#s1,[]
+45,plans:estonia_vision_2021-2035#s7,[]
+46,plans:maldives_ndp_2019-2023#s5,[]
+47,unga:india_unga_2024#s8,[]
+48,sector:philippines_sector_phl-plan-of-action-for-nutrition-2023-to-2028#s34,[]
+49,plans:marshall_islands_ndp_2015-2017#s17,[]
+50,plans:cambodia_ndp_2024-2028#s25,[]
+51,plans:malaysia_ndp_2021-2025#s332,[]
+52,sector:tuvalu_sector_tv-infrastructure-strategy-and-investment-plan-2016-to-2025#s82,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate change"", ""horizon"": ""open"", ""horizon_phrase"": ""impact of natural hazards"", ""horizon_year"": null}]"
+53,sector:tonga_sector_to-energy-road-map-2021-to-2035#s58,[]
+54,sector:kiribati_sector_kir-education-strategic-plan-2024-27#s37,[]
+55,sector:bangladesh_sector_bgd-nap-for-skills-development-2022-27#s13,[]
+56,plans:palau_ndp_2009-2014#s64,[]
+57,plans:myanmar_vision_2018-2030#s23,[]
+58,plans:poland_ndp_2026-2035#s167,[]
+59,plans:brazil_ndp_2024-2027#s82,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""preparação, vigilância e resposta às emergências em saúde pública"", ""horizon"": ""open"", ""horizon_phrase"": ""emergências em saúde pública"", ""horizon_year"": null}]"
+60,unga:malaysia_unga_2023#s10,[]

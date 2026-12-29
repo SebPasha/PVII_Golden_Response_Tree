@@ -1,0 +1,61 @@
+n,id,loop_answer
+1,sector:pakistan_sector_pk-national-adaptation-plan-2023#s70,[]
+2,sector:iran_sector_irn-educational-transformation#s36,[]
+3,plans:pakistan_ndp_2024-2029#s123,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate-resilient urban forms"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+4,sector:fiji_sector_fj-low-emission-development-strategy-2018-2050#s16,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""low emission technologies"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+5,unga:marshall_islands_unga_2022#s2,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""seas are rising"", ""horizon"": ""here"", ""horizon_phrase"": ""seas are rising"", ""horizon_year"": null}]"
+6,plans:nepal_ndp_2025-2029#s33,[]
+7,plans:china_ndp_2026-2030#s58,[]
+8,sector:afghanistan_sector_afg-national-export-strategy-2018-22#s24,[]
+9,plans:nigeria_ndp_2021-2025#s130,[]
+10,plans:bangladesh_ndp_2026-2031#s459,[]
+11,unga:brunei_unga_2022#s2,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""possible future global health emergencies"", ""horizon"": ""open"", ""horizon_phrase"": ""possible future global health emergencies"", ""horizon_year"": null}]"
+12,unga:papua_new_guinea_unga_2022#s14,[]
+13,sector:brunei_sector_digital-brunei-2030-1#s47,[]
+14,plans:vanuatu_vision_2016-2030#s20,"[{""risk"": ""Biodiversity Loss"", ""link"": ""answers"", ""phrase"": ""endangered, threatened or endemic species and ecosystems"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+15,sector:thailand_sector_20-year-thailand-digital-economy-and-society-development-plan-2016#s40,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""Accelerating the integration of digital technology into farming communities"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+16,plans:peru_vision_2022-2050#s82,[]
+17,unga:bhutan_unga_2022#s5,[]
+18,plans:vietnam_ndp_2016-2020#s14,"[{""risk"": ""Pandemics"", ""link"": ""answers"", ""phrase"": ""avoid widespread epidemics"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+19,plans:kazakhstan_ndp_2024-2029#s138,[]
+20,plans:south_korea_ndp_2017-2022#s71,[]
+21,plans:fiji_ndp_2017-2021#s139,[]
+22,plans:papua_new_guinea_ndp_2018-2022#s84,[]
+23,sector:china_sector_cn-employment-promotion-plan-2021-25#s58,[]
+24,unga:nauru_unga_2025#s12,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate adaptation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+25,sector:india_sector_ind-reimagining-skilling-for-viksit-bharat-2047#s51,[]
+26,plans:nauru_vision_2019-2030#s1,[]
+27,sector:myanmar_sector_myanmar-national-education-strategic-plan-2016-21#s16,[]
+28,plans:sri_lanka_vision_2019-2030#s10,[]
+29,unga:timor_leste_unga_2025#s12,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""Promoting AI research and innovation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+30,plans:solomon_islands_vision_2016-2035#s16,[]
+31,unga:fiji_unga_2024#s10,[]
+32,plans:kenya_ndp_2023-2027#s79,[]
+33,unga:philippines_unga_2024#s1,[]
+34,plans:bhutan_ndp_2018-2023#s60,[]
+35,unga:vietnam_unga_2025#s11,[]
+36,sector:vietnam_sector_vn-national-adaptation-plan-2021-30-2025-update#s285,"[{""risk"": ""Climate Change"", ""link"": ""answers"", ""phrase"": ""climate risk insurance market"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+37,plans:tonga_vision_2015-2025#s19,[]
+38,sector:indonesia_sector_indo-national-industry-development-master-plan-ripin-2015-2035-bahasa#s150,[]
+39,sector:sri_lanka_sector_lk-export-development-plan-2026-30#s9,[]
+40,plans:iran_ndp_2017-2021#s93,"[{""risk"": ""Resource and Energy Pressures"", ""link"": ""answers"", ""phrase"": ""افزايش بهرهورى در مصرف آب و انرژی"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}, {""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""کاهش الودكى هوا"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+41,plans:ethiopia_vision_2021-2030#s27,[]
+42,plans:colombia_ndp_2022-2026#s52,[]
+43,unga:bangladesh_unga_2022#s6,[]
+44,unga:tuvalu_unga_2022#s1,[]
+45,plans:estonia_ndp_2023-2035#s20,[]
+46,plans:maldives_ndp_2019-2023#s61,[]
+47,unga:india_unga_2025#s6,[]
+48,sector:philippines_sector_phl-education-development-plan-2030#s67,[]
+49,plans:marshall_islands_vision_2020-2030#s23,[]
+50,plans:cambodia_ndp_2019-2023#s39,[]
+51,plans:malaysia_ndp_2016-2020#s54,"[{""risk"": ""Technological Change"", ""link"": ""uses"", ""phrase"": ""rapid technological advances"", ""horizon"": ""here"", ""horizon_phrase"": ""rapid technological advances"", ""horizon_year"": null}]"
+52,sector:tuvalu_sector_tv-infrastructure-strategy-and-investment-plan-2016-to-2025#s59,[]
+53,sector:tonga_sector_to-trade-policy-framework-2017-to-2025#s122,[]
+54,sector:kiribati_sector_kir-trade-policy-framework-2017-27#s13,[]
+55,sector:bangladesh_sector_bgd-export-policy-2024-27#s21,[]
+56,plans:palau_ndp_2009-2014#s38,"[{""risk"": ""Environmental Degradation and Pollution"", ""link"": ""answers"", ""phrase"": ""degraded land rehabilitation"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+57,plans:myanmar_vision_2018-2030#s6,[]
+58,plans:poland_ndp_2026-2035#s68,"[{""risk"": ""Increased Polarisation"", ""link"": ""answers"", ""phrase"": ""counteracting gender polarisation during adolescence"", ""horizon"": ""none"", ""horizon_phrase"": """", ""horizon_year"": null}]"
+59,plans:brazil_ndp_2024-2027#s87,[]
+60,unga:malaysia_unga_2022#s9,[]

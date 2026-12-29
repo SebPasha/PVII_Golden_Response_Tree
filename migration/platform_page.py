@@ -8,6 +8,7 @@ The page is platform_template.html with platform.js, platform_charts.js, platfor
 No model calls. Plan: https://claude.ai/artifact/5w6wuDeW1UrivfCEHGTmho (14 December 2026).
 """
 import csv
+import datetime
 import hashlib
 import json
 import os
@@ -39,10 +40,15 @@ if os.path.exists(_rp):
         RES[(r["plan_id"], r["source_strategy_key"])] = r
 sids = data["set"]["sids"]
 quote_only = {}
+# responses that answer Democratic Backsliding as an opportunity: reforms that strengthen a safeguard (backsliding.py)
+csv.field_size_limit(10 ** 9)
+OPP = {(r["plan_id"], int(r["strategy_id"].split("#s")[1])) for r in csv.DictReader(open(os.path.join(SRC, "strategies.csv"), encoding="utf-8"))
+       if json.loads(r.get("risk_links") or "{}").get("Democratic Backsliding", {}).get("link") == "uses"}
 for row in data["set"]["rows"]:
     x = RES.get((plans[row[0]]["id"], sids[row[14]]))
     ok = x and (x["basis"] == "paragraph" or row[15][1])
     row.extend([ORI.get(x["orientation"], 0), int(x["risk_urgency"])] if ok else [0, None])
+    row.append(int((plans[row[0]]["id"], row[15][0]) in OPP))
     if ok:
         q = quote_only.setdefault(plans[row[0]]["c"], [0, 0])
         q[0] += x["basis"] == "quote"
@@ -137,6 +143,8 @@ data["plat"] = {
     # the plan each country is read from (regional.py: its latest national edition with at least 30 responses)
     "latest": {v["slug"]: v["plan_id"] for v in (rg.get("countries") or {}).values()},
     "min_n": (rg.get("checks") or {}).get("min_n_rule", 30),
+    # the day the page was built (the footer shows it beside the tree's own date); PVII_BUILD_DATE pins it
+    "built": os.environ.get("PVII_BUILD_DATE") or datetime.date.today().isoformat(),
     "regions": rg.get("regions", []), "subs": rg.get("subs", {}),
     "messages": {k: v for k, v in (rg.get("messages") or {}).items() if not k.startswith("_")},
     "budget": ind, "sub_pillar": rg.get("sub_pillar", {}),

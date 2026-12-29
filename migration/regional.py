@@ -252,7 +252,7 @@ for c in cty:
         a = Counter(x for q in r0 for x in json.loads(q["related_risks"] or "[]"))
         d = {k: prof[c]["risk"].get(k, 0) - a.get(k, 0) / len(r0) for k in set(prof[c]["risk"]) | set(a)}
         if d:
-            rise_risk = max(d, key=d.get)
+            rise_risk = max(sorted(d), key=d.get)   # sorted: a tie goes to the first name, the same in every build
             rise = d[rise_risk]
     # the same ratio one and two levels down: subpillars and framework families, where both the plan and the budget have some
     lvl = lambda ps, bb, ll: {k: [math.log(ps[k] / (bb[k] / tot)), bb[k] / tot, ll[k]] for k in bb if tot and ps.get(k) and bb[k] > 0}
@@ -291,7 +291,7 @@ def ind_mean(cs):
                                   "m": round(sum(ind_c[c][f"aln_{lv}"][k][1] for c in al if k in ind_c[c][f"aln_{lv}"]) / len(al), 4),
                                   "n": sum(1 for c in al if k in ind_c[c][f"aln_{lv}"]),
                                   "lines": sum(ind_c[c][f"aln_{lv}"][k][2] for c in al if k in ind_c[c][f"aln_{lv}"])}
-                              for k in {k for c in al for k in ind_c[c][f"aln_{lv}"]}} for lv in ("sub", "grp")}}
+                              for k in sorted({k for c in al for k in ind_c[c][f"aln_{lv}"]})} for lv in ("sub", "grp")}}
 
 
 out["indices"] = {"quote_gap": QGAP, "world": ind_mean(allc), "reg": {r: ind_mean(members[r]) for r in regions},

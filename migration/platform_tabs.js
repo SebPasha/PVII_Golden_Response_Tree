@@ -105,7 +105,7 @@ function sideCountry(c, own, peers, psts) {
   if (!selOn() || S.q && !S.sel && S.storm == null) return "";
   const rows = [own, ...live(psts)].sort((a, b) => b.att - a.att), mx = Math.max(0.01, ...rows.map(s => s.att));
   POL.side = own.M.slice(0, 6);
-  let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? "also sees an opportunity in it" : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
+  let fr = ""; if (S.storm != null) { const f = framing(own, S.storm); fr = f ? `<p>The plan ${f === "opp" ? (S.storm !== DEMO || asRisk(own, S.storm) ? "also sees an opportunity in it" : "names it as an opportunity") : f === "risk" ? "names it only as a risk" : "does not name it"}.</p>` : ""; }
   return sideHead(`${pct(own.att)} of the plan, against ${pct(gmean(psts, s => s.att))} for its peers`) + fr + sideLevers([own])
     + `<span class="eyebrow">Against its peers · share of each plan on ${esc(selText())}</span><table>${rows.map(s => `<tr class="${s === own ? "me" : ""}" data-go="${s.c.slug}"${s.p !== LATEST(s.c) ? ` data-plan="${s.p.id}"` : ""}><td>${esc(s.c.name)}</td><td class="num">${pct(s.att)}</td><td class="b"><span class="mbar" style="width:${100 * s.att / mx}%"></span></td></tr>`).join("")}</table>` + `<p class="note">How much of each plan answers it, which is attention in the plan. It says nothing on how the country is doing.</p>`
     + (POL.side.length ? `<span class="eyebrow">In the plan (${own.M.length})</span><table>${POL.side.map((r, i) => `<tr data-row="side:${i}"><td>${esc(r[1])}</td></tr>`).join("")}</table>` : "");
@@ -145,10 +145,9 @@ function renderRegional(el) {
   $("#rg-ind").innerHTML = indexStrips(sts, { sts, label: S.region === "All" ? "Mean" : S.region });
   $("#rg-bud").innerHTML = budgetBand(sts);
   // one click away
-  const sel = selOn();
-  fold("rg-cmp", "cmp", "Compare", sel ? (() => { const t = [...L].sort((a, b) => b.att - a.att)[0]; return t ? `Highest: ${esc(t.c.name)}, ${pct(t.att)} of its plan` : ""; })() : `Map, context and portfolio of ${L.length} countries`, () => headCompare(sts) + regionalCompare(sts));
-  const rank = leverRank(sts), nr = sum(sts.map(s => s.M.length));
-  fold("rg-polf", "pol", "Policies", `${nr.toLocaleString()} responses${rank[0] ? " · most used lever: " + esc(LVR[rank[0].k].lever) : ""}`, () => `${headPolicies(sts)}<div id="rg-pol">${policiesHtml(sts, "rg")}</div>`);
+  fold("rg-cmp", "cmp", "Compare", `Map, context and portfolio of ${L.length} countries`, () => headCompare(sts) + regionalCompare(sts));
+  const nr = sum(sts.map(s => s.M.length));
+  fold("rg-polf", "pol", "Policies", `${nr.toLocaleString()} responses`, () => `${headPolicies(sts)}<div id="rg-pol">${policiesHtml(sts, "rg")}</div>`);
   const hs = YEARS.map(y => [y, regionalPool(y)]);
   if (S.same) { const keep = new Set(hs.map(h => new Set(h[1].map(s => s.c.slug))).reduce((a, b) => new Set([...a].filter(x => b.has(x))))); hs.forEach(h => (h[1] = h[1].filter(s => keep.has(s.c.slug)))); }
   fold("rg-his", "his", "History", "Year by year, by branch or storm", () => {
@@ -316,10 +315,9 @@ function renderCountry(el) {
   $("#ct-ind").innerHTML = indexStrips(all, { sts: psts, label: "Peers" }, c.slug, new Set(peers.map(x => x.c.slug)));
   $("#ct-bud").innerHTML = budgetBand([own], own);
   // one click away
-  const gaps = gapRows(own, psts, it), g0 = gaps.filter(g => g.k).sort((a, b) => Math.abs(b.d) - Math.abs(a.d))[0];
-  fold("ct-cmp", "cmp", "Compare", `${peers.length} peers: ${esc(peers.slice(0, 4).map(x => x.c.name).join(", "))}${peers.length > 4 ? "…" : ""}${g0 ? ` · widest gap ${esc(g0.name)} ${ptsf(g0.d)}` : ""}`, () => countryCompare(c, own, peers, psts, gaps));
-  const rank = leverRank([own]);
-  fold("ct-polf", "pol", "Policies", `${own.M.length.toLocaleString()} responses${rank[0] ? " · most used lever: " + esc(LVR[rank[0].k].lever) : ""}`, () => `${headPolicies([own])}<div id="ct-pol">${policiesHtml([own], "ct")}</div>`);
+  const gaps = gapRows(own, psts, it);
+  fold("ct-cmp", "cmp", "Compare", `${peers.length} peers: ${esc(peers.slice(0, 4).map(x => x.c.name).join(", "))}${peers.length > 4 ? "…" : ""}`, () => countryCompare(c, own, peers, psts, gaps));
+  fold("ct-polf", "pol", "Policies", `${own.M.length.toLocaleString()} responses`, () => `${headPolicies([own])}<div id="ct-pol">${policiesHtml([own], "ct")}</div>`);
   fold("ct-his", "his", "History", `${eds.length} national plan${eds.length === 1 ? "" : "s"}, ${eds[0].start}–${eds[eds.length - 1].end}`, () =>
     `<div class="sub"><div class="bh"><h3>The tree, plan by plan</h3><p>Click one to read it.</p></div><div id="ct-tl">${tlHtml}</div></div><div class="sub"><div class="bh"><h3>Plan by plan</h3><p>Click a row to open the branches under it.</p></div><div id="ct-tab">${tabHtml}</div></div><div class="sub"><div class="bh"><h3>What each plan puts its responses into</h3></div>${historyHtml(planPoints(lineEds(c)), { ref: () => HYEARS.map(y => ({ x0: y, sts: peers.map(x => planIn(x.c, y)).filter(Boolean).map(q => stat(q)) })).filter(x => live(x.sts).length >= 2), refName: "its peers' mean, where at least two had a plan in force" })}</div>${lineEds(c).length < eds.length ? `<p class="note">Development plans only; long-term visions are left out so the line does not mix the two. Tick Long-term visions under Sources to see them.</p>` : ""}`);
   if ($("#ct-tl")) minis($("#ct-tl"), tlList);
@@ -434,6 +432,6 @@ document.addEventListener("change", e => { const t = e.target; if (t.dataset.f !
 addEventListener("hashchange", () => { readHash(); redraw(); });
 S.xk = "storm";
 readHash();
-$("#foot").textContent = `Built ${D.built || ""}. ${CTY.length} countries, ${PLN.filter(isNat).length} national plans. Shares, not counts: each country counts once.`;
+$("#foot").textContent = `Page built ${P.built || ""} on the tree of ${D.built || ""}. ${CTY.filter(c => c.plans.some(isNat)).length} countries with a national plan, ${PLN.filter(isNat).length} national plans. Shares, not counts: each country counts once.`;
 redraw();
 if (!EMBED && "serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

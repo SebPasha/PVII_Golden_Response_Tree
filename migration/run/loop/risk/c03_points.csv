@@ -1,0 +1,4 @@
+id,unit,do,value,why,raised_by,accepted,owner_why
+plans:kenya_ndp_2023-2027#s86,Technological Change,remove,null,A regional R&D aim does not make education access treat technology as a force it uses.,grok-4.6 + Mistral-Large-3,1,A regional R&D aim does not make education access treat technology as a force it uses.
+plans:bangladesh_ndp_2011-2015#s220,Democratic Backsliding,remove,null,"Words name weak governance and corruption, not weakening of democratic institutions, elections or civic freedoms.",grok-4.6 + Mistral-Large-3,1,"Words name weak governance and corruption, not weakening of democratic institutions, elections or civic freedoms."
+plans:peru_vision_2022-2050#s89,Technological Change,remove,null,"Technification is a means to raise productivity, not digitalisation, AI or automation reshaping the economy.",grok-4.6 + Mistral-Large-3,1,"Technification is a means to raise productivity, not digitalisation, AI or automation reshaping the economy."

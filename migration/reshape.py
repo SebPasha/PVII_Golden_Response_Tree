@@ -38,6 +38,8 @@ from pvii.vocab import urgency_of  # noqa: E402  (the passages' mean, not the ea
 from reshape_common import REGION, NAMES, COLS, LV, FAM, GRP, SUB, PIL, HOLD, tree, place, norm, jl, sheet_rows, also  # noqa: E402,F401
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# the 169 official SDG targets; a code outside it ("4.9", "2024-2027") is not a target and is dropped
+SDG_OFFICIAL = set(json.load(open(os.path.join(HERE, "..", "workflow", "vocab", "sdg_target_dimensions.json"), encoding="utf-8")))
 ARGS = [x for x in sys.argv[1:] if not x.startswith("--")]
 MAPPING = next((x.split("=", 1)[1] for x in sys.argv[1:] if x.startswith("--mapping=")), "")
 INSTRUMENT = next((x.split("=", 1)[1] for x in sys.argv[1:] if x.startswith("--instrument=")), "")
@@ -267,6 +269,7 @@ for slug in sorted(by_slug):
                                             n_on_lever=0, tree_version="v4"))
             first = first or pid
             members, refs, agencies, risks_e, quote, ps, urg = [], [], [], set(), "", [], []
+            sdg_c, sdg_n = collections.Counter(), 0   # SDG targets over this edition's kept passages
             for k in per[ed]:
                 pl["source_documents"].add(ref[k].split(" · ")[0])
                 if len(refs) < 5:
@@ -287,9 +290,19 @@ for slug in sorted(by_slug):
                     risks_e.update([r.get("primary_risk")] + jl(r.get("related_risks")))
                     if r.get("_sheet", "Results") != "Dropped":
                         urg.append(r.get("stated_urgency"))
+                        ts = {t for t in jl(r.get("sdg_targets")) if t in SDG_OFFICIAL}
+                        sdg_n += bool(ts)
+                        sdg_c.update(ts)
                     if not quote and r.get("_sheet", "Results") != "Dropped":
                         quote = str(r.get("intervention_evidence") or "")
             risks = [x for x in risks_u if x in risks_e]
+            # SDG targets: those at least half of this edition's passages name (the earlier run carried every target
+            # any passage of any edition named, 9.4 a response); the most named one where none reaches half. A
+            # response with no tagged passage in the edition keeps the earlier run's list, official codes only.
+            by_n = sorted(sdg_c, key=lambda t: (-sdg_c[t], t))   # most named first; ties in code order, never at random
+            sdg = [t for t in by_n if 2 * sdg_c[t] >= sdg_n] or by_n[:1]
+            if not sdg_n:
+                sdg = [t for t in (x.strip() for x in u["sdg_targets"].split(";")) if t in SDG_OFFICIAL]
             seq[pid] += 1
             row = dict(strategy_id="%s#s%d" % (pid, seq[pid]), plan_id=pid, country=country, slug=slug,
                        region=REGION[slug], doc_type=typ, edition=label, plan_title=title, period_start=a,
@@ -298,7 +311,7 @@ for slug in sorted(by_slug):
                        pillar=u["ndp_milestone"], statement_type="commitment",
                        related_risks=risks, n_mentions=len(per[ed]), members=members, refs=refs, quote=quote,
                        quote_check="from the earlier run", named_agencies=agencies[:12],
-                       stated_urgency=urgency_of(urg) or u["stated_urgency"], sdg_targets=[x.strip() for x in u["sdg_targets"].split(";") if x.strip()],
+                       stated_urgency=urgency_of(urg) or u["stated_urgency"], sdg_targets=sdg,
                        response_orientation=u["response_orientation"], sector=u["sector"],
                        institutional_lead=u["institutional_lead"], implementation_status=u["implementation_status"],
                        has_timeline=u["has_timeline"], has_quantified_target=u["has_quantified_target"],

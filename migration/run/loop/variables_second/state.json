@@ -1,0 +1,2451 @@
+{
+ "task": "variables",
+ "cycle": 4,
+ "rules": [
+  [],
+  [
+   "When the words name several groups served by a commitment, take the narrower, more specific groups over a wider general category.",
+   "When a passage names an organisation or framework as the tool to act, give that as the instrument, even when it is part of the commitment's title.",
+   "When the words state that a structural reform or institutional strengthening is the tool, classify it as an 'organisation' instrument.",
+   "When the words name a policy, law, regulation, or treaty as the tool, classify it as an 'authority' instrument.",
+   "When a countable group is named only as the carrier or implementer of a commitment, not as those it serves or acts upon, set target_group to empty."
+  ],
+  [
+   "When the words name a policy, law, regulation, or treaty as the tool, classify it as an 'authority' instrument.",
+   "When the words name a group only as the implementer or carrier of a commitment, not as those it serves or acts upon, set target_group to empty.",
+   "When a group is named in the commitment title or passages, prefer the narrower, more specific subgroup over a broader general category for target_group.",
+   "When a commitment's title or passages name a specific programme, agency, or institutional framework as the tool to act, classify it as an 'organisation' instrument."
+  ],
+  [
+   "When the words name a policy, law, regulation, or treaty as the tool, classify it as an 'authority' instrument.",
+   "When the words name a group only as the implementer or carrier of a commitment, not as those it serves or acts upon, set target_group to empty.",
+   "When a group is named in the commitment title or passages, prefer the narrower, more specific subgroup over a broader general category for target_group.",
+   "When a commitment's title or passages name a specific programme, agency, or institutional framework as the tool to act, classify it as an 'organisation' instrument."
+  ],
+  [
+   "When a group is named in the commitment title or passages, prefer the narrower, more specific subgroup over a broader general category for target_group.",
+   "When the words state a group as implementers, carriers, or partners who deliver or participate in the commitment, but not as those it serves or acts upon, set target_group to empty.",
+   "When the title or passages name a specific programme, agency, institutional framework, or forum as the delivery tool, give the instrument as \"organisation\" (or the type directly if only the category is needed, but the rule says classify as 'organisation').",
+   "When the words name a policy, law, regulation, convention, rules, or regulatory framework as the tool, give the instrument as \"authority\".",
+   "When a commitment's title explicitly names a countable group that the commitment serves or acts upon (e.g., 'pilgrims', 'workforce', 'vulnerable groups', 'persons with disabilities'), use that narrower group for target_group over any broader or implementer group.",
+   "When the words name 'everyone' terms like 'the community', 'population', 'women and men', or generic groups like 'actors' or 'beneficiaries', set target_group to empty.",
+   "When a passage names a specific project, programme, or initiative as the primary delivery mechanism, set that as the instrument value and classify it as 'organisation' if it is a named programme, project, forum, bank, or unit.",
+   "When the words state the delivery tool is 'expenditure', 'investment', 'tax reduction', or direct financial outlay, give the instrument as \"money\"."
+  ]
+ ],
+ "seen": [
+  "plans:uzbekistan_ndp_2023-2030#s4",
+  "plans:pakistan_ndp_2024-2029#s36",
+  "plans:nepal_ndp_2025-2029#s114",
+  "plans:china_ndp_2026-2030#s60",
+  "plans:nigeria_vision_2009-2020#s16",
+  "plans:bangladesh_ndp_2016-2020#s64",
+  "plans:vanuatu_vision_2016-2030#s7",
+  "plans:peru_vision_2011-2021#s24",
+  "plans:vietnam_ndp_2006-2010#s32",
+  "plans:kazakhstan_ndp_2024-2029#s1",
+  "plans:south_korea_ndp_2025-2030#s396",
+  "plans:fiji_ndp_2025-2029#s106",
+  "plans:papua_new_guinea_ndp_2018-2022#s83",
+  "plans:nauru_vision_2005-2025#s26",
+  "plans:sri_lanka_ndp_2017-2020#s64",
+  "plans:solomon_islands_ndp_2016-2020#s60",
+  "plans:kenya_ndp_2023-2027#s219",
+  "plans:bhutan_ndp_2013-2018#s4",
+  "plans:tonga_vision_2015-2025#s4",
+  "plans:iran_ndp_2011-2015#s174",
+  "plans:ethiopia_vision_2021-2030#s5",
+  "plans:colombia_ndp_2022-2026#s131",
+  "plans:estonia_ndp_2023-2035#s4",
+  "plans:maldives_ndp_2019-2023#s120",
+  "plans:marshall_islands_ndp_2015-2017#s48",
+  "plans:cambodia_vision_2023-2028#s4",
+  "plans:malaysia_ndp_2021-2025#s420",
+  "plans:palau_ndp_2009-2014#s20",
+  "plans:myanmar_vision_2018-2030#s11",
+  "plans:poland_ndp_2026-2035#s166",
+  "plans:brazil_ndp_2024-2027#s86",
+  "plans:indonesia_ndp_2025-2029#s95",
+  "plans:timor_leste_vision_2011-2030#s106",
+  "plans:mongolia_ndp_2024-2028#s36",
+  "plans:japan_ndp_2025-2025#s94",
+  "plans:jamaica_ndp_2024-2027#s69",
+  "plans:rwanda_ndp_2024-2029#s41",
+  "plans:thailand_ndp_2017-2021#s100",
+  "plans:uae_vision_2023-2031#s3",
+  "plans:uruguay_vision_2019-2050#s7",
+  "plans:morocco_vision_2021-2035#s19",
+  "plans:egypt_vision_2016-2030#s45",
+  "plans:samoa_vision_2021-2040#s19",
+  "plans:brunei_ndp_2024-2029#s33",
+  "plans:ghana_ndp_2022-2025#s55",
+  "plans:afghanistan_ndp_2017-2021#s5",
+  "plans:serbia_ndp_2021-2023#s54",
+  "plans:kiribati_ndp_2024-2027#s38",
+  "plans:saudi_arabia_vision_2016-2030#s20",
+  "plans:tuvalu_vision_2021-2030#s14",
+  "plans:philippines_ndp_2017-2022#s222",
+  "plans:india_ndp_2012-2017#s15",
+  "plans:uzbekistan_ndp_2023-2030#s1",
+  "plans:pakistan_ndp_2024-2029#s149",
+  "plans:nepal_ndp_2016-2018#s167",
+  "plans:china_ndp_2011-2015#s24",
+  "plans:nigeria_vision_2009-2020#s15",
+  "plans:bangladesh_ndp_2016-2020#s148",
+  "plans:vanuatu_vision_2016-2030#s29",
+  "plans:peru_vision_2022-2050#s92",
+  "plans:vietnam_ndp_2016-2020#s63",
+  "plans:kazakhstan_ndp_2024-2029#s18",
+  "plans:south_korea_ndp_2025-2030#s36",
+  "plans:fiji_ndp_2017-2021#s49",
+  "plans:papua_new_guinea_ndp_2023-2027#s85",
+  "plans:nauru_vision_2005-2025#s32",
+  "plans:sri_lanka_ndp_2024-2026#s77",
+  "plans:solomon_islands_ndp_2016-2020#s20",
+  "plans:kenya_ndp_2023-2027#s171",
+  "plans:bhutan_ndp_2018-2023#s84",
+  "plans:tonga_ndp_2011-2014#s32",
+  "plans:iran_ndp_2023-2027#s88",
+  "plans:ethiopia_vision_2021-2030#s10",
+  "plans:colombia_ndp_2022-2026#s98",
+  "plans:estonia_vision_2021-2035#s22",
+  "plans:maldives_ndp_2019-2023#s68",
+  "plans:marshall_islands_ndp_2015-2017#s20",
+  "plans:cambodia_ndp_2014-2018#s88",
+  "plans:malaysia_ndp_2021-2025#s191",
+  "plans:palau_ndp_2023-2026#s105",
+  "plans:myanmar_vision_2018-2030#s32",
+  "plans:poland_ndp_2026-2035#s89",
+  "plans:brazil_ndp_2024-2027#s46",
+  "plans:indonesia_ndp_2015-2019#s39",
+  "plans:timor_leste_vision_2011-2030#s1",
+  "plans:mongolia_ndp_2020-2024#s27",
+  "plans:japan_ndp_2024-2024#s54",
+  "plans:jamaica_ndp_2024-2027#s90",
+  "plans:rwanda_ndp_2024-2029#s25",
+  "plans:thailand_ndp_2017-2021#s121",
+  "plans:uae_vision_2023-2031#s16",
+  "plans:uruguay_vision_2019-2050#s31",
+  "plans:morocco_vision_2021-2035#s1",
+  "plans:egypt_vision_2016-2030#s37",
+  "plans:samoa_vision_2021-2040#s22",
+  "plans:brunei_ndp_2012-2017#s57",
+  "plans:ghana_ndp_2022-2025#s56",
+  "plans:afghanistan_ndp_2008-2013#s139",
+  "plans:serbia_ndp_2021-2023#s38",
+  "plans:kiribati_vision_2016-2036#s15",
+  "plans:saudi_arabia_vision_2016-2030#s6",
+  "plans:tuvalu_vision_2021-2030#s26",
+  "plans:philippines_ndp_2017-2022#s124",
+  "plans:india_ndp_2012-2017#s72",
+  "plans:uzbekistan_ndp_2023-2030#s6",
+  "plans:pakistan_ndp_2024-2029#s5",
+  "plans:nepal_ndp_2025-2029#s26",
+  "plans:china_ndp_2026-2030#s65",
+  "plans:nigeria_vision_2009-2020#s19",
+  "plans:bangladesh_ndp_2026-2031#s37",
+  "plans:vanuatu_vision_2016-2030#s14",
+  "plans:peru_vision_2011-2021#s55",
+  "plans:vietnam_ndp_2006-2010#s7",
+  "plans:kazakhstan_ndp_2024-2029#s113",
+  "plans:south_korea_ndp_2017-2022#s129",
+  "plans:fiji_ndp_2025-2029#s11",
+  "plans:papua_new_guinea_ndp_2011-2015#s41",
+  "plans:nauru_vision_2019-2030#s24",
+  "plans:sri_lanka_vision_2019-2030#s125",
+  "plans:solomon_islands_vision_2016-2035#s33",
+  "plans:kenya_ndp_2023-2027#s131",
+  "plans:bhutan_ndp_2024-2029#s36",
+  "plans:tonga_ndp_2011-2014#s8",
+  "plans:iran_ndp_2017-2021#s55",
+  "plans:ethiopia_vision_2021-2030#s2",
+  "plans:colombia_ndp_2022-2026#s32",
+  "plans:estonia_vision_2021-2035#s3",
+  "plans:maldives_ndp_2019-2023#s165",
+  "plans:marshall_islands_ndp_2015-2017#s10",
+  "plans:cambodia_vision_2023-2028#s26",
+  "plans:malaysia_ndp_2021-2025#s234",
+  "plans:palau_ndp_2009-2014#s10",
+  "plans:myanmar_vision_2018-2030#s29",
+  "plans:poland_ndp_2026-2035#s168",
+  "plans:brazil_ndp_2024-2027#s20",
+  "plans:indonesia_ndp_2025-2029#s76",
+  "plans:timor_leste_vision_2011-2030#s55",
+  "plans:mongolia_ndp_2020-2024#s41",
+  "plans:japan_ndp_2025-2025#s32",
+  "plans:jamaica_ndp_2024-2027#s98",
+  "plans:rwanda_ndp_2017-2024#s71",
+  "plans:thailand_ndp_2023-2027#s15",
+  "plans:uae_vision_2023-2031#s4",
+  "plans:uruguay_vision_2019-2050#s28",
+  "plans:morocco_vision_2021-2035#s2",
+  "plans:egypt_vision_2016-2030#s58",
+  "plans:samoa_ndp_2027-2031#s24",
+  "plans:brunei_ndp_2018-2023#s1",
+  "plans:ghana_ndp_2022-2025#s129",
+  "plans:afghanistan_ndp_2008-2013#s12",
+  "plans:serbia_ndp_2021-2023#s121",
+  "plans:kiribati_ndp_2024-2027#s1",
+  "plans:saudi_arabia_vision_2016-2030#s1",
+  "plans:tuvalu_vision_2021-2030#s7",
+  "plans:philippines_ndp_2023-2028#s125",
+  "plans:india_ndp_2018-2022#s7",
+  "plans:uzbekistan_ndp_2023-2030#s7",
+  "plans:pakistan_ndp_2024-2029#s60",
+  "plans:nepal_ndp_2020-2024#s119",
+  "plans:china_ndp_2021-2025#s147",
+  "plans:nigeria_ndp_2021-2025#s129",
+  "plans:bangladesh_ndp_2011-2015#s289",
+  "plans:vanuatu_vision_2016-2030#s4",
+  "plans:peru_vision_2022-2050#s28",
+  "plans:vietnam_ndp_2006-2010#s104",
+  "plans:kazakhstan_ndp_2024-2029#s61",
+  "plans:south_korea_ndp_2022-2027#s239",
+  "plans:fiji_ndp_2025-2029#s87",
+  "plans:papua_new_guinea_ndp_2023-2027#s55",
+  "plans:nauru_vision_2019-2030#s13",
+  "plans:sri_lanka_vision_2019-2030#s92",
+  "plans:solomon_islands_ndp_2026-2030#s41",
+  "plans:kenya_ndp_2023-2027#s315",
+  "plans:bhutan_ndp_2024-2029#s32",
+  "plans:tonga_ndp_2011-2014#s28",
+  "plans:iran_ndp_2011-2015#s197",
+  "plans:ethiopia_vision_2021-2030#s23",
+  "plans:colombia_ndp_2022-2026#s12",
+  "plans:estonia_vision_2021-2035#s2",
+  "plans:maldives_ndp_2019-2023#s96",
+  "plans:marshall_islands_ndp_2015-2017#s30",
+  "plans:cambodia_ndp_2014-2018#s93",
+  "plans:malaysia_ndp_2026-2030#s48",
+  "plans:palau_ndp_2009-2014#s53",
+  "plans:myanmar_vision_2018-2030#s45",
+  "plans:poland_ndp_2026-2035#s142",
+  "plans:brazil_ndp_2024-2027#s13",
+  "plans:indonesia_ndp_2020-2024#s126",
+  "plans:timor_leste_vision_2011-2030#s6",
+  "plans:mongolia_ndp_2024-2028#s107",
+  "plans:japan_ndp_2025-2025#s98",
+  "plans:jamaica_ndp_2024-2027#s5",
+  "plans:rwanda_ndp_2024-2029#s39",
+  "plans:thailand_ndp_2012-2016#s42",
+  "plans:uae_vision_2023-2031#s19",
+  "plans:uruguay_vision_2019-2050#s33",
+  "plans:morocco_vision_2021-2035#s7",
+  "plans:egypt_vision_2016-2030#s59",
+  "plans:samoa_ndp_2021-2026#s13",
+  "plans:brunei_ndp_2018-2023#s43",
+  "plans:ghana_ndp_2022-2025#s101",
+  "plans:afghanistan_ndp_2017-2021#s2",
+  "plans:serbia_ndp_2021-2023#s78",
+  "plans:kiribati_ndp_2016-2019#s34",
+  "plans:saudi_arabia_vision_2016-2030#s17",
+  "plans:tuvalu_vision_2021-2030#s9",
+  "plans:philippines_ndp_2017-2022#s132",
+  "plans:india_ndp_2012-2017#s51",
+  "plans:uzbekistan_ndp_2023-2030#s5",
+  "plans:pakistan_ndp_2024-2029#s194",
+  "plans:nepal_ndp_2025-2029#s67",
+  "plans:china_ndp_2011-2015#s25",
+  "plans:nigeria_vision_2009-2020#s24",
+  "plans:bangladesh_ndp_2016-2020#s18",
+  "plans:vanuatu_vision_2016-2030#s1",
+  "plans:peru_vision_2011-2021#s37",
+  "plans:vietnam_ndp_2006-2010#s31",
+  "plans:kazakhstan_ndp_2024-2029#s110",
+  "plans:south_korea_ndp_2017-2022#s8",
+  "plans:fiji_ndp_2017-2021#s108",
+  "plans:papua_new_guinea_ndp_2023-2027#s40",
+  "plans:nauru_vision_2005-2025#s5",
+  "plans:sri_lanka_ndp_2022-2025#s41",
+  "plans:solomon_islands_vision_2016-2035#s20",
+  "plans:kenya_ndp_2023-2027#s330",
+  "plans:bhutan_ndp_2018-2023#s19",
+  "plans:tonga_vision_2015-2025#s11",
+  "plans:iran_ndp_2017-2021#s137",
+  "plans:ethiopia_vision_2021-2030#s9",
+  "plans:colombia_ndp_2022-2026#s3",
+  "plans:estonia_ndp_2023-2035#s16",
+  "plans:maldives_ndp_2019-2023#s122",
+  "plans:marshall_islands_ndp_2015-2017#s8",
+  "plans:cambodia_ndp_2024-2028#s97",
+  "plans:malaysia_ndp_2026-2030#s99",
+  "plans:palau_ndp_2023-2026#s132",
+  "plans:myanmar_vision_2018-2030#s30",
+  "plans:poland_ndp_2026-2035#s119",
+  "plans:brazil_ndp_2024-2027#s27",
+  "plans:indonesia_ndp_2015-2019#s46",
+  "plans:timor_leste_vision_2011-2030#s48",
+  "plans:mongolia_ndp_2024-2028#s95",
+  "plans:japan_ndp_2025-2025#s18",
+  "plans:jamaica_ndp_2024-2027#s38",
+  "plans:rwanda_ndp_2017-2024#s17",
+  "plans:thailand_ndp_2012-2016#s82",
+  "plans:uae_vision_2023-2031#s1",
+  "plans:uruguay_vision_2019-2050#s51",
+  "plans:morocco_vision_2021-2035#s14",
+  "plans:egypt_vision_2016-2030#s80",
+  "plans:samoa_ndp_2027-2031#s7",
+  "plans:brunei_ndp_2024-2029#s19",
+  "plans:ghana_ndp_2022-2025#s4",
+  "plans:afghanistan_ndp_2008-2013#s38",
+  "plans:serbia_ndp_2021-2023#s80",
+  "plans:kiribati_ndp_2012-2015#s13",
+  "plans:saudi_arabia_vision_2016-2030#s2",
+  "plans:tuvalu_vision_2021-2030#s23",
+  "plans:philippines_ndp_2023-2028#s70",
+  "plans:india_ndp_2012-2017#s92",
+  "plans:uzbekistan_ndp_2023-2030#s2",
+  "plans:pakistan_ndp_2024-2029#s109",
+  "plans:nepal_ndp_2025-2029#s32",
+  "plans:china_ndp_2026-2030#s228",
+  "plans:nigeria_ndp_2021-2025#s126",
+  "plans:bangladesh_ndp_2011-2015#s60",
+  "plans:vanuatu_vision_2016-2030#s23",
+  "plans:peru_vision_2011-2021#s4",
+  "plans:vietnam_ndp_2006-2010#s120",
+  "plans:kazakhstan_ndp_2024-2029#s142",
+  "plans:south_korea_ndp_2022-2027#s266",
+  "plans:fiji_ndp_2025-2029#s114",
+  "plans:papua_new_guinea_ndp_2011-2015#s135",
+  "plans:nauru_vision_2019-2030#s15",
+  "plans:sri_lanka_ndp_2026-2030#s96",
+  "plans:solomon_islands_ndp_2026-2030#s46",
+  "plans:kenya_ndp_2023-2027#s187",
+  "plans:bhutan_ndp_2018-2023#s7",
+  "plans:tonga_ndp_2011-2014#s14",
+  "plans:iran_ndp_2023-2027#s61",
+  "plans:ethiopia_vision_2021-2030#s30",
+  "plans:colombia_ndp_2022-2026#s122",
+  "plans:estonia_vision_2021-2035#s26",
+  "plans:maldives_ndp_2019-2023#s29",
+  "plans:marshall_islands_ndp_2015-2017#s32",
+  "plans:cambodia_ndp_2024-2028#s91",
+  "plans:malaysia_ndp_2011-2015#s37",
+  "plans:palau_ndp_2023-2026#s8",
+  "plans:myanmar_vision_2018-2030#s28",
+  "plans:poland_vision_2025-2050#s17",
+  "plans:brazil_ndp_2024-2027#s14",
+  "plans:indonesia_ndp_2020-2024#s41",
+  "plans:timor_leste_vision_2011-2030#s33",
+  "plans:mongolia_ndp_2020-2024#s25",
+  "plans:japan_ndp_2026-2026#s56",
+  "plans:jamaica_ndp_2024-2027#s18",
+  "plans:rwanda_ndp_2017-2024#s43",
+  "plans:thailand_ndp_2023-2027#s49",
+  "plans:uae_vision_2023-2031#s7",
+  "plans:uruguay_vision_2019-2050#s40",
+  "plans:morocco_vision_2021-2035#s9",
+  "plans:egypt_vision_2016-2030#s74",
+  "plans:samoa_ndp_2027-2031#s12",
+  "plans:brunei_ndp_2012-2017#s4",
+  "plans:ghana_ndp_2022-2025#s64",
+  "plans:afghanistan_ndp_2008-2013#s67",
+  "plans:serbia_ndp_2021-2023#s29",
+  "plans:kiribati_ndp_2016-2019#s24",
+  "plans:saudi_arabia_vision_2016-2030#s21",
+  "plans:tuvalu_vision_2021-2030#s8",
+  "plans:philippines_ndp_2023-2028#s152",
+  "plans:india_ndp_2012-2017#s78",
+  "plans:uzbekistan_ndp_2023-2030#s3",
+  "plans:pakistan_ndp_2024-2029#s219",
+  "plans:nepal_ndp_2016-2018#s86",
+  "plans:china_ndp_2026-2030#s22",
+  "plans:nigeria_ndp_2021-2025#s13",
+  "plans:bangladesh_ndp_2011-2015#s220",
+  "plans:vanuatu_vision_2016-2030#s21",
+  "plans:peru_vision_2022-2050#s102",
+  "plans:vietnam_ndp_2006-2010#s161",
+  "plans:kazakhstan_ndp_2024-2029#s35",
+  "plans:south_korea_ndp_2025-2030#s386",
+  "plans:fiji_ndp_2017-2021#s90",
+  "plans:papua_new_guinea_ndp_2011-2015#s17",
+  "plans:nauru_vision_2005-2025#s2",
+  "plans:sri_lanka_vision_2019-2030#s94",
+  "plans:solomon_islands_vision_2016-2035#s54",
+  "plans:kenya_ndp_2023-2027#s92",
+  "plans:bhutan_ndp_2018-2023#s18",
+  "plans:tonga_ndp_2011-2014#s26",
+  "plans:iran_ndp_2011-2015#s57",
+  "plans:ethiopia_vision_2021-2030#s15",
+  "plans:colombia_ndp_2022-2026#s82",
+  "plans:estonia_ndp_2023-2035#s2",
+  "plans:maldives_ndp_2019-2023#s132",
+  "plans:marshall_islands_ndp_2015-2017#s39",
+  "plans:cambodia_ndp_2014-2018#s58",
+  "plans:malaysia_ndp_2016-2020#s117",
+  "plans:palau_ndp_2023-2026#s10",
+  "plans:myanmar_vision_2018-2030#s21",
+  "plans:poland_ndp_2026-2035#s133",
+  "plans:brazil_ndp_2024-2027#s65",
+  "plans:indonesia_ndp_2015-2019#s145",
+  "plans:timor_leste_vision_2011-2030#s9",
+  "plans:mongolia_ndp_2016-2020#s113",
+  "plans:japan_ndp_2026-2026#s156",
+  "plans:jamaica_ndp_2024-2027#s32",
+  "plans:rwanda_ndp_2024-2029#s61",
+  "plans:thailand_ndp_2017-2021#s86",
+  "plans:uae_vision_2023-2031#s9",
+  "plans:uruguay_vision_2019-2050#s39",
+  "plans:morocco_vision_2021-2035#s23",
+  "plans:egypt_vision_2016-2030#s39",
+  "plans:samoa_vision_2021-2040#s23",
+  "plans:brunei_ndp_2024-2029#s35",
+  "plans:ghana_ndp_2022-2025#s49",
+  "plans:afghanistan_ndp_2017-2021#s39",
+  "plans:serbia_ndp_2021-2023#s66",
+  "plans:kiribati_ndp_2016-2019#s14",
+  "plans:saudi_arabia_vision_2016-2030#s11",
+  "plans:tuvalu_vision_2021-2030#s6",
+  "plans:philippines_ndp_2017-2022#s139",
+  "plans:india_ndp_2012-2017#s125",
+  "plans:pakistan_ndp_2024-2029#s196",
+  "plans:nepal_ndp_2020-2024#s115",
+  "plans:china_ndp_2011-2015#s47",
+  "plans:nigeria_ndp_2021-2025#s130",
+  "plans:bangladesh_ndp_2026-2031#s543",
+  "plans:vanuatu_vision_2016-2030#s28",
+  "plans:peru_vision_2022-2050#s89",
+  "plans:vietnam_ndp_2016-2020#s96",
+  "plans:kazakhstan_ndp_2024-2029#s71",
+  "plans:south_korea_ndp_2025-2030#s368",
+  "plans:fiji_ndp_2025-2029#s164",
+  "plans:papua_new_guinea_ndp_2011-2015#s75",
+  "plans:nauru_vision_2005-2025#s7",
+  "plans:sri_lanka_vision_2019-2030#s131",
+  "plans:solomon_islands_ndp_2026-2030#s9",
+  "plans:kenya_ndp_2023-2027#s79",
+  "plans:bhutan_ndp_2024-2029#s51",
+  "plans:tonga_vision_2015-2025#s22",
+  "plans:iran_ndp_2011-2015#s109",
+  "plans:ethiopia_vision_2021-2030#s28",
+  "plans:colombia_ndp_2022-2026#s45",
+  "plans:estonia_ndp_2023-2035#s15",
+  "plans:maldives_ndp_2019-2023#s5",
+  "plans:marshall_islands_ndp_2015-2017#s19",
+  "plans:cambodia_ndp_2019-2023#s146",
+  "plans:malaysia_ndp_2026-2030#s114",
+  "plans:palau_ndp_2023-2026#s84",
+  "plans:myanmar_vision_2018-2030#s39",
+  "plans:poland_ndp_2026-2035#s44",
+  "plans:brazil_ndp_2024-2027#s37",
+  "plans:indonesia_ndp_2025-2029#s31",
+  "plans:timor_leste_vision_2011-2030#s16",
+  "plans:mongolia_ndp_2024-2028#s15",
+  "plans:japan_ndp_2024-2024#s49",
+  "plans:jamaica_ndp_2024-2027#s62",
+  "plans:rwanda_ndp_2024-2029#s2",
+  "plans:pakistan_ndp_2024-2029#s93",
+  "plans:nepal_ndp_2025-2029#s33",
+  "plans:china_ndp_2016-2020#s91",
+  "plans:nigeria_ndp_2021-2025#s61",
+  "plans:bangladesh_ndp_2026-2031#s330",
+  "plans:vanuatu_vision_2016-2030#s19",
+  "plans:peru_vision_2022-2050#s82",
+  "plans:vietnam_ndp_2016-2020#s14",
+  "plans:kazakhstan_ndp_2024-2029#s109",
+  "plans:south_korea_ndp_2025-2030#s383",
+  "plans:fiji_ndp_2025-2029#s3",
+  "plans:papua_new_guinea_ndp_2023-2027#s123",
+  "plans:nauru_vision_2005-2025#s9",
+  "plans:sri_lanka_vision_2019-2030#s86",
+  "plans:solomon_islands_vision_2016-2035#s16",
+  "plans:kenya_ndp_2023-2027#s94",
+  "plans:bhutan_ndp_2018-2023#s91",
+  "plans:tonga_vision_2015-2025#s5",
+  "plans:iran_ndp_2017-2021#s52",
+  "plans:ethiopia_vision_2021-2030#s27",
+  "plans:colombia_ndp_2022-2026#s2",
+  "plans:estonia_ndp_2023-2035#s21",
+  "plans:maldives_ndp_2019-2023#s84",
+  "plans:marshall_islands_ndp_2015-2017#s21",
+  "plans:cambodia_ndp_2019-2023#s83",
+  "plans:malaysia_ndp_2011-2015#s168",
+  "plans:palau_ndp_2023-2026#s125",
+  "plans:myanmar_vision_2018-2030#s41",
+  "plans:poland_ndp_2026-2035#s161",
+  "plans:brazil_ndp_2024-2027#s76",
+  "plans:indonesia_ndp_2015-2019#s97",
+  "plans:timor_leste_vision_2011-2030#s8",
+  "plans:mongolia_ndp_2020-2024#s53",
+  "plans:japan_ndp_2024-2024#s35",
+  "plans:jamaica_ndp_2024-2027#s113",
+  "plans:rwanda_ndp_2017-2024#s61",
+  "plans:thailand_ndp_2017-2021#s11",
+  "plans:uae_vision_2023-2031#s14",
+  "plans:uruguay_vision_2019-2050#s41",
+  "plans:morocco_vision_2021-2035#s4",
+  "plans:egypt_vision_2016-2030#s24",
+  "plans:samoa_ndp_2027-2031#s26",
+  "plans:brunei_ndp_2012-2017#s75",
+  "plans:ghana_ndp_2022-2025#s182",
+  "plans:afghanistan_ndp_2008-2013#s142",
+  "plans:serbia_ndp_2021-2023#s92",
+  "plans:kiribati_ndp_2024-2027#s28",
+  "plans:saudi_arabia_vision_2016-2030#s23",
+  "plans:tuvalu_vision_2021-2030#s20",
+  "plans:philippines_ndp_2023-2028#s84",
+  "plans:india_ndp_2012-2017#s76",
+  "plans:pakistan_ndp_2024-2029#s222",
+  "plans:nepal_ndp_2020-2024#s77",
+  "plans:china_ndp_2021-2025#s102",
+  "plans:nigeria_ndp_2021-2025#s66",
+  "plans:bangladesh_ndp_2020-2025#s273",
+  "plans:vanuatu_vision_2016-2030#s32",
+  "plans:peru_vision_2022-2050#s11",
+  "plans:vietnam_ndp_2016-2020#s11",
+  "plans:kazakhstan_ndp_2024-2029#s38",
+  "plans:south_korea_ndp_2022-2027#s249",
+  "plans:fiji_ndp_2017-2021#s139",
+  "plans:papua_new_guinea_ndp_2018-2022#s20",
+  "plans:nauru_vision_2005-2025#s43",
+  "plans:sri_lanka_vision_2019-2030#s122",
+  "plans:solomon_islands_ndp_2026-2030#s61",
+  "plans:kenya_ndp_2023-2027#s67",
+  "plans:bhutan_ndp_2018-2023#s23",
+  "plans:tonga_vision_2015-2025#s20",
+  "plans:iran_ndp_2023-2027#s95",
+  "plans:ethiopia_vision_2021-2030#s22",
+  "plans:colombia_ndp_2022-2026#s52",
+  "plans:estonia_vision_2021-2035#s16",
+  "plans:maldives_ndp_2019-2023#s154",
+  "plans:marshall_islands_vision_2020-2030#s22",
+  "plans:cambodia_ndp_2019-2023#s39",
+  "plans:malaysia_ndp_2016-2020#s54",
+  "plans:palau_ndp_2023-2026#s141",
+  "plans:myanmar_vision_2018-2030#s6",
+  "plans:poland_ndp_2026-2035#s204",
+  "plans:brazil_ndp_2024-2027#s114",
+  "plans:indonesia_ndp_2020-2024#s94",
+  "plans:timor_leste_vision_2011-2030#s39",
+  "plans:mongolia_ndp_2020-2024#s101",
+  "plans:japan_ndp_2026-2026#s157",
+  "plans:jamaica_ndp_2024-2027#s19",
+  "plans:rwanda_ndp_2024-2029#s54",
+  "plans:thailand_vision_2018-2037#s37",
+  "plans:uae_vision_2023-2031#s12",
+  "plans:uruguay_vision_2019-2050#s3",
+  "plans:morocco_vision_2021-2035#s18",
+  "plans:egypt_vision_2016-2030#s52",
+  "plans:samoa_vision_2021-2040#s6",
+  "plans:brunei_ndp_2024-2029#s42",
+  "plans:ghana_ndp_2022-2025#s159",
+  "plans:afghanistan_ndp_2008-2013#s56",
+  "plans:serbia_ndp_2021-2023#s68",
+  "plans:kiribati_ndp_2012-2015#s33",
+  "plans:saudi_arabia_vision_2016-2030#s8",
+  "plans:tuvalu_vision_2021-2030#s4",
+  "plans:philippines_ndp_2011-2016#s116",
+  "plans:india_ndp_2012-2017#s16",
+  "plans:pakistan_ndp_2024-2029#s123",
+  "plans:nepal_ndp_2025-2029#s99",
+  "plans:china_ndp_2026-2030#s182",
+  "plans:nigeria_ndp_2021-2025#s29",
+  "plans:bangladesh_ndp_2026-2031#s392",
+  "plans:vanuatu_vision_2016-2030#s20",
+  "plans:peru_vision_2022-2050#s35",
+  "plans:vietnam_ndp_2016-2020#s75",
+  "plans:kazakhstan_ndp_2024-2029#s52",
+  "plans:south_korea_ndp_2017-2022#s71",
+  "plans:fiji_ndp_2017-2021#s40",
+  "plans:papua_new_guinea_ndp_2011-2015#s46",
+  "plans:nauru_vision_2019-2030#s1",
+  "plans:sri_lanka_vision_2019-2030#s10",
+  "plans:solomon_islands_ndp_2016-2020#s34",
+  "plans:kenya_ndp_2023-2027#s183",
+  "plans:bhutan_ndp_2013-2018#s9",
+  "plans:tonga_vision_2015-2025#s19",
+  "plans:iran_ndp_2017-2021#s49",
+  "plans:ethiopia_vision_2021-2030#s11",
+  "plans:colombia_ndp_2022-2026#s88",
+  "plans:estonia_ndp_2023-2035#s20",
+  "plans:maldives_ndp_2019-2023#s158",
+  "plans:marshall_islands_vision_2020-2030#s29",
+  "plans:cambodia_ndp_2009-2013#s56",
+  "plans:malaysia_ndp_2026-2030#s133",
+  "plans:palau_ndp_2009-2014#s38",
+  "plans:myanmar_vision_2018-2030#s22",
+  "plans:poland_ndp_2026-2035#s68",
+  "plans:brazil_ndp_2024-2027#s87",
+  "plans:indonesia_ndp_2025-2029#s8",
+  "plans:timor_leste_vision_2011-2030#s69",
+  "plans:mongolia_ndp_2016-2020#s97",
+  "plans:japan_ndp_2024-2024#s30",
+  "plans:jamaica_ndp_2024-2027#s65",
+  "plans:rwanda_ndp_2017-2024#s3",
+  "plans:thailand_ndp_2017-2021#s32",
+  "plans:uae_vision_2023-2031#s5",
+  "plans:uruguay_vision_2019-2050#s26",
+  "plans:morocco_vision_2021-2035#s22",
+  "plans:egypt_vision_2016-2030#s15",
+  "plans:samoa_ndp_2027-2031#s14",
+  "plans:brunei_ndp_2024-2029#s10",
+  "plans:ghana_ndp_2022-2025#s143",
+  "plans:afghanistan_ndp_2008-2013#s175",
+  "plans:serbia_ndp_2021-2023#s118",
+  "plans:kiribati_ndp_2012-2015#s7",
+  "plans:saudi_arabia_vision_2016-2030#s7",
+  "plans:tuvalu_vision_2021-2030#s13",
+  "plans:philippines_ndp_2023-2028#s174",
+  "plans:india_ndp_2018-2022#s129",
+  "plans:pakistan_ndp_2024-2029#s34",
+  "plans:nepal_ndp_2025-2029#s77",
+  "plans:china_ndp_2021-2025#s230",
+  "plans:nigeria_ndp_2021-2025#s81",
+  "plans:bangladesh_ndp_2026-2031#s423",
+  "plans:vanuatu_vision_2016-2030#s27",
+  "plans:peru_vision_2011-2021#s39",
+  "plans:vietnam_ndp_2006-2010#s130",
+  "plans:kazakhstan_ndp_2024-2029#s48",
+  "plans:south_korea_ndp_2017-2022#s117",
+  "plans:fiji_ndp_2025-2029#s86",
+  "plans:papua_new_guinea_ndp_2023-2027#s87",
+  "plans:nauru_vision_2019-2030#s11",
+  "plans:sri_lanka_ndp_2026-2030#s134",
+  "plans:solomon_islands_ndp_2016-2020#s25",
+  "plans:kenya_ndp_2023-2027#s326",
+  "plans:bhutan_ndp_2018-2023#s92",
+  "plans:tonga_vision_2015-2025#s6",
+  "plans:iran_ndp_2017-2021#s156",
+  "plans:ethiopia_vision_2021-2030#s17",
+  "plans:colombia_ndp_2022-2026#s95",
+  "plans:estonia_vision_2021-2035#s21",
+  "plans:maldives_ndp_2019-2023#s11",
+  "plans:marshall_islands_ndp_2015-2017#s6",
+  "plans:cambodia_ndp_2019-2023#s57",
+  "plans:malaysia_ndp_2016-2020#s6",
+  "plans:palau_ndp_2023-2026#s24",
+  "plans:myanmar_vision_2018-2030#s10",
+  "plans:poland_ndp_2026-2035#s91",
+  "plans:brazil_ndp_2024-2027#s74",
+  "plans:indonesia_ndp_2020-2024#s96",
+  "plans:timor_leste_vision_2011-2030#s45",
+  "plans:mongolia_ndp_2024-2028#s80",
+  "plans:japan_ndp_2024-2024#s69",
+  "plans:jamaica_ndp_2024-2027#s109",
+  "plans:rwanda_ndp_2017-2024#s33",
+  "plans:thailand_vision_2018-2037#s20",
+  "plans:uae_vision_2023-2031#s8",
+  "plans:uruguay_vision_2019-2050#s50",
+  "plans:morocco_vision_2021-2035#s16",
+  "plans:egypt_vision_2016-2030#s47",
+  "plans:samoa_vision_2021-2040#s24",
+  "plans:brunei_ndp_2018-2023#s40",
+  "plans:ghana_ndp_2022-2025#s69",
+  "plans:afghanistan_ndp_2008-2013#s155",
+  "plans:serbia_ndp_2021-2023#s2",
+  "plans:kiribati_ndp_2024-2027#s17",
+  "plans:saudi_arabia_vision_2016-2030#s4",
+  "plans:tuvalu_vision_2021-2030#s15",
+  "plans:philippines_ndp_2017-2022#s121",
+  "plans:india_ndp_2012-2017#s128",
+  "plans:pakistan_ndp_2024-2029#s16",
+  "plans:nepal_ndp_2020-2024#s177",
+  "plans:china_ndp_2021-2025#s79",
+  "plans:nigeria_ndp_2021-2025#s95",
+  "plans:bangladesh_vision_2021-2041#s77",
+  "plans:vanuatu_vision_2016-2030#s9",
+  "plans:peru_vision_2022-2050#s108",
+  "plans:vietnam_ndp_2016-2020#s12",
+  "plans:kazakhstan_ndp_2024-2029#s55",
+  "plans:south_korea_ndp_2022-2027#s37",
+  "plans:fiji_ndp_2025-2029#s101",
+  "plans:papua_new_guinea_ndp_2018-2022#s5",
+  "plans:nauru_vision_2005-2025#s42",
+  "plans:sri_lanka_ndp_2026-2030#s115",
+  "plans:solomon_islands_ndp_2016-2020#s28",
+  "plans:kenya_ndp_2023-2027#s225",
+  "plans:bhutan_ndp_2018-2023#s97",
+  "plans:tonga_ndp_2011-2014#s12",
+  "plans:iran_ndp_2017-2021#s26",
+  "plans:ethiopia_vision_2021-2030#s7",
+  "plans:colombia_ndp_2022-2026#s40",
+  "plans:estonia_ndp_2023-2035#s9",
+  "plans:maldives_ndp_2019-2023#s181",
+  "plans:marshall_islands_ndp_2015-2017#s17",
+  "plans:cambodia_ndp_2024-2028#s25",
+  "plans:malaysia_ndp_2011-2015#s67",
+  "plans:palau_ndp_2023-2026#s2",
+  "plans:myanmar_vision_2018-2030#s23",
+  "plans:poland_ndp_2026-2035#s205",
+  "plans:brazil_ndp_2024-2027#s82",
+  "plans:indonesia_ndp_2025-2029#s126",
+  "plans:timor_leste_vision_2011-2030#s13",
+  "plans:mongolia_ndp_2020-2024#s14",
+  "plans:japan_ndp_2025-2025#s8",
+  "plans:jamaica_ndp_2024-2027#s97",
+  "plans:rwanda_ndp_2017-2024#s46",
+  "plans:thailand_vision_2018-2037#s52",
+  "plans:uae_vision_2023-2031#s11",
+  "plans:uruguay_vision_2019-2050#s6",
+  "plans:morocco_vision_2021-2035#s12",
+  "plans:egypt_vision_2016-2030#s57",
+  "plans:samoa_ndp_2021-2026#s29",
+  "plans:brunei_ndp_2018-2023#s22",
+  "plans:ghana_ndp_2022-2025#s254",
+  "plans:afghanistan_ndp_2008-2013#s158",
+  "plans:serbia_ndp_2021-2023#s67",
+  "plans:kiribati_ndp_2024-2027#s40",
+  "plans:saudi_arabia_vision_2016-2030#s24",
+  "plans:tuvalu_vision_2021-2030#s3",
+  "plans:philippines_ndp_2017-2022#s75",
+  "plans:india_ndp_2012-2017#s69",
+  "plans:pakistan_ndp_2024-2029#s195",
+  "plans:nepal_ndp_2020-2024#s194",
+  "plans:china_ndp_2026-2030#s74",
+  "plans:nigeria_ndp_2021-2025#s118",
+  "plans:bangladesh_ndp_2026-2031#s431",
+  "plans:vanuatu_vision_2016-2030#s25",
+  "plans:peru_vision_2022-2050#s68",
+  "plans:vietnam_ndp_2006-2010#s126",
+  "plans:kazakhstan_ndp_2024-2029#s129",
+  "plans:south_korea_ndp_2017-2022#s10",
+  "plans:fiji_ndp_2025-2029#s48",
+  "plans:papua_new_guinea_ndp_2011-2015#s116",
+  "plans:nauru_vision_2005-2025#s10",
+  "plans:sri_lanka_vision_2019-2030#s130",
+  "plans:solomon_islands_ndp_2016-2020#s36",
+  "plans:kenya_ndp_2023-2027#s7",
+  "plans:bhutan_ndp_2018-2023#s31",
+  "plans:tonga_vision_2015-2025#s12",
+  "plans:iran_ndp_2011-2015#s52",
+  "plans:ethiopia_vision_2021-2030#s4",
+  "plans:colombia_ndp_2022-2026#s56",
+  "plans:estonia_vision_2021-2035#s7",
+  "plans:maldives_ndp_2019-2023#s8",
+  "plans:marshall_islands_vision_2020-2030#s18",
+  "plans:cambodia_ndp_2009-2013#s88",
+  "plans:malaysia_ndp_2021-2025#s353",
+  "plans:palau_ndp_2009-2014#s64",
+  "plans:myanmar_vision_2018-2030#s20",
+  "plans:poland_ndp_2026-2035#s167",
+  "plans:brazil_ndp_2024-2027#s40",
+  "plans:indonesia_ndp_2020-2024#s101",
+  "plans:timor_leste_vision_2011-2030#s117",
+  "plans:mongolia_ndp_2024-2028#s56",
+  "plans:japan_ndp_2026-2026#s53",
+  "plans:jamaica_ndp_2024-2027#s48",
+  "plans:rwanda_ndp_2017-2024#s60",
+  "plans:thailand_ndp_2012-2016#s100",
+  "plans:uae_vision_2023-2031#s6",
+  "plans:uruguay_vision_2019-2050#s18",
+  "plans:morocco_vision_2021-2035#s6",
+  "plans:egypt_vision_2016-2030#s40",
+  "plans:samoa_vision_2021-2040#s25",
+  "plans:brunei_ndp_2024-2029#s47",
+  "plans:ghana_ndp_2022-2025#s23",
+  "plans:afghanistan_ndp_2008-2013#s46",
+  "plans:pakistan_ndp_2024-2029#s92",
+  "plans:nepal_ndp_2020-2024#s90",
+  "plans:china_ndp_2011-2015#s88",
+  "plans:nigeria_ndp_2021-2025#s72",
+  "plans:bangladesh_ndp_2011-2015#s46",
+  "plans:vanuatu_vision_2016-2030#s12",
+  "plans:peru_vision_2022-2050#s63",
+  "plans:vietnam_ndp_2006-2010#s98",
+  "plans:kazakhstan_ndp_2024-2029#s121",
+  "plans:south_korea_ndp_2017-2022#s9",
+  "plans:fiji_ndp_2017-2021#s74",
+  "plans:papua_new_guinea_ndp_2011-2015#s54",
+  "plans:nauru_vision_2005-2025#s31",
+  "plans:sri_lanka_vision_2019-2030#s17",
+  "plans:solomon_islands_ndp_2026-2030#s56",
+  "plans:kenya_ndp_2023-2027#s338",
+  "plans:bhutan_ndp_2013-2018#s1",
+  "plans:tonga_ndp_2011-2014#s10",
+  "plans:iran_ndp_2017-2021#s39",
+  "plans:ethiopia_vision_2021-2030#s29",
+  "plans:colombia_ndp_2022-2026#s36",
+  "plans:estonia_ndp_2023-2035#s18",
+  "plans:maldives_ndp_2019-2023#s27",
+  "plans:marshall_islands_vision_2020-2030#s5",
+  "plans:cambodia_ndp_2014-2018#s126",
+  "plans:malaysia_ndp_2026-2030#s109",
+  "plans:palau_ndp_2009-2014#s1",
+  "plans:myanmar_vision_2018-2030#s8",
+  "plans:poland_vision_2025-2050#s34",
+  "plans:brazil_ndp_2024-2027#s109",
+  "plans:indonesia_ndp_2025-2029#s54",
+  "plans:timor_leste_vision_2011-2030#s79",
+  "plans:mongolia_ndp_2020-2024#s34",
+  "plans:japan_ndp_2026-2026#s158",
+  "plans:jamaica_ndp_2024-2027#s10",
+  "plans:rwanda_ndp_2024-2029#s29",
+  "plans:thailand_ndp_2017-2021#s60",
+  "plans:uae_vision_2023-2031#s17",
+  "plans:uruguay_vision_2019-2050#s2",
+  "plans:morocco_vision_2021-2035#s21",
+  "plans:egypt_vision_2016-2030#s32",
+  "plans:samoa_ndp_2021-2026#s18",
+  "plans:brunei_ndp_2024-2029#s44",
+  "plans:ghana_ndp_2022-2025#s226",
+  "plans:afghanistan_ndp_2008-2013#s55",
+  "plans:serbia_ndp_2021-2023#s53",
+  "plans:kiribati_ndp_2016-2019#s52",
+  "plans:saudi_arabia_vision_2016-2030#s22",
+  "plans:tuvalu_vision_2021-2030#s21",
+  "plans:philippines_ndp_2023-2028#s155",
+  "plans:india_ndp_2012-2017#s1",
+  "plans:pakistan_ndp_2024-2029#s130",
+  "plans:nepal_ndp_2025-2029#s118",
+  "plans:china_ndp_2026-2030#s49",
+  "plans:nigeria_ndp_2021-2025#s1",
+  "plans:bangladesh_ndp_2026-2031#s329",
+  "plans:vanuatu_vision_2016-2030#s31",
+  "plans:peru_vision_2022-2050#s103",
+  "plans:vietnam_ndp_2006-2010#s82",
+  "plans:kazakhstan_ndp_2024-2029#s130",
+  "plans:south_korea_ndp_2017-2022#s87",
+  "plans:fiji_ndp_2025-2029#s191",
+  "plans:papua_new_guinea_ndp_2011-2015#s77",
+  "plans:nauru_vision_2019-2030#s18",
+  "plans:sri_lanka_ndp_2024-2026#s125",
+  "plans:solomon_islands_ndp_2016-2020#s63",
+  "plans:kenya_ndp_2023-2027#s147",
+  "plans:bhutan_ndp_2024-2029#s31",
+  "plans:tonga_ndp_2011-2014#s5",
+  "plans:iran_ndp_2023-2027#s69",
+  "plans:ethiopia_vision_2021-2030#s24",
+  "plans:colombia_ndp_2022-2026#s77",
+  "plans:estonia_ndp_2023-2035#s10",
+  "plans:maldives_ndp_2019-2023#s127",
+  "plans:marshall_islands_ndp_2015-2017#s57",
+  "plans:cambodia_ndp_2024-2028#s63",
+  "plans:malaysia_ndp_2026-2030#s3",
+  "plans:palau_ndp_2023-2026#s79",
+  "plans:myanmar_vision_2018-2030#s40",
+  "plans:poland_ndp_2026-2035#s107",
+  "plans:brazil_ndp_2024-2027#s81",
+  "plans:indonesia_ndp_2025-2029#s130",
+  "plans:timor_leste_vision_2011-2030#s72",
+  "plans:mongolia_ndp_2020-2024#s47",
+  "plans:japan_ndp_2026-2026#s135",
+  "plans:jamaica_ndp_2024-2027#s103",
+  "plans:rwanda_ndp_2017-2024#s41",
+  "plans:thailand_ndp_2017-2021#s34",
+  "plans:uae_vision_2023-2031#s10",
+  "plans:uruguay_vision_2019-2050#s27",
+  "plans:morocco_vision_2021-2035#s11",
+  "plans:egypt_vision_2016-2030#s34",
+  "plans:samoa_vision_2021-2040#s2",
+  "plans:brunei_ndp_2024-2029#s43",
+  "plans:ghana_ndp_2022-2025#s149",
+  "plans:afghanistan_ndp_2021-2025#s45",
+  "plans:serbia_ndp_2021-2023#s129",
+  "plans:kiribati_ndp_2020-2023#s20",
+  "plans:saudi_arabia_vision_2016-2030#s27",
+  "plans:tuvalu_vision_2021-2030#s28",
+  "plans:philippines_ndp_2011-2016#s95",
+  "plans:india_ndp_2012-2017#s33",
+  "plans:pakistan_ndp_2024-2029#s19",
+  "plans:nepal_ndp_2025-2029#s82",
+  "plans:china_ndp_2026-2030#s260",
+  "plans:nigeria_ndp_2021-2025#s49",
+  "plans:bangladesh_ndp_2011-2015#s113",
+  "plans:vanuatu_vision_2016-2030#s30",
+  "plans:peru_vision_2011-2021#s49",
+  "plans:vietnam_ndp_2016-2020#s54",
+  "plans:kazakhstan_ndp_2024-2029#s106",
+  "plans:south_korea_ndp_2022-2027#s236",
+  "plans:fiji_ndp_2017-2021#s19",
+  "plans:papua_new_guinea_ndp_2023-2027#s118",
+  "plans:nauru_vision_2005-2025#s35",
+  "plans:sri_lanka_ndp_2017-2020#s100",
+  "plans:solomon_islands_vision_2016-2035#s3",
+  "plans:kenya_ndp_2023-2027#s247",
+  "plans:bhutan_ndp_2013-2018#s47",
+  "plans:tonga_ndp_2011-2014#s29",
+  "plans:iran_ndp_2011-2015#s133",
+  "plans:ethiopia_vision_2021-2030#s20",
+  "plans:colombia_ndp_2022-2026#s46",
+  "plans:estonia_ndp_2023-2035#s12",
+  "plans:maldives_ndp_2019-2023#s73",
+  "plans:marshall_islands_ndp_2015-2017#s27",
+  "plans:cambodia_vision_2023-2028#s52",
+  "plans:malaysia_ndp_2021-2025#s91",
+  "plans:palau_ndp_2009-2014#s4",
+  "plans:myanmar_vision_2018-2030#s3",
+  "plans:poland_vision_2025-2050#s22",
+  "plans:brazil_ndp_2024-2027#s2",
+  "plans:indonesia_ndp_2015-2019#s182",
+  "plans:timor_leste_vision_2011-2030#s50",
+  "plans:mongolia_ndp_2016-2020#s70",
+  "plans:japan_ndp_2026-2026#s32",
+  "plans:jamaica_ndp_2024-2027#s31",
+  "plans:rwanda_ndp_2017-2024#s26",
+  "plans:thailand_ndp_2012-2016#s113",
+  "plans:uae_vision_2023-2031#s15",
+  "plans:uruguay_vision_2019-2050#s4",
+  "plans:morocco_vision_2021-2035#s20",
+  "plans:egypt_vision_2016-2030#s60",
+  "plans:samoa_ndp_2027-2031#s32",
+  "plans:brunei_ndp_2018-2023#s24",
+  "plans:ghana_ndp_2022-2025#s215",
+  "plans:afghanistan_ndp_2008-2013#s124",
+  "plans:serbia_ndp_2021-2023#s71",
+  "plans:kiribati_ndp_2012-2015#s2",
+  "plans:saudi_arabia_vision_2016-2030#s14",
+  "plans:tuvalu_vision_2021-2030#s12",
+  "plans:philippines_ndp_2017-2022#s119",
+  "plans:india_ndp_2012-2017#s142",
+  "plans:pakistan_ndp_2024-2029#s188",
+  "plans:nepal_ndp_2020-2024#s168",
+  "plans:china_ndp_2026-2030#s48",
+  "plans:nigeria_vision_2009-2020#s9",
+  "plans:bangladesh_ndp_2011-2015#s98",
+  "plans:vanuatu_vision_2016-2030#s22",
+  "plans:peru_vision_2022-2050#s54",
+  "plans:vietnam_ndp_2006-2010#s25",
+  "plans:kazakhstan_ndp_2024-2029#s44",
+  "plans:south_korea_ndp_2022-2027#s2",
+  "plans:fiji_ndp_2017-2021#s29",
+  "plans:papua_new_guinea_ndp_2023-2027#s83",
+  "plans:nauru_vision_2019-2030#s5",
+  "plans:sri_lanka_ndp_2026-2030#s4",
+  "plans:solomon_islands_vision_2016-2035#s21",
+  "plans:kenya_ndp_2023-2027#s250",
+  "plans:bhutan_ndp_2013-2018#s15",
+  "plans:tonga_ndp_2011-2014#s20",
+  "plans:iran_ndp_2017-2021#s194",
+  "plans:ethiopia_vision_2021-2030#s14",
+  "plans:colombia_ndp_2022-2026#s35",
+  "plans:estonia_ndp_2023-2035#s1",
+  "plans:maldives_ndp_2019-2023#s95",
+  "plans:marshall_islands_ndp_2015-2017#s44",
+  "plans:cambodia_vision_2023-2028#s14",
+  "plans:malaysia_ndp_2021-2025#s70",
+  "plans:palau_ndp_2009-2014#s3",
+  "plans:myanmar_vision_2018-2030#s36",
+  "plans:poland_vision_2025-2050#s30",
+  "plans:brazil_ndp_2024-2027#s45",
+  "plans:indonesia_ndp_2020-2024#s59",
+  "plans:timor_leste_vision_2011-2030#s41",
+  "plans:mongolia_ndp_2016-2020#s86",
+  "plans:japan_ndp_2026-2026#s14",
+  "plans:jamaica_ndp_2024-2027#s67",
+  "plans:rwanda_ndp_2024-2029#s45",
+  "plans:thailand_ndp_2012-2016#s19",
+  "plans:uae_vision_2023-2031#s2",
+  "plans:uruguay_vision_2019-2050#s29",
+  "plans:morocco_vision_2021-2035#s8",
+  "plans:egypt_vision_2016-2030#s96",
+  "plans:samoa_ndp_2027-2031#s5",
+  "plans:brunei_ndp_2024-2029#s14",
+  "plans:ghana_ndp_2022-2025#s31",
+  "plans:afghanistan_ndp_2021-2025#s40",
+  "plans:serbia_ndp_2021-2023#s43",
+  "plans:kiribati_ndp_2016-2019#s23",
+  "plans:saudi_arabia_vision_2016-2030#s12",
+  "plans:tuvalu_vision_2021-2030#s22",
+  "plans:philippines_ndp_2017-2022#s50",
+  "plans:india_ndp_2012-2017#s129",
+  "plans:pakistan_ndp_2024-2029#s45",
+  "plans:nepal_ndp_2016-2018#s39",
+  "plans:china_ndp_2026-2030#s213",
+  "plans:nigeria_ndp_2021-2025#s4",
+  "plans:bangladesh_ndp_2020-2025#s43",
+  "plans:vanuatu_vision_2016-2030#s16",
+  "plans:peru_vision_2022-2050#s25",
+  "plans:vietnam_ndp_2006-2010#s3",
+  "plans:kazakhstan_ndp_2024-2029#s14",
+  "plans:south_korea_ndp_2025-2030#s389",
+  "plans:fiji_ndp_2017-2021#s107",
+  "plans:papua_new_guinea_ndp_2016-2017#s2",
+  "plans:nauru_vision_2005-2025#s3",
+  "plans:sri_lanka_ndp_2026-2030#s14",
+  "plans:solomon_islands_ndp_2026-2030#s36",
+  "plans:kenya_ndp_2023-2027#s159",
+  "plans:bhutan_ndp_2018-2023#s46",
+  "plans:tonga_vision_2015-2025#s29",
+  "plans:iran_ndp_2017-2021#s135",
+  "plans:ethiopia_vision_2021-2030#s6",
+  "plans:colombia_ndp_2022-2026#s67",
+  "plans:estonia_vision_2021-2035#s1",
+  "plans:maldives_ndp_2019-2023#s3",
+  "plans:marshall_islands_vision_2020-2030#s28",
+  "plans:cambodia_ndp_2019-2023#s145",
+  "plans:malaysia_ndp_2021-2025#s116",
+  "plans:palau_ndp_2009-2014#s51",
+  "plans:myanmar_vision_2018-2030#s31",
+  "plans:poland_ndp_2026-2035#s84",
+  "plans:brazil_ndp_2024-2027#s70",
+  "plans:indonesia_ndp_2020-2024#s71",
+  "plans:timor_leste_vision_2011-2030#s120",
+  "plans:mongolia_ndp_2024-2028#s73",
+  "plans:japan_ndp_2024-2024#s79",
+  "plans:jamaica_ndp_2024-2027#s101",
+  "plans:rwanda_ndp_2017-2024#s11",
+  "plans:thailand_ndp_2023-2027#s62",
+  "plans:uae_vision_2023-2031#s18",
+  "plans:uruguay_vision_2019-2050#s49",
+  "plans:morocco_vision_2021-2035#s24",
+  "plans:egypt_vision_2016-2030#s83",
+  "plans:samoa_ndp_2027-2031#s9",
+  "plans:brunei_ndp_2012-2017#s3",
+  "plans:ghana_ndp_2022-2025#s52",
+  "plans:afghanistan_ndp_2008-2013#s44",
+  "plans:serbia_ndp_2021-2023#s112",
+  "plans:kiribati_ndp_2016-2019#s9",
+  "plans:saudi_arabia_vision_2016-2030#s26",
+  "plans:tuvalu_vision_2021-2030#s10",
+  "plans:philippines_ndp_2017-2022#s207",
+  "plans:india_ndp_2018-2022#s161",
+  "plans:pakistan_ndp_2024-2029#s226",
+  "plans:nepal_ndp_2016-2018#s51",
+  "plans:china_ndp_2026-2030#s121",
+  "plans:nigeria_ndp_2021-2025#s65",
+  "plans:bangladesh_ndp_2020-2025#s269",
+  "plans:vanuatu_vision_2016-2030#s3",
+  "plans:peru_vision_2022-2050#s57",
+  "plans:vietnam_ndp_2006-2010#s107",
+  "plans:kazakhstan_ndp_2024-2029#s74",
+  "plans:south_korea_ndp_2017-2022#s111",
+  "plans:fiji_ndp_2025-2029#s90",
+  "plans:papua_new_guinea_ndp_2011-2015#s103",
+  "plans:nauru_vision_2005-2025#s4",
+  "plans:sri_lanka_ndp_2017-2020#s67",
+  "plans:solomon_islands_ndp_2026-2030#s84",
+  "plans:kenya_ndp_2023-2027#s109",
+  "plans:bhutan_ndp_2018-2023#s89",
+  "plans:tonga_ndp_2011-2014#s21",
+  "plans:iran_ndp_2023-2027#s54",
+  "plans:ethiopia_vision_2021-2030#s8",
+  "plans:colombia_ndp_2022-2026#s78",
+  "plans:estonia_vision_2021-2035#s12",
+  "plans:maldives_ndp_2019-2023#s92",
+  "plans:marshall_islands_ndp_2015-2017#s34",
+  "plans:cambodia_ndp_2009-2013#s125",
+  "plans:malaysia_ndp_2021-2025#s337",
+  "plans:palau_ndp_2023-2026#s115",
+  "plans:myanmar_vision_2018-2030#s38",
+  "plans:poland_ndp_2026-2035#s33",
+  "plans:brazil_ndp_2024-2027#s100",
+  "plans:indonesia_ndp_2015-2019#s37",
+  "plans:timor_leste_vision_2011-2030#s121",
+  "plans:mongolia_ndp_2024-2028#s97",
+  "plans:japan_ndp_2026-2026#s154",
+  "plans:jamaica_ndp_2024-2027#s82",
+  "plans:rwanda_ndp_2024-2029#s17",
+  "plans:thailand_ndp_2017-2021#s39",
+  "plans:uae_vision_2023-2031#s13",
+  "plans:uruguay_vision_2019-2050#s45",
+  "plans:morocco_vision_2021-2035#s15",
+  "plans:egypt_vision_2016-2030#s55",
+  "plans:samoa_ndp_2021-2026#s4",
+  "plans:brunei_ndp_2024-2029#s21",
+  "plans:ghana_ndp_2022-2025#s219",
+  "plans:afghanistan_ndp_2021-2025#s54",
+  "plans:pakistan_ndp_2024-2029#s8",
+  "plans:nepal_ndp_2016-2018#s113",
+  "plans:china_ndp_2026-2030#s165",
+  "plans:nigeria_ndp_2021-2025#s90",
+  "plans:bangladesh_ndp_2020-2025#s104",
+  "plans:vanuatu_vision_2016-2030#s26",
+  "plans:peru_vision_2011-2021#s15",
+  "plans:vietnam_ndp_2016-2020#s34",
+  "plans:kazakhstan_ndp_2024-2029#s28",
+  "plans:south_korea_ndp_2025-2030#s44",
+  "plans:fiji_ndp_2025-2029#s145",
+  "plans:papua_new_guinea_ndp_2023-2027#s59",
+  "plans:nauru_vision_2005-2025#s15",
+  "plans:sri_lanka_ndp_2024-2026#s103",
+  "plans:solomon_islands_vision_2016-2035#s42",
+  "plans:kenya_ndp_2023-2027#s9",
+  "plans:bhutan_ndp_2018-2023#s68",
+  "plans:tonga_vision_2015-2025#s15",
+  "plans:iran_ndp_2017-2021#s58",
+  "plans:ethiopia_vision_2021-2030#s18",
+  "plans:colombia_ndp_2022-2026#s7",
+  "plans:estonia_ndp_2023-2035#s6",
+  "plans:maldives_ndp_2019-2023#s83",
+  "plans:marshall_islands_ndp_2015-2017#s5",
+  "plans:cambodia_ndp_2009-2013#s68",
+  "plans:malaysia_ndp_2026-2030#s44",
+  "plans:palau_ndp_2023-2026#s119",
+  "plans:myanmar_vision_2018-2030#s46",
+  "plans:poland_vision_2025-2050#s35",
+  "plans:brazil_ndp_2024-2027#s73",
+  "plans:indonesia_ndp_2020-2024#s17",
+  "plans:timor_leste_vision_2011-2030#s62",
+  "plans:mongolia_ndp_2024-2028#s12",
+  "plans:japan_ndp_2025-2025#s115",
+  "plans:jamaica_ndp_2024-2027#s41",
+  "plans:rwanda_ndp_2024-2029#s53",
+  "plans:thailand_ndp_2017-2021#s4",
+  "plans:uruguay_vision_2019-2050#s14",
+  "plans:morocco_vision_2021-2035#s13",
+  "plans:egypt_vision_2016-2030#s35",
+  "plans:samoa_ndp_2027-2031#s23",
+  "plans:brunei_ndp_2018-2023#s61",
+  "plans:ghana_ndp_2022-2025#s77",
+  "plans:afghanistan_ndp_2008-2013#s83",
+  "plans:serbia_ndp_2021-2023#s36",
+  "plans:kiribati_ndp_2012-2015#s16",
+  "plans:saudi_arabia_vision_2016-2030#s25",
+  "plans:tuvalu_vision_2021-2030#s18",
+  "plans:philippines_ndp_2023-2028#s14",
+  "plans:india_ndp_2018-2022#s16",
+  "plans:pakistan_ndp_2024-2029#s187",
+  "plans:nepal_ndp_2025-2029#s41",
+  "plans:china_ndp_2026-2030#s33",
+  "plans:nigeria_ndp_2021-2025#s98",
+  "plans:bangladesh_ndp_2026-2031#s35",
+  "plans:vanuatu_vision_2016-2030#s18",
+  "plans:peru_vision_2011-2021#s30",
+  "plans:vietnam_ndp_2016-2020#s39",
+  "plans:kazakhstan_ndp_2024-2029#s83",
+  "plans:south_korea_ndp_2025-2030#s374",
+  "plans:fiji_ndp_2025-2029#s100",
+  "plans:papua_new_guinea_ndp_2018-2022#s85",
+  "plans:nauru_vision_2005-2025#s41",
+  "plans:sri_lanka_ndp_2024-2026#s89",
+  "plans:solomon_islands_ndp_2016-2020#s33",
+  "plans:kenya_ndp_2023-2027#s68",
+  "plans:bhutan_ndp_2018-2023#s38",
+  "plans:tonga_vision_2015-2025#s3",
+  "plans:iran_ndp_2017-2021#s184",
+  "plans:ethiopia_vision_2021-2030#s19",
+  "plans:colombia_ndp_2022-2026#s72",
+  "plans:estonia_ndp_2023-2035#s22",
+  "plans:maldives_ndp_2019-2023#s99",
+  "plans:marshall_islands_ndp_2015-2017#s37",
+  "plans:cambodia_ndp_2009-2013#s87",
+  "plans:malaysia_ndp_2011-2015#s109",
+  "plans:palau_ndp_2009-2014#s41",
+  "plans:myanmar_vision_2018-2030#s37",
+  "plans:poland_ndp_2026-2035#s158",
+  "plans:brazil_ndp_2024-2027#s113",
+  "plans:indonesia_ndp_2025-2029#s150",
+  "plans:timor_leste_vision_2011-2030#s73",
+  "plans:mongolia_ndp_2024-2028#s40",
+  "plans:japan_ndp_2024-2024#s74",
+  "plans:jamaica_ndp_2024-2027#s87",
+  "plans:rwanda_ndp_2024-2029#s40",
+  "plans:thailand_ndp_2023-2027#s12",
+  "plans:uruguay_vision_2019-2050#s23",
+  "plans:morocco_vision_2021-2035#s10",
+  "plans:egypt_vision_2016-2030#s62",
+  "plans:samoa_ndp_2021-2026#s24",
+  "plans:brunei_ndp_2018-2023#s55",
+  "plans:ghana_ndp_2022-2025#s191",
+  "plans:afghanistan_ndp_2021-2025#s46",
+  "plans:serbia_ndp_2021-2023#s105",
+  "plans:kiribati_ndp_2020-2023#s30",
+  "plans:saudi_arabia_vision_2016-2030#s10",
+  "plans:tuvalu_vision_2021-2030#s17",
+  "plans:philippines_ndp_2023-2028#s234",
+  "plans:india_ndp_2018-2022#s65",
+  "plans:pakistan_ndp_2024-2029#s132",
+  "plans:nepal_ndp_2025-2029#s86",
+  "plans:china_ndp_2026-2030#s19",
+  "plans:nigeria_ndp_2021-2025#s132",
+  "plans:bangladesh_ndp_2020-2025#s180",
+  "plans:vanuatu_vision_2016-2030#s17",
+  "plans:peru_vision_2022-2050#s95",
+  "plans:vietnam_ndp_2006-2010#s103",
+  "plans:kazakhstan_ndp_2024-2029#s104",
+  "plans:south_korea_ndp_2022-2027#s281",
+  "plans:fiji_ndp_2025-2029#s158",
+  "plans:papua_new_guinea_ndp_2023-2027#s54",
+  "plans:nauru_vision_2005-2025#s16",
+  "plans:sri_lanka_ndp_2026-2030#s32",
+  "plans:solomon_islands_ndp_2026-2030#s92",
+  "plans:kenya_ndp_2023-2027#s336",
+  "plans:bhutan_ndp_2018-2023#s53",
+  "plans:tonga_vision_2015-2025#s23",
+  "plans:iran_ndp_2011-2015#s16",
+  "plans:ethiopia_vision_2021-2030#s25",
+  "plans:colombia_ndp_2022-2026#s115",
+  "plans:estonia_vision_2021-2035#s20",
+  "plans:maldives_ndp_2019-2023#s172",
+  "plans:marshall_islands_ndp_2015-2017#s26",
+  "plans:cambodia_ndp_2019-2023#s103",
+  "plans:malaysia_ndp_2026-2030#s26",
+  "plans:palau_ndp_2009-2014#s42",
+  "plans:myanmar_vision_2018-2030#s44",
+  "plans:poland_ndp_2026-2035#s72",
+  "plans:brazil_ndp_2024-2027#s91",
+  "plans:indonesia_ndp_2015-2019#s178",
+  "plans:timor_leste_vision_2011-2030#s87",
+  "plans:mongolia_ndp_2020-2024#s71",
+  "plans:japan_ndp_2026-2026#s145",
+  "plans:jamaica_ndp_2024-2027#s13",
+  "plans:rwanda_ndp_2017-2024#s62",
+  "plans:thailand_ndp_2012-2016#s3",
+  "plans:uruguay_vision_2019-2050#s9",
+  "plans:morocco_vision_2021-2035#s3",
+  "plans:egypt_vision_2016-2030#s94",
+  "plans:samoa_ndp_2021-2026#s27",
+  "plans:brunei_ndp_2024-2029#s17",
+  "plans:ghana_ndp_2022-2025#s54",
+  "plans:afghanistan_ndp_2008-2013#s140",
+  "plans:serbia_ndp_2021-2023#s58",
+  "plans:kiribati_ndp_2012-2015#s24",
+  "plans:saudi_arabia_vision_2016-2030#s9",
+  "plans:tuvalu_vision_2021-2030#s16",
+  "plans:philippines_ndp_2017-2022#s164",
+  "plans:india_ndp_2018-2022#s77",
+  "plans:pakistan_ndp_2024-2029#s120",
+  "plans:nepal_ndp_2020-2024#s206",
+  "plans:china_ndp_2021-2025#s31",
+  "plans:nigeria_ndp_2021-2025#s50",
+  "plans:bangladesh_ndp_2026-2031#s517",
+  "plans:vanuatu_vision_2016-2030#s11",
+  "plans:peru_vision_2022-2050#s101",
+  "plans:vietnam_ndp_2006-2010#s145",
+  "plans:kazakhstan_ndp_2024-2029#s75",
+  "plans:south_korea_ndp_2017-2022#s48",
+  "plans:fiji_ndp_2025-2029#s64",
+  "plans:papua_new_guinea_ndp_2018-2022#s29",
+  "plans:nauru_vision_2019-2030#s19",
+  "plans:sri_lanka_ndp_2026-2030#s61",
+  "plans:solomon_islands_vision_2016-2035#s46",
+  "plans:kenya_ndp_2023-2027#s186",
+  "plans:bhutan_ndp_2024-2029#s34",
+  "plans:tonga_vision_2015-2025#s16",
+  "plans:iran_ndp_2011-2015#s285",
+  "plans:ethiopia_vision_2021-2030#s21",
+  "plans:colombia_ndp_2022-2026#s83",
+  "plans:estonia_vision_2021-2035#s25",
+  "plans:maldives_ndp_2019-2023#s176",
+  "plans:marshall_islands_ndp_2015-2017#s41",
+  "plans:cambodia_ndp_2019-2023#s43",
+  "plans:malaysia_ndp_2021-2025#s151",
+  "plans:palau_ndp_2023-2026#s135",
+  "plans:myanmar_vision_2018-2030#s27",
+  "plans:poland_ndp_2026-2035#s86",
+  "plans:brazil_ndp_2024-2027#s68",
+  "plans:indonesia_ndp_2015-2019#s62",
+  "plans:timor_leste_vision_2011-2030#s30",
+  "plans:mongolia_ndp_2021-2025#s2",
+  "plans:japan_ndp_2026-2026#s35",
+  "plans:jamaica_ndp_2024-2027#s100",
+  "plans:rwanda_ndp_2017-2024#s63",
+  "plans:thailand_ndp_2012-2016#s116",
+  "plans:uruguay_vision_2019-2050#s43",
+  "plans:morocco_vision_2021-2035#s5",
+  "plans:egypt_vision_2016-2030#s28",
+  "plans:samoa_vision_2021-2040#s21",
+  "plans:brunei_ndp_2018-2023#s34",
+  "plans:ghana_ndp_2022-2025#s236",
+  "plans:afghanistan_ndp_2008-2013#s96",
+  "plans:serbia_ndp_2021-2023#s12",
+  "plans:kiribati_ndp_2016-2019#s20",
+  "plans:saudi_arabia_vision_2016-2030#s5",
+  "plans:tuvalu_vision_2021-2030#s27",
+  "plans:philippines_ndp_2023-2028#s207",
+  "plans:india_ndp_2012-2017#s60",
+  "plans:pakistan_ndp_2024-2029#s172",
+  "plans:nepal_ndp_2025-2029#s95",
+  "plans:china_ndp_2011-2015#s2",
+  "plans:nigeria_ndp_2021-2025#s79",
+  "plans:bangladesh_ndp_2020-2025#s150",
+  "plans:vanuatu_vision_2016-2030#s2",
+  "plans:peru_vision_2011-2021#s60",
+  "plans:vietnam_ndp_2006-2010#s110",
+  "plans:kazakhstan_ndp_2024-2029#s151",
+  "plans:south_korea_ndp_2017-2022#s72",
+  "plans:fiji_ndp_2025-2029#s43",
+  "plans:papua_new_guinea_ndp_2016-2017#s25",
+  "plans:nauru_vision_2019-2030#s4",
+  "plans:sri_lanka_ndp_2022-2025#s4",
+  "plans:solomon_islands_vision_2016-2035#s38",
+  "plans:kenya_ndp_2023-2027#s181",
+  "plans:bhutan_ndp_2018-2023#s65",
+  "plans:tonga_vision_2015-2025#s25",
+  "plans:iran_ndp_2017-2021#s185",
+  "plans:ethiopia_vision_2021-2030#s26",
+  "plans:colombia_ndp_2022-2026#s94",
+  "plans:estonia_vision_2021-2035#s23",
+  "plans:maldives_ndp_2019-2023#s179",
+  "plans:marshall_islands_vision_2020-2030#s30",
+  "plans:cambodia_ndp_2019-2023#s94",
+  "plans:malaysia_ndp_2016-2020#s110",
+  "plans:palau_ndp_2023-2026#s88",
+  "plans:myanmar_vision_2018-2030#s26",
+  "plans:poland_ndp_2026-2035#s143",
+  "plans:brazil_ndp_2024-2027#s71",
+  "plans:indonesia_ndp_2015-2019#s151",
+  "plans:timor_leste_vision_2011-2030#s103",
+  "plans:mongolia_ndp_2016-2020#s99",
+  "plans:japan_ndp_2026-2026#s136",
+  "plans:jamaica_ndp_2024-2027#s50",
+  "plans:rwanda_ndp_2017-2024#s34",
+  "plans:thailand_vision_2018-2037#s53",
+  "plans:uruguay_vision_2019-2050#s13",
+  "plans:egypt_vision_2016-2030#s25",
+  "plans:samoa_ndp_2021-2026#s9",
+  "plans:brunei_ndp_2012-2017#s69",
+  "plans:ghana_ndp_2022-2025#s133",
+  "plans:afghanistan_ndp_2008-2013#s27",
+  "plans:serbia_ndp_2021-2023#s135",
+  "plans:kiribati_ndp_2012-2015#s29",
+  "plans:saudi_arabia_vision_2016-2030#s16",
+  "plans:tuvalu_vision_2021-2030#s25",
+  "plans:philippines_ndp_2011-2016#s10",
+  "plans:india_ndp_2018-2022#s154",
+  "plans:pakistan_ndp_2024-2029#s169",
+  "plans:nepal_ndp_2025-2029#s18",
+  "plans:china_ndp_2021-2025#s170",
+  "plans:nigeria_vision_2009-2020#s14",
+  "plans:bangladesh_ndp_2020-2025#s97",
+  "plans:vanuatu_vision_2016-2030#s6",
+  "plans:peru_vision_2022-2050#s85",
+  "plans:vietnam_ndp_2006-2010#s179",
+  "plans:kazakhstan_ndp_2024-2029#s63",
+  "plans:south_korea_ndp_2025-2030#s466",
+  "plans:fiji_ndp_2025-2029#s117",
+  "plans:papua_new_guinea_ndp_2016-2017#s31",
+  "plans:nauru_vision_2019-2030#s8",
+  "plans:sri_lanka_ndp_2026-2030#s123",
+  "plans:solomon_islands_vision_2016-2035#s22",
+  "plans:kenya_ndp_2023-2027#s12",
+  "plans:bhutan_ndp_2018-2023#s44",
+  "plans:tonga_ndp_2011-2014#s11",
+  "plans:iran_ndp_2011-2015#s180",
+  "plans:ethiopia_vision_2021-2030#s3",
+  "plans:colombia_ndp_2022-2026#s92",
+  "plans:estonia_vision_2021-2035#s11",
+  "plans:maldives_ndp_2019-2023#s119",
+  "plans:marshall_islands_vision_2020-2030#s11",
+  "plans:cambodia_ndp_2024-2028#s111",
+  "plans:malaysia_ndp_2021-2025#s264",
+  "plans:palau_ndp_2023-2026#s81",
+  "plans:myanmar_vision_2018-2030#s2",
+  "plans:poland_ndp_2026-2035#s134",
+  "plans:brazil_ndp_2024-2027#s63",
+  "plans:indonesia_ndp_2025-2029#s109",
+  "plans:timor_leste_vision_2011-2030#s61",
+  "plans:mongolia_ndp_2016-2020#s90",
+  "plans:japan_ndp_2025-2025#s104",
+  "plans:jamaica_ndp_2024-2027#s61",
+  "plans:rwanda_ndp_2017-2024#s7",
+  "plans:thailand_ndp_2023-2027#s2",
+  "plans:uruguay_vision_2019-2050#s34",
+  "plans:egypt_vision_2016-2030#s86",
+  "plans:samoa_ndp_2021-2026#s10",
+  "plans:brunei_ndp_2012-2017#s66",
+  "plans:ghana_ndp_2022-2025#s107",
+  "plans:afghanistan_ndp_2008-2013#s181",
+  "plans:serbia_ndp_2021-2023#s124",
+  "plans:kiribati_ndp_2020-2023#s23",
+  "plans:saudi_arabia_vision_2016-2030#s13",
+  "plans:tuvalu_vision_2021-2030#s19",
+  "plans:philippines_ndp_2011-2016#s22",
+  "plans:india_ndp_2012-2017#s70",
+  "plans:pakistan_ndp_2024-2029#s87",
+  "plans:nepal_ndp_2020-2024#s116"
+ ],
+ "decided": {
+  "plans:serbia_ndp_2021-2023#s54": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:nepal_ndp_2016-2018#s167": {
+   "target_group": {
+    "value": "indigenous peoples, Dalits, Madhesis, Muslims, backward classes",
+    "phrase": "आदिवासी जनजाति, दलित, मधेशी, मुस्लिम समुदाय, पिछड़ा वर्गको"
+   }
+  },
+  "plans:peru_vision_2011-2021#s4": {
+   "instrument": {
+    "value": "free legal aid",
+    "phrase": "patrocinio legal gratuito"
+   }
+  },
+  "plans:solomon_islands_ndp_2026-2030#s46": {
+   "instrument": {
+    "value": "cyber security policy implementation framework",
+    "phrase": "Establish the Cyber security policy implementation framework"
+   }
+  },
+  "plans:china_ndp_2026-2030#s60": {
+   "target_group": {
+    "value": "developers, operators, and users",
+    "phrase": "developers, operators, and users"
+   }
+  },
+  "plans:nigeria_vision_2009-2020#s16": {
+   "target_group": {
+    "value": "Persons with Disability and women",
+    "phrase": "Persons with Disability (PWD)"
+   }
+  },
+  "plans:south_korea_ndp_2025-2030#s396": {
+   "instrument": {
+    "value": "supply-and-demand system",
+    "phrase": "establishing a supply-and-demand system"
+   }
+  },
+  "plans:brazil_ndp_2024-2027#s86": {
+   "instrument": {
+    "value": "food insecurity and poverty reduction initiative",
+    "phrase": "Food Insecurity and Poverty Reduction Initiative"
+   }
+  },
+  "plans:egypt_vision_2016-2030#s45": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:brunei_ndp_2012-2017#s57": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:nepal_ndp_2025-2029#s26": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:china_ndp_2026-2030#s65": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:bhutan_ndp_2024-2029#s36": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:philippines_ndp_2023-2028#s125": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:malaysia_ndp_2026-2030#s99": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s122": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s82": {
+   "target_group": {
+    "value": "special constitutional protection subjects, agrarian reform subjects, popular organisations",
+    "phrase": "sujetos de especial protección constitucional, sujetos de reforma agraria y organizaciones populares"
+   }
+  },
+  "plans:peru_vision_2022-2050#s89": {
+   "target_group": {
+    "value": "family, cooperative, communal and business agricultural producers",
+    "phrase": "los productores de la agricultura familiar, cooperativa, comunera y empresarial"
+   }
+  },
+  "plans:brazil_ndp_2024-2027#s46": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Promover a cooperação internacional"
+   }
+  },
+  "plans:palau_ndp_2009-2014#s10": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:mongolia_ndp_2020-2024#s41": {
+   "target_group": {
+    "value": "military personnel",
+    "phrase": "Цэргийн хугацаат болон гэрээт алба хаагчдын"
+   }
+  },
+  "plans:afghanistan_ndp_2008-2013#s12": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "strengthening the institutions responsible for delivering good governance"
+   }
+  },
+  "plans:palau_ndp_2009-2014#s53": {
+   "instrument": {
+    "value": "hatchery production and distribution system",
+    "phrase": "culture clams through the hatchery to provide the juvenile clam to the Palau Aquaculture Calm Association"
+   }
+  },
+  "plans:philippines_ndp_2017-2022#s132": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:south_korea_ndp_2017-2022#s8": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:cambodia_ndp_2024-2028#s97": {
+   "target_group": {
+    "value": "public officials",
+    "phrase": "public officials"
+   }
+  },
+  "plans:palau_ndp_2023-2026#s132": {
+   "target_group": {
+    "value": "rural households",
+    "phrase": "rural Water Service Expansion"
+   }
+  },
+  "plans:bhutan_ndp_2018-2023#s7": {
+   "target_group": {
+    "value": "individuals",
+    "phrase": "instilling integrity at the individual level"
+   }
+  },
+  "plans:estonia_vision_2021-2035#s26": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:afghanistan_ndp_2008-2013#s67": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "An open trade policy"
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s219": {
+   "target_group": {
+    "value": "domestic industries",
+    "phrase": "enhancing domestic industry competitiveness"
+   }
+  },
+  "plans:bangladesh_ndp_2011-2015#s220": {
+   "instrument": {
+    "value": "legal review and enforcement strengthening",
+    "phrase": "review of the national laws and their proper implementation by strengthening the law enforcement agencies"
+   }
+  },
+  "plans:papua_new_guinea_ndp_2011-2015#s17": {
+   "target_group": {
+    "value": "public and private sector institutions in tourism",
+    "phrase": "institutional structures and capacity within the public and private sector"
+   }
+  },
+  "plans:sri_lanka_vision_2019-2030#s94": {
+   "target_group": {
+    "value": "private investors",
+    "phrase": "open for private investments"
+   }
+  },
+  "plans:solomon_islands_vision_2016-2035#s54": {
+   "target_group": {
+    "value": "local authorities",
+    "phrase": "Engage through regular communication with the local authorities"
+   }
+  },
+  "plans:palau_ndp_2023-2026#s10": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:myanmar_vision_2018-2030#s21": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:philippines_ndp_2017-2022#s139": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   },
+   "instrument": {
+    "value": "organisation",
+    "phrase": "creation of a plantilla nutrition action officer (NAO) position"
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s196": {
+   "target_group": {
+    "value": "residents of special areas",
+    "phrase": "development priorities for merged districts (erstwhile FATA)"
+   }
+  },
+  "plans:mongolia_ndp_2024-2028#s15": {
+   "instrument": {
+    "value": "AI-enabled personalized services",
+    "phrase": "Хиймэл оюун ухааныг ашиглан иргэн бүрийн хэрэгцээ, шаардлагад нийцсэн нийгмийн үйлчилгээг нэвтрүүлнэ"
+   }
+  },
+  "plans:sri_lanka_vision_2019-2030#s10": {
+   "instrument": {
+    "value": "modernize university teaching and learning",
+    "phrase": "Modernize university teaching and learning needs"
+   }
+  },
+  "plans:malaysia_ndp_2016-2020#s6": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:malaysia_ndp_2021-2025#s353": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s93": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s52": {
+   "target_group": {
+    "value": "socioeconomically vulnerable undergraduate students",
+    "phrase": "todos los estudiantes de programas de pregrado de las instituciones de educación superior públicas, bajo criterios de vulnerabilidad socioeconómica"
+   }
+  },
+  "plans:tuvalu_vision_2021-2030#s4": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s123": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:timor_leste_vision_2011-2030#s69": {
+   "target_group": {
+    "value": "commercial smallholders",
+    "phrase": "commercial smallholder agriculture"
+   }
+  },
+  "plans:estonia_vision_2021-2035#s21": {
+   "instrument": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s16": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:timor_leste_vision_2011-2030#s13": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   },
+   "instrument": {
+    "value": "organisation",
+    "phrase": "transition into the Economic Policy and Investment Agency"
+   }
+  },
+  "plans:indonesia_ndp_2025-2029#s126": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:afghanistan_ndp_2008-2013#s46": {
+   "target_group": {
+    "value": "displaced and rural households",
+    "phrase": "displaced and rural households"
+   }
+  },
+  "plans:kazakhstan_ndp_2024-2029#s109": {
+   "target_group": {
+    "value": "SMEs",
+    "phrase": "субъектов МСБ"
+   }
+  },
+  "plans:india_ndp_2012-2017#s76": {
+   "target_group": {
+    "value": "underprivileged students",
+    "phrase": "up to 1,000 students from under privileged categories"
+   }
+  },
+  "plans:vietnam_ndp_2016-2020#s11": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "breakthrough policies"
+   }
+  },
+  "plans:palau_ndp_2023-2026#s141": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:timor_leste_vision_2011-2030#s39": {
+   "target_group": {
+    "value": "people in rural areas",
+    "phrase": "providing our people with better roads, water and sanitation, schools, medical clinics"
+   }
+  },
+  "plans:nigeria_ndp_2021-2025#s29": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:palau_ndp_2009-2014#s38": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:uruguay_vision_2019-2050#s26": {
+   "target_group": {
+    "value": "cooperatives",
+    "phrase": "cooperative movement"
+   }
+  },
+  "plans:tuvalu_vision_2021-2030#s13": {
+   "target_group": {
+    "value": "Tuvaluans",
+    "phrase": "Every Tuvaluan"
+   }
+  },
+  "plans:fiji_ndp_2025-2029#s86": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:brunei_ndp_2018-2023#s40": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:vanuatu_vision_2016-2030#s9": {
+   "target_group": {
+    "value": "communities",
+    "phrase": "safeguarding human rights and protecting traditional values and Christian principles"
+   }
+  },
+  "plans:solomon_islands_ndp_2016-2020#s28": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Informal Settlement Upgrading and Support Programme"
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s40": {
+   "target_group": {
+    "value": "payment system administrators and participants",
+    "phrase": "entidades administradoras de los sistemas de pago de bajo valor inmediatos y sus participantes"
+   }
+  },
+  "plans:palau_ndp_2023-2026#s2": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Reformed State-Owned Enterprises (SOEs)"
+   }
+  },
+  "plans:saudi_arabia_vision_2016-2030#s24": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:tuvalu_vision_2021-2030#s3": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:solomon_islands_ndp_2016-2020#s36": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "policies and other legislation"
+   }
+  },
+  "plans:bhutan_ndp_2018-2023#s31": {
+   "target_group": {
+    "value": "foreign investors",
+    "phrase": "facilitate FDI proposals"
+   }
+  },
+  "plans:timor_leste_vision_2011-2030#s117": {
+   "target_group": {
+    "value": "citizens of Timor-Leste",
+    "phrase": "employment or accredited training of citizens of Timor-Leste"
+   }
+  },
+  "plans:maldives_ndp_2019-2023#s73": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:morocco_vision_2021-2035#s24": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:afghanistan_ndp_2008-2013#s44": {
+   "target_group": {
+    "value": "vulnerable groups",
+    "phrase": "support for vulnerable groups"
+   }
+  },
+  "plans:uae_vision_2023-2031#s17": {
+   "instrument": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:peru_vision_2022-2050#s103": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:tonga_ndp_2011-2014#s29": {
+   "instrument": {
+    "value": "Electoral Reform and Election Boundaries Commission",
+    "phrase": "Electoral Reform and Election Boundaries Commission"
+   }
+  },
+  "plans:iran_ndp_2017-2021#s194": {
+   "instrument": {
+    "value": "centralized budget line",
+    "phrase": "Centralized Budget Line for Lagging Regions Development"
+   }
+  },
+  "plans:sri_lanka_ndp_2026-2030#s14": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:uruguay_vision_2019-2050#s49": {
+   "target_group": {
+    "value": "households",
+    "phrase": "gender equality in households and society"
+   }
+  },
+  "plans:vietnam_ndp_2006-2010#s98": {
+   "instrument": {
+    "value": "information",
+    "phrase": "fundamental medical research"
+   }
+  },
+  "plans:south_korea_ndp_2017-2022#s9": {
+   "instrument": {
+    "value": "money",
+    "phrase": "Double the budget for researcher-led basic research support"
+   }
+  },
+  "plans:fiji_ndp_2017-2021#s74": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "regulatory reforms in the electricity sector"
+   }
+  },
+  "plans:tonga_ndp_2011-2014#s10": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:marshall_islands_vision_2020-2030#s5": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:palau_ndp_2009-2014#s1": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:japan_ndp_2026-2026#s158": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:india_ndp_2012-2017#s1": {
+   "target_group": {
+    "value": "small creditors",
+    "phrase": "capital needs of small creditors"
+   }
+  },
+  "plans:tonga_ndp_2011-2014#s5": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "requiring line ministries to amend their AMP"
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s77": {
+   "target_group": {
+    "value": "occupants of public land with consolidated housing",
+    "phrase": "ocupaciones de hecho mayor a diez (10) años, que cuenten con mejoras y/o construcciones consolidadas con destinación económica habitacional"
+   }
+  },
+  "plans:tuvalu_vision_2021-2030#s28": {
+   "target_group": {
+    "value": "public servants",
+    "phrase": "Public service reform"
+   }
+  },
+  "plans:papua_new_guinea_ndp_2023-2027#s118": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:iran_ndp_2011-2015#s133": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Supreme Council for Health and Food Security"
+   }
+  },
+  "plans:ethiopia_vision_2021-2030#s20": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Expansion of Domestic Savings Institutions"
+   }
+  },
+  "plans:indonesia_ndp_2015-2019#s182": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Penguatan kelembagaan penegakan hukum di wilayah jurisdiksi laut nasional"
+   }
+  },
+  "plans:rwanda_ndp_2017-2024#s26": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Consolidation of SACCOs into a Cooperative Bank"
+   }
+  },
+  "plans:thailand_ndp_2012-2016#s113": {
+   "instrument": {
+    "value": "information",
+    "phrase": "Knowledge of all aspects of ASEAN should be disseminated"
+   }
+  },
+  "plans:morocco_vision_2021-2035#s20": {
+   "target_group": {
+    "value": "small-scale farmers",
+    "phrase": "support mechanisms for small-scale farming"
+   }
+  },
+  "plans:saudi_arabia_vision_2016-2030#s14": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Public Investment Fund Headquarters Establishment"
+   }
+  },
+  "plans:solomon_islands_vision_2016-2035#s21": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "Customary Lands recording and registration process"
+   }
+  },
+  "plans:maldives_ndp_2019-2023#s95": {
+   "target_group": {
+    "value": "prisoners",
+    "phrase": "prisoners have authentic knowledge of Islamic beliefs"
+   }
+  },
+  "plans:thailand_ndp_2012-2016#s19": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:peru_vision_2022-2050#s57": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "Política Nacional frente a la trata de personas"
+   }
+  },
+  "plans:solomon_islands_ndp_2026-2030#s84": {
+   "target_group": {
+    "value": "farmers and tourism sector",
+    "phrase": "support to farmers and the tourism sector through DBSI"
+   }
+  },
+  "plans:uruguay_vision_2019-2050#s45": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "legal and institutional frameworks"
+   }
+  },
+  "plans:egypt_vision_2016-2030#s62": {
+   "target_group": {
+    "value": "waste recycling enterprises",
+    "phrase": "waste recycling enterprises"
+   }
+  },
+  "plans:morocco_vision_2021-2035#s3": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:uruguay_vision_2019-2050#s13": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:india_ndp_2018-2022#s154": {
+   "target_group": {
+    "value": "persons with disabilities",
+    "phrase": "persons with disabilities"
+   }
+  },
+  "plans:maldives_ndp_2019-2023#s119": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:saudi_arabia_vision_2016-2030#s13": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:japan_ndp_2025-2025#s115": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:kazakhstan_ndp_2024-2029#s83": {
+   "instrument": {
+    "value": "equipping, monitoring and specialist training",
+    "phrase": "материально-техническое оснащение ветеринарных и фитосанитарных служб, обеспечение необходимым оборудованием и ресурсами для мониторинга и контроля, предотвращения заболеваний и обучения специалистов"
+   }
+  },
+  "plans:maldives_ndp_2019-2023#s99": {
+   "target_group": {
+    "value": "pilgrims",
+    "phrase": "pilgrim services"
+   },
+   "instrument": {
+    "value": "organisation",
+    "phrase": "E-Hajj & Umrah Portal"
+   }
+  },
+  "plans:marshall_islands_ndp_2015-2017#s37": {
+   "target_group": {
+    "value": "workforce",
+    "phrase": "workforce development"
+   }
+  },
+  "plans:morocco_vision_2021-2035#s10": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:brunei_ndp_2018-2023#s55": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:pakistan_ndp_2024-2029#s132": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:papua_new_guinea_ndp_2023-2027#s54": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:tuvalu_vision_2021-2030#s16": {
+   "instrument": {
+    "value": "e-learning opportunities through internet",
+    "phrase": "Provide appropriate e-learning opportunities through internet"
+   }
+  },
+  "plans:fiji_ndp_2025-2029#s64": {
+   "instrument": {
+    "value": "strata title housing and home insurance",
+    "phrase": "strata title housing, increase in home insurance"
+   }
+  },
+  "plans:myanmar_vision_2018-2030#s27": {
+   "instrument": {
+    "value": "farmer seed utilization knowledge program",
+    "phrase": "Farmer Seed Utilization Knowledge Program"
+   }
+  },
+  "plans:estonia_vision_2021-2035#s25": {
+   "instrument": {
+    "value": "international strengths promotion initiative",
+    "phrase": "International Strengths Promotion Initiative"
+   }
+  },
+  "plans:japan_ndp_2026-2026#s35": {
+   "instrument": {
+    "value": "firefighting and disaster prevention digital transformation",
+    "phrase": "firefighting and disaster prevention digital transformation"
+   }
+  },
+  "plans:indonesia_ndp_2015-2019#s62": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:morocco_vision_2021-2035#s5": {
+   "target_group": {
+    "value": "the most vulnerable",
+    "phrase": "the most vulnerable (the helpless, people with disabilities, etc.)"
+   }
+  },
+  "plans:estonia_vision_2021-2035#s23": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:solomon_islands_vision_2016-2035#s22": {
+   "instrument": {
+    "value": "public health laboratory upgrading",
+    "phrase": "public health laboratory upgrading"
+   }
+  },
+  "plans:palau_ndp_2023-2026#s81": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:poland_ndp_2026-2035#s134": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:brunei_ndp_2012-2017#s66": {
+   "target_group": {
+    "value": "vulnerable groups",
+    "phrase": "vulnerable groups"
+   }
+  },
+  "plans:vanuatu_vision_2016-2030#s26": {
+   "instrument": {
+    "value": "compliance",
+    "phrase": "Ensure compliance"
+   }
+  },
+  "plans:nauru_vision_2005-2025#s15": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "clinical protocols, and treatment guidelines"
+   }
+  },
+  "plans:marshall_islands_ndp_2015-2017#s5": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "Majuro Declaration"
+   }
+  },
+  "plans:india_ndp_2018-2022#s16": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Sagarmala programme"
+   }
+  },
+  "plans:nepal_ndp_2025-2029#s41": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "Convention on the Rights of Persons with Disabilities, 2006"
+   }
+  },
+  "plans:vietnam_ndp_2016-2020#s39": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "policies on the protection of citizens abroad"
+   }
+  },
+  "plans:palau_ndp_2009-2014#s41": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "regular formal forum"
+   }
+  },
+  "plans:indonesia_ndp_2025-2029#s150": {
+   "instrument": {
+    "value": "money",
+    "phrase": "Belanja kementerian/lembaga"
+   }
+  },
+  "plans:mongolia_ndp_2024-2028#s40": {
+   "target_group": {
+    "value": "low- and middle-income citizens",
+    "phrase": "low- and middle-income citizens"
+   }
+  },
+  "plans:ghana_ndp_2022-2025#s191": {
+   "target_group": {
+    "value": "labour migrants",
+    "phrase": "labour migration"
+   }
+  },
+  "plans:kiribati_ndp_2020-2023#s30": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Outer Islands Port Upgrade Project"
+   }
+  },
+  "plans:kazakhstan_ndp_2024-2029#s104": {
+   "instrument": {
+    "value": "standards",
+    "phrase": "стандарты, регламентирующие предоставление отдельных видов услуг"
+   }
+  },
+  "plans:maldives_ndp_2019-2023#s172": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "National Policy of Gender Equality"
+   }
+  },
+  "plans:malaysia_ndp_2026-2030#s26": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Program Latihan Khidmat Negara"
+   }
+  },
+  "plans:palau_ndp_2009-2014#s42": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   },
+   "instrument": {
+    "value": "information",
+    "phrase": "technical investigation"
+   }
+  },
+  "plans:myanmar_vision_2018-2030#s44": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Project Bank"
+   }
+  },
+  "plans:mongolia_ndp_2020-2024#s71": {
+   "instrument": {
+    "value": "building industrial and technology parks",
+    "phrase": "Дагуул хотуудад дэвшилтэт технологи бухий үйлдвэрлэл, технологийн паркуудыг байгуулж"
+   }
+  },
+  "plans:japan_ndp_2026-2026#s145": {
+   "target_group": {
+    "value": "SMEs and mid-sized enterprises",
+    "phrase": "Mid-Sized and Small and Medium-Sized Enterprises"
+   }
+  },
+  "plans:jamaica_ndp_2024-2027#s13": {
+   "instrument": {
+    "value": "Fire Prevention Programme",
+    "phrase": "Establish a Fire Prevention Programme"
+   }
+  },
+  "plans:thailand_ndp_2012-2016#s3": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:india_ndp_2018-2022#s77": {
+   "target_group": {
+    "value": "farmers and agricultural labour",
+    "phrase": "impart the required skills to farmers and agricultural labour"
+   }
+  },
+  "plans:iran_ndp_2011-2015#s285": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Support school cultural, student development and underserved child programs"
+   }
+  },
+  "plans:colombia_ndp_2022-2026#s83": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   },
+   "instrument": {
+    "value": "authority",
+    "phrase": "Early Termination Rules for FRISCO Contracts"
+   }
+  },
+  "plans:malaysia_ndp_2021-2025#s151": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "formulation of a comprehensive policy"
+   }
+  },
+  "plans:samoa_vision_2021-2040#s21": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:india_ndp_2012-2017#s60": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "policy instruments"
+   }
+  },
+  "plans:papua_new_guinea_ndp_2016-2017#s25": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  },
+  "plans:indonesia_ndp_2015-2019#s151": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Kesatuan Pengelolaan Hutan Produksi (KPHP)"
+   }
+  },
+  "plans:mongolia_ndp_2016-2020#s99": {
+   "target_group": {
+    "value": "population",
+    "phrase": "хун амыг"
+   }
+  },
+  "plans:jamaica_ndp_2024-2027#s50": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "regulatory and institutional frameworks"
+   }
+  },
+  "plans:ghana_ndp_2022-2025#s133": {
+   "instrument": {
+    "value": "organisation",
+    "phrase": "Local Capacity Strengthening for Spatial Planning"
+   }
+  },
+  "plans:ethiopia_vision_2021-2030#s3": {
+   "instrument": {
+    "value": "coordination with community leaders",
+    "phrase": "Coordinate with parents as well as social and religious leaders"
+   }
+  },
+  "plans:indonesia_ndp_2025-2029#s109": {
+   "instrument": {
+    "value": "authority",
+    "phrase": "Peta Jalan dan Rencana Aksi Nasional Ekonomi Sirkular 2045"
+   }
+  },
+  "plans:japan_ndp_2025-2025#s104": {
+   "instrument": {
+    "value": "money",
+    "phrase": "GX Economy Transition Bonds"
+   }
+  },
+  "plans:afghanistan_ndp_2008-2013#s181": {
+   "target_group": {
+    "value": "victims",
+    "phrase": "rights of victims"
+   }
+  },
+  "plans:nepal_ndp_2020-2024#s116": {
+   "target_group": {
+    "value": "",
+    "phrase": ""
+   }
+  }
+ },
+ "stats": [
+  {
+   "cycle": 1,
+   "test_responses": 0,
+   "audit_responses": 400,
+   "answered": 400,
+   "points": 197,
+   "accepted": 41,
+   "audit_rate": 0.1,
+   "test_units": 0,
+   "test_pass": null,
+   "test_there": null,
+   "rules": 5,
+   "rules_changed": 5,
+   "code_checks": {
+    "value too long or its phrase not found, left blank": 14,
+    "the people is not a group": 1
+   },
+   "cost_usd": 1.47
+  },
+  {
+   "cycle": 2,
+   "test_responses": 40,
+   "audit_responses": 300,
+   "answered": 300,
+   "points": 163,
+   "accepted": 34,
+   "audit_rate": 0.11,
+   "test_units": 41,
+   "test_pass": 0.2683,
+   "test_there": 0.6341,
+   "rules": 4,
+   "rules_changed": 7,
+   "code_checks": {
+    "value too long or its phrase not found, left blank": 4,
+    "the people is not a group": 1
+   },
+   "cost_usd": 2.74
+  },
+  {
+   "cycle": 3,
+   "test_responses": 73,
+   "audit_responses": 300,
+   "answered": 300,
+   "points": 131,
+   "accepted": 34,
+   "audit_rate": 0.1133,
+   "test_units": 75,
+   "test_pass": 0.1733,
+   "test_there": 0.6,
+   "rules": 4,
+   "rules_changed": 0,
+   "code_checks": {
+    "value too long or its phrase not found, left blank": 1
+   },
+   "cost_usd": 4.12
+  },
+  {
+   "cycle": 4,
+   "test_responses": 107,
+   "audit_responses": 300,
+   "answered": 300,
+   "points": 187,
+   "accepted": 65,
+   "audit_rate": 0.2067,
+   "test_units": 109,
+   "test_pass": 0.2477,
+   "test_there": 0.633,
+   "rules": 8,
+   "rules_changed": 10,
+   "code_checks": {
+    "value too long or its phrase not found, left blank": 6
+   },
+   "cost_usd": 5.62
+  }
+ ],
+ "stopped": ""
+}

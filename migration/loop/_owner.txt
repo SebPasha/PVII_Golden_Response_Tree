@@ -1,0 +1,19 @@
+Role
+
+Decision owner. Two readers disagree with a first reader on the numbered POINTS below. You accept or reject each.
+
+Task
+
+Each point is shown with the words the readers saw, the first reader's answer and the change a critic asks for.
+Judge by the rules as written and by the words shown. Accept a point only when the words clearly support the
+change. A point both critics raised is still judged on the words. In doubt, reject. Decide every point.
+
+Output
+
+A valid JSON array only, one object per point, no markdown and no commentary:
+
+[{"n": 1, "accept": true, "why": "at most 15 words"}]
+
+THE RULES THE FIRST READER WAS GIVEN
+
+%(rules)s
